@@ -91,6 +91,10 @@ const pacers = Object.fromEntries(MODELS.map(m => [m, pacer(m)]));
 const stats = Object.fromEntries(MODELS.map(m => [m, { pages: 0, failed: 0, inTok: 0, outTok: 0 }]));
 const index = fs.existsSync('pilot/pages.json') ? JSON.parse(fs.readFileSync('pilot/pages.json', 'utf8')) : {};
 
+async function crop(out, png) {
+  for (const fg of out.figs || []) { try { fg.file = await saveFigure(png, fg.box); } catch (e) { fg.file = null; fg.cropError = String(e.message).slice(0, 80); } }
+}
+
 for (const c of sample) {
   if (Date.now() > DEADLINE || MODELS.every(m => pacers[m].dead)) break;
   const raws = Object.fromEntries(MODELS.map(m => [m, loadRaw(m, c.cid)]));
@@ -106,6 +110,9 @@ for (const c of sample) {
   console.log(`${c.cid} ${c.topper} ${c.paper} (${c.source}): pages ${first}–${n}`);
 
   await Promise.all(MODELS.map(m => pool(pages.filter(p => png[p] && (!raws[m].pages[p] || raws[m].pages[p].error)), PAR, async p => {
+    // A reply stored as unparseable may parse now that parseJson repairs more: use it without spending a request.
+    const old = raws[m].pages[p];
+    if (old?.text && parseJson(old.text)) { const out = parseJson(old.text); await crop(out, png[p]); const { error, text, ...rest } = old; raws[m].pages[p] = { ...rest, out, rescued: true }; saveRaw(raws[m]); return; }
     if (pacers[m].dead) return;
     const here = c.questions.filter(q => q.page === p);
     const prev = c.questions.filter(q => q.page && q.page < p).pop();
@@ -114,11 +121,11 @@ for (const c of sample) {
     const r = await ask(pacers[m], [{ text: answerPrompt({ paper: c.paper, questionsHere: here, prevQuestion: prev?.text }) }, { inline_data: { mime_type: 'image/png', data: img } }], KEY);
     if (r.error) { stats[m].failed++; raws[m].pages[p] = { error: r.error }; saveRaw(raws[m]); return; }
     const parsed = parseJson(r.text);
-    const rec = { ms: Date.now() - t0, inTok: r.usage.promptTokenCount || 0, outTok: r.usage.candidatesTokenCount || 0, finish: r.finish || null };
+    const rec = { ms: Date.now() - t0, inTok: r.usage.promptTokenCount || 0, outTok: r.usage.candidatesTokenCount || 0, thinkTok: r.usage.thoughtsTokenCount || 0, finish: r.finish || null };
     if (!parsed) Object.assign(rec, { error: 'unparseable reply', text: r.text.slice(0, 4000) });
     else {
       rec.out = parsed;
-      for (const fg of parsed.figs || []) { try { fg.file = await saveFigure(png[p], fg.box); } catch (e) { fg.file = null; fg.cropError = String(e.message).slice(0, 80); } }
+      await crop(parsed, png[p]);
     }
     raws[m].pages[p] = rec; saveRaw(raws[m]);
     Object.assign(stats[m], { pages: stats[m].pages + 1, inTok: stats[m].inTok + rec.inTok, outTok: stats[m].outTok + rec.outTok });

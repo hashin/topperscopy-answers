@@ -70,7 +70,9 @@ for (const c of sample) {
   for (const m of models) {
     const f = `raw/${m}/${c.cid}.json`;
     if (!fs.existsSync(f)) continue;
-    const raw = JSON.parse(fs.readFileSync(f, 'utf8'));
+    // Reads saved before parseJson learned LaTeX hold \\rightarrow as a carriage return + "ightarrow" (\\times as a tab…):
+    // a control character directly before a letter is put back as the LaTeX command it was.
+    const raw = JSON.parse(fs.readFileSync(f, 'utf8'), (k, v) => typeof v === 'string' ? v.replace(/[\r\t\b\f](?=[a-z])/g, c => '\\' + ({ '\r': 'r', '\t': 't', '\b': 'b', '\f': 'f' })[c]) : v);
     const a = assemble(c, raw);
     fs.mkdirSync(`answers/${m}`, { recursive: true });
     fs.writeFileSync(`answers/${m}/${c.cid}.json`, JSON.stringify(a, null, 1));
