@@ -1,0 +1,384 @@
+{
+ "model": "gemma-4-31b-it",
+ "cid": "2btccpz0t9",
+ "pages": {
+  "3": {
+   "error": "gave up after retries"
+  },
+  "4": {
+   "ms": 167634,
+   "inTok": 891,
+   "outTok": 436,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "$\rightarrow$ dancing on brass plate (kuchipudi).",
+         "$\rightarrow$ strict following of rules eg] various mudras."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "2. show case __divine & spiritual aspect__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Kathakali - show casing victory of good over evil.",
+         "Dances showing avatars of gods like vishnu, shiva."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Indian dances are thus an example of huge diversity of India."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       528,
+       115,
+       822,
+       780
+      ],
+      "kind": "table",
+      "caption": "Comparison between Classical and Folk Dances",
+      "labels": [
+       "Classical Dances",
+       "Folk Dances.",
+       "$\triangleright$ strict rule following",
+       "Not so extreme rules.",
+       "$\triangleright$ show seen at a larger level. eg] Kathak.",
+       "$\triangleright$ local in nature eg] Gidda in Punjab (women).",
+       "$\triangleright$ performed during festivals. eg] Chhau dance in"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/3be2fcbfaf63c5fb4c93.png",
+       "w": 623,
+       "h": 396,
+       "bytes": 33248
+      }
+     }
+    ]
+   }
+  },
+  "5": {
+   "ms": 203077,
+   "inTok": 910,
+   "outTok": 475,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The history of India saw many foreign travellers who showcased their diverse perspectives on India in their works."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__How these accounr have helped reconstruct history of India__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __Economy__ $\\rightarrow$ Eg] __Account of Ibn Battuta__ talks of flourishing economy.",
+         "2. __Political Administration__ eg] __Megasthenes__ talks of __political Administration__ under mauryas.",
+         "3. __Religious life__ - Eg] __Fa Hein__ mentions decline"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       358,
+       20,
+       545,
+       580
+      ],
+      "kind": "flowchart",
+      "caption": "List of foreign travellers",
+      "labels": [
+       "How Foreign Travellers.",
+       "Ibn Battuta (Rihla)",
+       "Megasthenes (Indica)",
+       "Nicolo Conti",
+       "Abu Abdul Razzak",
+       "Jean Baptiste Tavernier",
+       "Francois"
+      ],
+      "mermaid": "graph TD\n    A[How Foreign Travellers.] --> B[Ibn Battuta Rihla]\n    A --> C[Megasthenes Indica]\n    A --> D[Nicolo Conti]\n    A --> E[Abu Abdul Razzak]\n    A --> F[Jean Baptiste Tavernier]\n    A --> G[Francois]",
+      "file": {
+       "key": "f/5b22c9cb5e01c097c84d.png",
+       "w": 527,
+       "h": 258,
+       "bytes": 16804
+      }
+     }
+    ]
+   }
+  },
+  "6": {
+   "ms": 94705,
+   "inTok": 895,
+   "outTok": 271,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of __Buddhism during gupta period__.\nHuen Tsang mentions about king\nHarsha, and the Kannauj Assembly"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "4. __Social life__: Eg| Fa Hein writes about caste\ndiscrimination\nBut Francois Bernier critics Indian social\nby comparison with west."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Shortcomings of these Accounts"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __unreliable information__ $\rightarrow$ Megasthenes\nIndica criticised for that.",
+         "2. __Biased & subjective__ $\rightarrow$ eg Bernier\nshowing superiority of west over India.",
+         "3. __Don't show complete picture of society__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus these accounts should be taken\nwith caution while __constructing__\nthe history of India."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "error": "gave up after retries"
+  },
+  "8": {
+   "error": "gave up after retries"
+  },
+  "9": {
+   "ms": 116703,
+   "inTok": 923,
+   "outTok": 288,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Roots of tolerance and inclusiveness are an intrinsic feature of Indian society. Over the history, many traders, invaders coming from different parts of the world have become a part of India & Indian history."
+       },
+       {
+        "k": "heading",
+        "text": "__How Roots of tolerance have existed since history__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __Inclusiveness__\neg Foreign Rulers like Kushanas, sakas, Parthians got well assimilated in Indian culture",
+         "2. __Religion as a source of tolerance.__\neg __Buddhism & Jainism teach tolerance__\nValues from Gita & Vishnu purana too stress on such values.",
+         "3. __Diversity__\nSince Guptas being brahminical, yet encouraged growth of Jainism & Buddhism."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 71666,
+   "inTok": 903,
+   "outTok": 408,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Hindustani Classical Music combining indigenous & Persian elements",
+         "Akbar showing Tolerance - discussion in Ibadatkhana."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "How they thrive in modern period,"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. India as showing tolerance, at __International level__.",
+         "Idea of vasudhaiva Kutumbkam",
+         "2. Divo Unity in Diversity :",
+         "> 6000 Dialects, 22 languages, 6 Religions in harmonious existence.",
+         "3. India as a \"melting pot\" of various cults showing Tolerance",
+         "4. Inclusivity seen in adopting western values but not leaving traditional values.",
+         "eg Joint Family in touch."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Declines of Tolerance__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Communalism (eg Violence in Nuh, Haryana)",
+         "Manipur",
+         "Rising intolerance b/c social media"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "India needs to look into its traditional values & ensure that the culture is sustained"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 148631,
+   "inTok": 913,
+   "outTok": 241,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Sustainability is at the core of __Indian Ethics__. It is a part of our social & culture values as."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Recycling $\\rightarrow$ sharing of clothes, electronics with siblings.",
+         "Focus on Donations $\\rightarrow$ extra money to charity.",
+         "since history - Not much over consumption\ngandhiji called Indian villages as __self sufficient__.",
+         "Festivals, Fasts, etc - promote sustainable eating & healthy lifestyle-",
+         "vegetarianism $\\rightarrow$ low $CO_2$ emissions from animals used as food."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 142181,
+   "inTok": 886,
+   "outTok": 266,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "6) Traditional forms of cooking, etc",
+         "7) Tribals - sustainable dependence on Forests."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, today decline in sustainability is seen."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) consumerist culture\n  eg Growth of market economy, $\\uparrow$ Income rise.",
+         "2) social media $\\rightarrow$ creating a culture of 'missing out'. FOMO causing sustainability issues.",
+         "3)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "To ensure our needs don't overpower the capacity of environment sustainability is important."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 170317,
+   "inTok": 920,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

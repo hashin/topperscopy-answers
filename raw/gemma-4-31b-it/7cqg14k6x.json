@@ -1,0 +1,1443 @@
+{
+ "model": "gemma-4-31b-it",
+ "cid": "7cqg14k6x",
+ "pages": {
+  "3": {
+   "ms": 139821,
+   "inTok": 855,
+   "outTok": 369,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\n \"kind\": \"answer\",\n \"segments\": [\n   {\n     \"starts\": true,\n     \"qno\": \"1\",\n     \"blocks\": [\n       {\n         \"k\": \"para\",\n         \"text\": \"Microcredit refers to providing loans to __small farmers__, and __merchants__ without __collaterals__ or elaborate demands.\"\n       },\n       {\n         \"k\": \"para\",\n         \"text\": \"Are microcredits effective?\"\n       },\n       {\n         \"k\": \"heading\",\n         \"text\": \"YES\"\n       },\n       {\n         \"k\": \"bullets\",\n         \"items\": [\n           \"$\\rightarrow$ agricultural sector had boomed although marginally till recently, was the only sector that had __positive growth rate__ amid COVID-19\",\n           \"$\\rightarrow$ Increased __financial inclusion__\",\n           \"$\\rightarrow$ credit now available to previously ineligible citizens.\"\n         ]\n       },\n       {\n         \"k\": \"heading\",\n         \"text\": \"NO\"\n       },\n       {\n         \"k\": \"bullets\",\n         \"items\": [\n           \"$\\rightarrow$ collateral free $\\Rightarrow$ risky loans\",\n           \"$\\rightarrow$ lack of __financial literacy__\",\n           \"$\\rightarrow$ lack of trust in __financial system__ to avail credit\",\n           \"$\\rightarrow$ Digital divide\",\n           \"$\\rightarrow$ NO surplus to save or invest even after credit availability\"\n         ]\n       }\n     ],\n     \"role_first\": \"intro\",\n     \"role_last\": \"conclusion\"\n   }\n ],\n \"figs\": []\n}\n```"
+  },
+  "4": {
+   "error": "gave up after retries"
+  },
+  "5": {
+   "ms": 158034,
+   "inTok": 905,
+   "outTok": 315,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The electricity that is generated have to distributed to consumers . This is done by companies called '__DISCOMs__'. The loses mounting in these companies are termed __distribution losses__."
+       },
+       {
+        "k": "para",
+        "text": "The losses are generally termed as __AT&C loses or Aggregate Technical and Commercial loses__."
+       },
+       {
+        "k": "para",
+        "text": "PPP model can minimise the loss [?big]"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Reducing initial capital outlay by govt.",
+         "Brownfield projects can be taken up and upgraded ; to cover for losses.",
+         "Private partnership along __BOT - Build operate Transfer__ can be used for new projects.",
+         "Private players bring\n$\rightarrow$ technical expertise\n$\rightarrow$ professionalism and\n$\rightarrow$ management skills , which are Often lacking in __traditional bureaucratic apparatus__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 198755,
+   "inTok": 893,
+   "outTok": 296,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In input distribution franchise model (IBDF) DISCOMS own the distribution apparatus, but Operating and maarketily (O&M) is transferred to Distribution franchisess (DF)"
+       },
+       {
+        "k": "heading",
+        "text": "__merits__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① technical expertise of DF",
+         "② DF pay rent to DISCOMS for leasing thus lest chance of risk of __loss__.",
+         "③ __DISCOM can act as regulators__",
+         "④ __auctions__ can be kept for leases, and DISCOMS can be assured of profit."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus along with schemes like __UDAY__ PPP paectivipation and IBDF is requised to minimize power loses."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 224372,
+   "inTok": 916,
+   "outTok": 285,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Gender Budgeting is an exercise in the general budget where a __separate expenditure document__ is kept for women specific schemes, commitments and targets. These are kept in two parts"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Women specific schemes - where 100% fund of the scheme is allocated to women eg. __Nai Roshni scheme__ by Minority affairs ministry",
+         "② Pro-women schemes - where more than 30% of fund is allocated for women. eg. __Samagra Shiksha__, by Ministry of Education"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Gender Budgeting has not been fruitful due to -"
+       },
+       {
+        "k": "para",
+        "text": "(C.P.T.O)"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 99876,
+   "inTok": 899,
+   "outTok": 282,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "① implementation paralysis",
+         "② underutilization of funds",
+         "③ Lack of __pre-budgeting surveys__ and __appraisals__",
+         "④ Presence of other schemes (from states) for women with similar mandates"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Measures to counteract the issues__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Advisory committee consisting of eminent women to the Dept. of economic affairs which prepares the budget",
+         "② mechanism for monitoring, implementation of schemes like the E-Samiksha portal",
+         "③ A grievance redressal portal on lines of CPGRAMS for citizens to raise issues pertaining to __allocating funds__ and __their utilization__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 119435,
+   "inTok": 906,
+   "outTok": 264,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Corporate bonds are bonds issued by companies to raise capital for a range of reasons including expansion, international collaboration etc."
+       },
+       {
+        "k": "heading",
+        "text": "__Issues faced by Corporate bond Market__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① High interest rates for Corporate bonds translates to less profit for the issuing company.",
+         "② lower credit ratings for the country translates to lower higher G-sec bond interest, Corporates hence forced to increase interest further to attract investors",
+         "③ High NPAs as seen from IL&FS and companies also shooting up the potential interest rates for bonds",
+         "④ Companies unable to secure loan due to prevalane of NPA and insolvency."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 87213,
+   "inTok": 883,
+   "outTok": 286,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(5) __Inflation__ has been increasing also increasing the Corporate Bond rate.",
+         "(6) __Deposit interest rate of Banks__ increasing which also increases interest rate."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Measures to address the issue__"
+       },
+       {
+        "k": "heading",
+        "text": "__Operation Twist__"
+       },
+       {
+        "k": "para",
+        "text": "was conducted by the RBI where it __simultaneously bought and sold__ G-secs of __varying maturities__ to help reduce the interest rates on corporate bonds."
+       },
+       {
+        "k": "para",
+        "text": "$→$ since __long term bond yield of G-Sec__ is low, people turn to corporate bonds."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 82315,
+   "inTok": 898,
+   "outTok": 291,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Strategic disinvestment refers to the govt. selling it shares from CPSEs, so that it is not the __majority shareholder__ anymore after the sale.."
+       },
+       {
+        "k": "para",
+        "text": "The govt. engages in this because of"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Loss making CPSEs - Air India, Pawan- Hans, HMT were all in tremendous losses.",
+         "To foster private participation - Post 1991, govt. has systematically reduced its shares from PSEs, which had turned out to be inviting private participation.",
+         "success for __Privatization__ during \"LPG\" reforms - The \"Hindu rate\" of growth of the pre-1991 India shot up only after opening up the economy for private investment. This step is following that lead."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 97105,
+   "inTok": 891,
+   "outTok": 318,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "④ Corporate __governance__ and __effective management__ are pillaes of private investment often lacking in govt. undertakings.",
+         "⑤ __profit-motive__ absent in govt. undertakings",
+         "⑥ __corruption__ and __License / Inspector Raj__ prevalent in CPSEs under the govt."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Concerns against strategic disinvestment__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Crony capitalism__, a few companies controlling the entire economy.",
+         "② __Family-owned enterprise__, like 'chaebols' in South Korea that will weed out any __new competition__",
+         "③ __Hand-holding__ and __welfare activities__ undertaken by govt. for certain sectors wont be done by profit motivated companies",
+         "④ __Negative externalities__ - __pollution__, __inequality__ might not be checked properly under private ownership"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 187477,
+   "inTok": 900,
+   "outTok": 305,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Social Security is envisaged in the Constitution under __Directive Principles of State Policy__ (Article 41, 42). It is a system of payments / assistance by govt. to __underprivileged__ or the __needy__."
+       },
+       {
+        "k": "para",
+        "text": "Gig Workers - are workers who are employed on a __contractual basis__ for a __pre-agreed wage__. Gig works are not permanent nor seasonal, but depends on the __employer__, the market and the __employee__. eg. a Plumber, an electrician etc"
+       },
+       {
+        "k": "para",
+        "text": "Gig workers should be provided __social security__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Constitutional requirement (DPSP)",
+         "Lack of permanent job / salary.",
+         "subject to social inequality arising out of economic inequality."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 70258,
+   "inTok": 885,
+   "outTok": 275,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "They are not covered under other social security schemes like Insurance or Pension (eg. EPFO ; ESIC, etc.)",
+         "__Debt burden__ and __debt trap__ from availing credit from __unauthorised / illegal loan sharks__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__challenges in this regaed__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Identification of gig workers - no present criteria set up.",
+         "Problem of overlapping schemes and funds, when some gig workers are covered under a scheme, while some are not.",
+         "gig workers belong to the __unorganised and informal sector__. Monitoring their activities areis perilous.",
+         "Lack of grievance redresnal mechanism."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 134748,
+   "inTok": 890,
+   "outTok": 296,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Multi year Budgeting__ refers to budgeting for a period of __two or more years__ as opposed to __annual budgets__, which have __expenditures and revenue targets for one year__."
+       },
+       {
+        "k": "heading",
+        "text": "__Merits of Multi-year Budgeting__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Rolling plans__ - targets in the budget can now be __flexible / rolling__ and hence can __accommodate crises and shocks__.",
+         "__coherent with the NTI Aayog's working__. The __Three Year Action agenda__, __India @ 75 strategy of NITI Aayog__ plans for years ahead, the budget reflecting this can __improve implementation of the plans__.",
+         "__many governments elsewhere in the world__ are mullting to __shift to multi-year budgeting__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 91067,
+   "inTok": 881,
+   "outTok": 307,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "④ The Medium-Term Expenditure Framework (MTEF) under the FRBM Act sets off a rolling target of three years, it will be beneficial to channelize the budget also along these lines."
+       },
+       {
+        "k": "heading",
+        "text": "__Demerits__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Lacuna in reaching targets due to extended time",
+         "② watering down acheivable targets in the middle of the budgeting year citing \"rolling\" plan provisions.",
+         "③ Annual Financial year which is followed by companies, banks and RBI will have to adjust itself."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Multi-year budgeting comes up with its own charms and challenges, __an informed citizenry, along with participation from various stake holders including the RBI, NBFCs, banks and others sections are prerequisite to its implementation__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 66522,
+   "inTok": 898,
+   "outTok": 257,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __NPA crisis__, __Twin balance sheet problem__, and __global trade war__ have all imparted the __infrastruture sector__ in India, in the following ways."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Availiability of credit__ - The IL&FS bust and other NBFCs becoming NPAs have been detrimental to credit availiability for infrastructure sector.",
+         "② __Lack of Foreign investment__ - The dip in sovereign credit ratings of India, the NPAs and international absonders like Vijay mallya have brought confidence of foreign investors down.",
+         "③ __High rates for corporate bonds__ issued by these companies, brings down their profit."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 131361,
+   "inTok": 893,
+   "outTok": 237,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Steps to resolve the issue__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Reduced __corporate__ and __corporation__ tax in Budget 2019-20",
+         "② Insolvency and Bankruptcy code strengthened for fast recovery of principal incase of a insolvency.",
+         "③ SEZ & GIFT city provides special provisions for infrastruture companis.",
+         "④ __GOCO model__, proposed.",
+         "⑤ __Infrastruture & Investimant Fund (NIIF)__",
+         "⑥ National Infrastruture Pipeline (NIP)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 80524,
+   "inTok": 899,
+   "outTok": 316,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Social infrastructure are infrastructure amenities available for public benefit, but which have beyond necessity of utility, a __social welfare goal__."
+       },
+       {
+        "k": "para",
+        "text": "examples include - __schools__, __colleges__, __Hospitals__, __stadiums__ and __Amphitheatres__."
+       },
+       {
+        "k": "heading",
+        "text": "Why __invest in social infrastructure__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① social welfare objective part of the Constitution, and its ethos (__DPSP, Article 41, 42__)",
+         "② private companies, often __profit motivated__ and not welfare oriented",
+         "③ PPP models are unviable for small scale projects like schools $\\rightarrow$ which deprive citizen of __quality education__",
+         "④ Negative externalities of corporate are ignored, which might increase vices like __pollution__, hence investment in"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 64980,
+   "inTok": 882,
+   "outTok": 245,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "sustainable projects - need of the hour."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(5) Brings much needed facilities of hospitals for the poor. eg. __Primary Healthcare facilities__ Healthcare facilities centres",
+         "(6) Akshaya centres ( Govt. of Kerala) provide facilities of __enrollment to scheme, Aadhaar registration, and other digital requirements__ for a laege population.",
+         "(7) one-stop centres for women provide __grievance redressal__ opportunities among others.",
+         "(8) schools built under __Saera Shiksha Adhiyan__ and mid-day meals provided are inevitable to __rural development__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "error": "gave up after retries"
+  },
+  "22": {
+   "ms": 119402,
+   "inTok": 894,
+   "outTok": 274,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Problems with Present System"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Fix and forget\" attitude",
+         "② \"March Rush\" and \"No-Rush\" for lapsable and non-lapsable fund utilization",
+         "③ Bottom performers are not chastised or penalised for __non-utilisation__.",
+         "④ Front-runners will fall back in performance once they see poor performance by other departments and"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Effective public finance management is a __no-brainer__ for an economy like ours which has a mounting __fiscal deficit__, moreover it was stressed by the 15th Finance Commission. Performance based / output based budgeting will take us closer to this goal."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 81128,
+   "inTok": 910,
+   "outTok": 286,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Inequality in India is multi faceted. The increasing inequality can be understood as the widening gap in __financial__, __social__, __educational__, __technological__ and other factors amongst the citizenry."
+       },
+       {
+        "k": "para",
+        "text": "However penetration of technology and industrialization did not widen this gap, it has actually helped narrow it."
+       },
+       {
+        "k": "para",
+        "text": "Here's how :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Access to internet opened a plethora of govt services to common people including BHIM-UPI, JAM Trinity etc.",
+         "Telecom penetration in India has allowed seamless communication and transport",
+         "Income-tax filing, GSTN compliance and MCA-21 filing has all been"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "error": "gave up after retries"
+  },
+  "25": {
+   "ms": 109596,
+   "inTok": 892,
+   "outTok": 374,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "a whooping 450 million daily internet users in India."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(9) __Direct Benefit Transfers__ (DBT) with the aid of technology provides much required social security transactions to the needy"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Why is then, an increasing inequality present in India ?"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Poor __taegeting__ of social schemes",
+         "(2) schemes availed by __unworthy beneficiaries__",
+         "(3) Corruption in __disbursing funds__.",
+         "(4) __Red-tapism__ for new and inclusive development projects.",
+         "(5) __Lobbyism__ against progressive policies.",
+         "(6) __Tax-evasion__ and avoidance by rich.",
+         "(7) __parallel economy__ and __black money__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus we see that __technology and industry__ by allowing __equitable access to resources__ reduced the inequality, while it has been increased by other factors."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 184104,
+   "inTok": 908,
+   "outTok": 332,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Fiscal stimulus refers to the govt. __bolstering the economy__ by __reducing taxes__ and/or __increasing public expenditure__ to boost __demand and growth__."
+       },
+       {
+        "k": "heading",
+        "text": "__Why the talk of a fiscal stimulus ?__"
+       },
+       {
+        "k": "para",
+        "text": "Prevalent slowdown in the __world economy__ has reflected in the Indian economy as well along with other reasons like :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Global trade wars",
+         "protectionism and \"__de-globalisation__\" sentiment",
+         "rise of crude oil prices",
+         "loss of confidence in due to inter-alia",
+         "$\rightarrow$ NPA crisis",
+         "$\rightarrow$ Money- laundering and black money",
+         "$\rightarrow$ Shell-Companies investing in India",
+         "$\rightarrow$ Auto-mobile industry tanking",
+         "$\rightarrow$ High Capital- output ratio"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "error": "gave up after retries"
+  },
+  "28": {
+   "error": "gave up after retries"
+  },
+  "29": {
+   "error": "gave up after retries"
+  },
+  "30": {
+   "ms": 170353,
+   "inTok": 893,
+   "outTok": 291,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "⑦ UK, Japan which have some of the best trains and Railways stations had long encouraged private participation",
+         "⑧ Better tender-allotment process which might earlier be compromised because of politician-bureaucrat-businessman nexus."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Need for caution__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Profit hungry corporates can charge __exorbitant fee__ $\rightarrow$ deprive __impoverished classes__",
+         "② __substandard infrastructure__ might be provided.",
+         "③ __environment regulations__ might not be followed.",
+         "④ __inclusiveness and social welfare__ might be lacking.",
+         "⑤ __crony-capitalism and anti-competition__ if private players become \"Too big to fail?\""
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "error": "gave up after retries"
+  },
+  "32": {
+   "ms": 116671,
+   "inTok": 919,
+   "outTok": 292,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The LPG reforms which opened up the the economy for __private investment__ inter alia other things sky rocketed our growth rate which had languished at 2-3% (GDP)"
+       },
+       {
+        "k": "para",
+        "text": "world economies that still follow excessive socialist / communist principles in economies have also find themselves grappling amidst crises eg. Cuba, Venezuela."
+       },
+       {
+        "k": "para",
+        "text": "Private investment in India has increased post-1991, however, there has been a decline due to"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Stringent __FDI norms__",
+         "lack of __confidence of international investors__",
+         "poor __sovereign credit ratings__",
+         "mounting __NPAs of private companies__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 152481,
+   "inTok": 895,
+   "outTok": 314,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "5 lack of __labor reforms__ and __land reforms__",
+         "6 40 permissions required to open a hotel in Delhi, 4 in Beijing $\rightarrow$ excessive scrutiny and __regulations__",
+         "7 __currency convertibility__ problems turning foreign investors away.",
+         "8 “Dwarfism” in Indian corporates",
+         "9 scams and corruption scandals eg. 2G, coal, and prevalent “inspector raj”",
+         "10 __Tax-terrorism__ on private investors."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Measures to revive private investment__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Relax __FDI norms__",
+         "Relax __regulations__ and allow __Ease of Doing Business__",
+         "Instill confidence by improving __credit ratings__",
+         "strict imposition of __Insolvency & Bankruptcy__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 141146,
+   "inTok": 895,
+   "outTok": 254,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Code__, and __SARFAES Acts__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "consider __full currency convertibility__ (as per S.S Tarapore recommendations)",
+         "__Corporate tax cuts__",
+         "credit availability through Triparty? - repo' and reduced bank interest rate",
+         "lower interest for __corporate bonds__ to be ensured."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The government and RBI realizing the need for private investment had done various measures including $\\rightarrow$ Automatic approval of FDI in certain sectors, \"Operation Twist\" for __corporate bonds__, __NCLAT tribunals__ et."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 147033,
+   "inTok": 909,
+   "outTok": 562,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Urban Cooperative Banks (UCBs) are banks that are __member customer-owned__ banks that prioritises members when disbursing loans."
+       },
+       {
+        "k": "para",
+        "text": "They are governed under the following :"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Issues that mandate urgent reforms__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1). __Regulatory__",
+         "- [?Lenee] regulatory ambit for the RBI",
+         "- RBI has no power for __moratorium__",
+         "- loan recovery mechanisms - __poor__",
+         "- multiple bodies regulating - __tensions__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       350,
+       150,
+       630,
+       780
+      ],
+      "kind": "flowchart",
+      "caption": "Laws and Entities governing UCBs",
+      "labels": [
+       "Laws",
+       "Banking Regulation Act, 1949",
+       "Banking Laws Cooperative Societies Act, 1955",
+       "State Cooperative Societies Act,",
+       "Multi-State Cooperative Societies Act, 2002.",
+       "Entities",
+       "RBI, NABARD",
+       "and state Registrar for Cooperative Societies"
+      ],
+      "mermaid": "graph TD\n    A[They are governed under the following] --> B[Laws]\n    A --> C[Entities]\n    B --> B1[Banking Regulation Act, 1949]\n    B --> B2[Banking Laws Cooperative Societies Act, 1955]\n    B --> B3[State Cooperative Societies Act,]\n    B --> B4[Multi-State Cooperative Societies Act, 2002.]\n    C --> C1[RBI, NABARD]\n    C --> C2[and state Registrar for Cooperative Societies]",
+      "file": {
+       "key": "f/7c481683f884d76f9885.png",
+       "w": 591,
+       "h": 378,
+       "bytes": 10089
+      }
+     }
+    ]
+   }
+  },
+  "36": {
+   "ms": 105331,
+   "inTok": 890,
+   "outTok": 367,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "- inter-regulator cooperation lacking",
+         "- RBI can keep __'different norms'__ for CRR, SLR quota",
+         "- __BASEL-III norms__ for recapitalization can be relaxed if needed."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "2. __Structural__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "- Voting power in Cooperative banks based on members, and not on shareholding as in commercial banks.",
+         "- lack of __profit-zeal__ as commercial banks",
+         "- proper loan recovery mechanisms absent",
+         "- members can collude and provide potentially __bad loans__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "3. __Operational__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "- political interference",
+         "- casteism - often seen in loan disbursal",
+         "- money laundering of rich members",
+         "- scams $\rightarrow$ because of which UCBs were not allowed to accept demonetized ₹ 500, ₹ 1000 notes"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 148466,
+   "inTok": 890,
+   "outTok": 180,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "No mechanisms for __restructuring bad loans__.",
+         "political- criminal - member nexus"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Keeping the above problems in mind, the __govt. of India__ had introduced the Banking Regulations (Amendment) Act, which seeks to put __UCBs under direct supervision of the __RBI__."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 91710,
+   "inTok": 913,
+   "outTok": 303,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Financial inclusion__ aims at including all citizens into the financial system by providing them access to __Banking, credit, Investment, Insurance, Pension__."
+       },
+       {
+        "k": "para",
+        "text": "__Digital financial inclusion__ is a subset of financial inclusion and aims to achieve it by providing access to the above mentioned components via digital means viz. __the internet, mobile, core-banking solutions__ etc."
+       },
+       {
+        "k": "heading",
+        "text": "Factors that facilitated digital financial inclusion (COFI) :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __cheap rate of internet__ (India has the cheapest data available in the world)",
+         "② penetration of telecom towers to villages",
+         "③ increasing digital & financial literacy through campaigns like __e-Vittiya-Saksharta Abhiyan__, by MHRD"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "error": "gave up after retries"
+  },
+  "40": {
+   "ms": 138838,
+   "inTok": 893,
+   "outTok": 239,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "challenges moving forward"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① 5G issue - national security can adversely affect broadband penetration",
+         "② poor-bandwidth of the available internet",
+         "③ loan-shacks and debt traps disallowing citizens to avail govt. facilities.",
+         "④ lack of __adequate financial literacy__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Digital financial inclusion inter alia is the most vital aspect of reaching one goal of a $5 trillion economy; increasing it can also allows us to maximise the __demographic dividend__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 87104,
+   "inTok": 922,
+   "outTok": 459,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Global Value chains are __supply chains__ that add value to a product globally at each subsequent stage. Eg. an iPhone is designed in the US its parts made from South Korea or Vietnam and finally assembled at China or India"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Why participate in global value chain (GVC)__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Flying goose model rewards",
+         "② Tiger economies (Asian Tigers) participated in GVC and became __developed and industrialized countries in fifty years__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       480,
+       157,
+       635,
+       765
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing value addition across different countries from raw material to final product",
+      "labels": [
+       "Raw material",
+       "Country 1",
+       "value",
+       "Country 2",
+       "value",
+       "Country 3",
+       "value",
+       "Final Product"
+      ],
+      "mermaid": "graph TD\n  RM[Raw material] -->|value| C1[Country 1]\n  RM -->|value| C2[Country 2]\n  RM -->|value| C3[Country 3]\n  C1 --> FP[Final Product]\n  C2 --> FP\n  C3 --> FP",
+      "file": {
+       "key": "f/a7ae6250679a7b474d68.png",
+       "w": 571,
+       "h": 218,
+       "bytes": 5655
+      }
+     }
+    ]
+   }
+  },
+  "42": {
+   "error": "gave up after retries"
+  },
+  "43": {
+   "ms": 46302,
+   "inTok": 898,
+   "outTok": 213,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Measures to reap benefits of GVCs"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Increase foreign investment",
+         "Relax norms of external borrowing",
+         "full __convertibility of rupees__",
+         "SEZ and GIFT-city proposals",
+         "'Assemble in India' scheme - other similar 'themes' to be identified"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "World Development Report by __World Bank__ had its theme in 2020 relating to GVC, and it points to their growing importance India must adopt __cautious measures for increased participation__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "error": "gave up after retries"
+  },
+  "45": {
+   "ms": 164699,
+   "inTok": 892,
+   "outTok": 506,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "levy VAT on some products. GST compensation is also provided to states. GST is divided amongst states as per prescribed formula."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Credit"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The states along with the centre have provision for __maintaining__ amounts with RBI and also availing credit.",
+         "They can also issue bonds (post norms) to raise funds (eg. masala bonds issued by KIFB of Kerala in London Stock Ex.)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Issues with state fiscal management__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Lack of cooperation with centre when non- elected party at state is at Centre",
+         "GST compensation and devolution of taxes - not done by Centre, this has increased outcry (Recently West Bengal)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       235,
+       165,
+       385,
+       760
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing types of schemes for social security",
+      "labels": [
+       "Social security",
+       "Central sector schemes",
+       "Central sponsored schemes",
+       "state schemes",
+       "where states have autonomy to provide schemes!"
+      ],
+      "mermaid": "graph TD\n    A[Social security] --> B[Central sector schemes]\n    A --> C[Central sponsored schemes]\n    C --> D[state schemes]\n    D --- E[where states have autonomy to provide schemes!]",
+      "file": {
+       "key": "f/04822cc41b03bd5f71a8.png",
+       "w": 559,
+       "h": 211,
+       "bytes": 5442
+      }
+     }
+    ]
+   }
+  },
+  "46": {
+   "ms": 114979,
+   "inTok": 892,
+   "outTok": 237,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __appeasement - politics__ for short term political gains",
+         "(4) __state specific problems__ that prevent implementation of __prospective budgeting frame works__ eg. __Naxalism and Maoism, Extremist movements__, __lack of literacy__ etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus while __fiscal management for Centre__ is important, it is also vital to rope in states. __Fiscal Responsibility legislations (FRL)__ as prescribed under the 12th Finance Commission, have added __fiscal discipline__, but there's still a long way to go."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

@@ -1,0 +1,1730 @@
+{
+ "model": "gemma-4-31b-it",
+ "cid": "20842hkepx",
+ "pages": {
+  "6": {
+   "ms": 142511,
+   "inTok": 856,
+   "outTok": 276,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to Mark Twain, \"India has been a great-grand mother of traditions.\" Thus India is a repository of traditions which get reflected in multiple forms, like regonal music."
+       },
+       {
+        "k": "heading",
+        "text": "__Cultural Traditions reflecting in Music__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\rightarrow$ Meera Bai the great Bhakti saint sung various Bhajans which reflected the __tradition of devotion to God__, __one-ness of all living beings__",
+         "$\rightarrow$ Kabir's Bijak, sang till day represent __tradition of unity__ in diversity eg \"Mughko kya Dhudhe Re Bande, Mai to tere Pas Me\" represent the idea of __Hindu-Muslim unity__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 130902,
+   "inTok": 889,
+   "outTok": 260,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Guru Nanak's hymns or 'Gurbani' describe the __tradition__ of 'caste', which need to be __fought__, plight of women, etc.",
+         "Hymns of Sangam literature represent the rich musical __tradition__ of Southern India.",
+         "Mudiyettu, a UNESCO intangible heritage, represent the __tradition__ and stories of Ramayana and Mahabharata which form an integral part of __tradition__ of India.",
+         "Hymns of Shankardev, Chaitanya, Mahaprabhu depict the tolerance of Indian culture and __tradition__ in the __North-east and Eastern part of India__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, cultural traditions of India get reflected in many forms and they need to be preserved as said by PM Modi in '5 praan'."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 119350,
+   "inTok": 900,
+   "outTok": 475,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Working class movement__ has been an in-alienable part of India's Freedom Struggle as said by Bipin Chandra in his book __The freedom struggle of India__."
+       },
+       {
+        "k": "heading",
+        "text": "__Emergence of Working Class Movement__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\rightarrow$ Working class movement emerged __late__, with the advent of Gandhi",
+         "$\rightarrow$ In 1920, __All India Trade Union Congress__ __was found__; __Railway strike was first labour movement__",
+         "$\rightarrow$ The __Factories Act I and II__ in during Lord Repon __Regime__ also helped in spreading __class consciousness__ in the working class"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       875,
+       215,
+       985,
+       895
+      ],
+      "kind": "flowchart",
+      "caption": "Leaders associated with the working class movement",
+      "labels": [
+       "Leaders associated",
+       "Lala Lajpat Rai",
+       "Jawaharlal Nehru",
+       "N.M Lokhande",
+       "N.M. Joshi",
+       "etc"
+      ],
+      "mermaid": "graph TD\n    A[Leaders associated] --> B[Lala Lajpat Rai]\n    A --> C[Jawaharlal Nehru]\n    A --> D[N.M Lokhande]\n    A --> E[N.M. Joshi, etc]",
+      "file": {
+       "key": "f/07fe633836adebbf0ae2.png",
+       "w": 645,
+       "h": 150,
+       "bytes": 6758
+      }
+     }
+    ]
+   }
+  },
+  "9": {
+   "error": "gave up after retries"
+  },
+  "10": {
+   "ms": 223264,
+   "inTok": 906,
+   "outTok": 347,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Gandhi and Tilak were both great leaders of all times and someti-times we see many simularities between the two despite being defferent approach at defferent paint of time. (Gandhi successor of Tilak)"
+       },
+       {
+        "k": "heading",
+        "text": "Similarities"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Use of Religious symbols, tones, Bhajans\n$\rightarrow$ Tilak used Ganpati Festival to unite Indians, use of iconic Hindu figure __Shivaji__\n$\rightarrow$ Gandhi used the concept of 'Ram-rajya' 'Raghupati Raghav Raja - Ram etc.",
+         "2) Concept of __Swaraj__\n$\rightarrow$ Tilak's concept of swaraj (self rule (AOS-Bengal [illegible])) was deputhed in Home-rule league (1916)\n$\rightarrow$ Gandhi concept deputhed in __Non-cooperation 1920, Civil Disobedience (1930), Quit India (1942)__ etc"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 165839,
+   "inTok": 895,
+   "outTok": 549,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "3) __Social Reformer__ :"
+       },
+       {
+        "k": "para",
+        "text": "- Both Tilak and Gandhi focussed on reforming Indian society by combating evils like caste-system, untouchability, et"
+       },
+       {
+        "k": "heading",
+        "text": "4) __Sedition__ $\\rightarrow$"
+       },
+       {
+        "k": "para",
+        "text": "$\\rightarrow$ Tilak was one of the first Indians charged with __sedition__. and Later, Gandhi was also charged with it multiple time"
+       },
+       {
+        "k": "heading",
+        "text": "5) __Mass leaders__ $\\rightarrow$"
+       },
+       {
+        "k": "para",
+        "text": "Before Tilak, moderates were confined to only elite section of Indian society. Similarly, Gandhi also took Indian Freedom Struggle to masses through __Satyagraha__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Nevertheless, both leaders contributed immensely in their own significant ways to fight British Empire."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       645,
+       145,
+       850,
+       870
+      ],
+      "kind": "flowchart",
+      "caption": "Differences between Tilak and Gandhi",
+      "labels": [
+       "Differences",
+       "Tilak was an extremist, Gandhi was abandoned violence in all forms",
+       "Due to Tilak, Congress Split in 1907 (Surat Split) Never happened during Gandhi"
+      ],
+      "mermaid": "graph TD\n  A[Differences] --> B[__Tilak was an extremist, Gandhi was abandoned violence in all forms__]\n  A --> C[Due to Tilak, Congress Split in 1907 Surat Split Never happened during Gandhi]",
+      "file": {
+       "key": "f/b3ba6fe445b6b4928f90.png",
+       "w": 679,
+       "h": 262,
+       "bytes": 9604
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 170738,
+   "inTok": 922,
+   "outTok": 288,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ocean account for more than 70% of area by on Earth's surface and are a source of many __ecosystem services__"
+       },
+       {
+        "k": "heading",
+        "text": "__World's ocean 'losing their memory'__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Global warming__ has led to rise in __ocean level__ (eg) President of Tuvalu speech of Glasgow from knee-deep ocean.",
+         "Many disasters occurring place like __tsunami__, etc.",
+         "__Human induced warming__ has led to eutrophuation of chemicals, in the ocean dionupting their __natural balance of food chain, food web__,",
+         "Affecting __salinity__ of oceans is also a caused of __human induced warming__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 155968,
+   "inTok": 903,
+   "outTok": 337,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Consequences of the phenomenon-__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ Great Pacific Garbage → due to __microplastic accumulation__",
+         "→ Great Barrier Reef of Australia going to loose its __UNESCO world heritage status__ due to global warming - __bleaching__",
+         "→ Inundation of land, urban flooding eg in Philippines, Indonesia, etc.",
+         "→ Many small island states brink of __extinction__ → lead to humanitarian refugee crisis ; loss of livelihood fisherman",
+         "→ Biodiversity loss eg many ocean species extinct; (eg) Whale found dead.",
+         "→ Breeding and Nesting issues (eg) problems in Ambadar of Olive Ridley"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Forward."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "> Adherence to Paris Climate Deal",
+         "> 'Prakriti Rakshati Rakshita' concept - nature protects, if protected."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 148923,
+   "inTok": 911,
+   "outTok": 369,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Soil Amendment refer to the changes in the profile of the soil uig changes in __mineral composition__, __nutrient composition__, etc."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Benefits of soil amendment"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Nutrient enrichment__ eg application of fertilizers increases ammonia $\\rightarrow$ plant growth",
+         "__Food security__ $\\rightarrow$ enhanced food production",
+         "__Sustainable development__ eg in Mixed farming 'rhizobium' fixes nitrogen to enhance productivitiy of crops",
+         "__Doubling of farmers income__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       238,
+       618,
+       455,
+       842
+      ],
+      "kind": "diagram",
+      "caption": "Soil Profile",
+      "labels": [
+       "Humus",
+       "Upper soil",
+       "Middle",
+       "Rocks / boulders",
+       "Soil Profile."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/a93a1266ba312ce2573f.png",
+       "w": 225,
+       "h": 277,
+       "bytes": 3879
+      }
+     }
+    ]
+   }
+  },
+  "15": {
+   "ms": 229387,
+   "inTok": 884,
+   "outTok": 329,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\rightarrow$ Tackling soil erosion through changing soil profile"
+       },
+       {
+        "k": "heading",
+        "text": "Concerns associated with soil profile"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "May cause __deforestation__ / barren lands",
+         "Leaching of nutrient in water bodies i.e. __eutrophication__.",
+         "May lead to gully and sheet erosion if changed for human needs like construction of houses, etc",
+         "May be __harmful__ to human health eg $\rightarrow$ diseases, mineral accumulation",
+         "In human body, __Itai-Itai disease__, __Minamata disease__, may be caused"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Forward"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Sustainable development $\rightarrow$ SDG 15",
+         "# Save Soil Movement by Sadhguru"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 148248,
+   "inTok": 910,
+   "outTok": 368,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Hybnd power plants , as per NITI Aayog are those which utilize one or more type of energy to generate power eg"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Advantages of hybnd plant"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Continuous source of energy as backed by renewable energy__",
+         "__Renewable energy to lower carbon emissions eg - Hydro__",
+         "__Environmental sustainability__",
+         "Development needs met $\\rightarrow$ NITI Aayog says that India needs to be __power surplus__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       378,
+       141,
+       433,
+       864
+      ],
+      "kind": "flowchart",
+      "caption": "Example of a hybrid power plant",
+      "labels": [
+       "Thermal",
+       "hydro",
+       "Hybrid Power Plant"
+      ],
+      "mermaid": "graph TD; A[Thermal + hydro] --> B[Hybrid Power Plant]",
+      "file": {
+       "key": "f/69b0f429780dbdf70417.png",
+       "w": 657,
+       "h": 84,
+       "bytes": 3499
+      }
+     }
+    ]
+   }
+  },
+  "17": {
+   "ms": 129735,
+   "inTok": 902,
+   "outTok": 328,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "to achieve a target of 5 trillion dollar\nInclusive development."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Disadvantages of hybrid power plants__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__High capital cost__",
+         "__Technology deficit__ $\\rightarrow$ developing countries behind",
+         "__Huge investments needed.__",
+         "__Might not be able to switch between renewable and non renewable source of energy.__",
+         "Huge infrastructure required",
+         "Appliance change needed",
+         "Increase in fiscal deficit $\\rightarrow$ subsidy"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, hybrid power plants if installed need to be balanced with economies of a country."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 100130,
+   "inTok": 921,
+   "outTok": 253,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Van Allen Radiation belts are radiation belts on the earth magnetosphere."
+       },
+       {
+        "k": "heading",
+        "text": "Formation"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Interaction of Earth's magnetic field with surrounding",
+         "Impact of solar radiation",
+         "Impact of outer atmosphere on earth."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Growing Focus?"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Helps study life on earth",
+         "Can help predict universe origin"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "error": "gave up after retries"
+  },
+  "20": {
+   "ms": 92206,
+   "inTok": 900,
+   "outTok": 280,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Section 498 A of the CrPC defines __Marital Rape__ as the __rape done in a marriage without the consent of wife__."
+       },
+       {
+        "k": "para",
+        "text": "It is not a gender neutral provision."
+       },
+       {
+        "k": "heading",
+        "text": "__Marital Rape $\\rightarrow$ Criminalised.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Delhi High Court says that it is against the 'dignity of women' $\\rightarrow$ an imp fundamental duty in Article 51A",
+         "Against Consent principle $\\rightarrow$ No means No",
+         "It shows the Psychological characteristics of the perpetrator, $\\rightarrow$ Might cause further harm"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 124118,
+   "inTok": 881,
+   "outTok": 324,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Emotional and psychological trauma associated to women",
+         "Righ Against right to life (Article 21)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Marital Rape $\\rightarrow$ Not be criminalized__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Law Commission (2014) said that __Indian society not mature enough__.",
+         "May lead to __improper use__",
+         "Difficult for both the sides to proof",
+         "__Supreme Court says__ that what happens inside the bedroom should not concern the state."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Forward"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Kerala HC $\\rightarrow$ Marital Rape good ground for Divorce",
+         "__Education and sensitisation__ of __society__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "error": "gave up after retries"
+  },
+  "23": {
+   "ms": 118330,
+   "inTok": 892,
+   "outTok": 357,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "s) Increasing economic independence of women $\\rightarrow$ leaving a vacuum in care-giving."
+       },
+       {
+        "k": "heading",
+        "text": "Steps taken by government"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Swadhar Greh $\\rightarrow$ elderly women__",
+         "2) __Provision of creche for children mandatory under Maternity Benefit Act 1961__",
+         "3) Non state Actors $\\rightarrow$ Help Age India Foundation",
+         "4) __Old age homes__ sprawling in urban areas.",
+         "5) __PM - Shram Yogi Mandhan $\\rightarrow$ pension benefits__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Forward"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ __debate on $\\uparrow$ retiring age__",
+         "$\\rightarrow$ __institutional focus and National policy on care economy need of the hour__",
+         "$\\rightarrow$ __social security of elderly__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 87289,
+   "inTok": 910,
+   "outTok": 261,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to WHO, \"__Covid-19 has been the worst pandemic causing multiple and crippling impacts on society__\". One such impact is \"__learning poverty__\""
+       },
+       {
+        "k": "heading",
+        "text": "Challenge of learning poverty."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\rightarrow$ '__Digital Divide__' in India $\rightarrow$ Only 50% house household have access to internet",
+         "$\rightarrow$ '__Digital illiteracy__' $\rightarrow$ Only 27% household digitally literate",
+         "$\rightarrow$ '__Pandemic generation__' $\rightarrow$ UN said that 375 million children affected due to COVID-19-"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 148077,
+   "inTok": 894,
+   "outTok": 338,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Implications"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Lack of capability__ $\rightarrow$ __Amartya Sen__",
+         "__Skill gap lead to unemployment in future__ $\rightarrow$ NSSO $\rightarrow$ present unemployment 6%",
+         "__No practical or peer learning knowledge__",
+         "May lead to loss of social values",
+         "Cognitive loss and impairment"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Ahead"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Digital literacy__ $\rightarrow$ __PM-DISHA__",
+         "__Digital divide bridge__ $\rightarrow$ __Fiberization__, __PM-WAAN__ $\rightarrow$ wifi; Google Loon project",
+         "__Interactive learning platforms - SWAYAM__, etc",
+         "__Accessibility, Quality, Equity in education__",
+         "__Article 21A__ $\rightarrow$ __right to education__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 141985,
+   "inTok": 908,
+   "outTok": 277,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to Romila Thapar, mural traditions of South India depict the rich cultural civilizational values of Indian subcontinent."
+       },
+       {
+        "k": "heading",
+        "text": "Mural __Traditions__ in South India $\\rightarrow$ Evolution"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Mural traditions__ of South India are characterized by large paintings on the walls of temples / palaces / chaityas / viharas, etc",
+         "They trace back their origin to the great Early Chola, Cheras, Pandyas in the 2nd Century BCE.",
+         "They later penetrated into the later Cholas $\\rightarrow$ The Lepakshi Temple ; Vijyanagar Empire, The Hazar Ram Temple ; etc."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 544583,
+   "inTok": 890,
+   "outTok": 0,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "text": ""
+  },
+  "28": {
+   "error": "gave up after retries"
+  },
+  "29": {
+   "ms": 148004,
+   "inTok": 909,
+   "outTok": 275,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian nationalism was __emerging__ in bits and parts in different spaces in India. According to __Shashi Tharoor__, in \"__British Empire, An Era of Darkness__\", Indian nationalism was greatly influenced by __ideals of colonial modernity__."
+       },
+       {
+        "k": "heading",
+        "text": "Indian Nationalism :- Product of Colonial Modernity"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The great ideas of __French Revolution__ influenced leaders like __Raja Ram Mohan Roy__, __Ishwar Chandra Vidyasagar__, etc",
+         "Colonial philosophers influenced Indian mindset eg __Montesquieu__ $\rightarrow$ separation of power __Rousseau__ $\rightarrow$ Man is born free, but everywhere he is __in chains__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "error": "gave up after retries"
+  },
+  "31": {
+   "ms": 230513,
+   "inTok": 895,
+   "outTok": 322,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "> Moderates were influenced by the American ideas of __'No taxahon without representation__",
+         "> Use of __railway lines, modan means of communication__ like postal telegraph also influenced __Indian modernity__ and __united the country__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, it was also indigenous in nature"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Revivalist movement__ like 'Going back to Veds' by Arya Samaj",
+         "2) Gandhi's concept of __Ram-Rajya__.",
+         "3) Tilak fous on __festivals like Ganapati__ to __unite the Indian masses__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, although __colonial modernity__ gave a __direction to Indian modernity__, the __'Great Indian Renaissance'__ was influenced by __Indian thoughts as well__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "error": "gave up after retries"
+  },
+  "33": {
+   "ms": 209622,
+   "inTok": 888,
+   "outTok": 251,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Appiko Movement in Karnataka influenced by Chypko Movement",
+         "__Narmada Bachao Andolan__ to save the displaced people",
+         "Tribal led enunronment movement\neg $\bigcirc$ against nuclear plant in TN.\n$\bigcirc$ against Vedanta wheel plant\n$\bigcirc$ In WB, Maruti plant targeted",
+         "New form of enunronment movements\neg __Pathalgadi movement__ in Chathogenth to tackle __development - enunronment balance__ and attack on Naxalism",
+         "In Delhi, enunronment movement of __Sarojini nagar__ against __deforestahkon__, cutting of trees, biodiversity loss, etc."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 145221,
+   "inTok": 888,
+   "outTok": 317,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, not all environment movements organised in India :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\rightarrow$ Ghansham Shah opines that there is __no 'true' environmentalism__ present in India, unlike West.",
+         "$\rightarrow$ __Social media trends eg #MotherEarth__",
+         "$\rightarrow$ __'Earth Day' and switching off lights__",
+         "$\rightarrow$ __Movement led by civil society__ eg ban on __'non-biodegradable'__ Ganesh statue during Ganesh Chaturthi",
+         "$\rightarrow$ __Supreme Court led environment movement__ eg M.C. Mehta case to save environment by __'green crackers__",
+         "$\rightarrow$ __Government led__ $\rightarrow$ eg ban on Plastic."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, environmentalism has been a part of Indian society be in organised or unorganised."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 175311,
+   "inTok": 908,
+   "outTok": 355,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Napolean Bonaparte has been one of the __greatest leaders__ in the Enuopean history and is famously referred to as the 'Child of the French Rewudeltion'."
+       },
+       {
+        "k": "heading",
+        "text": "Napolean $\\rightarrow$ strategy of Britain"
+       },
+       {
+        "k": "para",
+        "text": "$\\rightarrow$ After conquining most of the Enuope like __Austrian Austria__, Hungery Bourbons empire, defeating dynaphies, __Napolean aim was to conquer Britain__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       760,
+       360,
+       920,
+       860
+      ],
+      "kind": "map",
+      "caption": "Map showing geographical location of France, Germany, Switzerland and English Channel",
+      "labels": [
+       "English Channel",
+       "France",
+       "Germany",
+       "Switzerland",
+       "Geographical Location"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/5a8543b6848c2ce2e661.png",
+       "w": 455,
+       "h": 208,
+       "bytes": 5736
+      }
+     }
+    ]
+   }
+  },
+  "36": {
+   "ms": 170929,
+   "inTok": 896,
+   "outTok": 288,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\rightarrow$ As Britain was separated by Europe from the English channel, Napolean decided a continental blockade to conquer Britain by __economic means__."
+       },
+       {
+        "k": "para",
+        "text": "$\rightarrow$ Hence blockade of Britain to stop all economic ties $\rightarrow$ thus a war on Britain's __[?mercantilism]__."
+       },
+       {
+        "k": "heading",
+        "text": "__Ill conceived strategy as :-__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Britain's __economy__ did not completely depend upon Europe. It had several [colonies] like - India, Kenya, South Africa, etc on which it depended",
+         "Britains __nationalism__ was economic driven, hence Britain attacked with a Stronger defence on Napolean"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "error": "gave up after retries"
+  },
+  "38": {
+   "error": "gave up after retries"
+  },
+  "39": {
+   "error": "gave up after retries"
+  },
+  "40": {
+   "ms": 146714,
+   "inTok": 894,
+   "outTok": 217,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Thus Arctic region is a storehouse of minerals and it should be looked as \"Global Common.\""
+       },
+       {
+        "k": "heading",
+        "text": "Way Forward /:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ __Arctic Council led by Arctic Boundary states like US, Russia__",
+         "→ __Common But Differenhatred Principle Responsibility__",
+         "→ North Sea Route / due to melting of ice - needs to be explored."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 197776,
+   "inTok": 919,
+   "outTok": 363,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Cryosphere__ is defined as the space that is covered with __ice__ all throughout the year. It is important as it helps maintain __ecological balance__ needed for people's sustainability."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       500,
+       110,
+       855,
+       860
+      ],
+      "kind": "flowchart",
+      "caption": "Cryosphere changes",
+      "labels": [
+       "Cryosphere changes are:",
+       "Melting of ice in the Arctic",
+       "Shrinking of the Antarctic region",
+       "Melting of glaciers of the Hindukush- Pamir knot",
+       "Extinction of many polar species due to habitat loss"
+      ],
+      "mermaid": "graph TD\n    A[Cryosphere changes are:] --> B[Melting of ice in the Arctic]\n    A --> C[Shrinking of the Antarctic region]\n    A --> D[Melting of glaciers of the Hindukush- Pamir knot]\n    A --> E[Extinction of many polar species due to habitat loss]",
+      "file": {
+       "key": "f/eaa2376122aef23f1391.png",
+       "w": 675,
+       "h": 440,
+       "bytes": 15930
+      }
+     }
+    ]
+   }
+  },
+  "42": {
+   "error": "gave up after retries"
+  },
+  "43": {
+   "error": "gave up after retries"
+  },
+  "44": {
+   "ms": 89016,
+   "inTok": 921,
+   "outTok": 369,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to __Vulnerability Index of India__ published by [NDMA], almost 30% of Indian land is prone to __flooding__, most prominent being __urban flooding__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Urban Floods $\\rightarrow$ risk to urban ecosystem__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Urban floods cause despair in the life of people due to displacement"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       453,
+       188,
+       733,
+       718
+      ],
+      "kind": "map",
+      "caption": "Urban Floods in India",
+      "labels": [
+       "Uttarakhand Floods",
+       "Bihar Flood",
+       "Assam floods",
+       "Uther Pradesh Floods",
+       "Mumbai monsoon floods",
+       "Manipur Flood",
+       "Bangalore Floods",
+       "Chennai Flood",
+       "Kerala Floods"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/88748a915b8607b8ac2b.png",
+       "w": 482,
+       "h": 351,
+       "bytes": 8835
+      }
+     }
+    ]
+   }
+  },
+  "45": {
+   "ms": 96841,
+   "inTok": 896,
+   "outTok": 472,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "from then own homes eg in Kerala floods, 1000s of people displaced. $\\rightarrow$ [NDMA]."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Lack of basic infrastructure__ faulting eg - __shortage of food, sanitation__, etc. Also bridge etc collapse eg Bihar floods",
+         "__Lack of critical infrastructure__ faulting eg During __Assam floods__, railway lines were disrupted leading to lack of connectivity in many areas.",
+         "__Affects accessibility to resources__ eg"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Crucial infrastructure__ like communication, electricity, affected during floods."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       575,
+       135,
+       850,
+       870
+      ],
+      "kind": "flowchart",
+      "caption": "Urban floods and Impact on Vulnerable Sections",
+      "labels": [
+       "Urban floods",
+       "schools closed",
+       "Mid Day Meal loss",
+       "Hunger",
+       "Affects Child growth stunting, wasting, death.",
+       "Urban floods and Impact on Vulnerable Sections"
+      ],
+      "mermaid": "graph TD\n    A[Urban floods] --> B[schools closed]\n    B --> C[Mid Day Meal loss]\n    C --> D[Hunger]\n    D --> E[Affects Child growth stunting, wasting, death.]\n    A --> E",
+      "file": {
+       "key": "f/373e108e60ec8aa322c6.png",
+       "w": 661,
+       "h": 345,
+       "bytes": 17037
+      }
+     }
+    ]
+   }
+  },
+  "46": {
+   "ms": 152096,
+   "inTok": 896,
+   "outTok": 280,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "eg During __Uttarakhand floods__, for many days no communication could be established with affected people."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\rightarrow$ __Internet disrupted__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Forward"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\rightarrow$ Sendai Framework guidelines on __relief and rehabilitation__ during floods by __district administration__",
+         "$\rightarrow$ China approach of sponge city to absorb excess water in urban areas",
+         "$\rightarrow$ Improving __drainage system__ of cities; __Rain water harvesting__ $\rightarrow$ Chennai model",
+         "$\rightarrow$ NDMA guidelines on urban floods need to be followed"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "error": "gave up after retries"
+  },
+  "48": {
+   "ms": 83002,
+   "inTok": 898,
+   "outTok": 233,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Sand $\\rightarrow$ Crucial for ecosystem services"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Helps in __regulation__ of the environment",
+         "Home / Habitat to many organisms like __earthworm__",
+         "Improves __water profile near river beds / river basins__",
+         "Helps as a __natural source of water percolation / aquifer recharge__",
+         "Provides __energy__ needs of human beings by giving essential minerals like thorium",
+         "__Soil profile maintenance done by sands__",
+         "__Regulation of mineral profile__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 166522,
+   "inTok": 898,
+   "outTok": 263,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Importance of sustainable sand mining__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Important to maintain balance in the environment__",
+         "__Durga Shakti Nagpal and dealing with sand mafia__",
+         "__Maintaining adequate depth for waterways__",
+         "Important for development of phytoplankton",
+         "Sand prevents eutrophication."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Forward."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Implementation of Mines and Minerals Act in 'letter and spirit'__",
+         "__Strict monitoring through community engagement like Aman committee__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 125071,
+   "inTok": 915,
+   "outTok": 261,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to UN Habitat, almost 30% of population live in urban areas which would increase to 50% by 2050 in India."
+       },
+       {
+        "k": "heading",
+        "text": "Challenge of unbridled & unbalanced growth"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Huge migration from rural areas__ to __urban areas__ in __search of employment__, better living conditions, etc.",
+         "2) __Industrialization__ and __urbanization__",
+         "3) __Slums and lack of basic infrastructure__ facilities like food, water, sanitation, housing (eg) __Dharavi slum Mumbai__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 79375,
+   "inTok": 893,
+   "outTok": 305,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Regional __Disparity__ in growth (eg) BIMARU states, aspirational district(115)",
+         "5) __Development deficit and diminishing life chances__ (eg) __Naxalite movement__ in Andhra Pradesh West-Bengal, etc",
+         "6) __Abject poverty__ $\rightarrow$ eg According to Rangarajan committee, 30% pople in India are poor."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Urban planning and capacity Reforms__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) NITI Aayog agenda on __urban planning__",
+         "2) Concept of __twin cities__ eg $\rightarrow$ Japan-India, __UK-India collaboration__",
+         "3) __Blue-green infrastructure__ as per __Mehi shah report__ for improving urban capacity."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 191902,
+   "inTok": 893,
+   "outTok": 233,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) __Vertical__ and __horizontal planned development__ eg Shanghai model",
+         "5) Population control and family planning",
+         "6) PURA approach $\rightarrow$ __providing urban facility in rural areas (APJ Abdul Kalam)__",
+         "7) __Transit oriented Development__ eg Delhi metro model.",
+         "8) __Planned development__ - Chandigarh model."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, __urban planning__ and __development__ is the __need of the hour in this__ '__Amrit kaal of Azadi__'"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 72679,
+   "inTok": 908,
+   "outTok": 256,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Feminist movement in India has been defined as those movement which are women-based and focus entirely or partly on women issues."
+       },
+       {
+        "k": "heading",
+        "text": "__Femenist movement $\\rightarrow$ lacking inclusivity? (Yes)__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Pre-Independence, leaders like __Raja Ram Mohan Roy, Ishwar Chandra Vidyasagar, Sarojini Naidu__, all focused on __demands of upper caste women__. eg '__sati', widow remarriage__",
+         "Anti-rape movements post independent were also influenced and led by upper class. eg Nirbhaya"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 102179,
+   "inTok": 891,
+   "outTok": 298,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\rightarrow$ Recent, __Thiruvananthapuram Declaration__, demanding 33% of reservation of women in politics is also upper class led"
+       },
+       {
+        "k": "para",
+        "text": "$\rightarrow$ The __main demands__ of women movement in India were influenced by upper class $\rightarrow$ __equal pay for equal work__, __glass ceiling break__, __right to work__, __anti-marital rape__,"
+       },
+       {
+        "k": "heading",
+        "text": "Feminist movement $\rightarrow$ Inclusive"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\rightarrow$ __Anti-Arrack movement of Bihar__ demanding alcohol ban were led by lower- caste, lower class",
+         "$\rightarrow$ __#Me Too movement__ is all inclusive from Bollywood (Tanuushree Dutta) to small company"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "55": {
+   "ms": 139519,
+   "inTok": 891,
+   "outTok": 251,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Even __Pre-independence__, movement of __Savitribai Phule__ were demanding lower class/caste women right to education.",
+         "Recent uproar against, __anti-rape movements__ are all inclusive eg - __Kathua rape case__, __Bilkis Bano rape case__, etc.",
+         "Many __Kisan movements__ also encompassed __lower class - lower caste demands__ eg $\rightarrow$ __Lakshmi Vahini of Karnataka__ __demanded land rights to women__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus women movements of India have been __largely inclusive__ in nature and __their spectrum is very vast for women rights__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "56": {
+   "error": "gave up after retries"
+  }
+ }
+}

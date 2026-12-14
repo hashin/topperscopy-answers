@@ -1,0 +1,1987 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "9idimdmun",
+ "pages": {
+  "6": {
+   "ms": 68128,
+   "inTok": 1688,
+   "outTok": 291,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"1\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Trade and Commerce of goods and services is not limited to __tangible__ things but have high potential of __cultural exchange and dissemination of culture__.\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"heading\", \"text\": \"__Trade Route contributing to Cultural exchange & cultural dissemination__\"},\n      {\"k\": \"bullets\", [\n        \"__Exchange of Food, Vegetables__\\n\\nMany fruits, vegetables came to India through traders.\\n\\n__ex__ Potato, Tomato from Europe\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\"box\": [425, 203, 649, 770],\n    \"kind\": \"map\",\n    \"caption\": \"Map showing global ancient trade routes connecting India to other continents\",\n    \"labels\": [\"Europe\", \"Asia\", \"Africa\", \"Australia\", \"N. America\", \"S. America\", \"trade routes\"],\n    \"mermaid\": null\n   }\n ]\n}\n```"
+  },
+  "7": {
+   "ms": 6908,
+   "inTok": 1721,
+   "outTok": 325,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "2) __Spread of Spices in Europe__"
+       },
+       {
+        "k": "para",
+        "text": "Indian Spices reached to Europe and ~~other~~ West Asian countries hrough __trade__."
+       },
+       {
+        "k": "heading",
+        "text": "3) __Religious exchanges & spread__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "a) Indian monks, traveling to South East Asian countries, __Milinda to Sri Lanka__, Xi-Jian, Fa-Hein to China led to exchange/spread of buddhism-",
+         "b) Sufis from West Asia introduced __islamic values in Indian soil__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "4) __Music and other Art form:__ were affected by this __cultural exchange through__ __trade routes.__"
+       },
+       {
+        "k": "para",
+        "text": "ex: impact on __Amaravati school by__ __Mathura & Gandhura school of Ash__"
+       },
+       {
+        "k": "para",
+        "text": "Hence __Trade routes__ could created __geted globalised world leading__ to __great intermixing of values & culture__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 11185,
+   "inTok": 1745,
+   "outTok": 219,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Quit India movement was the final call against British colonialism which saw highest participation __from__ masses."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Peoples participation came across various classes, - peasants, landlords, workers, professional etc, men and women",
+         "Even women participated very __active__ cultively in the movements"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Aruna Asaf Ali\n- She managed __Radio communication__ during the quit India movements",
+         "__Manjari Sena__ in Maharashtra were women groups helping in __[illegible]__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 14123,
+   "inTok": 1734,
+   "outTok": 137,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "British activities"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "3) __Pritilata Waddedar__, Bina Das."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 12196,
+   "inTok": 1761,
+   "outTok": 267,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Post Independene __Indian state__ focused on __modern heavy industry__ and __scientific development__ in the country under __Nehruvian model of development__."
+       },
+       {
+        "k": "para",
+        "text": "1) __Green Revolution__"
+       },
+       {
+        "k": "para",
+        "text": "With __efforts of Dr. Swaminathan__ the use of __High Yield Variety__ (HKV) led to green revolution in country, leading to __food security.__"
+       },
+       {
+        "k": "para",
+        "text": "2) __Foundation of ISRO__"
+       },
+       {
+        "k": "para",
+        "text": "With __vision of Dr. Sarabhai__, foundation of ISRO lead to space endevous of country."
+       },
+       {
+        "k": "para",
+        "text": "eg __Aryabhatt__, Chandrayan., PSLVs."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 41549,
+   "inTok": 1730,
+   "outTok": 401,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "3 White Revolution,"
+       },
+       {
+        "k": "para",
+        "text": "With efforts of Dr. Kurien, project of Amul could achieve operation __flood__ producing high quality of milk."
+       },
+       {
+        "k": "para",
+        "text": "4 Bhabha Atomic Reserch Center & Pokharan I and Pokhran II"
+       },
+       {
+        "k": "para",
+        "text": "These endeavours in field of Nuclear energy led to make India a Nuclear state on __global map__, also ensuring nuclear energy (Bhabha Atomic certs)"
+       },
+       {
+        "k": "para",
+        "text": "However, with these development in field of science came with shortcomings."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Yet to __go beyond__ Nuclear energy is just around 20%"
+       },
+       {
+        "k": "para",
+        "text": "Nometheess, these developments in field of science provided much needed boost for path of modernity in country."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       664,
+       118,
+       775,
+       705
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing shortcomings in science and technology developments",
+      "labels": [
+       "Regional disparity & inequality",
+       "due to __green__ revolution",
+       "Food insecurity is still a problem"
+      ],
+      "mermaid": "graph TD\nA[Food insecurity is still a problem] --> B[Regional disparity & inequality]\nB --> C[due to green revolution]",
+      "file": {
+       "key": "f/b1394171b267140f8a50.png",
+       "w": 553,
+       "h": 161,
+       "bytes": 4332
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 17826,
+   "inTok": 1739,
+   "outTok": 439,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to composite water management index of __NITI aayog__, majority area of country is under __water stress__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Prevent burden 8) on women"
+       },
+       {
+        "k": "para",
+        "text": "ex water wife in Marathwada region",
+        "role_last": "conclusion"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       366,
+       116,
+       868,
+       814
+      ],
+      "kind": "flowchart",
+      "caption": "Benefits of Interlinking rivers",
+      "labels": [
+       "Benefits of Interlinking rivers",
+       "Equitable distribution of Resouces",
+       "1) Supply of water from water surplus to water stressed region",
+       "3) Help in Agircultureal productivity",
+       "Help to achieving Water Security",
+       "5) Can boost food Security",
+       "Help in Addressing regional disparities",
+       "7) Addressing federal disputes about water sharing"
+      ],
+      "mermaid": "graph TD\n    A[Benefits of Interlinking rivers] --> B[Equitable distribution of Resouces]\n    A --> C[1) Supply of water from water surplus to water stressed region]\n    A --> D[3) Help in Agircultureal productivity]\n    A --> E[Help to achieving Water Security]\n    A --> F[5) Can boost food Security]\n    A --> G[Help in Addressing regional disparities]\n    A --> H[7) Addressing federal disputes about water sharing]",
+      "file": {
+       "key": "f/42824d17f79d0a285b83.png",
+       "w": 653,
+       "h": 664,
+       "bytes": 21219
+      }
+     }
+    ]
+   }
+  },
+  "13": {
+   "ms": 49522,
+   "inTok": 1719,
+   "outTok": 425,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, there are __challenges__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Hence, there is need of 'Pilot Project' experiment first and step-by-step approach is required before grand plan is __executed__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       321,
+       114,
+       735,
+       836
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing challenges of river interlinking",
+      "labels": [
+       "Challenges",
+       "High cost of operation of interlinking rivers",
+       "Displacement of population while interlinking",
+       "Biodiversity loss - can happen damaging flora & fauna in particular region",
+       "Terrestrial & Hydro Ecosystem may undergo stress",
+       "Geographical features and can act as impediments, like hills, forests etc.",
+       "State-State & State-Center Co-operation is required.",
+       "Course of Rivers changes in years can hamper the project."
+      ],
+      "mermaid": "graph TD\n    A[Challenges] --> B[1) High cost of operation of interlinking rivers]\n    A --> C[2) Displacement of population while interlinking]\n    A --> D[3) Biodiversity loss - can happen damaging flora & fauna in particular region]\n    A --> E[4) Terrestrial & Hydro Ecosystem may undergo stress]\n    A --> F[5) Geographical features can act as impediments, like hills, forests etc.]\n    A --> G[6) State-State, State-Center Co-operation is required.]\n    A --> H[7) Course of Rivers changes in years can hamper the project.]",
+      "file": {
+       "key": "f/7b6103943e3e64a0d29b.png",
+       "w": 675,
+       "h": 551,
+       "bytes": 14009
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 15520,
+   "inTok": 1734,
+   "outTok": 213,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian energy demand is largely completed by using fossil fuels, Coal contributes around __56%__ of energy production in India."
+       },
+       {
+        "k": "para",
+        "text": "Shift from coal to renewable energy generation would impact Human devlopmet in following ways"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Current issue",
+          "Possible impact Positive"
+         ],
+         [
+          "1) Urban Heating in the region due to presene of Coal dust",
+          "Reduced coal dust, lower temprature better working condition"
+         ],
+         [
+          "2) pulmonary diseases prevalance and other issues like skin allergies",
+          "clean air, leading to reduction in pulmonary diseases & skin allergies."
+         ]
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 5041,
+   "inTok": 1725,
+   "outTok": 295,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "3) Excessive transportation, ~~traffic~~ __[illegible]__ traffic Congestion on Road, Heavy truck movement",
+          "low congestion, ease of living,\nlow air, sound pollution"
+         ]
+        ]
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Existing Benefits",
+          "Possible Negative Impact"
+         ],
+         [
+          "1) Employment Opportunities",
+          "loss of employment opportunities in the region"
+         ],
+         [
+          "2) Cascading & multiplier effect on regional economy",
+          "would hamper regional economic growth re development opportunities"
+         ],
+         [
+          "3) Goverment investment __and infrastructures__ __en__ ECL, WCL",
+          "would be lost."
+         ],
+         [
+          "4) Regional Development, Contribution to state fiscal capacity",
+          "loss of developmet can lead to out migration in population"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "while shifting towoneds green __renewable__ energy there is need to creute __skilled__ Human Resouce to acomodate __in__ new employment __opportunities__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 5772,
+   "inTok": 1732,
+   "outTok": 242,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Soil - its composition and moperties [?properties] are characterised by various feuters [?features] like __temprature__, water, parent stones, availability of humus, and anthropogenic activities as well."
+       },
+       {
+        "k": "heading",
+        "text": "Temprature"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It affects the __water holding capacity__ of the soil.",
+         "High temprature and high evaporation leads to __salt concentrations__ in soil",
+         "Some soils shows moperties [?properties] like __cracking__ in Summer __eg__ Black Soil"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 8467,
+   "inTok": 1717,
+   "outTok": 197,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "1) High __temperature__. Creates __Heating and cooling__ effect on __parent Rock__ - which decides the __physical properties of soil__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Precipitation"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __High precipitation__ can alter the chemical composition of nutrients in the soil. eg in Equatorial Rainforest soil is devoid of nutrients due to heavy rains.",
+         "2) It impacts __acidity and basicity__ of the soil.",
+         "3) Leads to formation of various oxides in soil eg __iron oxides in Red soil__"
+        ]
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 20480,
+   "inTok": 1728,
+   "outTok": 234,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Cyclones are __the low pressure__ __Systems__ storm formed in Arabian sea, Bay of Bengal, they are called as typhoon, willie willies, tornadoes in different part of the world."
+       },
+       {
+        "k": "para",
+        "text": "* Recently there were many cyclones were observed on Arabian sea__eg__ Nisarga, Vayu, Oklhi, Taulte etc."
+       },
+       {
+        "k": "heading",
+        "text": "Why on Arabian Sea?"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Increased__",
+         "1) __Global Warming__ - has lead to rise in temprative. According to IPCC - 1.2 to 1.6°C higher temprative is observed."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 23631,
+   "inTok": 1721,
+   "outTok": 293,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Continous Supply of Energy__\n- Due to high sea surface temprature, __Arabian sea__ can provide continous energy to the __cyclones__ leading to its __intensification__.",
+         "__Increased Depth of Temprature__: The sea surface temprature is high upto 200m of the sea, studies shows, leading to intensification.",
+         "__Lack of Intermixing of Hot & cold water__:\nIt is highly possible in __Bay of Bengal__ due to constant fresh water supply from __Ganga & Brahmaputra__, __not__ limited in case of Arabian sea.",
+         "__low Wind shear__ and __Areasoles__ presene in the upper level of atmosphere allows cyclone to trap more heat."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence these caves [?causes] of cyclones are going to be frequent, ratio of cyclone in Bay of Bengal to Arabian sea has already changed from 4:1 to 4:2."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 14181,
+   "inTok": 1743,
+   "outTok": 193,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian Society is mosaic of __different__ caste, religion, cultures with huge variations across geography."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Southern states__ are distinct in culture because",
+         "1) __Language__: Very different from Hindi Belt of northern India __ex Malayalam__",
+         "2) __Festivals__: Some festivals of southern states are exclusive to __southern__ __states__",
+         "3) __Food Habits__: are very unique and confined to southern states."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 47924,
+   "inTok": 1732,
+   "outTok": 227,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Clothings__: Northern states have adopted western style relatively higher to southern state."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However there are overlaps like"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Harvesting festivals are similar with different names __ex__ Lodhi, Onum, Makar Sankranti, Pongal",
+         "Some festivals like Holi diwali etc are celebrated in both region",
+         "Impact of globalisation through movies, cinema, songs etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence southern states are __unique and distict__ from northern __states__ yet with __overlapping__ __cultural practices__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 10839,
+   "inTok": 1755,
+   "outTok": 401,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India with 1.4 Billion"
+       },
+       {
+        "k": "para",
+        "text": "population has [?then] high population under poverty."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       454,
+       142,
+       735,
+       807
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart on impacts of poverty",
+      "labels": [
+       "Poverty Impacts",
+       "1) Purchasing power of individual",
+       "2) Investment capacity on development",
+       "3) low Nutrition and Health",
+       "4) Education, Sanitation etc"
+      ],
+      "mermaid": "graph TD\n    A[Poverty Impacts] --> B[1) Purchasing power of individual]\n    A --> C[2) Investment capacity on development]\n    A --> D[3) low Nutrition and Health]\n    A --> E[4) Education, Sanitation etc]",
+      "file": {
+       "key": "f/b712d7e989e090c88074.png",
+       "w": 623,
+       "h": 380,
+       "bytes": 9462
+      }
+     },
+     {
+      "box": [
+       803,
+       237,
+       972,
+       612
+      ],
+      "kind": "flowchart",
+      "caption": "Vicious cycle of low growth and low finance",
+      "labels": [
+       "low growth",
+       "low finance",
+       "low investment",
+       "vicious cycle"
+      ],
+      "mermaid": "graph TD\n    A[low growth] -->|low| B[low finance]\n    B --> C[low investment]\n    C --> A\n    D[vicious cycle]",
+      "file": {
+       "key": "f/e018a5b27f050c7815b0.png",
+       "w": 359,
+       "h": 235,
+       "bytes": 2819
+      }
+     }
+    ]
+   }
+  },
+  "23": {
+   "ms": 53931,
+   "inTok": 1729,
+   "outTok": 409,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "To take benefit of Demographic dividend , there is need to invest __in capacity building to realise__ __full potential__ , through schemes like PM Kaushal Yojana.."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       113,
+       177,
+       305,
+       655
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing cycle of low income, low investment in health and education, low cognitive development and low opportunities",
+      "labels": [
+       "low income",
+       "low investment in health, education",
+       "low cognitive development",
+       "low opportunities"
+      ],
+      "mermaid": "graph TD\nA[low income] --> B[low investment in health, education]\nB --> C[low cognitive development]\nC --> D[low opportunities]\nD --> A",
+      "file": {
+       "key": "f/2163c1af3b89d642657b.png",
+       "w": 453,
+       "h": 265,
+       "bytes": 3569
+      }
+     },
+     {
+      "box": [
+       326,
+       146,
+       609,
+       836
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing Population as strain on resources with three points",
+      "labels": [
+       "Population as strain on resources",
+       "1) limited Resources high population",
+       "2) High energy, food, resouce demand",
+       "3) limited fiscal capacity of state"
+      ],
+      "mermaid": "graph TD\nA[Population as strain on resources] --> B1[1) limited Resources high population]\nA --> B2[2) High energy, food, resouce demand]\nA --> B3[3) limited fiscal capacity of state]",
+      "file": {
+       "key": "f/492eaea6fe4b29238f14.png",
+       "w": 646,
+       "h": 382,
+       "bytes": 8065
+      }
+     }
+    ]
+   }
+  },
+  "24": {
+   "ms": 19122,
+   "inTok": 1755,
+   "outTok": 224,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__India's__ heritage of __internationalisation__ of education hails from ancient examples of __Taxshila__ and __Nalanda__ University as center of education"
+       },
+       {
+        "k": "heading",
+        "text": "Internationalisation of Education"
+       },
+       {
+        "k": "heading",
+        "text": "Impact on society & Cultural exchange"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Exchange__ of thoughts and ideas among different students, universities",
+         "__Intermixing__ of __values__, traditions among students.",
+         "__Tolerance__ : with more cultural intercultion [?intercultion], it will lead to __improved tolerance__ in society"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 27050,
+   "inTok": 1729,
+   "outTok": 216,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Heterogenity__: with presene of students from different part of the world, Society will be more heterogenecus.",
+         "Impact on daily habits - like eating, clothing etc would be [?increase].",
+         "Cultural exchange would be fostered through celebration of festivals __ex__ Diwali, Christmas, Halloween.",
+         "__Knowledge of Culture and tradition__ would penetrate in society through students will chage the perception about other countries, people."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence, internationalisation of education would lead to __'give & and take'__ __reciprocal relationship among people__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 2028,
+   "inTok": 1749,
+   "outTok": 188,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Gandhara, Mathura and Amravati"
+       },
+       {
+        "k": "para",
+        "text": "School of Art have __lot of similarities__"
+       },
+       {
+        "k": "para",
+        "text": "and differences simultaneously."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Gandhara school",
+          "Mathura school"
+         ],
+         [
+          "1) Grey stone is used",
+          "1) Red stone is used"
+         ],
+         [
+          "2) Buddha with moustache and Beard",
+          "2) without Beard and Moustache"
+         ]
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 14941,
+   "inTok": 1730,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 1039,
+   "inTok": 1730,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 22654,
+   "inTok": 1746,
+   "outTok": 250,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"12\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"England's industrial revolution had __transferred__ economic landscape and also had __social & cultural__ impact.\"},\n      {\"k\": \"heading\", \"text\": \"__Social impacts & cultural impacts__\"},\n      {\"k\": \"bullets\", [\n        \"1) __High supply of resources__ - with __use of machines__.\",\n        \"2) __Growth of Capitalism__ $\\\\rightarrow$ leading to __poor condition of workers__.\",\n        \"3) Over [illegible] __crowding of factories__, and __lack of facilities__ also lead to __development of slums__.\",\n        \"4) The __gap between rich and poor__ __increased significantly__ in coming times.\",\n        \"5) led to __migration of workforce from rural region to industrial towns__.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+  },
+  "30": {
+   "ms": 27448,
+   "inTok": 1726,
+   "outTok": 215,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "6) led to __Commercialisation of Agriculture__ from self subsidenc model of Agriculture.",
+         "7) led to exploitation of farmers, peasants particularly in colonies like India, Sri Lanka.",
+         "8) with __Industrial Revolution - search for more raw material and resouces__ led to __increase Colonialism__ across the world.",
+         "9) __Production by Masses__ replaced with __Mass production__ leading to led to huge production",
+         "10) Industrial Revolution led to search of different territories, __improved exchange of culture__ , __spread of__ __religious by missionaries__ etc"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 12735,
+   "inTok": 1726,
+   "outTok": 204,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "11) Indutrial Revolution and growth was done on the __exploitation__ of colonies\n eg Drain theory in India.",
+         "12) It also led to bonded labor practices getting strong in colonies\n like __African__ to work in mines.",
+         "13) Trade of Slaves also increased to fulfille the needs."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence Industrial Revolution left far reaching impact on society and culture."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 6444,
+   "inTok": 1751,
+   "outTok": 249,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian national movement"
+       },
+       {
+        "k": "para",
+        "text": "was amalgamation of different movement"
+       },
+       {
+        "k": "para",
+        "text": "culminating at subnational level."
+       },
+       {
+        "k": "para",
+        "text": "1) Social Reform & ideological struggle"
+       },
+       {
+        "k": "para",
+        "text": "It led to burst the myth of __white man's burden theory__"
+       },
+       {
+        "k": "para",
+        "text": "2) Re-invention, Re-investigation of glorious history was carried out by different leaders like B.Tilak, Arabindo Ghosh"
+       },
+       {
+        "k": "para",
+        "text": "3) Gen it strengthen india as nation as old and organic concept agianst colonial oprium of geographical"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 8725,
+   "inTok": 1722,
+   "outTok": 208,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "expression."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "4) Efforts to solve __peasant issues__, __Dalits issues__ brought them into the fold of National struggle.",
+         "5) There efforts made national movement representative in nature against colonial idea of 'Congress as __elite__ & __Brahmin__ __party__",
+         "6) Struggle against colonial culture and __untouchability__, __inequality__, etc made national movement more cohesive.",
+         "7) It blurred the lines of caste, class and gender by the beginning of Quit India movement."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 8784,
+   "inTok": 1722,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 28655,
+   "inTok": 1734,
+   "outTok": 20,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 13817,
+   "inTok": 1722,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 14953,
+   "inTok": 1722,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 20357,
+   "inTok": 1738,
+   "outTok": 193,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Mangroves__ are salt water resistant vegetation which covers 0.1% of total landmass of earth."
+       },
+       {
+        "k": "heading",
+        "text": "__Geographical factors__ responsible for mangrove __vegetation__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Marshy coast__ \n On the eastern coast of India, the coast is emergent one and have marshy land provides good condition for __mangroves__ \n eg. Sundarbans.",
+         "2)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 25224,
+   "inTok": 1726,
+   "outTok": 20,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 13276,
+   "inTok": 1726,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 9186,
+   "inTok": 1753,
+   "outTok": 301,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__India__ is one of the major producer of sugar in the world along with countries like Brazil."
+       },
+       {
+        "k": "para",
+        "text": "__Sugar industry__ in India is influenced by various __factors__, particularly dividing it into north and south."
+       },
+       {
+        "k": "heading",
+        "text": "Factors Responsible"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Water availability__: Gangetic plains in north and __irrigation facilities__ along with rivers like __Godavari, Krishna__ provides enough water",
+         "__Shelf life of Sugarcane__: It is high in the southern region than norther region."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       520,
+       529,
+       649,
+       816
+      ],
+      "kind": "map",
+      "caption": "Map of India showing sugar industry locations",
+      "labels": [
+       "Sugar industry"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/6ee8957bf1737fa8d53b.png",
+       "w": 279,
+       "h": 184,
+       "bytes": 2977
+      }
+     }
+    ]
+   }
+  },
+  "42": {
+   "ms": 37670,
+   "inTok": 1730,
+   "outTok": 342,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "3) __Sugar Content__"
+       },
+       {
+        "k": "para",
+        "text": "Though there is difference in sugar content in northern & Southern part. yet it affects location of Industry"
+       },
+       {
+        "k": "heading",
+        "text": "3) __Market availability__"
+       },
+       {
+        "k": "para",
+        "text": "Centers of economic markets like __Mumbai__, Delhi, Pune etc __affects the__ location"
+       },
+       {
+        "k": "heading",
+        "text": "4) __Supply of Sugarcanes__"
+       },
+       {
+        "k": "para",
+        "text": "Since most of sugarcane production is __total concentrated__ in northern & Southern Indian, __Industries__ are then"
+       },
+       {
+        "k": "heading",
+        "text": "5) __Government Policies & Co-operative Sector__"
+       },
+       {
+        "k": "para",
+        "text": "It __provides__ conducive condition for industry's growth\n(en) __Co-operative Companies in\nMaharashtra__"
+       },
+       {
+        "k": "heading",
+        "text": "6) __favourable Climatic Conditions__ : __Suitable__ for sugarcane and __further processing__"
+       },
+       {
+        "k": "heading",
+        "text": "7) __Fair Remunerative Price__ for farmers"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 76022,
+   "inTok": 1730,
+   "outTok": 322,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Contribution to Growth of Industry in India and__ __Different part of world__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Contribution to GDP__\nAgriculture contributes around __17% to__ __Indian GDP__ ,",
+         "2) __Integration with global supply chains__ , with\nexport of sugar to __abroad__.",
+         "3) __forward - backward linkages__ : provides for\nother industries to sustain and grow.\n__ex Sugar products, sweets, use in food processing.__\ninput function of machinery, fertilizers",
+         "4) __Employment generation with Multiplier effect__\nIndustrial location have multiplier\neffect on area - leading to growth in\n__MSMEs and employment.__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence sugarcane industry has\ndiverse impact on economy , can and\nhave potential to help in achieving\n__goal of Doubling former income__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 12784,
+   "inTok": 1760,
+   "outTok": 223,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian agriculture contributes __around 17% to GDP__ with __47% population__ dependent on __agriculture__, At the same time more than 50% population depends __on irrigation for agriculture__."
+       },
+       {
+        "k": "heading",
+        "text": "Key Strategies used"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Modern Irrigation Systems__\n1) Sprinkler system } Both use relatively\n2) Drip Irrigation } less water and have high efficiency.",
+         "__Canal Systems__ : to connect to nearby rivers for more supply of water.\n__ex__ in Marathwada region"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 19752,
+   "inTok": 1729,
+   "outTok": 295,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3) __Connecting Rivers__ : Although the [illegible] idea is in nascent stage, but it is being explored for better water suffiency.",
+         "4) __Diversification of Crops__: Many famers have started shifting from water intensive to __water efficient crops__ e.g from Sugarcane to __Millets__.",
+         "5) __Scientific methods__ : like use of soil health cards, to __understand suitability of crops__ in the region → Also helps in understanding fertilizer requirement → improving efficiency."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Need to promote Dryland farming"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) India has only __2%__ of global water resources.",
+         "2) __Population__ : with largest population → more agricultural demand requires efficient agiculture."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 24907,
+   "inTok": 1729,
+   "outTok": 268,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Water Scarcity__ : According to __NITI Aayog's composite water management Index__, different part of country are already facing water scarcity.",
+         "__Food & Water Security__ : can be ensured with improved dryland farming.",
+         "__Agricultural income__ : can be improved in regions like Vidarbha, Bundelkhand. Agri. income 10218 Rs (2022)",
+         "__Lower farmer Suicide__ : With better dryland farming., we can __prevent__ farmer suicide (highest in Maharashtra)",
+         "__Migration__ : can reduced migration and overcrowding of cities.",
+         "__Prevention of Forest__ from deforestation for agricultural land __claim__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hema, the __Dryland farming__ can have __offer solutions__ to diverse problem in agricultural & socio-economic realm."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 5550,
+   "inTok": 1751,
+   "outTok": 252,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Women's movement has been__ the feature of __India society__ sime pre-independance time implicitly, and explicietely after publication of \"__towwards equality report__\""
+       },
+       {
+        "k": "heading",
+        "text": "__Diverse Approaches beyond traditional methods__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Social Media__ Use of facebook, twitter to call out women's problem in socity, eg MeToo movement",
+         "__Play-Drama-Music__ Use of Dramas, Nukkad Natak, and songs to highlight women's plight eg __O ri chirrayu__ song (Satyamev Jayate).",
+         "__Petition, Court__: legal methods to assert rights, and claims"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 8848,
+   "inTok": 1726,
+   "outTok": 258,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Literature, books, Editorials__ :\nThey are being used to create __feminine discourse__ across the field.",
+         "__NGOs__ : like Sakhi, Saheli, Jagori etc are coming up with mass mobilisation of women."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Contribution"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Vishakha Guidelines__ : through Supreme court was result of new women's movement.",
+         "__Nirbhaya Fund__ : Post Nirbhaya rape case in Delhi, called for government initiative of this fund.",
+         "__Change in Penalty & Punishment__ by amendment in __POSH Act__, __Juvenile Justice Act.__ etc\n__on__ reduction of Age of Juvenile from 18 to 16"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 19631,
+   "inTok": 1726,
+   "outTok": 510,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Voice to the voiceless__ : by coming up in public, Me too movement had multiplier effect in civilian society."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, there are challenges"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Hence, women's movement has to __diminish__ various lines among women to achieve __goal of__ __New__ __Women of New India__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       261,
+       136,
+       707,
+       868
+      ],
+      "kind": "mindmap",
+      "caption": "Challenges of contemporary women's movement",
+      "labels": [
+       "Challenges",
+       "1) Division on the basis of caste, class, religion",
+       "2) Lack of institutional Mechanisms",
+       "3) Lack of awareness and literacy among women",
+       "4) Patriarchal Nature of society remains big hurdle",
+       "5) Financial dependence of women on men",
+       "6) Allegations of misuse of laws and regulations on fraud sexual harassment cases"
+      ],
+      "mermaid": "graph TD\n  root[Challenges] --> A[\"1) Division on the basis of caste, class, religion\"]\n  root --> B[\"2) Lack of institutional Mechanisms\"]\n  root --> C[\"3) lack of awareness and literacy among women\"]\n  root --> D[\"4) Patriarchal Nature of society remains big hurdle\"]\n  root --> E[\"5) Financial dependence of women on men\"]\n  root --> F[\"6) Allegations of misuse of laws and regulations on fraud sexual harassment cases.\"]",
+      "file": {
+       "key": "f/fee6ebb322476881ea35.png",
+       "w": 685,
+       "h": 592,
+       "bytes": 16124
+      }
+     }
+    ]
+   }
+  },
+  "50": {
+   "ms": 13076,
+   "inTok": 1744,
+   "outTok": 322,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Impact of forces of __Modernisation__ in spheres __of__ __living__ __habits__, __food__ __habits__, __culture__ __and__ __practices__ __have__ __been__ __multi-dimensional__ __in__ __Indian__ __Society__. where modernity and traditions exist simuteneusly"
+       },
+       {
+        "k": "para",
+        "text": "Yes, forces of __Modernisation__ __has__ __helped__ __in__ __eradication__ __of__ __social__ __evils__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Practice of __Untouchability__",
+         "practice of Sati (__Roop__ __Kunwar__ __case__ __of__ __Rajsthan__ 1986)",
+         "__Diminishing__ Patriarchy : Diminished to greater extent.",
+         "__Blurring__ __Caste-divisions__ : among so called upper & lower castes."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 25039,
+   "inTok": 1728,
+   "outTok": 266,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Ending Taboos__ : like talking about menstrual health, sexual health, contraceptive etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "But, __the forces of Modernity have not__ threated __our cultural values and__ __Ethos__ since."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __The traditions, cultural values are still__ __continuing__\n__eg__ celebration of Diwali, Rakhi, Holi, __in tra__ Eid, Lodhi.",
+         "2) __Importance of Religion__: In Indian society religion is still __hold__ very important.",
+         "3) __Values & Ethos__ like respecting elders, valuing family relations etc. still continues.",
+         "4) __Importance of social institutions__: like\nMarriage is still significant in India, hence rate of divorce is very low."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 7858,
+   "inTok": 1728,
+   "outTok": 256,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "5) __Social Identities__: Even with __blurring__ modernisation social, religious identities are still continuing in __Indian Society__."
+       },
+       {
+        "k": "para",
+        "text": "6) __Heterogeneous society__: Even with modern forces, Indian society is heterogeneous in __various aspects__."
+       },
+       {
+        "k": "para",
+        "text": "However there are new trends like"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Combination__ of traditional & modern ways of celebration\n__eg__ Online Rakhi, Diwali.",
+         "__Destination Weddings__ in society",
+         "__Cosmopolitan identities__ of people living in urban areas specifically."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence Indian society has __remained Salad Bowl of__ __identities, values and ethos__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 13646,
+   "inTok": 1748,
+   "outTok": 412,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Regionalism__ is association with identity based on region, sometime to the extent that it is antagonistic to others."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Overlap of __Regional Disparity__ & __Regionalism.__"
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "heading",
+        "text": "Regional Disparity & Regionalism"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Some states were formed based on demand for development __eg__ Jharkhand, Uttarakhand, etc."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       323,
+       235,
+       410,
+       636
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing forms of regionalism like Son of Soil movement and Khalistan movement",
+      "labels": [
+       "__Son of Soil movement__",
+       "Khalistan movement etc."
+      ],
+      "mermaid": "graph TD;\nA[__Son of Soil movement__] --> B[Khalistan movement etc.]",
+      "file": {
+       "key": "f/bb7109fff74f295e8304.png",
+       "w": 384,
+       "h": 130,
+       "bytes": 2008
+      }
+     },
+     {
+      "box": [
+       486,
+       241,
+       750,
+       831
+      ],
+      "kind": "map",
+      "caption": "Map of India highlighting regions associated with regional disparity and regionalism",
+      "labels": [
+       "Demand for Kashmir",
+       "Punjab",
+       "Uttarakhand",
+       "East UP",
+       "Nagaland, Manipur, Bodoland",
+       "Jharkhand",
+       "Vidarbha, Maharashtra",
+       "Demand for Dravidanadu",
+       "__regional disparity__",
+       "demand regionalism"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/dd5cd82c1333913c87be.png",
+       "w": 555,
+       "h": 358,
+       "bytes": 10190
+      }
+     }
+    ]
+   }
+  },
+  "54": {
+   "ms": 6666,
+   "inTok": 1730,
+   "outTok": 238,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "2) There is demand from __Vidarbha__ and and East UP for __separate state__ on count of lack of development.",
+         "3) States in northeast like Manipur, Nagaland have __underdevelopment__ as one of the reason for regionalism."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, __Regionalism__ in India is not just based on __disparity__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Khalistan Demand__ : based on religion identity of sikh nation",
+         "2) __Kashmir__ : Demand based on the religious and ethnic identity of '__Kashmiri__'",
+         "3) __Greater Nagalim, Bodoland__ : Based on the __tribal identity__ of the people."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "55": {
+   "ms": 19903,
+   "inTok": 1730,
+   "outTok": 325,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "4) __Dravidmadu__: Based on linguistic and regional identity, & the region is highly __developed__."
+       },
+       {
+        "k": "heading",
+        "text": "__Regionalism is antagonistic to idea of__ __Nationalism if__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It is going against __the interests of__ __nation and its sovereignty__",
+         "It is at the cost of lives of people __and social harmony__.",
+         "If __Regionalism is outside the constitutional__ __framework__ __en__ violent methods - like Khalistan."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__However__ Regionalism within constitutional __framework__ has helped in"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Democratising development__",
+         "__Addressing regional aspiration__ __ex__ Chattisgarh, Jharkhand.",
+         "__accommodating differences of people.__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence Regionalism as tool of __assertion for development__ is expected to lead to Sabka Sath Sabka Vikas"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "56": {
+   "ms": 13508,
+   "inTok": 1730,
+   "outTok": 20,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

@@ -1,0 +1,1937 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "cxyq6cwr2",
+ "pages": {
+  "3": {
+   "ms": 3093,
+   "inTok": 1716,
+   "outTok": 377,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"1\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Archaeological Survey of India (ASI), is a __Statutory body__ under __Ministry of Culture__, formed for scientifically protect national monuments.\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"heading\", \"text\": \"Challenges.\"},\n      {\"k\": \"bullets\", [\n        \"__Quantum__- As per Niti aayog, India has more than __5 lakh heritage sites__ in India.\",\n        \"Political interference - Due to populism, & communal vote bank polities ASI\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\"box\": [386, 96, 597, 792],\n    \"kind\": \"flowchart\",\n    \"caption\": \"Flowchart showing the role of ASI\",\n    \"labels\": [\"Role\", \"Help states and government forming policies regarding monuments & cultural heritage.\", \"Perform on site and off site experiments to gather information about monuments.\", \"raise awareness about importance of monuments.\", \"ensure sanctity of monuments is in maintained.\"],\n    \"mermaid\": \"graph TD;\\nA[Role] --> B[Help states and government forming policies regarding monuments & cultural heritage.];\\nA --> C[Perform on site and off site experiments to gather information about monuments.];\\nA --> D[raise awareness about importance of monuments.];\\nA --> E[ensure sanctity of monuments is in maintained.];\"\n   }\n ]\n}\n```"
+  },
+  "4": {
+   "ms": 9031,
+   "inTok": 1734,
+   "outTok": 297,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "been pressurised to compromise objectivity.",
+         "lack of financial autonomy.",
+         "lack of skilled personnel and indepen-dent workforce.",
+         "Infrastructural issues- Paucity of labs & equipments.",
+         "urbanisation & overpopulation - most erstwhile monuments at core of urban centres, thus difficult to conduct survey."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Various acts like - Ancient Antiquities & Art treasures act.",
+         "Indian Institute of Heritage and conservation.",
+         "National manuscripts mission.",
+         "Ar. 49 of [?DPSP] Fundamental duty: [illegible]"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Since protecting mandate monuments is a constitutional body (Ar. 29) so making ASI a constitutional body to increase autonomy could be a way forward."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 16689,
+   "inTok": 1734,
+   "outTok": 312,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Tribals constitute around__ __8% of our population and have some__ __distinct art forms including paintings,__ __dance, music etc, puppetry etc.__"
+       },
+       {
+        "k": "heading",
+        "text": "⇒ __As an economic resource.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Some tribal art forms eg. chenchus, __gond's__ are very ornated quick, __detailed and aesthetically appealing.__",
+         "These could be brought into __mainstream market__ to capitalise.",
+         "Particularly, Western & Eurasian __markets are could be explored__ to __exports. Eg. Pottery, beads, ornaments,__ __paintings, sculptures et.__",
+         "__Institutions__ could be open to teach __these art forms both in domestic & international markets.__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "⇒ [Transformation of tribals.]"
+       },
+       {
+        "k": "para",
+        "text": "a) __Social__ → __Tribal culture would be elated__ __and given due respect.__"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 18308,
+   "inTok": 1718,
+   "outTok": 321,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Help tackling 'Eklawya Syndrome', they are facing.",
+         "could counter enforced assimilation and \"cultural inferiority complex\"."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "b) Economic :- Generate employment.",
+         "no forced migration.",
+         "could be __given equity over tourism__ and stakes in markets.",
+         "diversify source of livelihood.",
+         "facilitate skilling & reskilling."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "⇒ Challenges:",
+         "threats of cultural exploitation and \"__cultural piracy__\".",
+         "danger of further __detribalisation__ due to inundation of __non-tribals__ in their ecosystem.",
+         "Paucity of __data__ over Tribal art forms.",
+         "much arts have been lost with time.",
+         "__Shyness and isolation__ of tribals will hinder implementation."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Despite this, it is a great idea to pursue, however proper mechanisms & planning involving tribal in all stages should be done."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 16170,
+   "inTok": 1768,
+   "outTok": 249,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Owing to Home rule league efforts, Montford reforms in shape of GoI Act 1919 was enacted."
+       },
+       {
+        "k": "heading",
+        "text": "__Radical administrative changes.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "concept __Explicitly Elections introduced for first time.__",
+         "Decentralisation allowed provinces to make laws on their subjects, form their separate budgets.",
+         "Introduction of __dyarchy__.",
+         "__Bicameralism__ introduced for first time.",
+         "created new __office__ - High commissioner of India in London & transferred some subjects of Secretary of state.",
+         "provided for establisment of __Public Service commission__.",
+         "Salary of secretary of state from"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 14459,
+   "inTok": 1738,
+   "outTok": 479,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "British exchequer."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "__Therefore__, disheartened by it, Indian freedom struggle got ready to enter into __Gandhian phase__."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       203,
+       183,
+       776,
+       760
+      ],
+      "kind": "flowchart",
+      "caption": "Shortcomings of Government of India Act 1919",
+      "labels": [
+       "Remained Short:",
+       "Franchise was limited to a very few section; specially excluded poor & women.",
+       "No real power to councils, their decision could be overturn by governor.",
+       "Extended principle of communal electorate, including Sikhs, Indian christians, Anglo-Indian & European.",
+       "No clause for __Home rule__ (Swaraj) defeating the very purpose of Home rule league.",
+       "appoint commission after 10 yrs to see for further reform."
+      ],
+      "mermaid": "graph TD\n    A[Remained Short:] --> B[\"Franchise was limited to a very few section; specially excluded poor & women.\"]\n    A --> C[\"No real power to councils, their decision could be overturn by governor.\"]\n    A --> D[\"Extended principle of communal electorate, including Sikhs, Indian christians, Anglo-Indian & European.\"]\n    A --> E[\"No clause for __Home rule__ (Swaraj) defeating the very purpose of Home rule league.\"]\n    A --> F[\"appoint commission after 10 yrs to see for further reform.\"]",
+      "file": {
+       "key": "f/9a908445da7b0f9787d7.png",
+       "w": 543,
+       "h": 697,
+       "bytes": 23193
+      }
+     }
+    ]
+   }
+  },
+  "9": {
+   "ms": 14491,
+   "inTok": 1738,
+   "outTok": 282,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Korean war__ occured in 1950-53, as after the UN supervised elections of 1948 and retreat of both US, USSR, __North Korea and South Korea__ both got engaged into a fight to rule over whole of Korea."
+       },
+       {
+        "k": "para",
+        "text": "Soon it became part of cold war."
+       },
+       {
+        "k": "para",
+        "text": "As forgotten conflict, Korean war, largely a manifestation of cold war, was forgotten after the fall of Berlin wall, however its had far reaching impacts."
+       },
+       {
+        "k": "heading",
+        "text": "Implications"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__intensified cold war__ - It strained relation between __US-China, US-USSR__.",
+         "__altering geopolitical relations__ - Post war, relation between __China__ and its communist sister __Russia__ got warmed against US."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 13230,
+   "inTok": 1720,
+   "outTok": 267,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "1st action of Truman doctrine - __Policy of containment__.",
+         "manifested __Policy of rolling back__ communism, - as massive retaliation by US.",
+         "UN exposed as a tool of capitalist power. Since US sent its forces without UN approval.",
+         "china's military strength got worldwide recognition and it increased its ambition which mate- -rialised as __Indo china war__.",
+         "__India's NAM__ got reinforced and owing to India's neutral position, it was made chairperson in peace process.",
+         "__Perpetual tension between__ __North Korea and South Korea__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Korean war ended with- -out any peace treaty and its repurcussions are visible till now at __38th parallel__. Yet, it increased __India's soft power at global level__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 18377,
+   "inTok": 1731,
+   "outTok": 378,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Earth__, being a giant __electromagnet__ shows __magnetism__, i.e. property of influencing and being influenced by magnetic fields."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Origin:"
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Earth's inner core is made up of Nickel and Iron (NiFe) and is __solid__. However, the __outer core__ is __liquid__ in nature and it __rotates__ around inner core owing to residual heat [illegible], radioactivity and motion, leading to generation of __magnetic fields__."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       342,
+       381,
+       545,
+       835
+      ],
+      "kind": "diagram",
+      "caption": "Earth's magnetic and geographic axes",
+      "labels": [
+       "magnetic South.",
+       "geographic North.",
+       "10-11°.",
+       "g. South.",
+       "m. North."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ee35840a8677db3d749c.png",
+       "w": 380,
+       "h": 279,
+       "bytes": 5652
+      }
+     },
+     {
+      "box": [
+       574,
+       558,
+       808,
+       843
+      ],
+      "kind": "diagram",
+      "caption": "Earth's interior layers",
+      "labels": [
+       "crust",
+       "upper mantle",
+       "lower mantle",
+       "outer core.",
+       "inner core"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/af99215a7eea3fc5c309.png",
+       "w": 246,
+       "h": 319,
+       "bytes": 4690
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 20658,
+   "inTok": 1709,
+   "outTok": 250,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Geomagnetic field__ generated by earth interacts with solar particles leading to __form__ __auroras__ (__Northern lights__).",
+         "Helps in earth motion around sun.",
+         "Keeps the many harmful solar radiation outside earth's atmosphere.",
+         "deflects many outer space bodies path, preventing them to enter on Earth.",
+         "Facilitates moon's revolution around Earth.",
+         "Helps in scientific research eg. many outer space missions and artificial satellites are operational due it."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "How Earth's magnetism"
+       },
+       {
+        "k": "para",
+        "text": "changes polarity every few years but hasn't done since quite a time, and is expected to do it soon, effecting new changes."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 14618,
+   "inTok": 1748,
+   "outTok": 265,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"6\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"India has world's 3 [?largest] number of dams. after US & China. They are very important for India socio-economic context. Eg. Tehri (UK).\"},\n      {\"k\": \"heading\", \"text\": \"Challenges to Dam Safety\"},\n      {\"k\": \"bullets\",\n       \"items\": [\n         \"__Political__ - Political Strife between State-state, centre-state eg. Mullaperiyar dam issue between Kerala & Tamil Nadu.\",\n         \"__Technical__ -__Ageing__. Dams are designed only for 100 yrs, and after that they lose strength due to thermal expansion. & \\u2192 lack of real time forecasting systems. \\u2192 Dam Safety organisation lacks __manpower__.\"},\n         \"__Ecological__ - Siltation decreases capacity, deforestation.\"\n       ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+  },
+  "14": {
+   "ms": 33458,
+   "inTok": 1710,
+   "outTok": 321,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Social__ - __Displacement__ led by Dam eg. Sardar Sarovar dam on Narmada."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Potential of DRIP"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__wider __courage__ [?coverage] - It is world's largest dam management programme.",
+         "Funding Recently India & world bank signed 250 mn USD project for DRIP-Phase II: __Thus__ __solving__ __financial__ __crisis__",
+         "__Technology__ - It seeks to __digitalise__ __all__ __dam__ related data by linking with DHARMA, → __Boost__ __new__ __technology__ in management - solving issues like Mullaperiyar.",
+         "__demand__ __driven__ __rehabilitation__ - thus __facilitate__ civil society demands."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore DRIP-II __must__ __be__ __pursued__ with __sheer__ __will__ to protect __\"temples__ __of__ __new__ __India\"__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 15703,
+   "inTok": 1736,
+   "outTok": 279,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Carbon compensation depth"
+       },
+       {
+        "k": "para",
+        "text": "refers to ground Horizon level marking the saturation of ground with green carbon, and carbon sequestered & stored."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Implications."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Ecological → loss of green carbon",
+         "→ more [?green] House gas emissions.",
+         "→ Soil degradation.",
+         "→ affects nearby aquatic ecosystem.",
+         "→ loss of natural carbon sinks."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       423,
+       237,
+       608,
+       818
+      ],
+      "kind": "diagram",
+      "caption": "Diagram showing carbon compensation depth and its rise due to anthropogenic activities",
+      "labels": [
+       "soil",
+       "CCD",
+       "due to Anthropogenic activities",
+       "new CCD"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/0ed1f8a2a51d2ae72f71.png",
+       "w": 547,
+       "h": 249,
+       "bytes": 8119
+      }
+     }
+    ]
+   }
+  },
+  "16": {
+   "ms": 13435,
+   "inTok": 1724,
+   "outTok": 247,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "increases climate change.",
+         "__Political__ → difficult to achieve international goals. Eg COP 26, COP 27, India's __Panchamrita__.",
+         "__Economic__ - Particularly to countries like India and China, who would earn by selling carbon credits in carbon market, now it will be difficult.",
+         "__Social__ → increase pollution, decrease life expectancy, __tull__ [illegible] on health.",
+         "__climate injustice__ as marginal groups will be at __more__ disadvantage.",
+         "__Energy__ - exploiting non-renewable energy will become more expensive."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, need of hour is to __aim__ __sustainable__ __development__ to correct CCD."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 15843,
+   "inTok": 1712,
+   "outTok": 346,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"8\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Social mobility, as per __Pitrim Sorokin__, refers to trasaction of Humauss [?humans] or individuals, social groups, objects or values of human creation from one social strata to another.\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"heading\", \"text\": \"Relationship with equality,\"},\n      {\"k\": \"bullets\", [\n        \"Social mobility is an avenue to attain equality. The very existence of mobility shows existence presence of equality and meritocentric Society.\",\n        \"__Equality of opportunities__ is a __precondition__ for mobility. It ensures tools of mobility are accessible to all.\",\n        \"However, equality of outcomes does not promote mobility, thus __equity__ is more important for mobility.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\"box\": [390, 196, 477, 825],\n    \"kind\": \"flowchart\",\n    \"caption\": \"Flowchart showing types of social mobility: Vertical and Horizontal\",\n    \"labels\": [\"Social mobility\", \"Vertical\", \"Horizontal\"],\n    \"mermaid\": \"graph TD\\n    A[Social mobility] --> B[Vertical]\\n    A --> C[Horizontal]\"\n   }\n ]\n}\n```"
+  },
+  "18": {
+   "ms": 11441,
+   "inTok": 1712,
+   "outTok": 270,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "$\\rightarrow$ __Impediments.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Poverty.__ It blocks tools like __education__, job etc for mobility.",
+         "__lack of social capital__ :- eg lower caste and lower class face this.",
+         "Elite self recruitment & Nepotism blocks mobility.",
+         "race- Hamilton project' study found Blacks are more prone to remain __poor__ in USA.",
+         "Political will- eg impediments in State Sponsored mobility eg reservation.",
+         "__lack of will__- eg. Dalits after long trying to get temple entry, started creating own temples.",
+         "gender- Global Social mobility report identified women have low access to mobility."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, goal should be __social equality__ instead __social mobility__, as latter accepts stratifications in society."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 12014,
+   "inTok": 1745,
+   "outTok": 293,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recently in 2020, a private member bill was tabled in Rajya Sabha asking for a strict __2 child policy__ in India."
+       },
+       {
+        "k": "heading",
+        "text": "Need of such policy."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Yes:__ → High population - India, by 2027 will become world's largest country by population as per UN. Need to curb it.",
+         "→ limited resources, would be unable to cater high population.",
+         "→ __Stagnancy in economy & lack of employment.__",
+         "→ 'china's model' - china [illegible] achieved staggering success by similar approach.",
+         "→ __Son-meta preference.__ Due As per Economic Survey 17 - around 6 cr girls are unwanted, thus causes child marriage, foeticide etc.",
+         "→ Too high population and __failure of welfare state__ will lead to __social strains__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 12247,
+   "inTok": 1719,
+   "outTok": 240,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "NFHS-5 found India's fertility rate is already reached below TFR (2.2). Thus too late for such policy now.",
+         "reproduction is a private matter and any State's interference would be against __Right to privacy__.",
+         "Boomerang effect: Some scholar claim any excessive over regulation could lead to opposite reaction from mass & thus can increase in Fertility rate.",
+         "China's model is now fearing consequences and they too have removed it:",
+         "It would be a slay of hands of state to hide its failures of a welfare State."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, need of hour is to focus on population's skill development as we have surpassed the stage to need a policy to reduce population."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 24848,
+   "inTok": 1744,
+   "outTok": 491,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Globalisation, as per __Anthony Giddens__, is the compression of socio-economic space. India has entered in this phase since __LPG reforms__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "__Amartya Sen said__ - India has always been against __koop mandook__ mentality and __Globalisation__ has reinforced it. Eg. __Global culture__ has now enriched __Indian culture__."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       390,
+       67,
+       729,
+       804
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing aspects of how globalization is incredibly efficient",
+      "labels": [
+       "incredibly efficient",
+       "makes the world a global village",
+       "opportunities around the world could be accessed.",
+       "drastic economic growth.",
+       "Against parochialisation of inti [illegible] society.",
+       "Social evils diluted eg and best global practices adopted eg. For female upliftments, caste development.",
+       "increased competition to indigenous industries helped in innovation.",
+       "Amartya Sen Said - India has always been against koop mandook mentality and Globalisation has reinforced it. Eg Global culture has now enriched Indian culture."
+      ],
+      "mermaid": "graph TD\n    A[incredibly efficient] --> B[makes the world a global village]\n    A --> C[opportunities around the world could be accessed.]\n    A --> D[drastic economic growth.]\n    A --> E[Against parochialisation of inti [illegible] society.]\n    A --> F[Social evils diluted eg and best global practices adopted eg. For female upliftments, caste development.]\n    A --> G[increased competition to indigenous industries helped in innovation.]\n    A --> H[Amartya Sen Said - India has always been against koop mandook mentality and Globalisation has reinforced it. Eg Global culture has now enriched Indian culture.]",
+      "file": {
+       "key": "f/ba08d96036e7ca483635.png",
+       "w": 600,
+       "h": 454,
+       "bytes": 18190
+      }
+     }
+    ]
+   }
+  },
+  "22": {
+   "ms": 19559,
+   "inTok": 1738,
+   "outTok": 289,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\rightarrow$ __incredibly unjust.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "increased inequality. Oxfam found 1% of Indians have 4 times wealth than bottom 40%.",
+         "rise of class __& race__ as a new dimension of Stratification in India.",
+         "__Indian culture__ facing brunt of cultural inferiority.",
+         "culture of dependency due to west hegemony, e.g. instead of institutions of excellence, India saw rise in __Sweatshops.__",
+         "__Social strains__ increased - Ex- Human trafficking from India.",
+         "__Oligopolistic trade__ in world lead to monopoly of west in Indian market leading farmers suicide, destruction of indeginous capital.",
+         "Tool of __neocolonialism__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Despite all negatives globalisation has been a boon thus need is to institutionalise a better Globalised world eradicating fallouts."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 19091,
+   "inTok": 1727,
+   "outTok": 295,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"11\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Art and religion, forming the keystone of Indian culture have a unique relation, whereby both influence both in some way or another.\"},\n      {\"k\": \"heading\", \"text\": \"Art is religion:\"},\n      {\"k\": \"bullets\", [\n        \"Bharat Muni's Natyashastra mentions a high reverence to dance and other art forms, calling it sacred.\",\n        \"Abul Fazl calls painting as means to communicate to God.\",\n        \"Just like a religion, every __art-forms__ have __set of sacred codes__, a __Guru-Shishya parampara__ that can't be negated.\"\n      ]},\n      {\"k\": \"heading\", \"text\": \"Religion is art.\"},\n      {\"k\": \"bullets\", [\n        \"__Religious elements__ since palaeolithic age have been __central elements__ of __art-forms__.\",\n        \"__Religious__ messages uses art forms like __stta__ music, dance etc to preach the\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+  },
+  "24": {
+   "ms": 16991,
+   "inTok": 1721,
+   "outTok": 330,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "idea of God."
+       },
+       {
+        "k": "para",
+        "text": "→ Art forms too have been segrated on religious lines eg. __Gr__ Gandhata art of Buddhism, __Saracenic__ art of Islam"
+       },
+       {
+        "k": "heading",
+        "text": "⇒ Impacts of various religions on art."
+       },
+       {
+        "k": "para",
+        "text": "a) Hinduism"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "carnatic music emerged by impact of Bhakti movement.",
+         "Various dance forms templzed develop- -ed under temple patronages, - eg. Bharatnatyam, Mohiniattam",
+         "Mathura & school, Sarnath school of sculpture inspired from Buddhi Hinduism",
+         "__Rajasthani__ __school__ of Paintings by & large revolve around Lord krishna. Eg. Kishangarh's Bani thani",
+         "__Nagara__ __Style__ of temple architecture, Rajasthani architecture depicts Hindu elements."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "b) Buddhism-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Pala__ __school__ of Painting followed Buddha's precepts eg. using leaves to avoid killing."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 17134,
+   "inTok": 1733,
+   "outTok": 259,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__architectural style of Stupas__ derives Buddhist philosophies.",
+         "__It freed art from state control__ as merchants too started patronising art."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "c) Jainism.\n→ impacted architecture of town planning,\neg. Temple-cities on hills."
+       },
+       {
+        "k": "para",
+        "text": "d) Islam.\n→ Styles like- Pietra-dura, [?Albugresque] [illegible], Arabasque, Foreshortening emerged under precepts of islam.\n→ chahar bagh innovation in architecture too caused by Islam."
+       },
+       {
+        "k": "para",
+        "text": "More or less every religion __impacts art forms__, but our __focus__, at same time should be ensure art does not gets __communal__ and supports diversity [illegible] in diversity."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 13280,
+   "inTok": 1753,
+   "outTok": 259,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian National congress (__INC__) in its formative years was __cynic__ about supporting working class movement due to many factors."
+       },
+       {
+        "k": "heading",
+        "text": "Reasons for organisational apathy."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Moderates didn't want to discreate a division in national movement on class.",
+         "They differentiated between British owned factories & Indian owned factories",
+         "did not support Indian factories act 1881 & 1891.",
+         "Believed in modernising mission of British."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Despite this working class participated in nationalist movements."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1905 Swadeshi movement :- working"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 12986,
+   "inTok": 1721,
+   "outTok": 314,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "class organised itself and participated in strikes, hartals, also __atten__ took a failed attempt to form Trade Union"
+       },
+       {
+        "k": "para",
+        "text": "↳ Biggest strike organised in Bengal after Tilak's arrest."
+       },
+       {
+        "k": "para",
+        "text": "→ World War I - getting re-energized by Russian revolution, war time miseries and ILO formation, working class actively participated in various movements eg - Rowlatt Satyagraha."
+       },
+       {
+        "k": "para",
+        "text": "↳ Also Madras labour union formed in 1918, laid strong movement in Madras."
+       },
+       {
+        "k": "para",
+        "text": "→ Non-cooperation - They responded positively to Gandhiji's call, as seen in Ahmedabad mill satyagraha & laber during Non cooperation movement."
+       },
+       {
+        "k": "para",
+        "text": "→ AITUC formed in 1920, worked in close contact with __INC__, even during constructive work period."
+       },
+       {
+        "k": "para",
+        "text": "→ Civil disobedience - After Gandhiji's arrest, in Sholapur, and other"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 15887,
+   "inTok": 1695,
+   "outTok": 255,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "areas of Maharashtra, workers called out a __largest strike__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It supported __congress__ ministries in 1937 elections, and also worked in close coordination with __left wing of INC. eg. CSP__.",
+         "A faction of it, even supported actively and passively in __Quit India movement__.",
+         "Lastly, workers also went on strike in support of ratings revolt of __HMIS Talwar__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, INC in initial years not completely ignored them e.g. __Sasipada Banerjee, Shapoorji__ made concerted efforts. Therefore relation between __working class & national movemet__ was __very dynamic__ and enriched __both__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 11177,
+   "inTok": 1724,
+   "outTok": 245,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Lord Ripon was Governor-General of India in 1880-1884, and undertook many reforms."
+       },
+       {
+        "k": "para",
+        "text": "Lord Ripon, was entitled as 'Ripon the good', owing to significant reforms, increasing faith of Indians."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Repealed vernacular press act; enforced by Lord Lytton, which curbed the freedom of vernacular press of India.",
+         "First factory act, 1881 - to improve labour conditions in anny [?army].",
+         "Harbinger of local governance :- Ripon is known as 'Father of local governance in India'.",
+         "Educational reforms :- Hunter commission"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 14191,
+   "inTok": 1712,
+   "outTok": 304,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "was __appointed__, to step towards educational development."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Rendition of Mysore__.",
+         "__Ilbert Bill__ was presented to do away the biaseness of judiciary as and Indian judges were not allowed to act against whites."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Despite all these unprecedented efforts, colonial bureaucracy didn't show much changes:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Ilbert Bill__ was defeated and opposed to the extent that it was dropped.",
+         "1st __Factory act (1881)__, was actually undertaken to __stiffle__ Indian indigenous industries and it didn't apply on __British plantation works__.",
+         "__Local governance__, was not given due power and was stiffled by"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 17008,
+   "inTok": 1729,
+   "outTok": 178,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "excessive bureaucratic interference."
+       },
+       {
+        "k": "para",
+        "text": "$\rightarrow$ __Hunter Commission__ on education was also a __lip service__, despite many innovational and liberal suggestions eg. Female education, vocational education. It remained by and large a __non-starter__."
+       },
+       {
+        "k": "para",
+        "text": "Thus Despite all these limitations, __Ripon's__ contribution was monumental, especially the local governance, which is functional to this point."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 17486,
+   "inTok": 1748,
+   "outTok": 241,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "New social movements, first made their appearance in 1970s USA, and later emerged in India in around 70s-80s, addressing new issues."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Awakening society__ __against injustices__.",
+         "It addressed new cleavages of society eg. race, class, caste etc.",
+         "Primarily social, and only secondarily, only if, economical.",
+         "addressed marginalised groups. eg. Narmada Bachao Andolan for environmental justice, and Tribal rights.",
+         "questioned the gendered development. eg. Towards equality report; & SEWA by Ela bhatt pressed on uplifting gender minorities."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 14952,
+   "inTok": 1744,
+   "outTok": 257,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Dalit movements__, led by Namdeo Dhasal, etc., too got linked to it; exposing caste based discrimination.",
+         "also addressed new components eg. __quality of life__.",
+         "Aimed for Sustainable growth. and included environmental activism eg. __chipko movement__, __Silent valley movement__, etc."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "b) Deepening democracy."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Pluralism__ - No longer social movement were addressing relative deprivation and now __articulated interests of all sections__.",
+         "__Fraternity__- Brought different social groups together enforcing solidarity.",
+         "__Politicising awareness__ - It reached to hitherto untouched sections eg. Hilly areas of Chamoli.",
+         "new ideas of __liberty__, equality etc- they were not focused on economic"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 18713,
+   "inTok": 1729,
+   "outTok": 226,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "greivances but __social equality__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Citizen centric governance__: It forced the local administration to pay heed to grievances. Eg. Tehri movement.",
+         "__Wider social base and leadership__ - leaders emerged from civil society itself eg Sundarlal Bahuguna.",
+         "__Constitutional and democratic morality__ - They were carried by the people & for the people. eg. Appiko movement, led by rural women & tribals not by elites.",
+         "__Democratic tools__, eg. non-violence."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Despite many limitations they were able to be harbinger of novelty in history of social movements in __India__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 24099,
+   "inTok": 1726,
+   "outTok": 268,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "As per a report, almost 21% of world's forests are prone to forest fires. Recent times have seen many __such cases in countries like Australia, US__."
+       },
+       {
+        "k": "heading",
+        "text": "Reasons"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "a) Natural: Ring of Fire: Both are prone to volcanic eruptions.",
+         "Extreme climate events are on rise, eg. Heat waves: e.g. as recently Northern America saw one of the worst heat domes.",
+         "Lightning - owing to climatic region. Such region are prone to it.",
+         "__Peatlands__ - Have huge carbon __sinks__ - ex. both Australia and US have good amount of peatlands which are inflammable easily.",
+         "__Spontaneous combustion__ of dry fuel e.g. Saw dust, leaves."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 16488,
+   "inTok": 1728,
+   "outTok": 287,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Anthropogenic"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Both US and Australia have aboriginal __whose activities like jhum cultivation__ could pose threat to __forests.__",
+         "__Yellowstone national park__ in US has high & fauna diversity, and __often use of fire to ward them off ignites fires.__",
+         "__Green house gases__. Eg. __In Australia__ high $CH_4$ due to __extensive grain cultivation and dairy in downs__. Similar activities in __Prairies in US.__",
+         "__High urbanisation__ - Turning areas into __heat islands__.",
+         "__industrialisation and deforestation__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Lessons for India__."
+       },
+       {
+        "k": "para",
+        "text": "As per. India State of forest report 2019, almost 50% of forests are prone to one or other form of wildfires."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 19783,
+   "inTok": 1702,
+   "outTok": 197,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__greening economy__ and decrease GHGs emissions.",
+         "proper land use management & to curb reckless deforestation.",
+         "identify __hotspots__ and employ technology.",
+         "Haphazard urbanisation should be discouraged and proper __town planning__",
+         "Pollution should be tamed to counter heat waves.",
+         "Sustainable development",
+         "monitor and mainstream jhum cultivation",
+         "Include forest fire management in Disaster management plans."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "'Forests __are__ an important and intrinsic part of our economy and society and should be protected at all costs."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 14167,
+   "inTok": 1746,
+   "outTok": 236,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"16\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__Cross border flood management__ refers to a bilateral and multilateral cooperation on transborder rivers. (eg. Brahmaputra, Indus) ensuring sustain-able flood mitigation.\"},\n      {\"k\": \"heading\", \"text\": \"⇒ Need for India\"},\n      {\"k\": \"bullets\", [\n        \"Brahmaputra, coming from _china_, have downstream impact on India, and every year Assam and nearby region faces flood due to poor information dissemination.\",\n        \"Most of the Himalayan rivers comes from Nepal into India, and causes widespread devastation eg. Kosi - called _sorrow of Bihar_ too has source in Nepal.\",\n        \"__Bilateral relations with neighbours__ - eg. Teesta, & Padma issues with\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []}\n```"
+  },
+  "39": {
+   "ms": 16097,
+   "inTok": 1743,
+   "outTok": 430,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Bangladesh are influencing diplomatic relations."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Security__ - Eg. Indus with Pakistan has been a major point of content.",
+         "__Turning crisis into opportunity__ - Eg. Bhutan-India exploring Hydro energy."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       409,
+       78,
+       888,
+       796
+      ],
+      "kind": "flowchart",
+      "caption": "Issues in cross border water management",
+      "labels": [
+       "issues.",
+       "Trust deficit- South Asian countries due to power dynamics between China, Pakistan & India lacks cohesion.",
+       "Lack of institutional mechanism - eg. SAARC is defunct.",
+       "water, as a part of diplomacy (eg. Indus by India,) thus reluctance by states",
+       "Poor technology in region.",
+       "Bilateral disputes - Eg - Teesta - Between India-bangla-desh.",
+       "water- a state subject, thus threat to federalism."
+      ],
+      "mermaid": "graph TD\n    A[issues.] --> B[\"Trust deficit- South Asian countries due to power dynamics between China, Pakistan & India lacks cohesion.\"]\n    A --> C[\"Lack of institutional mechanism - eg. SAARC is defunct.\"]\n    A --> D[\"water, as a part of diplomacy (eg. Indus by India,) thus reluctance by states\"]\n    A --> E[\"Poor technology in region.\"]\n    A --> F[\"Bilateral disputes - Eg - Teesta - Between India-bangla-desh.\"]\n    A --> G[\"water- a state subject, thus threat to federalism.\"]",
+      "file": {
+       "key": "f/b06564b435cb8721be6f.png",
+       "w": 623,
+       "h": 634,
+       "bytes": 22954
+      }
+     }
+    ]
+   }
+  },
+  "40": {
+   "ms": 13097,
+   "inTok": 1728,
+   "outTok": 230,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Remidial measures."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Institutional Support__: revive SAARC.",
+         "Political consensus - explore informal forums to solve disputes.",
+         "__legal__ [illegible] setup: Draft a clear cross border __Flood management__ law.",
+         "adopt proper __technology__ - India should be a leader, and help Bangladesh, Nepal etc.",
+         "__2nd ARC__ suggested transfer water as in __concurrent list__.",
+         "Don't compromise with __Right to development__ eg. Dams construction."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Aforementioned steps could be useful for transforming crisis into __opportunity__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 16256,
+   "inTok": 1733,
+   "outTok": 273,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__India constitutes 18% of world's__ __population and merely 4% of water__ __resources, and thus water depletion__ __is on rise, due to many factors.__"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow$ __as geo-climatic phenomenon:__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "rise in extreme weather events eg. heat waves, marine heat waves, etc. It increases __water evaporation__ disrupting hydrographs hydrological cycle.",
+         "Flash droughts; and droughts -- Around __68%__ of country's area is prone to it.",
+         "High rainfall variablity. Eg. Jaisalmer Cherapunji's one day rainfall is equal to Jaisalmeci's annual precipitation.",
+         "changing monsoon patterns due to natural patterns eg. Sunspots etc."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 21040,
+   "inTok": 1727,
+   "outTok": 288,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"bullets\", \"items\": [\"events like __Earthquake__, __Tsunami__, too affect __water table__ level.\"]},\n      {\"k\": \"heading\", \"text\": \"Short-sighted government policies.\"},\n      {\"k\": \"bullets\", [\n        \"__Farm subsidies__ → on __electricity__- due to which more and more ground water is being exhausted.\",\n        \"→ on __fertilisers__ - excessive use of these needs to be accompanied by water.\",\n        \"→ on seeds - HYV seeds, introduced in Green revolution, __needs more water__.\",\n        \"__MSP__ policies - disproportionately favour water intensive crops eg. __rice__ (1 kg rice cultivation in India needs 3000 litres).\",\n        \"__Virtual water__ - India is a virtual water surplus countries i.e. our __trade__ includes water intensive goods.\",\n        \"__Unequal distribution__ - Areas like __Vidharbha__ and __Saurashtra__ are bearing governance neglect.\"\n      ]}\n    ],\n    \"role_first\": null,\n    \"role_last\": null}\n ],\n \"figs\": []}\n```"
+  },
+  "43": {
+   "ms": 15571,
+   "inTok": 1715,
+   "outTok": 229,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__National water policy__ is now outdated and still haven't been updated.",
+         "__energy intensive economy__-needs too much water.",
+         "Industrial policy is unable to implement ZLD (zero liquid discharge). In order to attract more foreign companies in Make in India, govt administration is lenient on ecological laws.",
+         "Rivers & wetland conservation are facing brunt of conflictual Federalism.",
+         "Municipality is unable to provide safe drinking water, thereby increase in __ROs__ in urban areas which is waste too much water."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "National water commission and updated National water policy could be a way forward."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 18710,
+   "inTok": 1705,
+   "outTok": 258,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Lithospheric plates__, also known as __tectonic plates__, refers to __large irregular__ __slabs crustal slabs__ floating on aesthenosphere."
+       },
+       {
+        "k": "para",
+        "text": "There are around 7 major lithosphere plates."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "North American Plate :- including North America, [illegible] floor separated from South American plate along carribbean islands.",
+         "South American plate :- South America and western Atlantic floor separated from North American plate along caribbea.",
+         "Eurasia and [illegible] oceanic plate.",
+         "Pacific plate.",
+         "Antarctica & Surrounding ocean plate.",
+         "Indo-Australian & Newzealand plate.",
+         "Africa with Eastern Atlantic floor plate."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 50062,
+   "inTok": 1702,
+   "outTok": 459,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "These plates could be further subdivided as oceanic plate (eq. Pacific) or continental plate (eq. Eurasia), depending upon proportional distribution of ocean and a continent (land mass)."
+       },
+       {
+        "k": "heading",
+        "text": "→ Moving of plates."
+       },
+       {
+        "k": "para",
+        "text": "Tectonic plates are present __above the mantle__ portion."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Mantle Portron <br>→ Upper <br>&nbsp;&nbsp;&nbsp;&nbsp;→ above layer - weak liq-uid <br>&nbsp;&nbsp;&nbsp;&nbsp;→ lower layer - semi-solid. <br>→ Lower - Solid"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "above layer of upper mantle is known as __aesthenosphere__ and it is very weak and liquid in nature."
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       381,
+       353,
+       580,
+       775
+      ],
+      "kind": "diagram",
+      "caption": "Internal layers of Earth showing crust, mantle, outer core and inner core",
+      "labels": [
+       "aestheno sphere",
+       "upper",
+       "Lower mantle",
+       "crust",
+       "upper mantle",
+       "outer core",
+       "Inner core"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/21751bba1f60b0d2232d.png",
+       "w": 395,
+       "h": 274,
+       "bytes": 8229
+      }
+     },
+     {
+      "box": [
+       759,
+       281,
+       881,
+       679
+      ],
+      "kind": "diagram",
+      "caption": "Mantle convection currents and crust movement",
+      "labels": [
+       "crust",
+       "mantle"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/6869d1bb14b5ccc5271c.png",
+       "w": 374,
+       "h": 175,
+       "bytes": 3017
+      }
+     }
+    ]
+   }
+  },
+  "46": {
+   "ms": 16029,
+   "inTok": 1688,
+   "outTok": 193,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Inside mantal owing to the residual heat and radioactive energy __convectional currents__ are in operation forming converging and diverging __limbs on crust__. This causes plate tectonics in operation i.e __diversion__ and conversion of plate. Thus movement is facilitated by the __aesthenosphere__ layer, which allows __mobility__ thereby lithosphere plates moves over __it__ causing plate dynamics."
+       },
+       {
+        "k": "para",
+        "text": "Such movement of plates is major reason of world's relief eg. __mountains, valleys__ etc."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 15633,
+   "inTok": 1730,
+   "outTok": 273,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"19\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Secularism in India, as per Rojeev Bhargava, is a '__principled distance__' between State and religion. It is different from western secularism.\"},\n      {\"k\": \"heading\", \"text\": \"Constitutionally professed Secularism.\"},\n      {\"k\": \"bullets\", [\n        \"__Preamble__ of India explicitly mentions India as a Secular country\",\n        \"It allows freedom based on '__Sarva dharma sambhav__' i.e. coexistence of all religions.\",\n        \"__non-biasedness__ of state towards any religion and __freedom of religion__ to all $\\\\{$, as per Ar. 19.\"\n      ]},\n      {\"k\": \"heading\", \"text\": \"Secularism in Practice.\"},\n      {\"k\": \"bullets\", [\n        \"Rising __Hindutva__ ideology and __right wing politics__ is allegedly biased towards Hinduism.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null}\n ],\n \"figs\": []}\n```"
+  },
+  "48": {
+   "ms": 15764,
+   "inTok": 1714,
+   "outTok": 251,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Certain steps by state like - Scrapping __Triple Talaq__, has been alleged to as a step of __islamophobic__ mentality.",
+         "Even across regions, people are being weeded out based on religion. Eg. West Bengal is going ag biased towards Durga Ma sect and UP towards Ramu sect.",
+         "Yogendra Yadav in __latest__ book, held India is becoming __defacto__ Hindu rashtra. In fact recently there have been calls in parliament to amend preamble & insert '__Hindu rashtra__' in place of '__secular__' state.",
+         "Babri Masjid case, is said to be another manifestation of __religious minority__ being persecuted.",
+         "State based __religious intolerance__ and __pogroms, hate speech__ etc. too on a rise."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 10717,
+   "inTok": 1700,
+   "outTok": 241,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"However, Indian Secularism is still not all gone.\"},\n      {\"k\": \"bullets\", \"items\": [\"most of political clamours are __by and large vote bank political__ algorithm, and [?the] most political parties don't adhure to such ideology.\"},\n       \"civil __society of India is still__ by and large secular.\",\n       \"Non-election phases of see politral parties & state adhering to __secular principles__. eg. PMJAY, PMAY, etc. has most of Muslim beneficiaries.\"]},\n      {\"k\": \"para\", \"text\": \"Therefore, need of the hour is to rectify political opportunism that tends to make it appear __Secularism__ is diluting, as deep down __Secularism__ is very fabric of Indian __Society__ and still intact.\"}\n    ],\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": []}\n```"
+  },
+  "50": {
+   "ms": 16857,
+   "inTok": 1742,
+   "outTok": 340,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "care work infrastructure and services is an intrinsic part of socio-economic policy. and its aims to usher a balanced, sustainable and inclusive growth seeking to cater all stakeholder."
+       },
+       {
+        "k": "para",
+        "text": "It includes - social security mechanisms for workers, creches, leisure rooms at workplaces, proper working conditions, - ventilation, etc."
+       },
+       {
+        "k": "para",
+        "text": "currently [?fact] that India spends less than 1% GDP on it. however increasing it would be very beneficial as:"
+       },
+       {
+        "k": "heading",
+        "text": "multiple policy objectives:"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       806,
+       237,
+       882,
+       792
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing multiple policy objectives of increasing public investment in care economy infrastructure",
+      "labels": [
+       "multiple policy objectives:",
+       "inclusive growth: It will be 'holistic and fairly distributed"
+      ],
+      "mermaid": "graph TD;\nA[multiple policy objectives:] --> B[inclusive growth: It will be 'holistic and fairly distributed];",
+      "file": {
+       "key": "f/4ecdaf9a437d1ae1f337.png",
+       "w": 513,
+       "h": 116,
+       "bytes": 3123
+      }
+     }
+    ]
+   }
+  },
+  "51": {
+   "ms": 12241,
+   "inTok": 1742,
+   "outTok": 247,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "across all sections of economy."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__5 trillion economy__ - It would boost worker's productivity and thereby ensuring higher output. Across all sectors, if adopted, it could help in reaching high economic growth.",
+         "__gender neutral development__ - This would facilitate higher female labour force participation, which currently as per ILO is _merely_ 29%. [?]",
+         "__Ease of doing business__ - addressing and acknowledging care services demand of workers would dilute frequent strikes and Trade union activism.",
+         "__Healthy ageing__ - separate services for older age group will ensure social and economic security for India's old elderly population.",
+         "__Demographic dividend__ - This will ensure the maximum utiliation"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 17139,
+   "inTok": 1715,
+   "outTok": 165,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of demographic gift, that is available to India."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Sustainable growth__ - as ensure care services will automatically rationalise environmental exploitation, thus it could be a way to achieve it.",
+         "modernisation and mechanisation of economy.",
+         "Breaking caste as inhibitors.",
+         "Curbing rural-urban gaps, leading to decrease in rural to urban migration."
+        ]
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

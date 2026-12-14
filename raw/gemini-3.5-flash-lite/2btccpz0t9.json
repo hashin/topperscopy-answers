@@ -1,0 +1,1141 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "2btccpz0t9",
+ "pages": {
+  "3": {
+   "ms": 31236,
+   "inTok": 1712,
+   "outTok": 293,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India has a list of __classical__ dances. Some of these are."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "How Indian classical dances show."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Aesthetic__ Brilliance.",
+         "__Kathak__ showing jugalbandi between dance & tabla player.",
+         "__Odissi__ showing various positions in __tribhanga__.",
+         "__Mohiniyattam__ aves theters in golden border saree, etc."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       363,
+       214,
+       563,
+       609
+      ],
+      "kind": "map",
+      "caption": "Map of India showing locations of classical dances",
+      "labels": [
+       "Kathak",
+       "Manipuri",
+       "Odissi",
+       "Kuchipudi",
+       "Bharatnatyam",
+       "Kathakali",
+       "Classical Dances"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/e7d6974252a0de24bf8e.png",
+       "w": 378,
+       "h": 275,
+       "bytes": 9678
+      }
+     }
+    ]
+   }
+  },
+  "4": {
+   "ms": 13935,
+   "inTok": 1725,
+   "outTok": 375,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Dancing on brass plate (Kuchipudi).",
+         "strict following of rules eg varions mudras."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "2. show case divine & spiritual aspect"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Kathakali__ - showing victory of good over evil.",
+         "Dances showing avatars of gods like __Vishnu__, __Shiva__."
+        ]
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Classical Dances",
+          "Folk Dances"
+         ],
+         [
+          "Strict rule following",
+          "Not so extreme rules."
+         ],
+         [
+          "Show seen at a large level. eg Kathak.",
+          "__Local in nature__\neg Gidda in Punjab (women)."
+         ],
+         [
+          "",
+          "__Performed__ during festivals.\neg Chhau Dan."
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Indian dances are thus an example of huge diversity of art."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       521,
+       120,
+       814,
+       792
+      ],
+      "kind": "table",
+      "caption": "Comparison between classical and folk dances",
+      "labels": [
+       "Classical Dances",
+       "Folk Dances",
+       "Strict rule following",
+       "Not so extreme rules.",
+       "Show seen at a large level. eg Kathak.",
+       "__Local in nature__",
+       "eg Gidda in Punjab (women).",
+       "__Performed__ during festivals.",
+       "eg Chhau Dan."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/b6fc44d72eb6553fc9f3.png",
+       "w": 629,
+       "h": 395,
+       "bytes": 33220
+      }
+     }
+    ]
+   }
+  },
+  "5": {
+   "ms": 11971,
+   "inTok": 1744,
+   "outTok": 411,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __history__ of India saw many __foreign__ __travellers__ who showcased their diverse perspectives on India in their works."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "How these account have helped reconstruct history of India."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Economy ⇒ __Eg.__ Account of __Ibn Battula__ talks of flourishing __economy__.",
+         "__Political__ __Administration__ __Eg.__ Megasthenes talks of __Political__ __Administrātiòn__ under Mauryas.",
+         "__Religious__ __life__ - __Eg.__ __FaHein__ mentions decline"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       355,
+       17,
+       563,
+       626
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing foreign travellers",
+      "labels": [
+       "How Foreign Travellers.",
+       "Ibn Battula (Rihla)",
+       "Megasthenes (Indica)",
+       "Nicolo Conti",
+       "Mon Abdul Razzak",
+       "Jean Baptiste Tavernier",
+       "Francois"
+      ],
+      "mermaid": "graph TD;\nA[How Foreign Travellers] --> B[Ibn Battula (Rihla)];\nA --> C[Megasthenes (Indica)];\nA --> D[Nicolo Conti];\nA --> E[Mon Abdul Razzak];\nA --> F[Jean Baptiste Tavernier];\nA --> G[Francois];",
+      "file": {
+       "key": "f/21cc9cadeb1c75dce378.png",
+       "w": 572,
+       "h": 285,
+       "bytes": 19948
+      }
+     }
+    ]
+   }
+  },
+  "6": {
+   "ms": 50731,
+   "inTok": 1729,
+   "outTok": 271,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of Budhhism during Gupta period."
+       },
+       {
+        "k": "para",
+        "text": "Huien Tsang mentions about King __Harsha__, and his Kannauj Assembly."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Social life__: Eg Fa Hein writes about __caste__ __discrimination__.",
+         "But Francois Bernier critic Indian __society__ by comparison with West."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Shortcomings of these Accounts__:----"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Unreliable information__ → Megasthenes __Indica__ criticised for this.",
+         "__Biased & subjective__ → __eg__ Bernier showing __superiority__ of West over India.",
+         "__Don't show complete picture of society__:-"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus these accounts should be taken with caution while __constructing__ the __history__ of India:-"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 7781,
+   "inTok": 1749,
+   "outTok": 271,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Shimla Agreement was done between __India__ and __Pakistan__ among the prime ministership of __Indira Gandhi__."
+       },
+       {
+        "k": "heading",
+        "text": "Background of shimla Agreement"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "After the Bangladesh liberation war of 1971.",
+         "India involved [illegible] ensure due to huge human develop security crisis in North East."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "High Hopes associated with shimla Agreement."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Focus on Normalisation of ties b/w India & Pakistan. Already severe due to 1948 crisis, 1965 war.",
+         "LOC was not to be altered unilaterally & ceasefire line afte 1971 war to be"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 12641,
+   "inTok": 1730,
+   "outTok": 251,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "respected."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "3. Return of prisoner of war from both sides.",
+         "4. Agreements on restarting economic cooperation, trade, etc."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Reasons for failure in delivery initial __promises__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Violations along the border. e.g Uri Attack, Pathankot Attack",
+         "2. Lack of __Economic integration__ eg India sa cutting lack of cooperate in SAARC.",
+         "3. Kashmir is issue unsettled. eg Kargil war CPEC."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "So there is a need of __better diplomatic__ __efforts__ in order to ensure __normalcy__ in situation betwn [?Ind &] Pak."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 11647,
+   "inTok": 1757,
+   "outTok": 245,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Roots of tolerance and inclusiveness are an intrinsic feature of Indian society. Over the history, many traders, invaders coming from different parts of the world have become a part of India & Indian history."
+       },
+       {
+        "k": "heading",
+        "text": "How Roots of tolerance have existed since history"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Inclusiveness\n__eg__ Rulers like Kushanas, sakas, Parthians got well assimilated in Indian culture",
+         "Religion as a source of tolerance.\n__eg__ Buddhism & Jainism leach tolerance\nValues from Gita & vishnu purana too stress on such values.",
+         "Diversity\nState Guptas being brahminical , yet encouraged growth of Jainism & Buddhism."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 12985,
+   "inTok": 1737,
+   "outTok": 307,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Hindustani classical music combining indigenous & Persian elements",
+         "Akbar showing tolerance - discussion in Ibadatkhana"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__How they thrive in modern period.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "India as showing tolerance at international level.\n↳ Idea of Vasudhaiva Kutumbkam",
+         "__Our__ Unity in Diversity:\n↳ > 6000 dialects, 22 languages, 6 religions in harmonious existence.",
+         "India as a \"melting pot\" of various cultre showing tolerance.",
+         "Inclusivity seen in adopting western values but not leaving traditional values.\neg joint family in touch."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Decline of Tolerance__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Communalism (eg violence in Nuh, Haryana)",
+         "Manipur",
+         "Rising intoleran b/c social media"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "India needs to look into its traditional values & ensure that the cultur is sustained."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 9666,
+   "inTok": 1747,
+   "outTok": 227,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Sustainability__ is at the core of __Indian Ethics__. It is a part of our social & culture values as."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Recycling__ $\\Rightarrow$ sharing of clothes, electronics with siblings.",
+         "Focus on __Donations__ $\\Rightarrow$ extra money to charity.",
+         "Since history - Not much overconsumption. Gandhi_ji called Indian villages as __self sufficient__.",
+         "Festivals, Fasts, etc - promote __sustainable eating__ & healthy lifestyle.",
+         "__vegetarianism__ $\\Rightarrow$ Low $CO_2$ __emissions__ from animals used for food."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 19727,
+   "inTok": 1720,
+   "outTok": 287,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Traditional forms of cooking, etc",
+         "Tribals - __sustainable__ dependence on forests."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, today __decline in__ __sustainability__ is seen."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__consumerist__ culture\ne.g Growth of market economy,\n& income rise.",
+         "__social media__ ⇒ creating a culture of\n'__missing out__', 'FOMO' causing\nsustainability issues.",
+         "3)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "To ensure that a To ensure our needs\ndon't overpower the c__apacity__ of __environment__\nsustainability is important."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 12382,
+   "inTok": 1754,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 19352,
+   "inTok": 1740,
+   "outTok": 15,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 9977,
+   "inTok": 1739,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 19831,
+   "inTok": 1729,
+   "outTok": 15,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 23207,
+   "inTok": 1721,
+   "outTok": 408,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Industrialisation and [?colonial] exploitation went hand in hand."
+       },
+       {
+        "k": "para",
+        "text": "Rise of white [?man] burden theory to justify imperialism in east."
+       },
+       {
+        "k": "para",
+        "text": "Rise of grand [?economy]."
+       },
+       {
+        "k": "para",
+        "text": "E.g. British [illegible] deindus- [illegible] [illegible] in [?india]"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "[?Mercantilism] changed the profile of economy. From self sufficient to [?metropolitan]. E.g. Indigo, opium, [illegible] etc."
+       },
+       {
+        "k": "para",
+        "text": "Post British rule major [illegible] → They divided the [illegible]."
+       },
+       {
+        "k": "para",
+        "text": "Diwani rights meant the [illegible] from Indian State of Bengal finance the British colonialism."
+       },
+       {
+        "k": "para",
+        "text": "Administrative policies → e.g. New bureau cracy"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       426,
+       427,
+       563,
+       679
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing deindustrialisation",
+      "labels": [
+       "Deindustrialisation"
+      ],
+      "mermaid": "graph TD\nDeindustrialisation",
+      "file": {
+       "key": "f/597a07a181bb7a724fed.png",
+       "w": 247,
+       "h": 194,
+       "bytes": 5184
+      }
+     }
+    ]
+   }
+  },
+  "18": {
+   "ms": 14058,
+   "inTok": 1754,
+   "outTok": 288,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"1\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__British Industrialisation__ and Indian __deindustrialisation__ went __hand in hand__.\"},\n      {\"k\": \"para\", \"text\": \"The colonial mindset of white man's burden & civilising the natives in reality led to the __ruin of Indian economy__.\"},\n      {\"k\": \"heading\", \"text\": \"Deliberate British Policies that led to deindustrialisation in India.\"},\n      {\"k\": \"bullets\", [\n        \"1. __Mercantilism__: maximising the profits of self, British tried to cut competition. Eg - wars with Portuguese, etc.\",\n        \"2. __Mercantilism__ made British sole buyer of Indian goods $\\\\rightarrow$ They decided the prices.\",\n        \"3. __After Buxar $\\\\rightarrow$ Diwani rights__ meant that __revenue from Indian state of Bengal could finance the British colonialism__.\",\n        \"4. __Administrative Policies__ $\\\\rightarrow$ Eg. New Bureaucracy\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+  },
+  "19": {
+   "ms": 17768,
+   "inTok": 1731,
+   "outTok": 421,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "set up, police & judiciary $\\rightarrow$ decline of\ntraditional institutions."
+       },
+       {
+        "k": "para",
+        "text": "5. __Land Revenue System__ $\\Rightarrow$ focused on\nmaximum extraction from land. and"
+       },
+       {
+        "k": "para",
+        "text": "6. __Decline of Industries post Industrial Revolution__\n$\\Rightarrow$ New Industry could not grow as\n__India made supplier of raw material__\n$\\Rightarrow$ __Indigenous industry could not compete with__\n__advance British capitalist.__\n[eg] Cotton mill opened as late as 1854\nin Bombay."
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow$ only when Demand rose during world\n__wars__, Indian industry grew to an __extent__ -\n[eg] __Cotton, textiles, etc.__"
+       },
+       {
+        "k": "heading",
+        "text": "Consequences of Destruction of Indian Industry"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Decline of Traditional Handicrafts.__",
+         "__Royal Patronage__ ended after subjugation of\nIndians by British.",
+         "__Peasant__ $\\Rightarrow$ Traditional handicraft employees\nshifted to agriculture. $\\Downarrow$\n__burden increased $\\Rightarrow$ poor investment.__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 13884,
+   "inTok": 1731,
+   "outTok": 249,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ __Poor Agriculture return__",
+         "4. Landlords under Permanent Settlement did not invest in land as there was no __industrial economy__ to absorb the surplus (as in case of the Britain).",
+         "5. De-industrialisation accompanied __ruralisation__ of masses.",
+         "6. Dependency on Britain rose because __finished / cheap goods came from Britain__.",
+         "7. __Agriculture distress__ meant famines."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus the colonial power in its alleged effort to civilise Indians end caused to ruin the economy. The result being - an impetus to growth of Indian Nationalism."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 15115,
+   "inTok": 1749,
+   "outTok": 264,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Indian National Movement started after the 1857 Revolt and encompassed various phases like moderates in congress, Extremist, Gandhian,"
+       },
+       {
+        "k": "heading",
+        "text": "Indian National Movement as a struggle for political freedom."
+       },
+       {
+        "k": "para",
+        "text": "1. Demand for Autonomy\n(i) Moderates demanding more say in legislature.\n(ii) 1906 session - \"Swaraj\" demanded."
+       },
+       {
+        "k": "para",
+        "text": "2. Demand for Indianisation 1st to of civil services. (S. Tagore clear exam)\n- of & Army -\n- of Police."
+       },
+       {
+        "k": "para",
+        "text": "3. Soverste Initially dominion status & later Purna Swaraj (1928 Lahore Session)"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 23123,
+   "inTok": 1728,
+   "outTok": 292,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "How Indian National Movt encompassed __social regeneration & constructive programme__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Pre Congress organisations\n↳ Demand for Reforms\n[eg] __Brahmo samaj__ against __child marriage & sati__.",
+         "2. Moderates ⇒ Confined of individuals of upper educated middle class.",
+         "3. Extremism ⇒ __Swadeshi & Boycott movement__.\n↳ Social Reform\n[eg] Revival of Festivals, like\nGanpati, ganesh.\n↳ Reaction to westernisation.\n↳ Constructive Programme\n[eg] National college on Education\n(Aurobindo Ghosh = President)\nSwadeshi Steam Navigation Co.\n(V.O.C Pillai).\n[eg] Cultural ⇒ Amar Sonar Bangla.",
+         "4. # Non Cooperation Movement."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 18264,
+   "inTok": 1728,
+   "outTok": 357,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Focus on Khadi & Indian made goods.",
+         "Boycott of British - _schools_ - _colleges_ - _tuts_"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "5. Constructive work after Non Coop\"."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Focus on Harijans & boycott of untouchability.",
+         "(later 1932 - Gandhi_ji_ est Harijan Sewak Sangh)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "6. Civil Disobedience."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "women included on request of S. Naidu.",
+         "eg Dhalsana Salt Raid"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "7. Revolutionaries."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ Social Reform through women leader like Pritilata waddedar, U. Dutt."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "8. Widening mass base over the years $\\rightarrow$ meant inclusion of women, dalits, tribal."
+       },
+       {
+        "k": "para",
+        "text": "The Indian National Movement thus expanded its __based__ over time."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 19104,
+   "inTok": 1740,
+   "outTok": 242,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"13\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__Socio-religious reforms__ started with the emergence of __New educated urban middle class__ under the British colonial rule. Since then as we move towards modernisation, agenda of reforms continues.\"},\n      {\"k\": \"heading\", \"text\": \"Socio-religious reforms as an ongoing process\"},\n      {\"k\": \"bullets\", [\n        \"__19th Century__\",\n        \"started under __Raja Ram Mohan Roy__. Agressive campaign against sati, led to passing of ban on R sati (1928) under William Bentinck.\",\n        \"__Ishwar Chandra Vidyasagar__ focused on banning allowing widow remarriage.\",\n        \"__Women education__ focused on\\nDK Karve.\\n__Vishnu Shastri Pandit__.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []}\n```"
+  },
+  "25": {
+   "ms": 14363,
+   "inTok": 1722,
+   "outTok": 283,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "women liberation through participation in Civil Disobedience & other movement\n[eg] Sarojini Naidu in Dharsana Salt Raid",
+         "efforts to reforms lower Casts\n- Jyotiba Phule - wrote Gulamgiri.\n- Savitribai Phule - first opened girls school at Pune and night schools for untouchables.\n- __movements like__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "20th Century"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Pre Independence\n- efforts of B.R Ambedkar - Nation -\nIndependent labour party formed.\n- __Party widened & Mass base under__\nNational movement - focus on\n__Liquor Ban__.\n- __women emancipation__.\n- SCs & Harijans [efforts by Gandhi]",
+         "Post Independence\n- constitution as harbinger of social reforms - Article 13, 14, 15 (equality)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 14728,
+   "inTok": 1722,
+   "outTok": 313,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Art 17 (Abolish __untouchability__), Tribal Panchsheel"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__women__ → CST laws like __Civil Rights Disabilities Act, 1955__.",
+         "Realiation [?Redaction] of in manageable age of women. (18 yrs (Female), 21 (men))"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "3 21st century."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Forest Rights Act, 2006__ → to recognise the tribal rights & their social reform.",
+         "__Supreme court judgements__ as social reform\n~ Vishakha guidlens, Right to Privacy, etc, sabrimala judgement",
+         "__Laws bringing__ social Reform\n__e.g__ __Triple Talaq__, etc"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The __agenda of social reform continues__ till today and the need of the hour is to penetrate __it down to masses__ and ensure __that Sabka Saath__ __Sabka Vikas__?"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "error": "quota (per day)"
+  },
+  "28": {
+   "ms": 14354,
+   "inTok": 1742,
+   "outTok": 417,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Varna and Jati are the manifestations of caste system in India. While Varna is more at macro level, Jati is a much local concept."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Varna",
+          "Jati"
+         ],
+         [
+          "▷ Macro level.",
+          "▷ village concept"
+         ],
+         [
+          "▷ Has 4 varnas.\n[Brahmin, Kshatriya,\nShudra, Vaishya]",
+          "▷ Includes many\nJatis & sub-jatis."
+         ],
+         [
+          "▷ Fixed Hierarchy."
+         ],
+         {
+          "k": "figure",
+          "fig": 0
+         },
+         [
+          "▷ Hierarchy not fixed.\nSome jati may\nconsider self superior.\neg Yadavs trace\ngeneology from Krishn."
+         ],
+         [
+          "▷ Untouchables not\nincluded. (Avarna).",
+          "▷ Includes untouch-\nchables."
+         ],
+         [
+          "▷ Mention in Rig\nVeda - purushartha.",
+          "▷ vary at village\nlevel."
+         ]
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       566,
+       110,
+       672,
+       292
+      ],
+      "kind": "diagram",
+      "caption": "Hierarchical pyramid showing Varna divisions",
+      "labels": [
+       "B",
+       "K",
+       "V",
+       "S"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d85d025f42b9ef0f26ec.png",
+       "w": 183,
+       "h": 154,
+       "bytes": 3403
+      }
+     }
+    ]
+   }
+  },
+  "29": {
+   "ms": 16244,
+   "inTok": 1727,
+   "outTok": 416,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "$\\triangleright$ Hierarchy fixed.",
+          "$\\triangleright$ Movement seen\nthrough sanskritisation\netc."
+         ]
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Impact of British colonial rule on\ncaste system__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __Modern Education__: Allowed lower castes\nfrom to get educated in __modern schools__.",
+         "2. __Political System__: egs Rule of law, liberty,\nequality - Avenue for lower caste to\nclaim equality.",
+         "3. __Marketisation of land__ : Broke the\npower, wealth and status overlap of\n__higher caste__.",
+         "4. __Money economy__ $\\Rightarrow$ weakening of __Jajmani\nsystem__.",
+         "5. __Modern Transport & communication__ $\\Rightarrow$\nBroke purity, impurity barriers as\n__all caste ravel together__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       116,
+       87,
+       228,
+       738
+      ],
+      "kind": "table",
+      "caption": "Table comparing varna and jati",
+      "labels": [
+       "Hierarchy fixed.",
+       "Movement seen through sanskritisation etc."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/adb392d87667350ac0ef.png",
+       "w": 610,
+       "h": 162,
+       "bytes": 10627
+      }
+     }
+    ]
+   }
+  }
+ }
+}

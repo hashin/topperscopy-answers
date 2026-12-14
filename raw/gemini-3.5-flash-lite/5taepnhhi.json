@@ -1,0 +1,1800 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "5taepnhhi",
+ "pages": {
+  "3": {
+   "ms": 2744,
+   "inTok": 1696,
+   "outTok": 283,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 1) Legislative Council are the upper Houses in state legislatures. Presently, 7 Indian States have legislative Council. Article [illegible] 169 provides for the creation and abolition of Legislative Councils. Legislative Council come into recent debate on account of its utility as the Upper House."
+       },
+       {
+        "k": "para",
+        "text": "The following are the [?Drawbacks] of having legislative Councils →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Power - Legislative Councils have very less power vis-a-vis Rajya Sabha & it powers. it evident that only thing it can do is to delay a bill by four months.",
+         "Superflous Legislative Appendapes - Recently, it has been noted that legislative Councils are only created for political reason and do not have a significant role in the legislative working of the State.",
+         "It provides backdoor entry to defeated candidates & corportate elites into the Government."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 8411,
+   "inTok": 1723,
+   "outTok": 340,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Legislative Council also puts a huge burden on the state exchequer. It does not make sense to __have__ an extra-burden on a country where almost 20% people are forced to live in poverty."
+       },
+       {
+        "k": "heading",
+        "text": "__Advantages of having a Legislative Council__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It can provide entry to meritorious & talented people to be a part of the System.",
+         "It can provide a balanced policy & somehow it can oppose the monopoly of the Elected Government via Debate, Discussion & dialogue."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, we can say that in the present political context, the cost-benefit analysis infers that have legislative councils have not offered any significant improvement in the Indian Polity."
+       },
+       {
+        "k": "heading",
+        "text": "__PROCEDURE__ →"
+       },
+       {
+        "k": "para",
+        "text": "Art 169 of the Constitution states that for the creation __or__ abolition of a Legislative Council, the state Assemble has to pass a resolution and forward it to the Union parliament. If, the Union Parliament also passes a resolution in this effect, then a"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 10564,
+   "inTok": 1723,
+   "outTok": 84,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Legiletive Council can be created in a state."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 15923,
+   "inTok": 1767,
+   "outTok": 301,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"2\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Ans. Article 3 of the Indian Constitution provides that the Union Parliament will have the power to create, abolish or alter the boundaries of a State.\"},\n      {\"k\": \"heading\", \"text\": \"Apprehension of States in respect of Article 3 →\"},\n      {\"k\": \"bullets\", [\n        \"(a) Insecurity: State Governments feel very insecure and bounded by the powers enshrined in Article 3.\",\n        \"(b) Independence: India is a federal country, where ideally the States should be free & sovereign to run their Government under the larger Union of India.\",\n        \"(c) Biases: The Govt of India may have a bias against the Opposition party ruled states & thus it may take the revenge by tinkering with Article 3.\"\n      ]},\n      {\"k\": \"heading\", \"text\": \"Positives of Articles 3 →\"},\n      {\"k\": \"bullets\", [\n        \"(a) India is a Union of States & hence the Union needs to be stronger to control & coordinate with the States.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []}\n```"
+  },
+  "7": {
+   "ms": 16698,
+   "inTok": 1730,
+   "outTok": 221,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(b) Diversity - India being a vast & diverse country, it is prone to conflicts at the regional level. But, an powerful Centre has the capability to ensure peace and stability.",
+         "(c) Inter-State Coordination - Many states are not able to solve land disputes, river disputes & other disputes bilaterally, so Centre has to be powerful to intervene in order to restore peace in the States."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "According to me, the time is apt to take a relook at Article 3 and make it more liberal as it is very important in a federal polity for both the Centre & States to stand equally on the same page."
+       }
+      ],
+      "role_last": "conclusion",
+      "role_first": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 13976,
+   "inTok": 1730,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 17746,
+   "inTok": 1758,
+   "outTok": 286,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 3.) The concept of Sovereignty of Parliament is a British concept, wherein the British parliament is the Statutes of the lord k is above everything. This because →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Britain has an unwritten Constitution & all the laws passed by the Parliament are the only constitution.",
+         "The British Courts are only there to protect and uphold the laws of the British Parliament.",
+         "There is no mechanism for Judicial review in Britain."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "India & the U.S. Parliament are non-sovereign legislatures, because →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "In Indian & U.S. Parliament are created by the Constitution. Therefore, the Constitution is more powerful and supreme.",
+         "In Indian & U.S. Parliament - effect, Checks and balances are there in the form of Executive and Judiciary."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 16070,
+   "inTok": 1732,
+   "outTok": 271,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(c) Written Constitution - In both U.S. & India, the Constitution must be upheld in letter and spirit, so even the Parliament cannot violate the provisions of the Constitution."
+       },
+       {
+        "k": "para",
+        "text": "(d) Judicial Review - This instrument ensures that Courts have the power to suo-motu strike down any law or Act which is against the Constitution."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "",
+          "British House of Commons",
+          "Lok Sabha"
+         ],
+         [
+          "1) Organisation",
+          "It has total 650 seats & is more representative than the Indian Lower Rath [?Rath] House.",
+          "It has only 545 seats & is less representative according to the vast population."
+         ],
+         [
+          "2) Powers",
+          "It the Sovereign legislature",
+          "The powers of Lok sabha are checked by Executive, Judiciary, Rajya Sabha & other organisation created by the Constitution"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 15765,
+   "inTok": 1732,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 17442,
+   "inTok": 1744,
+   "outTok": 321,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 4.) The Fundamental rights are the very basis & natural rights which constitute the soul of the Constitution. The Fundamental Rights are there since the inception of the Constitution. These are incorporated in Part III of the Constitution & range from Right to Equality to Cultural & Educational Rights. If any right is violated, the victim can move the SC directly."
+       },
+       {
+        "k": "para",
+        "text": "On the other hand, Directive Principles of state policy (DPSP)"
+       },
+       {
+        "k": "para",
+        "text": "On the other hand Fundamental Duties were inserted into the Constitution by 42th Amendment Act, 1976. These include a list of duties which the citizen need to follow. These are non-enforceable but moral. These are [illegible] incorporated in Article 51 A of the Constitution. Fundamental Duties are as some of the follows -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "To respect the National flag & National Anthem.",
+         "To preserve & protect the Cultural monuments, lakes & rivers.",
+         "To provide National service when asked to do so."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 17451,
+   "inTok": 1722,
+   "outTok": 315,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4. To develop scientific temper & work for the progren of the nation."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "By the very wording, it is clear that the Fundamental Duties are just a moral obligation on the individual & has no legal relevance."
+       },
+       {
+        "k": "para",
+        "text": "In the present day, both Fundamental Rights & Fundamenta Duties have to be given equal emphasis, because, since it is the duty of the state to protect the Fundamental rights of its citizens, it would is also important the citizens also perform their fundamental duty for a peaceful & progressive nation."
+       },
+       {
+        "k": "heading",
+        "text": "way forward"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Fundamental Duties should become the basis of some laws so as to streythen the nation from within.",
+         "In an era of participative Governance, citizens should be taken into the mainstream for nation building.",
+         "Awarenes campaigns - In general, the people of India are less aware of their Fundamental duties vis-a-vis Fundamental rights, so, NGO & Civil society organisation can play a strong role to disseminate the Fundamental"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 20033,
+   "inTok": 1722,
+   "outTok": 83,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "duties to the citizen."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 18228,
+   "inTok": 1749,
+   "outTok": 284,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 5.)"
+       },
+       {
+        "k": "para",
+        "text": "In recent times, the post of Governor __has been in controversy__ due to its politicisation by the ruling Government at the Centre."
+       },
+       {
+        "k": "para",
+        "text": "According to the constitution, the Governor has to be appointed by the President & he remains in office on the pleasure of the president. No process of removal of the Governor has been prescribed in the Constitution."
+       },
+       {
+        "k": "heading",
+        "text": "Issues with the appointment and removal of the Governor →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Political appointments - The Union Government, more often than not, appoints its party persons or persons supporting the party on the post - to have some control of the states ruled by other parties.",
+         "Mass appointment & removal of Governors - when the Government at the Centre changes. It affects the stability of the State Governments."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 17905,
+   "inTok": 1724,
+   "outTok": 278,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3. No procedure or creteria for appointment & removal & it can be any [illegible] x, y, z person to hold the post, provided he enjoys the patronage of the political party ruling at the Centre.",
+         "4. Against democratic traditions — The Governor __when__ compared to the President does not represent the people of the State. This system of elected governors is there in U.S.A."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "WAY FORWARD →"
+       },
+       {
+        "k": "para",
+        "text": "The Sarkariya Commission has recommended to have a definite criteria for the appointment & removal of Governors. It also recommended the only - non political persona to be appointed."
+       },
+       {
+        "k": "para",
+        "text": "Also, the Supreme Court has held that the ruling Government can not remove the Governor on its whim and fancies without any __bona_fide__ reason."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 16879,
+   "inTok": 1724,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 16383,
+   "inTok": 1748,
+   "outTok": 295,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 6 b) The Model Code of Conduct (MCC) is a protocol, released by the Election commission, which is to be followed by all political parties contesting Election. It is enforceable right from the day of announcement of Election to the day of Election."
+       },
+       {
+        "k": "para",
+        "text": "Recently, in the State elections of Tamil Nadu, West Bengal, Kerala & Assam, there were frequent news regarding the violation of MCC by political parties."
+       },
+       {
+        "k": "heading",
+        "text": "Reasons for the violation of MCC →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) Its Non - enforceable nature - MCC being non-enforceable in the Court of law does not deter the political parties to follow it.",
+         "(b) Political gains - Nowadays, Political parties, as seen in Bihar & Tamil Nadu, are more dependent on caste politics & distributing freebies, in order to gain votes. It could potentially disrupt social harmony & also bring a huge toll"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 16096,
+   "inTok": 1734,
+   "outTok": 435,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "on the state exchequer."
+       },
+       {
+        "k": "para",
+        "text": "(c) Social media - It is used by an instrument by political parties to mobilise votes & reach out to the voters. In election period, __social media__ is also used by political parties to strengthen their caste & religious propaganda."
+       },
+       {
+        "k": "heading",
+        "text": "Making MCC __a__ part of RPA, 1951 →"
+       },
+       {
+        "k": "para",
+        "text": "Making MCC can be counterproductive as it"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "This can be biases by the ruling will lead to prosecuting the offenders. Government in",
+         "A large no. of petitions & cases in the Courts could delay the Election process.",
+         "This could be against free and fair elections. The EC can be coerced by the ruling Govt to charge frivolous cases on the opposition parties."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Suggestions —"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The MCC can be made enforceable by strengthening the IPC & CrPC to prevent improper activities during elections.",
+         "MCC political parties could be trained about following the provisions of the MCC by EC.",
+         "Awareness in people can also play a bigger role to stop the malpractices in Elections."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 15157,
+   "inTok": 1734,
+   "outTok": 20,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 16695,
+   "inTok": 1746,
+   "outTok": 309,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 7.) Aadhar card is an Identity Card launched by the UIDAI to enrol all the citizens by taking their biometric data & their details. If used efficiently, Aadhar card can play a pivotal role in strengthening the public service delivery in India $\\rightarrow$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Aadhar card prevents duplication & is effective in plugging loopholes & leakages in public service delivery.",
+         "It can lead to simplicity – as it can be useful in providing the subsidy directly to the Bank Accounts of the citizens linked with Aadhar Card. Eg: LPG subsidy.",
+         "Aadhar card can lead to effective targeting & empowering the weaker sections of the society."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "But, the provision of collection of Biometric data in the Aadhar Card provides a threat to the privacy of an individual as his/her personal information can be misused by anyone."
+       },
+       {
+        "k": "para",
+        "text": "The Supreme Court has also allowed the use of Aadhar card in PDS, LPG"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 15218,
+   "inTok": 1722,
+   "outTok": 286,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "subsidy & kerosence subsidy only - provided no one will be denied services for not having an Aadhaar card."
+       },
+       {
+        "k": "para",
+        "text": "The following issues have propped up in recent times →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The Aadhaar bill passed by the Govt does not contain any solution for the issue of privacy.",
+         "Sec 7 of the Aadhaar bill allow the Govt to impose the need of Aadhaar Card to avail any Govt service.",
+         "Due to weak IT infrastructure of India, the biometric information can be misused.",
+         "It comes into direct conflict with Right to privacy as implicit in Article 21 of the Constitution."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Aadhaar card is definitely an useful instrument to provide public services to the poor people in a very efficient manner, but sufficient safeguard should be there to protect the citizen's fundamental right to privacy."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 16506,
+   "inTok": 1722,
+   "outTok": 17,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 17754,
+   "inTok": 1752,
+   "outTok": 295,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 8.) The main institutions protectly human Rights & rights of vulnerable sections are State Human Rights & the NHRC & the National Commission for Commission & National Commission for SC & ST and other State institutions."
+       },
+       {
+        "k": "para",
+        "text": "Recently, the former CJI - H.L. Dattu said that NHRC has become a toothless tiger\". This emphasises that these organs_isations__ are __not only__ more significant bodies and have no power to serve their purpose."
+       },
+       {
+        "k": "heading",
+        "text": "PROBLEMS faced by these organisation -"
+       },
+       {
+        "k": "heading",
+        "text": "(a) APPOINTMENT -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) Most of the appointments are __Political appointments__ & these Appointee only serve the purpose the ruling Party.",
+         "(ii) Poor staffing - The staff of such organisations are not domain experts but are only transfered from some other organisation."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 15978,
+   "inTok": 1725,
+   "outTok": 335,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(b) STRUCTURE - These organisations have a very centralised structure, which most of the authority lies at the top level, which leaves the ground workers with effectively no power."
+       },
+       {
+        "k": "para",
+        "text": "(c) FUNCTIONING - (i) The functioning of these organisation is directly influence by the Government in power. If, any person tries to act against the will of the Government, he is removed."
+       },
+       {
+        "k": "para",
+        "text": "(ii) Even being __Quasi-Judicial__ organisations, these organisations do not have the power to punish any convict."
+       },
+       {
+        "k": "para",
+        "text": "(iii) The recommendations of these organisation are non-binding in nature."
+       },
+       {
+        "k": "heading",
+        "text": "SUGGESTION -"
+       },
+       {
+        "k": "para",
+        "text": "If India has to truly move on the path of a progressive & state egalitarian society, the __social justice__ has to be delivered to the weaker sections of the society. Therefore, there is an urgent need to review these Acts, eg: NHRC Act, SC/ST Act, etc. - to provide these institutions with more powers to enforce rule of law & promote social equity."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 14916,
+   "inTok": 1725,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 17551,
+   "inTok": 1746,
+   "outTok": 276,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 9.) Presently, the allocations of seats in the Rajya Sabha is based on the __Principle of proportional representation__. Accordingly, the State of Uttar Pradesh has 34 seats & Sikkim left with only one."
+       },
+       {
+        "k": "heading",
+        "text": "Reasons for not providing equality of seats in Rajya Sabha during the adoption of the Constitution -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Unequal strength of all States - on the account of population, there were huge differences.",
+         "The division of States in 4 categories further diminished the idea of Equal seats.",
+         "Also, it was foreseen by the Constitution-makers that the Country will undergo a major change in the coming days & the political map of India will incur huge changes."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 17299,
+   "inTok": 1730,
+   "outTok": 240,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Problems with the present system →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The smaller states have the apprehension of being ignored by the National parties & representatives of larger states.",
+         "This system has led to rise in level of discontentment among the leaders of smaller states.",
+         "The Country has also witnessed rise in rebellion & demand of separate state in the North-Eastern region where the representation is much less."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "In present circumstances, there is a need to review this system of proportional system, as it is equally necessary to take the smaller states & their representatives into the mainstream politics. Further, Lok Sabha being a fully representative House, the Rajya Sabha can be made more accomodative."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 15408,
+   "inTok": 1730,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 16905,
+   "inTok": 1764,
+   "outTok": 289,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 10.)"
+       },
+       {
+        "k": "para",
+        "text": "Under the OROP (One Rank, One Pension) scheme, the personnels of Armed forces with equal rank & equal years of service, will be given equal Pension. This has come after widespread protests by the Retired Army personnel. Acc. to this scheme, the pension amount of ex- Army personnel are bound to rise. This has a major consequence in respect of the subsequent rise in Inflation."
+       },
+       {
+        "k": "heading",
+        "text": "Principles underlying the OROP →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It promote equality between the old & the new ex-Army personnel in terms of pay & pension.",
+         "This will provide financial stability to the families of ex-Army personnel - as the retirement age is very less in the Army.",
+         "The pay scales fixed once - under the OROP- will be revised after a period of 5 years."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 17098,
+   "inTok": 1732,
+   "outTok": 236,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Arguments in support of OROP →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "This will empower old ex-army officials & make them financially self dependent.",
+         "It will set a good precedent. The life in Army is full of threats & dangers & the ex-soldiers & officers truly deserve an equal pay."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Argument against the OROP →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Suddenly, an increase in pay, will lead to rise in inflation, [illegible] a huge burden on the [illegible]",
+         "It will bring exchequer & compromise Govt's priority towards the social sector schemes.."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 15488,
+   "inTok": 1732,
+   "outTok": 61,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 17866,
+   "inTok": 1752,
+   "outTok": 316,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Article 311 contains the provisions of appointment, removal & promotion of Civil Servants. This Article, in today's context, has become a security for civil servants [illegible] who are involved in Corrupt practices."
+       },
+       {
+        "k": "heading",
+        "text": "Arguments for retaining & strengthening of Article 311 →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Civil servants work under close interface with both public & politicians & for for [?them] to work efficiently, sufficient safe-guards have to be provided for their security of service.",
+         "Some Honest civil servants work for the betterment of the society & people. Sometimes, they have take harsh actions against corrupt officials & politicians. Art. 311 makes them do their job seriously."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Arguments against retaining of Art. 311 →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "In many cases, Art. 311 acts as a safety valve for corrupt civil servants."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 16988,
+   "inTok": 1730,
+   "outTok": 236,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Art 311 provides them with the required courage to do malafide services.",
+         "Article 311 __transverse__ [?transverse/translates] make the Civil Servants redundant & self-serving.",
+         "Article 311 also protect those officials who serve their political masters, instead to the public."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "In the current situation, there is a greater scope of review Art 311 & make it more effective against corrupt officials & more support for honest civil servants. Also, a comprehensive change in the Civil Services conduct rules is also due since long, to make the civil servants more responsible & accountable to more the public in large."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 15847,
+   "inTok": 1730,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 17466,
+   "inTok": 1758,
+   "outTok": 289,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans. 12) PIL is an innovation of the Indian Judiciary itself. It provides the right to __any citizen__ or organisation to file a petition in __\"Public Interest\"__ for any other individual or organisation. In this way, nowadays, the NGOs has become a __\"proxy-litigant\"__ for other vested interests. This defeat the actual purpose of PIL to deliver justice to the poor & weaker people."
+       },
+       {
+        "k": "heading",
+        "text": "PIL as a tool of Social Justice :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It provides justice & and voice to the disabled ones who do not have the money & resources to approach the courts.",
+         "It addresses quick & strong action to various __social__ ills in the country. Ep: Rape, Dowry, Domestic Violence, etc.",
+         "Judicial Activism - It provides the Judiciary to uphold the law & further strengthen the law by releasing guidelines."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 17957,
+   "inTok": 1727,
+   "outTok": 279,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "eg: Vishakha guidelines for sexual harassment at workplace."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It makes serveal as an instrument to uphold the rule of law."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Challenges with PIL__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Many vested interests are using this instrument to file frivolous cases against merit organizations.",
+         "It overloads the already stressed Judiciary with a large no. of pending cases.",
+         "It A large no. of PILs - slows the proceedings on the useful PILs - which require urgent attention."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Suggestions →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Economic disincentives can be posed for frivolous PILs",
+         "Accepting only those PILs where __justice is not served due to some__ serious issues.",
+         "Accepting PILs only on the behalf of persons with some disability."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 15979,
+   "inTok": 1727,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 16850,
+   "inTok": 1746,
+   "outTok": 274,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 13.)\nIn the current scenario, the Indian judiciary is overburdened with a huge no. of pending cases. In such a situation ADRs become pivotal in delivery of speedy justice."
+       },
+       {
+        "k": "heading",
+        "text": "What are ADRs?"
+       },
+       {
+        "k": "para",
+        "text": "ADRs are those mechanisms, whereby justice can be delivered via means alternate to the traditional judiciary. In other words, a compromise or a settlement, or a verdict is reached outside the courts in the presence of some other people."
+       },
+       {
+        "k": "heading",
+        "text": "Tools of ADR →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Settlement & Compromise — wherein both parties settle for a condition agreed by both.",
+         "Family Court - Cases in which families or family members are involved, the members of the families"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 17239,
+   "inTok": 1729,
+   "outTok": 293,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "organise & solve the issue by their own."
+       },
+       {
+        "k": "para",
+        "text": "3. Lok Adalats - In some towns & villages, where access to Judiciary is not easy, Lok adalats play a very important role in resolving the disputes in their area."
+       },
+       {
+        "k": "heading",
+        "text": "Advantages of Lok Adalats ->"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Saving of time & money $\\rightarrow$ __In__ the Indian Courts, money power plays a big role in getting justice delivered. So, for poor & middle class people it is __best__ beneficial to try their case in Lok adalats for quick & speed justice.",
+         "As the prosecutors are people themselves chances of a baised verdict are too less.",
+         "It promotes social harmony - In cases tried by the Lok Adalats, generally, both the parties are satisfied.",
+         "It promote Rule of Law to the grass root level."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 14462,
+   "inTok": 1729,
+   "outTok": 25,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 19146,
+   "inTok": 1741,
+   "outTok": 266,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 14.) It has been a matter of long desire since time unknown to demand transparency & accountability from political parties. RTI, if could cover political parties, could strengthen the Democracy from within."
+       },
+       {
+        "k": "heading",
+        "text": "Advantages of Bringing Political Parties under RTI →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It will check the flow of illegal funds & black money during elections.",
+         "It will promote more probity in public life.",
+         "Corporate - Politics nexus can be exposed. Hence, Crony Capitalism could be checked.",
+         "It will facilitate the social audit by people [illegible] to their the political parties.",
+         "Most importantly, citizens would be able to do the cost-benefit analysis of [illegible] to which party to vote and which not to vote?"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 16672,
+   "inTok": 1722,
+   "outTok": 245,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Disadvantages (as argued by political parties themselves) -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "They argue that political parties do not come __under \"public office\"__ under the RTI Act, 2005.",
+         "A large __no. of__ RTI Application may divert the attention of political parties from public welfare."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "To bring political parties under RTI, there is a need of a __strong__ political will to become more transparent & accountable to people. But, given the system of Indian politics & the Corporate - Political party nexus — such a reform is very difficult to come."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 16279,
+   "inTok": 1722,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 17632,
+   "inTok": 1733,
+   "outTok": 252,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 15.) From a long period of time, the Indian railways is incurring huge losses, besides the fact that it huge potential to make profitable business. But, the Railway, being under the sole control of Government, has led to populist policies to further crumble the railway infrastructure."
+       },
+       {
+        "k": "heading",
+        "text": "Need for a generational shift in Railway operations →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Railways have incurred huge losses in the past, due to populist policies of the Government.",
+         "Railways in India has huge potential to make profit on the account its network, no. of passenger & freight transport.",
+         "Acc. to Business Environment in India, a huge no. of investors are ready to invest into Railways to make it more efficient."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 14984,
+   "inTok": 1721,
+   "outTok": 207,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Need of an Independent tariff & Safety Regulatory authority →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Acc. to estimates, the Railway fares in India are too low, when compared to the Global average.",
+         "Safety has also become an important issue as Indian railways has been criticised for its poor attention on Safety of passengers & subsequently a huge no. of passengers have died in Rail accidents.",
+         "An Independent Authority, will work towards making profit & imbibing efficiency in Railways.",
+         "It will also remove rampant Corruption & help in modernisation of Rail Infrastructure in India."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 16930,
+   "inTok": 1721,
+   "outTok": 20,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 22178,
+   "inTok": 1754,
+   "outTok": 273,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"16\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Ans 16.) In Indian Political system, Elections at all the three levels of Government are are held according to \\\"First past the Post\\\" system - acc. to which the one who gets more no. of votes as compared to other candidates, wins the elections, even if, only 30% people vote for him.\"},\n      {\"k\": \"heading\", \"text\": \"Problems with First past the Post system →\"},\n      {\"k\": \"bullets\", [\n        \"1.) It is not fully representative - as a person with only, say, 20% votes can also win the election, even if the rest [illegible] 80% voters never wanted him to be elected.\",\n        \"2.) It encourages Criminals to contest elections - The criminals get maximum advantage from such a system, as they can get the required votes by threatening the people of the constituency.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+  },
+  "49": {
+   "ms": 20828,
+   "inTok": 1731,
+   "outTok": 336,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Advantages of Proportional Representation System →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Such a system is maximum representative of the people, at the least wanted candidate by a majority has no chances to win.",
+         "By-Elections can be done away with, as in case of a vacancy, the candidate who secured 2nd position could replace him."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Disadvantages of Proportional representation →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "In India, still many people are illiterate & this system being complex may not be understood by many people.",
+         "In India, still many people live in Rural Areas (about 80%) - who are accustomed with First past the post system. So, a radical change like this may not be easily acceptable."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Suggestion →"
+       },
+       {
+        "k": "para",
+        "text": "In the present context, to make our Democracy more representative, Elections with proportional representation can be held in some urban towns [?on] a pilot basis & then it can be spread to the entire Country."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 16810,
+   "inTok": 1731,
+   "outTok": 25,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 17704,
+   "inTok": 1753,
+   "outTok": 316,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 17.) Recently, a constitutional bench of SC struck down the NJAC Act with 4-1 majority. The Supreme struck down the constitutional amendment on the argument of Independence of Judiciary & separation of power."
+       },
+       {
+        "k": "para",
+        "text": "The NJAC Act, was setup [illegible] by the 99th Constitutional Amendment Act, which would be responsible for the appointment of Judges in the SC & High Courts of India. The NJAC would make recommendations to the president, which would be binding [illegible] for the appointment of Judges."
+       },
+       {
+        "k": "heading",
+        "text": "Composition of NJAC →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. CJI (Chairman)",
+         "2. 2 SC Judges",
+         "3. Union Law Minister",
+         "4. 2 Eminent Jurists."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Subsequently, under Judicial review of the 99th Constitutional Amendment Act, the NJAC was struck down on the following grounds →"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 11898,
+   "inTok": 1726,
+   "outTok": 267,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Independency of Judiciary → It is a feature of the basic structure of the Constitution. In the NJAC, 3 member (including law minister) were to be appointed by the Govt, which could compromize the independence of Judiciary.",
+         "Seperation of Power → It is always important in a democratic polity for constitutional institutions like Legislature & Judiciary to not have any [illegible] overlap - in order to ensure smooth function of such Institutions."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "[illegible] Further, the SC has also acknowledged the fact that there need to be a reform in the __opaque__ Collegium system. On this line, a Memorandum of Procedure is being discussed between the Government & Judiciary, which could resolve the issues regarding judicial appointments."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 14662,
+   "inTok": 1726,
+   "outTok": 20,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 18026,
+   "inTok": 1736,
+   "outTok": 300,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "AMRUT is a Centrally Sponsored scheme with huge ambition of transforming urban areas in the country. The 2 major provisions of the scheme are →"
+       },
+       {
+        "k": "para",
+        "text": "1. Flexibility in designing schemes by the States Government →"
+       },
+       {
+        "k": "para",
+        "text": "In this scheme, the State Government are required to submit their city plans to the centre. The most important aspect of this provision is that it is a bottom - up scheme & would strengthen cooperative federalism in the country."
+       },
+       {
+        "k": "para",
+        "text": "It is also consistent with the local complexities & realities of the urban areas in the state, which State Governments are much aware of."
+       },
+       {
+        "k": "para",
+        "text": "2. Central monitoring →"
+       },
+       {
+        "k": "para",
+        "text": "Monitoring will also become very easy in AMRUT scheme as centre will monitor a state plan & design - which has been prepared by the state. In this, the cooperation of state will also"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "55": {
+   "ms": 16150,
+   "inTok": 1720,
+   "outTok": 157,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "help in better monitoring the scheme."
+       },
+       {
+        "k": "para",
+        "text": "AMRUT being a bottom up scheme, has a huge potential to recast the Urban landscape. The major problem with other CSS has been the Centre State Conflict. But, in AMRUT, the central & state govt government will have to work in tandem to transform the urban landscape of India."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "56": {
+   "ms": 15853,
+   "inTok": 1720,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "57": {
+   "ms": 17097,
+   "inTok": 1739,
+   "outTok": 262,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19.",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Part 14 A of the Indian Constitution provides for setting up Tribunals at Central & state levels for Administrative & various other purposes. There have been increasing tribunalisation of the Courts in recent past."
+       },
+       {
+        "k": "para",
+        "text": "There has been a tendency to resolve specialised cases faster through the means of tribunals. The following reasons accrue to this →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) Overburdened Judiciary - due to a huge no. of cases already pending, there end up many cases of genuine urgency being in the list of pending cases. [illegible] [illegible]",
+         "(b) Specialised Tribunals - To to [sic] specialised nature of tribunals, the cases are disposed off very fast.",
+         "(c) Tribunals are comparitively less burdened with cases, so Justice is delivered fast."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "58": {
+   "ms": 15838,
+   "inTok": 1729,
+   "outTok": 231,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(d) The Govt itself has opened up a lot of Tribunal for varied purposes to de-burden the Judiciary."
+       },
+       {
+        "k": "heading",
+        "text": "Demerits of Increasing __Tribunalisation__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Due to lack of public exposure, some __Tribunals__ are a place for corrupt practices.",
+         "In Administrative Tribunals, many __Judicial__ __posts__ are also held by Administrators. This is a breach of Separation of power.",
+         "__Burden__ __on__ __Exchequer__ - A large no. of Specialized Tribunals have put a __heavy__ __toll__ on the Exchequer."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "59": {
+   "ms": 18958,
+   "inTok": 1729,
+   "outTok": 20,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "60": {
+   "ms": 17611,
+   "inTok": 1755,
+   "outTok": 269,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The $73^{rd}$ & $74^{th}$ Amendment Acts have provided __1/3rd__ seat reserved for women __candidates__ at both rural & Urban Local-Self Government. But, still work needs to be done to ensure their true participation."
+       },
+       {
+        "k": "para",
+        "text": "The following causes hinder active participation of women in governance in India →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) women as \"__proxy__\" for their husband & fathers —\nIn elections to PRIs in India, it has been noted that many influential men rule from behind - by projecting their spouse or daughter in the Elections.",
+         "(b) Mainly women from __already__ established families contest elections & become office bearers. The weaker women, do not get any chance to get elected & work for further empowerment of women."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "61": {
+   "ms": 15673,
+   "inTok": 1732,
+   "outTok": 285,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(c) Women as only have \"idols\" in Governance.\nIt is very important to note that women having no knowledge of Governance or administration, don't serves the purpose of women empowerment, even if the get elected."
+       },
+       {
+        "k": "para",
+        "text": "The following reforms must be done to ensure their true participation →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) Awareness: Many rural & uneducated women are even not aware of the power.",
+         "(b) Training: women organizations & NGOs can be pooled in to provide training to women about the nuances of Governance & administration.",
+         "(c) Education: Government needs to lay more emphasis on girl child education. Eg: \"Beti Bachao, Beti Padhao\" abhiyan of Union Govt is a right step in this direction.",
+         "(d) Also, the husbands & father's of women have to be encouraged to promote their spouse / daughter to fight elections."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "62": {
+   "ms": 15978,
+   "inTok": 1732,
+   "outTok": 22,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

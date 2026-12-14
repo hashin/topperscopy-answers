@@ -1,0 +1,1677 @@
+{
+ "model": "gemma-4-31b-it",
+ "cid": "14uovrj32z",
+ "pages": {
+  "2": {
+   "ms": 165659,
+   "inTok": 845,
+   "outTok": 233,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "A Constitution is a document which describes the __fundamental law of the land__."
+       },
+       {
+        "k": "heading",
+        "text": "Basic Functions"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Provides basic rules\n$\rightarrow$ For functioning of society\n$\rightarrow$ For functioning of government",
+         "② Provides the __basic values__ which led to its __formation__\nEx. Equality, Liberty, justice etc.",
+         "③ Demarcates power with various organs $\rightarrow$ separation of Power"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "3": {
+   "error": "gave up after retries"
+  },
+  "4": {
+   "ms": 215611,
+   "inTok": 878,
+   "outTok": 249,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "a welfare state & strive for people's socio-economic rights"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(4) __Fundamental Duties__\nTo balance rights with duties $\\rightarrow$ create Justice",
+         "(5) __Constitutional bodies__\nLegislature $\\rightarrow$ Make laws\nExecutive $\\rightarrow$ Implement laws\nJudiciary $\\rightarrow$ Adjudication\nIndependent bodies $\\rightarrow$ Prevent wrong doing in governance."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, Constitution is the most important document, __instrumental for governance of a country__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 142260,
+   "inTok": 876,
+   "outTok": 370,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "National Green Tribunal (NGT) \"quasi judicial body\" formed under __NGT Act, 2010__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Importance"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Important Alternative dispute Resolution mechanism__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       195,
+       675,
+       870
+      ],
+      "kind": "mindmap",
+      "caption": "Functions of National Green Tribunal",
+      "labels": [
+       "Functions",
+       "Streamline environmental welfare",
+       "Speedy disposal of cases",
+       "watchdog of compliance for law eg. Pollution site",
+       "Provide Justice Compensation"
+      ],
+      "mermaid": "graph TD\nF(Functions) --> A[Streamline environmental welfare]\nF --> B[Speedy disposal of cases]\nF --> C[watchdog of compliance for law eg. Pollution site]\nF --> D[Provide Justice Compensation]",
+      "file": {
+       "key": "f/7af5fbfa9d0b54a6e4ef.png",
+       "w": 631,
+       "h": 411,
+       "bytes": 9705
+      }
+     }
+    ]
+   }
+  },
+  "6": {
+   "ms": 93964,
+   "inTok": 874,
+   "outTok": 241,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "② Deals with a wide range of environmental subjects\nEx: Deforestation, Pollution etc.",
+         "③ Reduces __burden on courts__",
+         "④ Provides __faster resolution__ of cases",
+         "⑤ Brings expertise into jurisprudence",
+         "⑥ __Independent decision making__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Limitations"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Lesser number of Judges & __technical experts__ $\rightarrow$ __Affects efficiency__",
+         "② Neutrality under question especially with Government cases."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "error": "gave up after retries"
+  },
+  "8": {
+   "ms": 202727,
+   "inTok": 904,
+   "outTok": 250,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(FPTP) First Past the post system and Proportional Representation (PR) system are methods to conduct elections and determine the winners."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "FPTP",
+          "PR"
+         ],
+         [
+          "① Winner is the person with maxi- mum more voter",
+          "① No absolute winner vote share deter- mines seat"
+         ],
+         [
+          "② Easier to imple- ments & understand",
+          "② Time-taking & complex task"
+         ],
+         [
+          "③ Primary to candidate",
+          "③ Primary to party"
+         ]
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 119861,
+   "inTok": 906,
+   "outTok": 338,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "④ Focus more on __winning__\nEx. India",
+          "⑤ Focus more on __representation__\nEx. Germany"
+         ]
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "FPTP"
+       },
+       {
+        "k": "heading",
+        "text": "__Merits__:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Easier to understand.",
+         "② Easier & cheaper to conduct",
+         "③ Greater Participation.",
+         "④ Formation of __Stable government__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Demerits__:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Not an actual representation $\rightarrow$ A lot of votes are __wasted__.",
+         "② Majoritarian government is formed",
+         "③ Can be manipulated by use of corruption, money & muscle power"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "error": "gave up after retries"
+  },
+  "11": {
+   "ms": 152046,
+   "inTok": 901,
+   "outTok": 228,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Constitution is a document which describes the __fundamental__ __law of the land__."
+       },
+       {
+        "k": "para",
+        "text": "Rigidity refers to the ability of __not changing the Constitution easily__. eg. Special amendment procedure"
+       },
+       {
+        "k": "para",
+        "text": "Flexibility $\rightarrow$ Absence of complex __procedure for amendment__."
+       },
+       {
+        "k": "para",
+        "text": "The Indian Constitution strikes a balance a balance between __rigidity__ & __flexibility__ in following ways:"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 184161,
+   "inTok": 871,
+   "outTok": 271,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(A) __Rigidity__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Special Amendment Procedure in Article 368 $\rightarrow$ Need of a special majority (Absolute majority and, 2/3rd majority of members present & voting)",
+         "Need of Ratification of half of states $\rightarrow$ In case constitutional Amendment affects ant. federal structure, Supreme Court/High Court etc.",
+         "Provision of Judicial Review (Article 13)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "(B) __Flexibility__"
+       },
+       {
+        "k": "para",
+        "text": "$\rightarrow$ Simple majority in case of majority of changes Eg: Formation of states etc."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "error": "gave up after retries"
+  },
+  "14": {
+   "ms": 83714,
+   "inTok": 877,
+   "outTok": 223,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "A Pressure group is an informal organization which seeks to influence government policy from outside. Eg. FICCI, AITUC, Samyukta Kisan Marcha (SKM) etc."
+       },
+       {
+        "k": "heading",
+        "text": "Functions"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Interest Articulation__ - Of a specific group, category of citizens.",
+         "② __Raising Awareness__\n$\rightarrow$ About specific issues\n$\rightarrow$ Important political education"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "error": "gave up after retries"
+  },
+  "16": {
+   "ms": 239062,
+   "inTok": 882,
+   "outTok": 484,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "(2) Do not contest election",
+          "(2) Contest elections for taking power"
+         ],
+         [
+          "(3) Rarely have an ideology",
+          "(3) Most times, they have an ideology"
+         ],
+         [
+          "(4) Use of non-constitutional means eg. Lobbying, Protest etc.",
+          "(4) Use of constitutional means eg. Parliament"
+         ],
+         [
+          "(5) Have group specific policies, eg. FICCI, AITUC",
+          "(5) Have broad based policies, eg. INC, BJP etc."
+         ]
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Political Parties & Pressure groups form the backbone of eletoral system of India"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       120,
+       80,
+       740,
+       830
+      ],
+      "kind": "table",
+      "caption": "Comparison between pressure groups and political parties",
+      "labels": [
+       "(2) Do not contest election",
+       "(2) Contest elections for taking power",
+       "(3) Rarely have an ideology",
+       "(3) Most times, they have an ideology",
+       "(4) Use of non-constitutional means eg. Lobbying, Protest etc.",
+       "(4) Use of constitutional means eg. Parliament",
+       "(5) Have group specific policies, eg. FICCI, AITUC",
+       "(5) Have broad based policies, eg. INC, BJP etc."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/36523db2e336421e0c74.png",
+       "w": 700,
+       "h": 816,
+       "bytes": 24042
+      }
+     }
+    ]
+   }
+  },
+  "17": {
+   "ms": 76517,
+   "inTok": 891,
+   "outTok": 226,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Article __315-323__ of Constitution deals with UPSC. It is the primary body __which recruits__ __civil servants__."
+       },
+       {
+        "k": "heading",
+        "text": "Functions"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Conduct __direct examination__ for __recruitment__",
+         "② Guidelines for __promotion/__ __deputation__",
+         "③ Specifying __disciplinary__ __procedures__",
+         "④ __Sending a report of work done__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "error": "gave up after retries"
+  },
+  "19": {
+   "ms": 118889,
+   "inTok": 885,
+   "outTok": 238,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, there are some __drawbacks__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Purely advisory role__\n$\rightarrow$ Government not bound by advise",
+         "② __No role in recommending for highest post__\nAppointments Committee of cabinet comes into play",
+         "③ __Disciplinary function is taken over by Central Vigilance Commission (CVC)__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus however, inspite of its limitation, it is one of the most respected & efficient bodies of Union"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 65175,
+   "inTok": 886,
+   "outTok": 203,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In India, a model of Parliamentary Democracy is followed. Thus, the executive is dependent on the legislature for its __legitimacy__."
+       },
+       {
+        "k": "heading",
+        "text": "Tools Used"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Question Hour.__ Held on everyday to raise important questions",
+         "② __Zero Hour__ - For raising __most important questions.__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 75075,
+   "inTok": 877,
+   "outTok": 207,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Approval of laws__\nNeed the __assent of Parliament__",
+         "(4) __Committee system__\nTo check __efficiency of government__\neg. __Public Accounts Committee__ checks for __financial mis- appropriation__.",
+         "(5) __No- Confidence motion__\n$\rightarrow$ can lead to __resignation of entire government__",
+         "(6) __motion of Thanks__\n$\rightarrow$ If not passed, government is __morally bound to resign__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "error": "gave up after retries"
+  },
+  "23": {
+   "ms": 263521,
+   "inTok": 870,
+   "outTok": 198,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian Constitution is one of the __last major documents__ of laws written by countries. Thus, the founding fathers tried to add the __best features of__ __every style of governance__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Unitary Government__ $\\rightarrow$ All powers wielded by centre",
+         "__Federal Government__ $\\rightarrow$ Division of powers __between centre & state__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 175343,
+   "inTok": 869,
+   "outTok": 261,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Federal features"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Written Constitution__ - Demarcation of power",
+         "(2) __Schedule 7__ - Division of subjects",
+         "(3) __Independent Judiciary__ - For adjudication.",
+         "(4) __Provision of Rajya Sabha__ - To represent states at centre"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Unitary features"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Territorial integrity of state is not fixed__",
+         "L __use of simple majority to destroy/create state__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 162919,
+   "inTok": 869,
+   "outTok": 226,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __Emmergency Powers__\n$\rightarrow$ can be used to establish control of Union over State. eg. Article 352, 356, 360",
+         "(3) __Powers of Union are greater__\n__Both Politically & economically__",
+         "(4) __Union can take over State subjects $\rightarrow$ Special Resolution in Rajya Sabha__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, Indian Constitution was described as \"__Federal but with a Unitary Bias__\"."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "error": "gave up after retries"
+  },
+  "27": {
+   "ms": 216696,
+   "inTok": 871,
+   "outTok": 190,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(6) __Judges appointed by__\nExecutive"
+       },
+       {
+        "k": "heading",
+        "text": "Differences"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __System of Judiciary__\nIndia: Single integrated __Judiciary__\nUSA: Judiciary at 2 levels i.e. Federal level & State __level__",
+         "② __Jurisdiction of Supreme Court__\nIndia: __Over territory of India__\nUSA: Only over the state, each state has its own __courts__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 78193,
+   "inTok": 871,
+   "outTok": 386,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "③ __Power of Judicial Review__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "India: Narrower",
+         "USA: Judicial supremacy"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "④ __Other powers__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "India: Special leave petition, can discuss civil & criminal cases",
+         "USA: No power of special leave petition, only discuss constitutional cases"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "⑤ __Advisory Function__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "India: Can advise to President",
+         "USA: Cannot advise"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "⑥ __Appointment__ → India: Collegium"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "USA: President"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, both the systems are powerful in their own right."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 101019,
+   "inTok": 868,
+   "outTok": 233,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "National Commission for backward classes (NCBC) was formed by 102nd Amendment Act (2018)"
+       },
+       {
+        "k": "heading",
+        "text": "Functions."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Monitors all __schemes__ and __provisions__ for upliftment of social & Economic Backward classes (SEBC)",
+         "② __Investigation__",
+         "$\rightarrow$ Power of __civil court__",
+         "$\rightarrow$ can look into violation of rights of Backward classes"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 165387,
+   "inTok": 873,
+   "outTok": 235,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Advisory Role__\n→ Advice regarding any scheme & programmes for SEBC",
+         "(4) __Reporting role__\n→ Annual report of work done to the President",
+         "(5) __Recommendations__\n→ For adequate safeguard of rights & implementation of schemes for SEBCS"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Limitations__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Irregular reporting__\nHas not provided report to President for a long time"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 123191,
+   "inTok": 873,
+   "outTok": 186,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "② Under government influence\n$\rightarrow$ Questions on impartiality & neutrality.",
+         "③ __Lack of funds__ $\rightarrow$ For functioning",
+         "④ __Cannot pronounce punishment__\n$\rightarrow$ only recommend."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, NCBC is the primary body which deals with all issues facing backward classes."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "error": "gave up after retries"
+  },
+  "33": {
+   "error": "gave up after retries"
+  },
+  "34": {
+   "ms": 72808,
+   "inTok": 872,
+   "outTok": 300,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, in order to strengthen democracy, such grassroots intervention can create meaning-ful change"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       115,
+       60,
+       388,
+       840
+      ],
+      "kind": "mindmap",
+      "caption": "Limitations of local bodies",
+      "labels": [
+       "Criminalisation",
+       "Limitations",
+       "Non-adequate devolution of powers & finances",
+       "Power of bureaucrats",
+       "Use of unfair means in election"
+      ],
+      "mermaid": "graph TD\nL(Limitations) --> C(Criminalisation)\nL --> N(Non-adequate devolution of powers & finances)\nL --> P(Power of bureaucrats)\nL --> U(Use of unfair means in election)",
+      "file": {
+       "key": "f/103487eb827f4e2d67fe.png",
+       "w": 727,
+       "h": 370,
+       "bytes": 12934
+      }
+     }
+    ]
+   }
+  },
+  "35": {
+   "error": "gave up after retries"
+  },
+  "36": {
+   "ms": 189495,
+   "inTok": 882,
+   "outTok": 259,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __Lack of accountability__ $\rightarrow$ To give quick judgements",
+         "(3) __Poor investigative procedure__ $\rightarrow$ leads to a huge number of appeals",
+         "(4) __Increase of PILs__ $\rightarrow$ Increases case burden.",
+         "(5) __Lack of infrastructure__ $\rightarrow$ Reduces efficiency",
+         "(6) __Judicial Activism__ $\rightarrow$ Reduces time for original functions"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Steps to be taken"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Increase appointments__ $\rightarrow$ Fill up vacancies in a timely manner"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 91185,
+   "inTok": 882,
+   "outTok": 246,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __Streamlining appeal process__\n$\rightarrow$ To reduce the menace",
+         "(3) __Use of technology__\nEg: Hybrid hearing, e-filing etc.\nto cut __red-tape__, increase efficiency.",
+         "(4) __Modernize infrastructure__\nFor increasing efficiency.",
+         "(5) __Use of ad-hoc judges, additional judges, etc__",
+         "(6) __All India Judicial Service__ $\rightarrow$\nTo improve the lower judiciary."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Judicial reforms are urgently necessary to preserve the trust of common man in Judiciary."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 129358,
+   "inTok": 885,
+   "outTok": 334,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Rajya Sabha & Legislative Councils are the __second house__ in Parliamentary democracy."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "However, the Rajya Sabha is much more __powerful and important than Legislative council__!"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       438,
+       114,
+       686,
+       843
+      ],
+      "kind": "mindmap",
+      "caption": "Functions of the second house",
+      "labels": [
+       "Functions",
+       "Prevent hasty decisions",
+       "Increase debate",
+       "Increase expertise in legislature",
+       "Improve accountability of Executive."
+      ],
+      "mermaid": "graph TD\n  A(Functions) --> B(Prevent hasty decisions)\n  A --> C(Increase debate)\n  A --> D(Increase expertise in legislature)\n  A --> E(Improve accountability of Executive.)",
+      "file": {
+       "key": "f/04e31e6d52b1df5d4918.png",
+       "w": 681,
+       "h": 337,
+       "bytes": 8148
+      }
+     }
+    ]
+   }
+  },
+  "39": {
+   "ms": 167850,
+   "inTok": 879,
+   "outTok": 223,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Permanence__ : Rajya Sabha (RS) is a permanent body\nLegislative council can be dissolved at any time",
+         "__RS is a benchmark of Federal structure__\nIt represents state at centre $\rightarrow$ Has more powers like advisory, [?revisory] power\nIt Legislative councils are mere appendages",
+         "__More influence on policy__\nJoint sittings with Lok Sabha\nSpecial powers like Article 312"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Legislative Council does not"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "error": "gave up after retries"
+  },
+  "41": {
+   "ms": 61540,
+   "inTok": 886,
+   "outTok": 259,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Article 129 & Article 215 enable the Supreme Court & High Courts respectively to punish for contempt"
+       },
+       {
+        "k": "para",
+        "text": "Contempt of Court refers to anything that __scandalizes the__ court or __prevents it to perform__ its __function effectively__"
+       },
+       {
+        "k": "para",
+        "text": "It is of 2 types as per contempt of courts act:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Civil Contempt__ $\\rightarrow$ Lower punishment",
+         "② __Criminal Contempt__ $\\rightarrow$ Higher punishment"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "error": "gave up after retries"
+  },
+  "43": {
+   "ms": 89151,
+   "inTok": 883,
+   "outTok": 189,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Vague provisions__ $\rightarrow$ __Increased arbitrary power__",
+         "(4) __Against best international practices__ $\rightarrow$ Eg: UK, USA & others don't have contempt laws"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, keeping in mind the situation, contempt of court should only be __used in extra-ordinary situations__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 154853,
+   "inTok": 895,
+   "outTok": 219,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Representation of People Act (RPA), 1951 was passed by Parliament to enable __Article 327 of Constitution__"
+       },
+       {
+        "k": "heading",
+        "text": "Provisions of Disqualification"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① For __committing criminal offence__",
+         "eg. __Practicing untouchability__, __increase enimity between groupe__. __TADA Act__, __NDPS Act__, etc."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 78334,
+   "inTok": 888,
+   "outTok": 203,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "② Moreover, he/she has been dismissed from __government service__ in case of corruption",
+         "③ __Under Office of Profit__ If he/she holds any such office providing remuneration.",
+         "④ If he/she __fails to share__ election expense"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, RPA Act is one of the __most fundamental acts of Indian democracy__ to conduct __free & fair elections__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "error": "gave up after retries"
+  },
+  "47": {
+   "ms": 107231,
+   "inTok": 877,
+   "outTok": 265,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "② __Special Majority__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Dealt with in Article 368",
+         "It is required to be passed by a majority of total member- ship & 2/3rd majority of members of House present & voting",
+         "eg: __National Emergency.__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "③ __Special Majority with ratification of states__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "As per Article 368",
+         "Special Majority + ratification by half of state Legislative Assemblies",
+         "eg: GST Act"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 98537,
+   "inTok": 877,
+   "outTok": 266,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Post, the passage of bills, the President needs to give assent to make the bill into an act"
+       },
+       {
+        "k": "heading",
+        "text": "Limitations"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__No provision of joint sitting__ In case of dispute",
+         "__Very less power of states__ $\\rightarrow$ To suggest amendments",
+         "__No power to Private Members__",
+         "__Lack of any body to suggest Amendments__",
+         "__Judicial Interference.__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, despite the limitations, the procedure is __simple & logical__ to follow."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 80043,
+   "inTok": 881,
+   "outTok": 235,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The division of subjects is dealt in __7th schedule__. It contains 3 lists - __Union__, __State__ 2 __Concurrent lists__"
+       },
+       {
+        "k": "para",
+        "text": "However, the __Union prevails__ over __state in following ways__:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Union list is the largest__ list $\\rightarrow$ contains over a 100 subjects",
+         "② __Supremacy in Concurrent subjects__ $\\rightarrow$ Union laws prevail over state laws."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 89846,
+   "inTok": 880,
+   "outTok": 186,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) Residuary subjects present with the Union. State cannot legislate",
+         "(4) __Union Interference in State list__ (in special circumstances)",
+         "$\rightarrow$ Article 249 $\rightarrow$ If Rajya sabha passes resolution with special majority, Union can make laws over state subject",
+         "$\rightarrow$ Article 253 $\rightarrow$ Power to implement __international treaties and agreements__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 207062,
+   "inTok": 880,
+   "outTok": 238,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Emergency Powers__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Article 352__ -> Union can legislate over state list",
+         "__Article 356__ -> During President's rule, Union can pass laws over state subject",
+         "__Article 360__ -> Union has supremacy in financial matters"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, the Union can __overpower__ the __state__ politically in many ways. Hence, Indian Constitution is called as __Federal with Unitary bias__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "error": "gave up after retries"
+  },
+  "53": {
+   "error": "gave up after retries"
+  },
+  "54": {
+   "ms": 39153,
+   "inTok": 874,
+   "outTok": 178,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Power separation is not __strict__ $\rightarrow$ Due to functional overlap.",
+         "Increase cooperation between various organs. Ex. Passing of reservation, land reforms etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Seeing the importance of __separation of Power__, Supreme Court has made it a __part of basic structure__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "55": {
+   "error": "gave up after retries"
+  },
+  "56": {
+   "ms": 62178,
+   "inTok": 879,
+   "outTok": 218,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "text": "```json\n{\n \"kind\": \"answer\",\n \"segments\": [\n   {\n    \"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\n       \"k\": \"heading\",\n       \"text\": \"Limitations\"\n      },\n      {\n       \"k\": \"bullets\",\n       \"items\": [\n         \"Against __Doctrine of separation of powers__.\",\n         \"__Subject to Judicial Review__\\n$\\hookrightarrow$ Ground of malafide\\nEg. DC Wadhwa case, Cooper case\",\n         \"Ordinances can be __made only on Union list__\",\n         \"Ordinance cannot take away or __abridge fundamental rights__\",\n         \"It needs to be passed by both the Houses within __6 weeks__ of reassembly.\"\n       ]\n      }\n    ],\n    \"role_first\": null,\n    \"role_last\": null\n   }\n  ],\n \"figs\": []\n}\n```"
+  },
+  "57": {
+   "ms": 195538,
+   "inTok": 879,
+   "outTok": 161,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(6) __Statement of circumstances which necessitated Ordinance needs to be provided to Parliament__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, Article 123 is an extra-ordinary power which should be used __judiciously__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "58": {
+   "ms": 39147,
+   "inTok": 899,
+   "outTok": 232,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Prime Minister is the leader of Council of Ministers appointed by the __Nominal head__ in __Parliamentary system__."
+       },
+       {
+        "k": "para",
+        "text": "In theory, he is 'primus inter pares' (first among equals) but in practice he is the '__moon among the stars__'."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Leader of the Council of Ministers__ & the __Cabinet__",
+         "② __Leader of the dominant party__ in __lower house__, Face of the"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "59": {
+   "ms": 183607,
+   "inTok": 896,
+   "outTok": 216,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "winning party in public"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Distribution of Portfolios__\nHe advises the President to distribute various ministries",
+         "(4) __Can remove other Ministers from their positions__",
+         "(5) __Head of many important departments like NITI Aayog, Appointments Committee etc.__",
+         "(6) __Primary representative of state within and outside of India__",
+         "(7) __His death leads to dissolving of Council of ministers__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "60": {
+   "ms": 104794,
+   "inTok": 896,
+   "outTok": 110,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Thus , Prime Minister is the most powerful political position\nAs a result , Parliamentary of government is also called as __Prime Ministerial form of government__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}
