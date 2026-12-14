@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Answer transcription review — pilot</title>
+<style>
+  :root { --bg:#f7f6f3; --card:#fff; --ink:#1d1d1f; --mute:#6b6b70; --line:#e3e1dc; --acc:#2f5bd3; --good:#1f8a4c; --bad:#c2402f; --warn:#b7791f; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#151517; --card:#1e1e21; --ink:#ececef; --mute:#9a9aa2; --line:#33333a; --acc:#7aa2ff; --good:#4cc47f; --bad:#ff7a66; --warn:#e7b25a; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; gap:12px; align-items:center; padding:8px 14px; border-bottom:1px solid var(--line); background:var(--card); position:sticky; top:0; z-index:5; flex-wrap:wrap; }
+  header h1 { font-size:15px; margin:0 8px 0 0; }
+  header .grow { flex:1; }
+  select, button, input[type=text] { font:inherit; color:inherit; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:4px 8px; }
+  button { cursor:pointer; } button:hover { border-color:var(--acc); }
+  button.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .meta { color:var(--mute); font-size:12px; }
+  main { display:grid; grid-template-columns: minmax(300px, 42%) 1fr; gap:12px; padding:12px; height:calc(100vh - 54px); }
+  #imgwrap { overflow:auto; background:var(--card); border:1px solid var(--line); border-radius:8px; position:relative; }
+  #imgwrap img { width:100%; display:block; transform-origin:top left; }
+  #right { display:flex; flex-direction:column; gap:10px; overflow:hidden; }
+  #cols { display:grid; grid-template-columns:1fr 1fr; gap:10px; overflow:auto; flex:1; }
+  .col { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 12px; overflow:auto; }
+  .col h2 { font-size:13px; margin:0 0 6px; display:flex; justify-content:space-between; }
+  .ans { border-top:1px dashed var(--line); padding-top:6px; margin-top:6px; }
+  .q { font-size:12px; color:var(--mute); margin-bottom:4px; }
+  .tag { font-size:11px; border-radius:4px; padding:0 5px; margin-left:4px; border:1px solid currentColor; }
+  .ok { color:var(--good); } .uncertain, .gap { color:var(--warn); } .empty { color:var(--bad); }
+  .blk h4 { margin:8px 0 2px; font-size:14px; }
+  .blk p { margin:4px 0; white-space:pre-wrap; }
+  .blk ul { margin:4px 0; padding-left:20px; }
+  .blk table { border-collapse:collapse; margin:4px 0; } .blk td { border:1px solid var(--line); padding:2px 6px; }
+  u { text-decoration-thickness:2px; text-decoration-color:var(--acc); }
+  .ill { background:#c2402f22; color:var(--bad); border-radius:3px; padding:0 2px; }
+  .uns { background:#b7791f22; color:var(--warn); border-radius:3px; padding:0 2px; }
+  figure { margin:8px 0; border:1px solid var(--line); border-radius:6px; padding:6px; background:#fff; }
+  figure img { max-width:100%; display:block; }
+  figcaption { font-size:12px; color:#555; }
+  details summary { cursor:pointer; font-size:12px; color:var(--mute); }
+  pre { white-space:pre-wrap; font-size:11px; }
+  #rate { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 12px; display:grid; gap:8px; }
+  #rate .row { display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
+  #rate label.h { width:120px; color:var(--mute); font-size:12px; }
+  textarea { width:100%; font:inherit; color:inherit; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:6px; min-height:52px; }
+  .prog { height:4px; background:var(--line); border-radius:2px; width:160px; overflow:hidden; } .prog i { display:block; height:100%; background:var(--good); }
+  .err { color:var(--bad); padding:20px; }
+  kbd { font-size:11px; border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 4px; }
+  @media (max-width: 900px) { main { grid-template-columns:1fr; height:auto; } #cols { grid-template-columns:1fr; } #imgwrap { max-height:70vh; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Transcription review</h1>
+  <select id="copy" aria-label="Copy"></select>
+  <button id="prev" title="Previous page (←)">←</button>
+  <span id="pageLbl" class="meta"></span>
+  <button id="next" title="Next page (→)">→</button>
+  <label class="meta"><input type="checkbox" id="onlyFig"> pages with figures</label>
+  <label class="meta"><input type="checkbox" id="onlyTodo"> unrated only</label>
+  <span class="grow"></span>
+  <span class="meta" id="count"></span><span class="prog"><i id="bar"></i></span>
+  <button id="zoom" title="Zoom the page image">Zoom</button>
+  <button id="exp">Export ratings</button>
+  <label class="meta" style="cursor:pointer"><input type="file" id="imp" accept="application/json" hidden>Import</label>
+</header>
+<main>
+  <div id="imgwrap"><img id="img" alt="Page of the answer copy"></div>
+  <div id="right">
+    <div id="cols"></div>
+    <div id="rate">
+      <div class="row"><label class="h">Better transcript <kbd>1</kbd>–<kbd>4</kbd></label>
+        <button data-v="A">A</button><button data-v="B">B</button><button data-v="same">Same</button><button data-v="bad">Both bad</button>
+        <span class="grow"></span><span class="meta">Errors seen:</span>
+        <label class="meta">A <select id="errA"><option value="">–</option><option>0</option><option>1–2</option><option>3–5</option><option>6+</option></select></label>
+        <label class="meta">B <select id="errB"><option value="">–</option><option>0</option><option>1–2</option><option>3–5</option><option>6+</option></select></label>
+      </div>
+      <div class="row"><label class="h">Linked to right question?</label>
+        <button data-l="yes">Yes</button><button data-l="no">No</button><button data-l="na">No answer on page</button>
+        <label class="h" style="margin-left:16px">Figures OK?</label>
+        <button data-f="yes">Yes</button><button data-f="partly">Partly</button><button data-f="no">No / missed</button><button data-f="na">No figure</button>
+      </div>
+      <textarea id="note" placeholder="Corrections or comments: quote the wrong text and what it should be, e.g.  A: &quot;federal bias&quot; → &quot;federal basis&quot;"></textarea>
+    </div>
+  </div>
+</main>
+<script>
+(function () {
+  'use strict';
+  var KEY = 'tca-review-v1', S = JSON.parse(localStorage.getItem(KEY) || '{}');
+  var IX, COPY, PAGES = [], pi = 0, zoomed = false;
+  var $ = function (id) { return document.getElementById(id); };
+  var save = function () { localStorage.setItem(KEY, JSON.stringify(S)); progress(); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  // Inline marks: __underlined__, [illegible], [?unsure]
+  var inline = function (s) { return esc(s).replace(/__([^_]+)__/g, '<u>$1</u>').replace(/\[illegible\]/g, '<span class="ill">[illegible]</span>').replace(/\[\?([^\]]*)\]/g, '<span class="uns">$1?</span>'); };
+  function hash(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+  // Blind: which model is "A" is decided per page by a hash, so the reviewer cannot learn a model's style from its side.
+  function order(cid, p) { var m = IX.models.slice().sort(); return hash(cid + ':' + p) & 1 ? m.reverse() : m; }
+
+  function get(u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(u + ': HTTP ' + r.status); return r.json(); }); }
+
+  function progress() {
+    var total = 0, done = 0;
+    IX.copies.forEach(function (c) { (c.pages || []).forEach(function (p) { total++; if (S[c.cid + ':' + p] && S[c.cid + ':' + p].better) done++; }); });
+    $('count').textContent = done + ' / ' + (total || '?') + ' pages rated';
+    $('bar').style.width = total ? (100 * done / total) + '%' : '0';
+  }
+
+  function blocksHtml(a, p, M) {
+    var h = '';
+    a.blocks.forEach(function (b) {
+      if (b.p !== p) return;
+      if (b.k === 'heading') h += '<h4>' + inline(b.text) + '</h4>';
+      else if (b.k === 'para') h += '<p>' + inline(b.text) + '</p>';
+      else if (b.k === 'bullets') h += '<ul>' + (b.items || []).map(function (x) { return '<li>' + inline(x) + '</li>'; }).join('') + '</ul>';
+      else if (b.k === 'table') h += '<table>' + (b.rows || []).map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + inline(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</table>';
+      else if (b.k === 'figure') {
+        var f = a.figs[b.fig] || {};
+        h += '<figure>' + (f.file ? '<img loading="lazy" src="' + esc(f.file) + '" alt="' + esc(f.caption) + '">' : '<div class="meta">(no crop stored)</div>') +
+          '<figcaption><b>' + esc(f.kind || 'figure') + ':</b> ' + esc(f.caption) + (f.labels && f.labels.length ? '<br>labels: ' + esc(f.labels.join(' · ')) : '') + '</figcaption>' +
+          (f.mermaid ? '<details><summary>Mermaid redraw</summary><pre>' + esc(f.mermaid) + '</pre></details>' : '') + '</figure>';
+      }
+    });
+    return h;
+  }
+
+  function colHtml(label, M, p) {
+    var A = COPY.models[M];
+    if (!A) return '<div class="col"><h2>' + label + '</h2><div class="meta">Not read by this model yet.</div></div>';
+    var here = A.answers.filter(function (a) { return a.pages.indexOf(p) >= 0; });
+    var unread = A.unreadPages.indexOf(p) >= 0;
+    var h = '<div class="col"><h2><span>Transcript ' + label + '</span><span class="meta">' + here.length + ' answer(s) on this page</span></h2>';
+    if (unread) h += '<div class="empty">This model failed to read this page.</div>';
+    if (!here.length && !unread) h += '<div class="meta">No answer text on this page (cover, instructions or blank), per this model.</div>';
+    here.forEach(function (a) {
+      h += '<div class="ans"><div class="q">Q' + esc(a.qno || (a.i + 1)) + ' · ' + esc(a.q.slice(0, 220)) + (a.q.length > 220 ? '…' : '') +
+        '<span class="tag ' + a.link + '">' + a.link + '</span>' + (a.marks ? '<span class="tag">' + esc(a.marks) + ' marks</span>' : '') +
+        '<span class="tag">' + a.words + (a.limit ? '/' + a.limit : '') + ' words</span></div>' + blocksHtml(a, p, M) + '</div>';
+    });
+    return h + '</div>';
+  }
+
+  function hasFig(p) { return Object.keys(COPY.models).some(function (m) { return COPY.models[m].answers.some(function (a) { return a.figs.some(function (f) { return f.page === p; }); }); }); }
+
+  function show() {
+    var list = PAGES.filter(function (p) {
+      if ($('onlyFig').checked && !hasFig(p)) return false;
+      if ($('onlyTodo').checked && S[COPY.cid + ':' + p] && S[COPY.cid + ':' + p].better) return false;
+      return true;
+    });
+    if (!list.length) { $('cols').innerHTML = '<div class="meta">No page in this copy matches the filters.</div>'; return; }
+    if (pi >= list.length) pi = list.length - 1; if (pi < 0) pi = 0;
+    var p = list[pi], ord = order(COPY.cid, p), k = COPY.cid + ':' + p, r = S[k] || {};
+    $('pageLbl').textContent = 'page ' + p + ' (' + (pi + 1) + ' of ' + list.length + ')';
+    $('img').src = 'p/' + COPY.cid + '/' + p + '.jpg';
+    $('cols').innerHTML = colHtml('A', ord[0], p) + colHtml('B', ord[1], p);
+    document.querySelectorAll('[data-v]').forEach(function (b) { b.classList.toggle('on', r.better === b.dataset.v); });
+    document.querySelectorAll('[data-l]').forEach(function (b) { b.classList.toggle('on', r.link === b.dataset.l); });
+    document.querySelectorAll('[data-f]').forEach(function (b) { b.classList.toggle('on', r.figs === b.dataset.f); });
+    $('errA').value = r.errA || ''; $('errB').value = r.errB || ''; $('note').value = r.note || '';
+    show.cur = { k: k, p: p, ord: ord, n: list.length };
+    location.hash = COPY.cid + '/' + p;
+  }
+  function rec() { var c = show.cur; var r = S[c.k] || (S[c.k] = {}); r.A = c.ord[0]; r.B = c.ord[1]; r.t = Date.now(); return r; }
+
+  function openCopy(cid, page) {
+    return get('r/' + cid + '.json').then(function (c) {
+      COPY = c; PAGES = c.pages; pi = page ? Math.max(0, PAGES.indexOf(+page)) : 0;
+      $('copy').value = cid; show();
+    }).catch(function (e) { $('cols').innerHTML = '<div class="err">' + esc(e.message) + '</div>'; });
+  }
+
+  document.querySelectorAll('[data-v]').forEach(function (b) { b.onclick = function () { rec().better = b.dataset.v; save(); show(); }; });
+  document.querySelectorAll('[data-l]').forEach(function (b) { b.onclick = function () { rec().link = b.dataset.l; save(); show(); }; });
+  document.querySelectorAll('[data-f]').forEach(function (b) { b.onclick = function () { rec().figs = b.dataset.f; save(); show(); }; });
+  $('errA').onchange = function () { rec().errA = this.value; save(); };
+  $('errB').onchange = function () { rec().errB = this.value; save(); };
+  $('note').oninput = function () { rec().note = this.value; save(); };
+  $('prev').onclick = function () { pi--; show(); };
+  $('next').onclick = function () { pi++; if (pi >= show.cur.n) { var i = $('copy').selectedIndex; if (i < $('copy').options.length - 1) { $('copy').selectedIndex = i + 1; openCopy($('copy').value); return; } pi--; } show(); };
+  $('copy').onchange = function () { openCopy(this.value); };
+  $('onlyFig').onchange = $('onlyTodo').onchange = function () { pi = 0; show(); };
+  $('zoom').onclick = function () { zoomed = !zoomed; $('img').style.width = zoomed ? '200%' : '100%'; this.classList.toggle('on', zoomed); };
+  document.addEventListener('keydown', function (e) {
+    if (/TEXTAREA|INPUT|SELECT/.test(e.target.tagName)) return;
+    if (e.key === 'ArrowRight') $('next').click(); else if (e.key === 'ArrowLeft') $('prev').click();
+    else if ('1234'.indexOf(e.key) >= 0 && e.key) document.querySelectorAll('[data-v]')[+e.key - 1].click();
+  });
+  $('exp').onclick = function () {
+    var out = { exported: new Date().toISOString(), models: IX.models, ratings: S };
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' }));
+    a.download = 'review-ratings-' + new Date().toISOString().slice(0, 10) + '.json'; a.click();
+  };
+  $('imp').onchange = function () {
+    var f = this.files[0]; if (!f) return;
+    f.text().then(function (t) { var j = JSON.parse(t); Object.keys(j.ratings || {}).forEach(function (k) { if (!S[k] || (j.ratings[k].t || 0) > (S[k].t || 0)) S[k] = j.ratings[k]; }); save(); show(); });
+  };
+
+  get('r/index.json').then(function (ix) {
+    IX = ix;
+    // The per-copy page list arrives with each copy; until then progress counts what this browser has opened.
+    $('copy').innerHTML = ix.copies.map(function (c) {
+      return '<option value="' + c.cid + '">' + esc(c.paper + ' · ' + c.topper + (c.air ? ' (AIR ' + c.air + ')' : '') + ' · ' + c.source + ' · ' + c.answers + ' ans') + '</option>';
+    }).join('');
+    var h = location.hash.slice(1).split('/');
+    progress();
+    return openCopy(h[0] && ix.copies.some(function (c) { return c.cid === h[0]; }) ? h[0] : ix.copies[0].cid, h[1]);
+  }).catch(function (e) { $('cols').innerHTML = '<div class="err">Could not load the review index: ' + esc(e.message) + '</div>'; });
+})();
+</script>
+</body>
+</html>

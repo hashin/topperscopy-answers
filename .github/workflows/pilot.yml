@@ -1,0 +1,58 @@
+# Pilot: read the 50 sampled copies with two models, assemble, publish the review page to this repo's own R2 bucket,
+# and commit the raw reads + assembled answers (the dataset) back to this repo.
+# Runs twice a day until both models have read every page (Flash-Lite's 500 requests/day decides how many days), and on demand.
+# Needs: secrets GEMINI_API_KEY (from a Google Cloud project OTHER than topperscopy's OCR — quotas are per project),
+# R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY; variables R2_BUCKET (topperscopy-answers) and PILOT_ENABLED=true.
+name: pilot
+on:
+  schedule:
+    - cron: "35 9 * * *"     # after the Pacific-midnight quota reset (~08:00 UTC)
+    - cron: "35 21 * * *"
+  workflow_dispatch:
+    inputs:
+      minutes: { description: "read for at most this many minutes", default: "300" }
+      purge_review: { description: "delete the temporary review page images from R2 (after the review)", type: boolean, default: false }
+concurrency: { group: pilot, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  pilot:
+    if: ${{ vars.PILOT_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ${{ vars.R2_BUCKET }}
+      R2_CAP_GB: "15"
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Purge review images
+        if: ${{ inputs.purge_review }}
+        run: npm install --silent && node scripts/publish.mjs --purge-review
+      - name: Install poppler
+        if: ${{ !inputs.purge_review }}
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - if: ${{ !inputs.purge_review }}
+        run: npm install --silent
+      - name: Read
+        if: ${{ !inputs.purge_review }}
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: node scripts/read.mjs --minutes "${{ inputs.minutes || '300' }}"
+      - name: Assemble
+        if: ${{ !inputs.purge_review }}
+        run: node scripts/assemble.mjs
+      - name: Publish to R2
+        if: ${{ !inputs.purge_review }}
+        run: node scripts/publish.mjs
+      - name: Commit the reads
+        if: ${{ !inputs.purge_review }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add raw answers pilot
+          git diff --cached --quiet && exit 0
+          git commit -qm "pilot: reads $(date -u +%F)" && git push

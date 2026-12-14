@@ -1,0 +1,15 @@
+{
+  "name": "topperscopy-answers",
+  "private": true,
+  "type": "module",
+  "description": "Transcribes the handwritten answers in topper copies listed on topperscopy.hashin.me. Pilot: 50 copies, two models, human review.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "sample": "node scripts/sample.mjs",
+    "read": "node scripts/read.mjs",
+    "assemble": "node scripts/assemble.mjs",
+    "publish": "node scripts/publish.mjs",
+    "selftest": "node scripts/selftest.mjs"
+  },
+  "dependencies": { "sharp": "^0.34.0" }
+}
