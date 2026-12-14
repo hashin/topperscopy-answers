@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { spawnSync } from 'node:child_process';
+import { spawnSync, spawn } from 'node:child_process';
 import sharp from 'sharp';
 import { UA } from '../lib/site.mjs';
 import { pacer, ask, parseJson } from '../lib/gemini.mjs';
@@ -16,6 +16,10 @@ const MODELS = arg('models', 'gemma-4-31b-it,gemini-3.5-flash-lite').split(',');
 const DEADLINE = Date.now() + 60000 * +arg('minutes', 330);
 const LIMIT = +arg('copies', 50), PAR = +arg('par', 4);
 const KEY = process.env.GEMINI_API_KEY;
+const EVERY = +arg('publish-every', 0);
+let sinceUpload = 0;
+// Child processes, not imports: assemble and publish stay runnable on their own, and a failed upload must not stop the reading.
+const sub = f => new Promise(ok => { const c = spawn('node', [f], { stdio: 'inherit' }); c.on('close', k => { if (k) console.log(`${f} exited ${k}; reading goes on`); ok(); }); });
 if (!KEY) { console.error('GEMINI_API_KEY is not set'); process.exit(1); }
 
 const READ_DPI = 150;        // what the model sees; the same resolution the question OCR uses
@@ -121,6 +125,8 @@ for (const c of sample) {
   })));
   fs.writeFileSync('pilot/pages.json', JSON.stringify(index, null, 1));
   fs.rmSync(path.join(CACHE, 'pg', c.cid), { recursive: true, force: true });
+  // With --publish-every N, assemble and upload after every N copies, so the review page fills in while a 5-hour run goes on.
+  if (EVERY && ++sinceUpload >= EVERY) { sinceUpload = 0; await sub('scripts/assemble.mjs'); await sub('scripts/publish.mjs'); }
 }
 fs.writeFileSync('pilot/pages.json', JSON.stringify(index, null, 1));
 console.log(JSON.stringify(stats));

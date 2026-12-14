@@ -40,8 +40,8 @@ jobs:
         run: npm install --silent
       - name: Read
         if: ${{ !inputs.purge_review }}
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
-        run: node scripts/read.mjs --minutes "${{ inputs.minutes || '300' }}"
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }   # R2_* come from the job env: --publish-every uploads as it goes
+        run: node scripts/read.mjs --minutes "${{ inputs.minutes || '300' }}" --publish-every 3
       - name: Assemble
         if: ${{ !inputs.purge_review }}
         run: node scripts/assemble.mjs
@@ -49,10 +49,12 @@ jobs:
         if: ${{ !inputs.purge_review }}
         run: node scripts/publish.mjs
       - name: Commit the reads
-        if: ${{ !inputs.purge_review }}
+        if: ${{ !inputs.purge_review && !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add raw answers pilot
           git diff --cached --quiet && exit 0
-          git commit -qm "pilot: reads $(date -u +%F)" && git push
+          git commit -qm "pilot: reads $(date -u +%F)"
+          # main may have moved during a 5-hour run (a code change); only raw/, answers/ and pilot/ are ours, so a rebase is safe
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && exit 0; sleep 10; done; exit 1

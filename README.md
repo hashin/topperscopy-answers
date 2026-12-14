@@ -51,7 +51,7 @@ that page. Nothing is guessed. `[illegible]` and `[?word]` are the model's own m
 2. `gh secret set` on this repo: `GEMINI_API_KEY` (from a Google Cloud project **other than** topperscopy's OCR key,
    because free quotas are per project), `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`.
 3. Repo variables: `R2_BUCKET=topperscopy-answers`, `PILOT_ENABLED=true`.
-4. Actions → pilot → Run workflow. The review page is then at `<r2.dev URL>/index.html`.
+4. Actions → pilot → Run workflow. The review page is at **https://pub-023511352d924775b5b597e9f579da20.r2.dev/index.html**.
 
 ## Review
 
