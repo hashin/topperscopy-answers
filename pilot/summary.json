@@ -1,5 +1,5 @@
 {
- "made": "2026-12-14T17:00:33.193Z",
+ "made": "2026-12-14T17:52:30.878Z",
  "summary": {
   "gemini-3.5-flash-lite": {
    "copies": 9,
@@ -15,17 +15,17 @@
   "gemma-4-31b-it": {
    "copies": 9,
    "answers": 174,
-   "ok": 68,
+   "ok": 73,
    "uncertain": 16,
    "empty": 12,
-   "gap": 78,
-   "words": 19246,
+   "gap": 73,
+   "words": 19501,
    "illegible": 10,
-   "figs": 36
+   "figs": 37
   }
  },
  "figures": {
-  "files": 85,
-  "bytes": 954241
+  "files": 86,
+  "bytes": 969912
  }
 }

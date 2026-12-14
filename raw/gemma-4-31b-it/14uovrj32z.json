@@ -39,7 +39,7 @@
    }
   },
   "3": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: network: fetch failed, network: fetch failed, network: fetch failed, network: fetch failed"
   },
   "4": {
    "ms": 215611,
@@ -181,7 +181,38 @@
    }
   },
   "7": {
-   "error": "gave up after retries"
+   "ms": 153347,
+   "inTok": 874,
+   "outTok": 212,
+   "thinkTok": 2974,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) Cannot pass [?hand] punishments",
+         "(4) Challenged by High Courts & Supreme Courts $\\rightarrow$ Under writs.",
+         "(5) Huge pendency of cases",
+         "(6) Cannot deal with cases of Wildlife Protection Act, Forest Act and other"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, in order to fulfill India's __commitment to environment__, there is an urgent need to give more teeth to the __NGT__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "8": {
    "ms": 202727,
@@ -287,7 +318,49 @@
    }
   },
   "10": {
-   "error": "gave up after retries"
+   "ms": 105464,
+   "inTok": 906,
+   "outTok": 204,
+   "thinkTok": 1825,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "[PR]"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Merits : ① Representative government",
+         "② Inclusive of all sections."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Demerite__ : ① __Complex Procedure__",
+         "② __Instabile Government__",
+         "③ __Lack of choice__",
+         "④ __Fragmentation of population__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Keeping in mind the merits & demerite, the __Constitutional framers__ opted for a FPTP system due to its simplicity & previous __know-how__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "11": {
    "ms": 152046,
@@ -366,7 +439,58 @@
    }
   },
   "13": {
-   "error": "gave up after retries"
+   "ms": 90756,
+   "inTok": 871,
+   "outTok": 331,
+   "thinkTok": 621,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "With time, the Supreme Court has developed __Doctrine of Basic Structure__ to preserve the __basic spirit__ irrespective of changes"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       85,
+       140,
+       455,
+       890
+      ],
+      "kind": "mindmap",
+      "caption": "Reasons for fusion of flexibility and rigidity in the Constitution",
+      "labels": [
+       "Reasons for fusion",
+       "Constitution is a Living Document",
+       "make it in sync with changing times",
+       "Prevent hasty changes",
+       "Preserve rights of Centre, State and people"
+      ],
+      "mermaid": "graph TD\n    A[Reasons for fusion] --> B[Constitution is a Living Document]\n    A --> C[make it in sync with changing times]\n    A --> D[Prevent hasty changes]\n    A --> E[Preserve rights of Centre, State and people]",
+      "file": {
+       "key": "f/e71599bde70c0ab9363c.png",
+       "w": 700,
+       "h": 494,
+       "bytes": 15671
+      }
+     }
+    ]
+   }
   },
   "14": {
    "ms": 83714,
@@ -404,7 +528,7 @@
    }
   },
   "15": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, HTTP 503"
   },
   "16": {
    "ms": 239062,
@@ -521,7 +645,43 @@
    }
   },
   "18": {
-   "error": "gave up after retries"
+   "ms": 73865,
+   "inTok": 885,
+   "outTok": 226,
+   "thinkTok": 1948,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__to the President__."
+       },
+       {
+        "k": "para",
+        "text": "The most important work of UPSC is its rol as the watchdog of merit system' in following ways:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Open advertisement__ - Before conduct of examinations",
+         "② __Transparent competitive recruitment__",
+         "→ __Impartial, Unbiased, independent recruitment process__.",
+         "③ __No favoritism or patronage__",
+         "For selection → __Only merit is__ paramount"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "19": {
    "ms": 118889,
@@ -624,7 +784,7 @@
    }
   },
   "22": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, HTTP 503, network: fetch failed, network: fetch failed"
   },
   "23": {
    "ms": 263521,
@@ -734,7 +894,41 @@
    }
   },
   "26": {
-   "error": "gave up after retries"
+   "ms": 110219,
+   "inTok": 864,
+   "outTok": 209,
+   "thinkTok": 2405,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Judiciary is one of the organs of the government which is responsible for __independent, impartial & honest adjudication__."
+       },
+       {
+        "k": "heading",
+        "text": "__Similarities in Indian & American system:__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Availability of Supreme court → __Most powerful Judicial body__",
+         "② Final interpreter of Constitution is Supreme Court",
+         "③ Judicial Review Provisions in both"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "27": {
    "ms": 216696,
@@ -946,10 +1140,38 @@
    }
   },
   "32": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: network: fetch failed, network: fetch failed, network: fetch failed, network: fetch failed"
   },
   "33": {
-   "error": "gave up after retries"
+   "ms": 165416,
+   "inTok": 872,
+   "outTok": 220,
+   "thinkTok": 4215,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Provision of democratic representation $\\rightarrow$ Via reservation for SCs/STs/Women.",
+         "(2) Imbibes democratic __culture__ $\\rightarrow$ Use of Gram Sabha $\\&$ Panchayat as __deliberation__ $\\&$ __debate platforms__",
+         "(3) Accountability $\\rightarrow$ Local people leaders are responsible to their constituents",
+         "(4) __Transparency__ $\\rightarrow$ Reduces __opaque decision making__",
+         "(5) __Free $\\&$ fair elections__ $\\rightarrow$ Involves people in political process"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "34": {
    "ms": 72808,
@@ -1005,7 +1227,7 @@
    }
   },
   "35": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, HTTP 503"
   },
   "36": {
    "ms": 189495,

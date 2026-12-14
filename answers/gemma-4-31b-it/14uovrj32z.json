@@ -10,15 +10,9 @@
  "pages": 60,
  "unreadPages": [
   3,
-  7,
-  10,
-  13,
   15,
-  18,
   22,
-  26,
   32,
-  33,
   35,
   40,
   42,
@@ -103,7 +97,8 @@
    "startPage": 5,
    "pages": [
     5,
-    6
+    6,
+    7
    ],
    "blocks": [
     {
@@ -151,6 +146,21 @@
       "② Neutrality under question especially with Government cases."
      ],
      "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) Cannot pass [?hand] punishments",
+      "(4) Challenged by High Courts & Supreme Courts $\\rightarrow$ Under writs.",
+      "(5) Huge pendency of cases",
+      "(6) Cannot deal with cases of Wildlife Protection Act, Forest Act and other"
+     ],
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "Thus, in order to fulfill India's __commitment to environment__, there is an urgent need to give more teeth to the __NGT__",
+     "p": 7
     }
    ],
    "figs": [
@@ -175,12 +185,13 @@
      ]
     }
    ],
-   "link": "gap",
+   "link": "ok",
    "qno": "2",
    "intro": true,
-   "words": 63,
+   "conclusion": true,
+   "words": 117,
    "illegible": 0,
-   "unsure": 0,
+   "unsure": 1,
    "underlined": [
     "NGT Act, 2010",
     "Important Alternative dispute Resolution mechanism",
@@ -188,7 +199,9 @@
     "faster resolution",
     "Independent decision making",
     "technical experts",
-    "Affects efficiency"
+    "Affects efficiency",
+    "commitment to environment",
+    "NGT"
    ]
   },
   {
@@ -199,7 +212,8 @@
    "startPage": 8,
    "pages": [
     8,
-    9
+    9,
+    10
    ],
    "blocks": [
     {
@@ -272,13 +286,42 @@
       "③ Can be manipulated by use of corruption, money & muscle power"
      ],
      "p": 9
+    },
+    {
+     "k": "heading",
+     "text": "[PR]",
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Merits : ① Representative government",
+      "② Inclusive of all sections."
+     ],
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Demerite__ : ① __Complex Procedure__",
+      "② __Instabile Government__",
+      "③ __Lack of choice__",
+      "④ __Fragmentation of population__"
+     ],
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Keeping in mind the merits & demerite, the __Constitutional framers__ opted for a FPTP system due to its simplicity & previous __know-how__.",
+     "p": 10
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "3",
    "intro": true,
-   "words": 107,
+   "conclusion": true,
+   "words": 147,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -287,7 +330,14 @@
     "Merits",
     "Stable government",
     "Demerits",
-    "wasted"
+    "wasted",
+    "Demerite",
+    "Complex Procedure",
+    "Instabile Government",
+    "Lack of choice",
+    "Fragmentation of population",
+    "Constitutional framers",
+    "know-how"
    ]
   },
   {
@@ -298,7 +348,8 @@
    "startPage": 11,
    "pages": [
     11,
-    12
+    12,
+    13
    ],
    "blocks": [
     {
@@ -344,13 +395,45 @@
      "k": "para",
      "text": "$\\rightarrow$ Simple majority in case of majority of changes Eg: Formation of states etc.",
      "p": 12
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "With time, the Supreme Court has developed __Doctrine of Basic Structure__ to preserve the __basic spirit__ irrespective of changes",
+     "p": 13
     }
    ],
-   "figs": [],
-   "link": "gap",
+   "figs": [
+    {
+     "page": 13,
+     "kind": "mindmap",
+     "caption": "Reasons for fusion of flexibility and rigidity in the Constitution",
+     "labels": [
+      "Reasons for fusion",
+      "Constitution is a Living Document",
+      "make it in sync with changing times",
+      "Prevent hasty changes",
+      "Preserve rights of Centre, State and people"
+     ],
+     "mermaid": "graph TD\n    A[Reasons for fusion] --> B[Constitution is a Living Document]\n    A --> C[make it in sync with changing times]\n    A --> D[Prevent hasty changes]\n    A --> E[Preserve rights of Centre, State and people]",
+     "file": "f/e71599bde70c0ab9363c.png",
+     "box": [
+      85,
+      140,
+      455,
+      890
+     ]
+    }
+   ],
+   "link": "ok",
    "qno": "4",
    "intro": true,
-   "words": 117,
+   "conclusion": true,
+   "words": 136,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -361,7 +444,9 @@
     "rigidity",
     "flexibility",
     "Rigidity",
-    "Flexibility"
+    "Flexibility",
+    "Doctrine of Basic Structure",
+    "basic spirit"
    ]
   },
   {
@@ -471,6 +556,7 @@
    "startPage": 17,
    "pages": [
     17,
+    18,
     19
    ],
    "blocks": [
@@ -496,6 +582,27 @@
     },
     {
      "k": "para",
+     "text": "__to the President__.",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "The most important work of UPSC is its rol as the watchdog of merit system' in following ways:",
+     "p": 18
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① __Open advertisement__ - Before conduct of examinations",
+      "② __Transparent competitive recruitment__",
+      "→ __Impartial, Unbiased, independent recruitment process__.",
+      "③ __No favoritism or patronage__",
+      "For selection → __Only merit is__ paramount"
+     ],
+     "p": 18
+    },
+    {
+     "k": "para",
      "text": "However, there are some __drawbacks__",
      "p": 19
     },
@@ -515,11 +622,11 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "6",
    "intro": true,
    "conclusion": true,
-   "words": 91,
+   "words": 136,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -533,6 +640,12 @@
     "disciplinary",
     "procedures",
     "Sending a report of work done",
+    "to the President",
+    "Open advertisement",
+    "Transparent competitive recruitment",
+    "Impartial, Unbiased, independent recruitment process",
+    "No favoritism or patronage",
+    "Only merit is",
     "drawbacks",
     "Purely advisory role",
     "No role in recommending for highest post",
@@ -706,10 +819,30 @@
    "limit": null,
    "startPage": 26,
    "pages": [
+    26,
     27,
     28
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "The Judiciary is one of the organs of the government which is responsible for __independent, impartial & honest adjudication__.",
+     "p": 26
+    },
+    {
+     "k": "heading",
+     "text": "__Similarities in Indian & American system:__",
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① Availability of Supreme court → __Most powerful Judicial body__",
+      "② Final interpreter of Constitution is Supreme Court",
+      "③ Judicial Review Provisions in both"
+     ],
+     "p": 26
+    },
     {
      "k": "para",
      "text": "(6) __Judges appointed by__\nExecutive",
@@ -786,12 +919,17 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "9",
+   "intro": true,
    "conclusion": true,
-   "words": 100,
+   "words": 143,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "independent, impartial & honest adjudication",
+    "Similarities in Indian & American system:",
+    "Most powerful Judicial body",
     "Judges appointed by",
     "System of Judiciary",
     "Judiciary",
@@ -902,9 +1040,21 @@
    "limit": null,
    "startPage": 32,
    "pages": [
+    33,
     34
    ],
    "blocks": [
+    {
+     "k": "bullets",
+     "items": [
+      "(1) Provision of democratic representation $\\rightarrow$ Via reservation for SCs/STs/Women.",
+      "(2) Imbibes democratic __culture__ $\\rightarrow$ Use of Gram Sabha $\\&$ Panchayat as __deliberation__ $\\&$ __debate platforms__",
+      "(3) Accountability $\\rightarrow$ Local people leaders are responsible to their constituents",
+      "(4) __Transparency__ $\\rightarrow$ Reduces __opaque decision making__",
+      "(5) __Free $\\&$ fair elections__ $\\rightarrow$ Involves people in political process"
+     ],
+     "p": 33
+    },
     {
      "k": "figure",
      "fig": 0,
@@ -940,10 +1090,17 @@
    ],
    "link": "gap",
    "conclusion": true,
-   "words": 14,
+   "words": 68,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "culture",
+    "deliberation",
+    "debate platforms",
+    "Transparency",
+    "opaque decision making",
+    "Free $\\&$ fair elections"
+   ]
   },
   {
    "i": 11,
