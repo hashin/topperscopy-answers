@@ -10,13 +10,11 @@
  "pages": 60,
  "unreadPages": [
   2,
-  3,
   4,
   5,
   6,
   7,
   8,
-  9,
   10,
   11,
   12,
@@ -52,9 +50,7 @@
   50,
   51,
   52,
-  53,
   55,
-  56,
   57,
   59,
   60
@@ -66,14 +62,48 @@
    "marks": null,
    "limit": null,
    "startPage": 2,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    3
+   ],
+   "blocks": [
+    {
+     "k": "bullets",
+     "items": [
+      "(4) and prevent __monopoly on power__",
+      "(5) Create a __Just society__",
+      "↳ By upholding people's welfare",
+      "(6) State the __rights upheld by__ the State"
+     ],
+     "p": 3
+    },
+    {
+     "k": "para",
+     "text": "With respect to India, Constitution has following provisions:",
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) [?Preamble] → Gives the various values that will be upheld by the Indian state.",
+      "(2) __Fundamental Rights__",
+      "↳ Limitation on State",
+      "↳ Stating of basic rights",
+      "(3) Directive Principles of State Policy → To establish,"
+     ],
+     "p": 3
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
+   "words": 63,
    "illegible": 0,
-   "unsure": 0,
-   "underlined": []
+   "unsure": 1,
+   "underlined": [
+    "monopoly on power",
+    "Just society",
+    "rights upheld by",
+    "Fundamental Rights"
+   ]
   },
   {
    "i": 1,
@@ -96,14 +126,73 @@
    "marks": null,
    "limit": null,
    "startPage": 8,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    9
+   ],
+   "blocks": [
+    {
+     "k": "table",
+     "rows": [
+      [
+       "④ Focus more on winning",
+       "⑤ Focus more on __representation__"
+      ],
+      [
+       "Ex: India",
+       "Ex: Germany"
+      ]
+     ],
+     "p": 9
+    },
+    {
+     "k": "heading",
+     "text": "FPTP",
+     "p": 9
+    },
+    {
+     "k": "heading",
+     "text": "__Merits__: ",
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① Easier to understand.",
+      "② Easier & cheaper to conduct",
+      "③ Greater participation.",
+      "④ Formation of __stable government__"
+     ],
+     "p": 9
+    },
+    {
+     "k": "heading",
+     "text": "__Demerits__: ",
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① Not an actual __representation__ as lots of votes are __wasted__:",
+      "② Majoritarian government is formed",
+      "③ Can be manipulated by use of corruption, money & muscle __power__"
+     ],
+     "p": 9
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
+   "words": 52,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "representation",
+    "Merits",
+    "stable government",
+    "Demerits",
+    "representation",
+    "wasted",
+    "power"
+   ]
   },
   {
    "i": 3,
@@ -820,9 +909,32 @@
    "limit": null,
    "startPage": 52,
    "pages": [
+    53,
     54
    ],
    "blocks": [
+    {
+     "k": "bullets",
+     "items": [
+      "③ __Articles 121 211__ -> Judicial conduct can't be discussed in Parliament unless it is for impeach-ment",
+      "⑤ __Article 361__ -> President & Governors can't be tried in court for official duty."
+     ],
+     "p": 53
+    },
+    {
+     "k": "heading",
+     "text": "Significance",
+     "p": 53
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① Enables each organ to __perform its task efficiently__",
+      "② __Creation of checks & balances__",
+      "L to prevent one organ from becoming too powerful"
+     ],
+     "p": 53
+    },
     {
      "k": "para",
      "text": "Power separation is not <u>strict</u> $\\rightarrow$ Due to functional",
@@ -865,10 +977,15 @@
    ],
    "link": "gap",
    "conclusion": true,
-   "words": 46,
+   "words": 96,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "Articles 121 211",
+    "Article 361",
+    "perform its task efficiently",
+    "Creation of checks & balances"
+   ]
   },
   {
    "i": 18,
@@ -876,14 +993,41 @@
    "marks": null,
    "limit": null,
    "startPage": 55,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    56
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "Limitation",
+     "p": 56
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① Against Doctrine of __separation of powers__",
+      "② Subject to __Judicial Review__",
+      "↳ Ground of malafide",
+      "Eg. DC Wadhwa case, Cooper case",
+      "③ Ordinances can be made only on __Union list__",
+      "④ Ordinance cannot take away or abridge __fundamental rights__",
+      "⑤ It needs to be passed by both the Houses within __6 weeks__ of reassembly."
+     ],
+     "p": 56
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
+   "words": 50,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "separation of powers",
+    "Judicial Review",
+    "Union list",
+    "fundamental rights",
+    "6 weeks"
+   ]
   },
   {
    "i": 19,

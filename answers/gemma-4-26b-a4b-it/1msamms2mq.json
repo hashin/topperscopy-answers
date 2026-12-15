@@ -11,19 +11,9 @@
  "unreadPages": [
   4,
   6,
-  11,
-  14,
-  16,
-  17,
-  19,
-  20,
   21,
-  28,
-  42,
-  48,
   51,
-  60,
-  62
+  60
  ],
  "answers": [
   {
@@ -141,7 +131,7 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "3",
    "intro": true,
    "words": 207,
@@ -157,7 +147,8 @@
    "startPage": 12,
    "pages": [
     12,
-    13
+    13,
+    14
    ],
    "blocks": [
     {
@@ -184,13 +175,19 @@
      "k": "para",
      "text": "The Jute Technology Mission 2005 however falls short of addressing all the problems. It merely prescribes jute packaging to be made mandatory for certain products bought or sold by the Government. what is actually needed the most is to make people aware of the benefits of this \"golden fibre\" to generate demand. Research needs to be promoted to improve the quality to jute to allow it to compete with other fibres.",
      "p": 13
+    },
+    {
+     "k": "para",
+     "text": "Thus, all is not lost. With the right policies, the jute industry can be revived. The government has to come out with appropriate incentives and supportive measures to make jute India's 'Golden Fibre' again.",
+     "p": 14
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "4",
    "intro": true,
-   "words": 260,
+   "conclusion": true,
+   "words": 294,
    "illegible": 0,
    "unsure": 0,
    "underlined": []
@@ -202,7 +199,9 @@
    "limit": null,
    "startPage": 15,
    "pages": [
-    15
+    15,
+    16,
+    17
    ],
    "blocks": [
     {
@@ -219,13 +218,43 @@
      "k": "para",
      "text": "The __WESTERLIES__, which blow over the middle latitudes have given a typical Mediterranean type of climate. Since the westerlies are onshore on the west coast",
      "p": 15
+    },
+    {
+     "k": "para",
+     "text": "The Global Pressure Belts have a huge role to play in determining climatic regions across the world. This can be explained via two examples :",
+     "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "1. INDIAN MONSOON CLIMATE",
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "It is believed that India's monsoonal climate has lots to do with the annual migration of the global pressure belts southwards. The shift is maximum in south Asia, about 27°. The shift of the global pressure belts is due to the shift of the sun southwards.",
+     "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "2. MEDITERRANEAN TYPE OF CLIMATE",
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "This type of climate is found in areas around Mediterranean, cape Province south Africa, Central chile, California and North Australia. Due to the shifting of Pressure belts, these above regions are under the influence of trade easterlies in the summer and thus their climate is hot and dry, (OFFSHORE) while in the winter they are under",
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "the influence of westerlies, which are onshore on all these west facing locations and therefore their climate is cool & and wet.",
+     "p": 17
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "5",
    "intro": true,
-   "words": 103,
+   "words": 259,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -240,7 +269,9 @@
    "limit": null,
    "startPage": 18,
    "pages": [
-    18
+    18,
+    19,
+    20
    ],
    "blocks": [
     {
@@ -257,6 +288,28 @@
      "k": "heading",
      "text": "DIFFERENCE BETWEEN TEMPERATE AND TROPICAL CYCLONES",
      "p": 18
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 19
+    },
+    {
+     "k": "heading",
+     "text": "Tropical cyclones weaken over the land after landfall because :",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Losses due to __FRICTIONAL DRAG__ on landing"
+     ],
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "2. They are cut off from their source of energy, i.e., the ocean from where they draw sensible and latent heat. Thus, they die when falling on the land.",
+     "p": 20
     }
    ],
    "figs": [
@@ -279,15 +332,49 @@
       778,
       763
      ]
+    },
+    {
+     "page": 19,
+     "kind": "table",
+     "caption": "Comparison between temperate cyclones and tropical cyclones",
+     "labels": [
+      "TEMPERATE CYCLONES",
+      "TROPICAL CYCLONES",
+      "1. They are always accompanied with a front. They are __FRONTAL IN ORIGIN__.",
+      "1. They are formed over the ocean and draw heat from it. They are __THERMAL IN ORIGIN__.",
+      "2. They move in the direction of west to East as they are under the influence of westerlies.",
+      "2. They move in the direction of East to West as they are under the influence of tropical easterlies.",
+      "3. They have __ELLIPTICAL ISOBARS__.",
+      "3. They have __CIRCULAR ISOBARS__.",
+      "4. They occur very frequently and are non destructive to weak Pressure gradient force.",
+      "4. They occur very rarely but are destructive to strong Pressure Gradient Force.",
+      "5. Width : 800-1600 km",
+      "Width : 100-150 km",
+      "6. Speed : 30-50 km/hr",
+      "6. Speed : 15-20 km/hr",
+      "7. They occur in temperate regions",
+      "7. They occur in tropical regions."
+     ],
+     "mermaid": null,
+     "file": "f/84589a10d070ac3c1861.png",
+     "box": [
+      135,
+      135,
+      760,
+      795
+     ]
     }
    ],
-   "link": "gap",
+   "link": "uncertain",
    "qno": "6",
    "intro": true,
-   "words": 59,
+   "conclusion": true,
+   "words": 106,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "FRICTIONAL DRAG"
+   ]
   },
   {
    "i": 6,
@@ -391,7 +478,8 @@
    "limit": null,
    "startPage": 27,
    "pages": [
-    27
+    27,
+    28
    ],
    "blocks": [
     {
@@ -408,13 +496,23 @@
      "k": "para",
      "text": "China is the number one producer",
      "p": 27
+    },
+    {
+     "k": "para",
+     "text": "and consumer of REEs. USA and Japan are the second and third largest consumers.",
+     "p": 28
+    },
+    {
+     "k": "para",
+     "text": "India, with respect to global distribution, has considerable amounts of REEs, however, India has not made much efforts towards exploration, extraction or enhancing technology for extraction of REEs. However, India has signed treaties with other countries like Japan and China to ensure REEs are imported and Indian demand is met.",
+     "p": 28
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "9",
    "intro": true,
-   "words": 127,
+   "words": 191,
    "illegible": 0,
    "unsure": 0,
    "underlined": []
@@ -663,7 +761,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "gap",
+   "link": "uncertain",
    "words": 0,
    "illegible": 0,
    "unsure": 0,
@@ -731,9 +829,29 @@
    "limit": null,
    "startPage": 48,
    "pages": [
+    48,
     49
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Wetlands have a huge economic and ecological significance. Wetlands prevent saline ingress in surface water bodies. They provide an effective check against tsunamis and storm surges. They filter sea water. They also provide nesting and breeding grounds for migratory fauna.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "However, wetlands are being lost across India due to the following reasons :",
+     "p": 48
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) Land Reclamation for developmental projects in wetland areas",
+      "(ii) Land Degradation of wetland areas due to disposal of wastes.",
+      "(iii) Cultural eutrophication - addition of nitrates and phosphates due to excessive use of fertilizers in agriculture"
+     ],
+     "p": 48
+    },
     {
      "k": "bullets",
      "items": [
@@ -753,8 +871,10 @@
     }
    ],
    "figs": [],
-   "link": "gap",
-   "words": 70,
+   "link": "ok",
+   "qno": "16",
+   "intro": true,
+   "words": 158,
    "illegible": 0,
    "unsure": 0,
    "underlined": []

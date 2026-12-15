@@ -3,69 +3,194 @@
  "cid": "cxyq6cwr2",
  "pages": {
   "3": {
-   "ms": 759875,
+   "ms": 705967,
    "inTok": 867,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "4": {
-   "ms": 765924,
+   "ms": 725062,
    "inTok": 900,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "5": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 162571,
+   "inTok": 926,
+   "outTok": 314,
+   "thinkTok": 6929,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2.",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Tribals constitute around 8% of our population and have some distinct art forms including paintings, dance, music etc, puppetry etc."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\Rightarrow$ As an economic resource",
+         "$\\rightarrow$ Some tribal art forms eg. [?Warli's], gond's are very ornate and detailed and aesthetically appealing.",
+         "$\\rightarrow$ These could be brought into mainstream market to capitalise.",
+         "$\\rightarrow$ Particularly, Western & Eurasian markets are could be explored to exports. eg. Pottery, beads, ornaments, paintings, sculptures etc.",
+         "$\\rightarrow$ Institutions could be open to teach these art forms both in domestic & international markets."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\Rightarrow$ Transformation of tribals",
+         "a) __social__ $\\rightarrow$ Tribal culture would be elated and given due respect."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "6": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 190819,
+   "inTok": 901,
+   "outTok": 265,
+   "thinkTok": 7126,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "→ Help tackling 'Eklavya Syndrome', they are facing.",
+         "→ could counter enforced assimilation and \"cultural inferiority complex\"."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "b) Economic → Generate employment.",
+         "→ no forced migration.",
+         "→ could be given equity over __tourism__ and __stakes__ in markets.",
+         "→ diversify source of __livelihood__.",
+         "→ facilitate Skilling & De skilling."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "⇒ [challenge.]"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ threats of __cultural exploitation__ and \"cultural piracy\".",
+         "→ danger of further __detribalisation__ due to inundation of __non-tribals__ in their ecosystem.",
+         "→ Paucity of __data__ over Tribal art forms.",
+         "→ many arts have been lost with time.",
+         "→ Shyness and isolation of tribals will hinder implementation."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Despite this it is a great idea to pursue, however proper mechanisms & planning involving tribal in all stages should be done."
+       }
+      ]
+     }
+    ]
+   }
   },
   "7": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 719888,
+   "inTok": 919,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 2,
+   "text": ""
   },
   "8": {
-   "ms": 720236,
+   "ms": 721410,
    "inTok": 894,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "9": {
-   "ms": 713574,
+   "ms": 713911,
    "inTok": 904,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "10": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 217403,
+   "inTok": 886,
+   "outTok": 309,
+   "thinkTok": 7695,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ 1st action of __Truman doctrine__ - __Policy of containment__.",
+         "$\\rightarrow$ manifested __policy of rolling back communism__ - as massive retaliation by US.",
+         "$\\rightarrow$ UN exposed as a tool of __capitalist power__, since US sent its forces without UN approval.",
+         "$\\rightarrow$ China's military strength got worldwide recognition and it increased its ambition which mater- -ialised as __Indo china war__.",
+         "$\\rightarrow$ India's __NAM__ got reinforced and owing to India's neutral position, it was made chairperson in __peace process__.",
+         "$\\rightarrow$ __Perpetual tension between North Korea and South Korea__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Korean war ended with- -out any peace treaty and its repercussions are visible till now at __38th parallel__, yet, it increased India's __soft power__ at Global level."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "11": {
-   "ms": 749503,
+   "ms": 700039,
    "inTok": 897,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "12": {
@@ -125,13 +250,13 @@
    }
   },
   "13": {
-   "ms": 717654,
+   "ms": 701058,
    "inTok": 899,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "14": {
@@ -178,18 +303,24 @@
    }
   },
   "15": {
-   "ms": 716861,
+   "ms": 720872,
    "inTok": 902,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "16": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 698955,
+   "inTok": 890,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 2,
+   "text": ""
   },
   "17": {
    "ms": 178548,
@@ -251,6 +382,403 @@
      }
     ]
    }
+  },
+  "18": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "19": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "20": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "21": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "22": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "23": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "24": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "25": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "26": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "27": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "28": {
+   "ms": 747059,
+   "inTok": 887,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "29": {
+   "ms": 327728,
+   "inTok": 916,
+   "outTok": 257,
+   "thinkTok": 4485,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Lord Ripon was Governor-General of India on 1880-1884, and undertook many reforms."
+       },
+       {
+        "k": "para",
+        "text": "Lord Ripon, was entitled as \"Ripon-The Good\", owing to significant reforms increasing faith of Indians."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ Repealed vernacular press act; enforced by Lord Lytton, which curbed the freedom of vernacular press of India.",
+         "$\\rightarrow$ First factory act, 1881 - to improve labour conditions in [?army].",
+         "$\\rightarrow$ Harbinger of local governance - Ripon is known as 'Father of local governance in India'.",
+         "$\\rightarrow$ Educational reforms - Hunter commission"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 137763,
+   "inTok": 895,
+   "outTok": 234,
+   "thinkTok": 4356,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "was appointed, to step towards educational development."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Rendition of Mysore.__",
+         "__Ilbert Bill__ was presented to do away the biasness of judiciary as and Indian judges were not allowed to act against whites.",
+         "Despite, all these unpreceden-ented efforts, colonial bureaucracy didn't show much changes.",
+         "__Ilbert Bill__, was defeated and opposed to the extent that it was dropped.",
+         "1st Factory act(1881), was actually undertaken to stifle Indian indigenous industries and it didn't apply on British plantation works.",
+         "__Local governance__, was not given due power and was stifled by"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 707973,
+   "inTok": 895,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "32": {
+   "ms": 729466,
+   "inTok": 914,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "33": {
+   "ms": 711179,
+   "inTok": 895,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "34": {
+   "ms": 119209,
+   "inTok": 895,
+   "outTok": 233,
+   "thinkTok": 4871,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "grievances but __social equality__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Citizen centric governance__ - It forced the local administration to pay heed to grievances. Eg. Tehri movement.",
+         "__wider social base and leadership__ - leaders emerged from civil society itself eg Sundarlal Bahuguna.",
+         "__constitutional and democratic morality__ - They were carried by the people & for the people. eg. Appiko movement led by rural women & tribals not by elites.",
+         "democratic tools, eg. non violence."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Despite many limitations they were able to be harbinger of novelty in history of social movements in India."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 708935,
+   "inTok": 918,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "36": {
+   "ms": 696863,
+   "inTok": 894,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "37": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "38": {
+   "ms": 700808,
+   "inTok": 912,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "39": {
+   "ms": 729523,
+   "inTok": 894,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "40": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "41": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "42": {
+   "ms": 226273,
+   "inTok": 893,
+   "outTok": 230,
+   "thinkTok": 9323,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ Events like Earthquake; Tsunamis too affect __water table level__.",
+         "$\\rightarrow$ __Short-sighted government policies.__",
+         "$\\rightarrow$ Farm Subsidies $\\rightarrow$ on electricity - due to which more and more ground water is being exhausted.",
+         "$\\rightarrow$ on fertilisers - excessive use of these needs to be accompanied by water.",
+         "$\\rightarrow$ on seeds - HYV seeds, introduced in Green revolution leads needs more water.",
+         "$\\rightarrow$ MSP policies - disproportionately favour water intensive crops eg. rice (1kg rice cultivation in India needs 3000 litres).",
+         "$\\rightarrow$ __Virtual water__ - India is a virtual water surplus countries i.e. our trade includes water intensive goods.",
+         "$\\rightarrow$ __unequal distribution__ - Areas like Vidarbha and Saurashtra are bearing governance neglect."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ]
+   }
+  },
+  "43": {
+   "ms": 159269,
+   "inTok": 893,
+   "outTok": 230,
+   "thinkTok": 4723,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "National water policy is now outdated and still havent been updated.",
+         "energy intensive economy - needs too much water.",
+         "Industrial policy is unable to implement ZLD (zero liquid discharge).",
+         "In order to attract more foreign companies in India, administration is lenient on ecological laws.",
+         "Rivers & wetland conservation are facing brunt of conflictual federalism.",
+         "Municipality is unable to provide safe drinking water, thereby increase in ROs in urban areas which wastes too much water."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "National water commission and updated National water policy could be a way forward."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 698546,
+   "inTok": 897,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "45": {
+   "ms": 705373,
+   "inTok": 880,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "46": {
+   "ms": 755491,
+   "inTok": 880,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "47": {
+   "ms": 723552,
+   "inTok": 896,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "48": {
+   "ms": 700742,
+   "inTok": 892,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "49": {
+   "ms": 720425,
+   "inTok": 892,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "50": {
+   "ms": 752498,
+   "inTok": 920,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "51": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "52": {
+   "ms": 735963,
+   "inTok": 893,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
   }
  }
 }

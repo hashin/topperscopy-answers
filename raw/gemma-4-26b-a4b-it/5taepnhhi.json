@@ -3,23 +3,23 @@
  "cid": "5taepnhhi",
  "pages": {
   "3": {
-   "ms": 706626,
+   "ms": 715040,
    "inTok": 862,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "4": {
-   "ms": 703083,
+   "ms": 769467,
    "inTok": 889,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "5": {
@@ -95,13 +95,13 @@
    }
   },
   "7": {
-   "ms": 710411,
+   "ms": 753729,
    "inTok": 896,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "8": {
@@ -117,24 +117,12 @@
    }
   },
   "9": {
-   "ms": 700768,
-   "inTok": 924,
-   "outTok": 0,
-   "thinkTok": 32765,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": ""
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 2
   },
   "10": {
-   "ms": 714088,
-   "inTok": 898,
-   "outTok": 0,
-   "thinkTok": 32765,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": ""
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 2
   },
   "11": {
    "ms": 11482,
@@ -194,14 +182,8 @@
    }
   },
   "13": {
-   "ms": 731340,
-   "inTok": 888,
-   "outTok": 0,
-   "thinkTok": 32765,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": ""
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 2
   },
   "14": {
    "ms": 53520,
@@ -229,28 +211,22 @@
    }
   },
   "15": {
-   "ms": 720979,
-   "inTok": 915,
-   "outTok": 0,
-   "thinkTok": 32765,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": ""
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 2
   },
   "16": {
-   "ms": 719382,
+   "ms": 732206,
    "inTok": 890,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "17": {
    "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "runs": 2
   },
   "18": {
    "ms": 259379,
@@ -360,13 +336,13 @@
    }
   },
   "21": {
-   "ms": 747315,
+   "ms": 708710,
    "inTok": 912,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "22": {
@@ -424,24 +400,18 @@
    }
   },
   "24": {
-   "ms": 715965,
+   "ms": 793225,
    "inTok": 918,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "25": {
-   "ms": 699911,
-   "inTok": 891,
-   "outTok": 0,
-   "thinkTok": 32765,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": ""
+   "error": "gave up after retries: HTTP 503, HTTP 503, network: ECONNRESET",
+   "runs": 2
   },
   "26": {
    "ms": 35148,
@@ -456,24 +426,51 @@
    }
   },
   "27": {
-   "ms": 722315,
+   "ms": 726700,
    "inTok": 912,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "28": {
-   "ms": 704645,
+   "ms": 94843,
    "inTok": 896,
-   "outTok": 0,
-   "thinkTok": 32765,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": ""
+   "outTok": 247,
+   "thinkTok": 3380,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Problems with the present system -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. The smaller states have the apprehension of being ignored by the National Parties & representatives of larger states.",
+         "2. This system has led to rise in level of discontentment among the leaders of smaller states.",
+         "3. The country has also witnessed rise in separate state rebellion & demand of separate state in the North-Eastern region where the representation is much less."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "In present circumstances, there is a need to review this system of proportional system, as it is equally necessary to take the smaller states & their representatives into the mainstream politics. Further, lok Sabha being a \"fully representative House\", the Rajya Sabha can be made more accommodative."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "29": {
    "ms": 18165,
@@ -488,18 +485,18 @@
    }
   },
   "30": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
-  },
-  "31": {
-   "ms": 728203,
-   "inTok": 898,
+   "ms": 757902,
+   "inTok": 930,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
+  },
+  "31": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 2
   },
   "32": {
    "ms": 39042,
@@ -514,24 +511,18 @@
    }
   },
   "33": {
-   "ms": 1971245,
+   "ms": 716720,
    "inTok": 918,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "34": {
-   "ms": 697065,
-   "inTok": 896,
-   "outTok": 0,
-   "thinkTok": 32765,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": ""
+   "error": "gave up after retries: HTTP 503, HTTP 503, network: ECONNRESET",
+   "runs": 2
   },
   "35": {
    "ms": 61471,
@@ -601,13 +592,13 @@
    }
   },
   "37": {
-   "ms": 1688607,
+   "ms": 716886,
    "inTok": 893,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "38": {
@@ -642,78 +633,140 @@
    }
   },
   "39": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
-  },
-  "40": {
-   "ms": 696249,
-   "inTok": 895,
+   "ms": 749916,
+   "inTok": 912,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
-  "41": {
+  "40": {
    "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "runs": 2
+  },
+  "41": {
+   "ms": 37381,
+   "inTok": 895,
+   "outTok": 22,
+   "thinkTok": 837,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
   },
   "42": {
-   "ms": 738488,
+   "ms": 721141,
    "inTok": 907,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "43": {
-   "ms": 717346,
+   "ms": 129894,
    "inTok": 888,
-   "outTok": 0,
-   "thinkTok": 32765,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": ""
+   "outTok": 215,
+   "thinkTok": 4202,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Disadvantage (as argued by political parties) -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. They argue that political parties do not come under \"public office\" [strikethrough] under the RTI Act, 2005.",
+         "2. A large no. of RTI Application may divert the attention of political parties from public welfare."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "To bring Political parties under RTI, there is a need of a strong political will to become more tranparent & accountable to people. But, given the system of Indian politics & the Corporate - Political party nexus - such a reform is very difficult to come."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "44": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 16557,
+   "inTok": 888,
+   "outTok": 22,
+   "thinkTok": 600,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
   },
   "45": {
-   "ms": 713512,
+   "ms": 707029,
    "inTok": 899,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "46": {
-   "ms": 734955,
+   "ms": 782507,
    "inTok": 887,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "47": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 59497,
+   "inTok": 887,
+   "outTok": 22,
+   "thinkTok": 339,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
   },
   "48": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 728924,
+   "inTok": 920,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 2,
+   "text": ""
   },
   "49": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 700482,
+   "inTok": 897,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 2,
+   "text": ""
   },
   "50": {
    "ms": 53616,
@@ -773,25 +826,80 @@
    }
   },
   "52": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 697505,
+   "inTok": 892,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 2,
+   "text": ""
   },
   "53": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 13296,
+   "inTok": 892,
+   "outTok": 22,
+   "thinkTok": 490,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
   },
   "54": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 94012,
+   "inTok": 902,
+   "outTok": 360,
+   "thinkTok": 3928,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 18.)\nAMRUT is a Centrally Sponsored Scheme with huge ambition of Transforming Urban areas in the Country. The 2 major provision of the scheme are ->"
+       },
+       {
+        "k": "heading",
+        "text": "1. Flexibility in designing schemes by the State - Government -"
+       },
+       {
+        "k": "para",
+        "text": "In this scheme, the State Government are required to submit their city plane to the centre. The most important aspect of this provision is that it is a bottom-up scheme & would strengthen Cooperative Federalism in the Country."
+       },
+       {
+        "k": "para",
+        "text": "It is also consistent with the local complexities & realities of the Urban areas in the state, which State Governments are much aware of."
+       },
+       {
+        "k": "heading",
+        "text": "2. Central monitoring -"
+       },
+       {
+        "k": "para",
+        "text": "Monitoring will also become very easy in AMRUT scheme as Centre will monitor a State Plan & design - which has been prepared by the State. In this, the cooperation of State will also"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "55": {
-   "ms": 709397,
+   "ms": 697608,
    "inTok": 886,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "56": {
@@ -807,13 +915,13 @@
    }
   },
   "57": {
-   "ms": 701619,
+   "ms": 761848,
    "inTok": 905,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "58": {
@@ -866,12 +974,56 @@
    }
   },
   "60": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 102376,
+   "inTok": 921,
+   "outTok": 276,
+   "thinkTok": 3773,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "runs": 2,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"20\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Ans.20) -\"},\n      {\"k\": \"para\", \"text\": \"The 73rd & 74th Amendment Acts have provided 1/3rd seat reserved for women candidates at both Rural & Urban local-self Government. But, still work needs to be done to ensure their true participation.\"},\n      {\"k\": \"para\", \"text\": \"The following causes hinder achieve participation of women in Governance in India $\\rightarrow$\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"(a) women as \\\"Proxy\\\" for their husband & fathers - In election to PRIs in India, it has been noted that many influential men rule from behind - by projecting their spouse or daughter in the elections.\",\n        \"(b) Mainly women from already established families contest elections & become office bearers. The weaker women, do not get any chance to get elected & work for further empowerment of women.\"\n      ]}\n     ],\n    \"role_first\": \"intro\", \"role_last\": null }\n  ]\n },\n \"figs\": []}\n```"
   },
   "61": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 125773,
+   "inTok": 898,
+   "outTok": 289,
+   "thinkTok": 4460,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(c) women as only have \"idols\" in Governance."
+       },
+       {
+        "k": "para",
+        "text": "It is very important to note that women having no knowledge of Governance or administration, don't serve the purpose of women empowerment, even if the get elected."
+       },
+       {
+        "k": "para",
+        "text": "The following reforms must be done to ensure their true participation $\\rightarrow$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) Awareness: Many rural & uneducated women are even not aware of the how.",
+         "(b) Training: Women organizations & NGO, can be pooled in to provide training to women about the nuances of Governance & administration.",
+         "(c) Education: Government needs to lay more emphasis on girl child education. e.g: \"Beti Bachao, Beti Padhao\" abhiyan of Union Govt is a right step in this direction.",
+         "(d) Also, the husbands & father's of women have to be encouraged to promote their spouse / daughter to fight elective."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "62": {
    "ms": 73601,

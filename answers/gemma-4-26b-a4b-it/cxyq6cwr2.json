@@ -11,16 +11,43 @@
  "unreadPages": [
   3,
   4,
-  5,
-  6,
   7,
   8,
   9,
-  10,
   11,
   13,
   15,
-  16
+  16,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  31,
+  32,
+  33,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52
  ],
  "answers": [
   {
@@ -44,14 +71,93 @@
    "marks": null,
    "limit": 150,
    "startPage": 5,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    5,
+    6
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Tribals constitute around 8% of our population and have some distinct art forms including paintings, dance, music etc, puppetry etc.",
+     "p": 5
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\Rightarrow$ As an economic resource",
+      "$\\rightarrow$ Some tribal art forms eg. [?Warli's], gond's are very ornate and detailed and aesthetically appealing.",
+      "$\\rightarrow$ These could be brought into mainstream market to capitalise.",
+      "$\\rightarrow$ Particularly, Western & Eurasian markets are could be explored to exports. eg. Pottery, beads, ornaments, paintings, sculptures etc.",
+      "$\\rightarrow$ Institutions could be open to teach these art forms both in domestic & international markets."
+     ],
+     "p": 5
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\Rightarrow$ Transformation of tribals",
+      "a) __social__ $\\rightarrow$ Tribal culture would be elated and given due respect."
+     ],
+     "p": 5
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "→ Help tackling 'Eklavya Syndrome', they are facing.",
+      "→ could counter enforced assimilation and \"cultural inferiority complex\"."
+     ],
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "b) Economic → Generate employment.",
+      "→ no forced migration.",
+      "→ could be given equity over __tourism__ and __stakes__ in markets.",
+      "→ diversify source of __livelihood__.",
+      "→ facilitate Skilling & De skilling."
+     ],
+     "p": 6
+    },
+    {
+     "k": "heading",
+     "text": "⇒ [challenge.]",
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "→ threats of __cultural exploitation__ and \"cultural piracy\".",
+      "→ danger of further __detribalisation__ due to inundation of __non-tribals__ in their ecosystem.",
+      "→ Paucity of __data__ over Tribal art forms.",
+      "→ many arts have been lost with time.",
+      "→ Shyness and isolation of tribals will hinder implementation."
+     ],
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "Despite this it is a great idea to pursue, however proper mechanisms & planning involving tribal in all stages should be done.",
+     "p": 6
+    }
+   ],
    "figs": [],
-   "link": "gap",
-   "words": 0,
+   "link": "ok",
+   "qno": "2.",
+   "intro": true,
+   "words": 204,
    "illegible": 0,
-   "unsure": 0,
-   "underlined": []
+   "unsure": 1,
+   "underlined": [
+    "social",
+    "tourism",
+    "stakes",
+    "livelihood",
+    "cultural exploitation",
+    "detribalisation",
+    "non-tribals",
+    "data"
+   ]
   },
   {
    "i": 2,
@@ -74,14 +180,46 @@
    "marks": null,
    "limit": 150,
    "startPage": 9,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    10
+   ],
+   "blocks": [
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ 1st action of __Truman doctrine__ - __Policy of containment__.",
+      "$\\rightarrow$ manifested __policy of rolling back communism__ - as massive retaliation by US.",
+      "$\\rightarrow$ UN exposed as a tool of __capitalist power__, since US sent its forces without UN approval.",
+      "$\\rightarrow$ China's military strength got worldwide recognition and it increased its ambition which mater- -ialised as __Indo china war__.",
+      "$\\rightarrow$ India's __NAM__ got reinforced and owing to India's neutral position, it was made chairperson in __peace process__.",
+      "$\\rightarrow$ __Perpetual tension between North Korea and South Korea__."
+     ],
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Korean war ended with- -out any peace treaty and its repercussions are visible till now at __38th parallel__, yet, it increased India's __soft power__ at Global level.",
+     "p": 10
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
+   "conclusion": true,
+   "words": 111,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "Truman doctrine",
+    "Policy of containment",
+    "policy of rolling back communism",
+    "capitalist power",
+    "Indo china war",
+    "NAM",
+    "peace process",
+    "Perpetual tension between North Korea and South Korea",
+    "38th parallel",
+    "soft power"
+   ]
   },
   {
    "i": 4,
@@ -238,7 +376,7 @@
      ]
     }
    ],
-   "link": "uncertain",
+   "link": "gap",
    "qno": "8.",
    "intro": true,
    "words": 79,
@@ -261,7 +399,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "gap",
    "words": 0,
    "illegible": 0,
    "unsure": 0,
@@ -276,7 +414,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "gap",
    "words": 0,
    "illegible": 0,
    "unsure": 0,
@@ -291,7 +429,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "gap",
    "words": 0,
    "illegible": 0,
    "unsure": 0,
@@ -306,7 +444,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "gap",
    "words": 0,
    "illegible": 0,
    "unsure": 0,
@@ -318,14 +456,62 @@
    "marks": null,
    "limit": 250,
    "startPage": 29,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    29,
+    30
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Lord Ripon was Governor-General of India on 1880-1884, and undertook many reforms.",
+     "p": 29
+    },
+    {
+     "k": "para",
+     "text": "Lord Ripon, was entitled as \"Ripon-The Good\", owing to significant reforms increasing faith of Indians.",
+     "p": 29
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ Repealed vernacular press act; enforced by Lord Lytton, which curbed the freedom of vernacular press of India.",
+      "$\\rightarrow$ First factory act, 1881 - to improve labour conditions in [?army].",
+      "$\\rightarrow$ Harbinger of local governance - Ripon is known as 'Father of local governance in India'.",
+      "$\\rightarrow$ Educational reforms - Hunter commission"
+     ],
+     "p": 29
+    },
+    {
+     "k": "para",
+     "text": "was appointed, to step towards educational development.",
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Rendition of Mysore.__",
+      "__Ilbert Bill__ was presented to do away the biasness of judiciary as and Indian judges were not allowed to act against whites.",
+      "Despite, all these unpreceden-ented efforts, colonial bureaucracy didn't show much changes.",
+      "__Ilbert Bill__, was defeated and opposed to the extent that it was dropped.",
+      "1st Factory act(1881), was actually undertaken to stifle Indian indigenous industries and it didn't apply on British plantation works.",
+      "__Local governance__, was not given due power and was stifled by"
+     ],
+     "p": 30
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "gap",
+   "qno": "13",
+   "intro": true,
+   "words": 167,
    "illegible": 0,
-   "unsure": 0,
-   "underlined": []
+   "unsure": 1,
+   "underlined": [
+    "Rendition of Mysore.",
+    "Ilbert Bill",
+    "Ilbert Bill",
+    "Local governance"
+   ]
   },
   {
    "i": 12,
@@ -333,14 +519,43 @@
    "marks": null,
    "limit": 250,
    "startPage": 32,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    34
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "grievances but __social equality__.",
+     "p": 34
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Citizen centric governance__ - It forced the local administration to pay heed to grievances. Eg. Tehri movement.",
+      "__wider social base and leadership__ - leaders emerged from civil society itself eg Sundarlal Bahuguna.",
+      "__constitutional and democratic morality__ - They were carried by the people & for the people. eg. Appiko movement led by rural women & tribals not by elites.",
+      "democratic tools, eg. non violence."
+     ],
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "Despite many limitations they were able to be harbinger of novelty in history of social movements in India.",
+     "p": 34
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "gap",
+   "conclusion": true,
+   "words": 81,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "social equality",
+    "Citizen centric governance",
+    "wider social base and leadership",
+    "constitutional and democratic morality"
+   ]
   },
   {
    "i": 13,
@@ -351,7 +566,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "gap",
    "words": 0,
    "illegible": 0,
    "unsure": 0,
@@ -366,7 +581,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "gap",
    "words": 0,
    "illegible": 0,
    "unsure": 0,
@@ -378,14 +593,55 @@
    "marks": null,
    "limit": 250,
    "startPage": 41,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    42,
+    43
+   ],
+   "blocks": [
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ Events like Earthquake; Tsunamis too affect __water table level__.",
+      "$\\rightarrow$ __Short-sighted government policies.__",
+      "$\\rightarrow$ Farm Subsidies $\\rightarrow$ on electricity - due to which more and more ground water is being exhausted.",
+      "$\\rightarrow$ on fertilisers - excessive use of these needs to be accompanied by water.",
+      "$\\rightarrow$ on seeds - HYV seeds, introduced in Green revolution leads needs more water.",
+      "$\\rightarrow$ MSP policies - disproportionately favour water intensive crops eg. rice (1kg rice cultivation in India needs 3000 litres).",
+      "$\\rightarrow$ __Virtual water__ - India is a virtual water surplus countries i.e. our trade includes water intensive goods.",
+      "$\\rightarrow$ __unequal distribution__ - Areas like Vidarbha and Saurashtra are bearing governance neglect."
+     ],
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "National water policy is now outdated and still havent been updated.",
+      "energy intensive economy - needs too much water.",
+      "Industrial policy is unable to implement ZLD (zero liquid discharge).",
+      "In order to attract more foreign companies in India, administration is lenient on ecological laws.",
+      "Rivers & wetland conservation are facing brunt of conflictual federalism.",
+      "Municipality is unable to provide safe drinking water, thereby increase in ROs in urban areas which wastes too much water."
+     ],
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "National water commission and updated National water policy could be a way forward.",
+     "p": 43
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "gap",
+   "conclusion": true,
+   "words": 191,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "water table level",
+    "Short-sighted government policies.",
+    "Virtual water",
+    "unequal distribution"
+   ]
   },
   {
    "i": 16,
@@ -396,7 +652,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "gap",
    "words": 0,
    "illegible": 0,
    "unsure": 0,
@@ -411,7 +667,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "gap",
    "words": 0,
    "illegible": 0,
    "unsure": 0,
@@ -426,7 +682,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "gap",
    "words": 0,
    "illegible": 0,
    "unsure": 0,

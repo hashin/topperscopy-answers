@@ -36,13 +36,13 @@
    }
   },
   "4": {
-   "ms": 717603,
+   "ms": 724276,
    "inTok": 892,
    "outTok": 0,
    "thinkTok": 32765,
    "finish": "MAX_TOKENS",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": ""
   },
   "5": {
@@ -59,7 +59,7 @@
   },
   "6": {
    "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "runs": 2
   },
   "7": {
    "ms": 110671,
@@ -185,8 +185,16 @@
    }
   },
   "11": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 15758,
+   "inTok": 874,
+   "outTok": 22,
+   "thinkTok": 305,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
   },
   "12": {
    "ms": 75305,
@@ -251,8 +259,29 @@
    }
   },
   "14": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 55576,
+   "inTok": 896,
+   "outTok": 114,
+   "thinkTok": 675,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Thus, all is not lost. With the right policies, the jute industry can be revived. The government has to come out with appropriate incentives and supportive measures to make jute India's 'Golden Fibre' again."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "15": {
    "ms": 74932,
@@ -287,24 +316,70 @@
    }
   },
   "16": {
-   "ms": 820271,
+   "ms": 65710,
    "inTok": 873,
-   "outTok": 0,
-   "thinkTok": 32765,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": ""
+   "outTok": 299,
+   "thinkTok": 2723,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Global Pressure Belts have a huge role to play in determining climatic regions across the world. This can be explained via two examples :"
+       },
+       {
+        "k": "heading",
+        "text": "1. INDIAN MONSOON CLIMATE"
+       },
+       {
+        "k": "para",
+        "text": "It is believed that India's monsoonal climate has lots to do with the annual migration of the global pressure belts southwards. The shift is maximum in south Asia, about 27°. The shift of the global pressure belts is due to the shift of the sun southwards."
+       },
+       {
+        "k": "heading",
+        "text": "2. MEDITERRANEAN TYPE OF CLIMATE"
+       },
+       {
+        "k": "para",
+        "text": "This type of climate is found in areas around Mediterranean, cape Province south Africa, Central chile, California and North Australia. Due to the shifting of Pressure belts, these above regions are under the influence of trade easterlies in the summer and thus their climate is hot and dry, (OFFSHORE) while in the winter they are under"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "17": {
-   "ms": 707906,
+   "ms": 34519,
    "inTok": 873,
-   "outTok": 0,
-   "thinkTok": 32765,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": ""
+   "outTok": 96,
+   "thinkTok": 1096,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "the influence of westerlies, which are onshore on all these west facing locations and therefore their climate is cool & and wet."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "18": {
    "ms": 108280,
@@ -365,16 +440,118 @@
    }
   },
   "19": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 217484,
+   "inTok": 884,
+   "outTok": 510,
+   "thinkTok": 8489,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Tropical cyclones weaken over the land after landfall because :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Losses due to __FRICTIONAL DRAG__ on landing"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       135,
+       135,
+       760,
+       795
+      ],
+      "kind": "table",
+      "caption": "Comparison between temperate cyclones and tropical cyclones",
+      "labels": [
+       "TEMPERATE CYCLONES",
+       "TROPICAL CYCLONES",
+       "1. They are always accompanied with a front. They are __FRONTAL IN ORIGIN__.",
+       "1. They are formed over the ocean and draw heat from it. They are __THERMAL IN ORIGIN__.",
+       "2. They move in the direction of west to East as they are under the influence of westerlies.",
+       "2. They move in the direction of East to West as they are under the influence of tropical easterlies.",
+       "3. They have __ELLIPTICAL ISOBARS__.",
+       "3. They have __CIRCULAR ISOBARS__.",
+       "4. They occur very frequently and are non destructive to weak Pressure gradient force.",
+       "4. They occur very rarely but are destructive to strong Pressure Gradient Force.",
+       "5. Width : 800-1600 km",
+       "Width : 100-150 km",
+       "6. Speed : 30-50 km/hr",
+       "6. Speed : 15-20 km/hr",
+       "7. They occur in temperate regions",
+       "7. They occur in tropical regions."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/84589a10d070ac3c1861.png",
+       "w": 618,
+       "h": 836,
+       "bytes": 30738
+      }
+     }
+    ]
+   }
   },
   "20": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 76368,
+   "inTok": 884,
+   "outTok": 119,
+   "thinkTok": 2655,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "2.",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "2. They are cut off from their source of energy, i.e., the ocean from where they draw sensible and latent heat. Thus, they die when falling on the land."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "21": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 713773,
+   "inTok": 914,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 2,
+   "text": ""
   },
   "22": {
    "ms": 155432,
@@ -558,8 +735,33 @@
    }
   },
   "28": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 53625,
+   "inTok": 881,
+   "outTok": 167,
+   "thinkTok": 1151,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "and consumer of REEs. USA and Japan are the second and third largest consumers."
+       },
+       {
+        "k": "para",
+        "text": "India, with respect to global distribution, has considerable amounts of REEs, however, India has not made much efforts towards exploration, extraction or enhancing technology for extraction of REEs. However, India has signed treaties with other countries like Japan and China to ensure REEs are imported and Indian demand is met."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "29": {
    "ms": 13132,
@@ -924,8 +1126,16 @@
    }
   },
   "42": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 11088,
+   "inTok": 921,
+   "outTok": 20,
+   "thinkTok": 418,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
   },
   "43": {
    "ms": 104493,
@@ -1033,8 +1243,41 @@
    }
   },
   "48": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 49770,
+   "inTok": 914,
+   "outTok": 222,
+   "thinkTok": 1760,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Wetlands have a huge economic and ecological significance. Wetlands prevent saline ingress in surface water bodies. They provide an effective check against tsunamis and storm surges. They filter sea water. They also provide nesting and breeding grounds for migratory fauna."
+       },
+       {
+        "k": "para",
+        "text": "However, wetlands are being lost across India due to the following reasons :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) Land Reclamation for developmental projects in wetland areas",
+         "(ii) Land Degradation of wetland areas due to disposal of wastes.",
+         "(iii) Cultural eutrophication - addition of nitrates and phosphates due to excessive use of fertilizers in agriculture"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "49": {
    "ms": 110686,
@@ -1084,8 +1327,14 @@
    }
   },
   "51": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 696474,
+   "inTok": 909,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 2,
+   "text": ""
   },
   "52": {
    "ms": 71784,
@@ -1323,7 +1572,7 @@
   },
   "60": {
    "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "runs": 2
   },
   "61": {
    "ms": 120515,
@@ -1367,8 +1616,16 @@
    }
   },
   "62": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 149375,
+   "inTok": 895,
+   "outTok": 22,
+   "thinkTok": 292,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
   }
  }
 }

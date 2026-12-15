@@ -22,7 +22,6 @@
   24,
   25,
   27,
-  28,
   30,
   31,
   33,
@@ -30,22 +29,15 @@
   37,
   39,
   40,
-  41,
   42,
-  43,
-  44,
   45,
   46,
-  47,
   48,
   49,
   52,
-  53,
-  54,
   55,
   57,
-  60,
-  61
+  60
  ],
  "answers": [
   {
@@ -364,11 +356,34 @@
    "marks": null,
    "limit": null,
    "startPage": 27,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    28
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "Problems with the present system -",
+     "p": 28
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. The smaller states have the apprehension of being ignored by the National Parties & representatives of larger states.",
+      "2. This system has led to rise in level of discontentment among the leaders of smaller states.",
+      "3. The country has also witnessed rise in separate state rebellion & demand of separate state in the North-Eastern region where the representation is much less."
+     ],
+     "p": 28
+    },
+    {
+     "k": "para",
+     "text": "In present circumstances, there is a need to review this system of proportional system, as it is equally necessary to take the smaller states & their representatives into the mainstream politics. Further, lok Sabha being a \"fully representative House\", the Rajya Sabha can be made more accommodative.",
+     "p": 28
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
+   "conclusion": true,
+   "words": 112,
    "illegible": 0,
    "unsure": 0,
    "underlined": []
@@ -463,11 +478,32 @@
    "marks": null,
    "limit": null,
    "startPage": 42,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    43
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "Disadvantage (as argued by political parties) -",
+     "p": 43
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. They argue that political parties do not come under \"public office\" [strikethrough] under the RTI Act, 2005.",
+      "2. A large no. of RTI Application may divert the attention of political parties from public welfare."
+     ],
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "To bring Political parties under RTI, there is a need of a strong political will to become more tranparent & accountable to people. But, given the system of Indian politics & the Corporate - Political party nexus - such a reform is very difficult to come.",
+     "p": 43
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
+   "words": 83,
    "illegible": 0,
    "unsure": 0,
    "underlined": []
@@ -557,11 +593,46 @@
    "marks": null,
    "limit": null,
    "startPage": 54,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    54
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Ans 18.)\nAMRUT is a Centrally Sponsored Scheme with huge ambition of Transforming Urban areas in the Country. The 2 major provision of the scheme are ->",
+     "p": 54
+    },
+    {
+     "k": "heading",
+     "text": "1. Flexibility in designing schemes by the State - Government -",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "In this scheme, the State Government are required to submit their city plane to the centre. The most important aspect of this provision is that it is a bottom-up scheme & would strengthen Cooperative Federalism in the Country.",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "It is also consistent with the local complexities & realities of the Urban areas in the state, which State Governments are much aware of.",
+     "p": 54
+    },
+    {
+     "k": "heading",
+     "text": "2. Central monitoring -",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "Monitoring will also become very easy in AMRUT scheme as Centre will monitor a State Plan & design - which has been prepared by the State. In this, the cooperation of State will also",
+     "p": 54
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
+   "qno": "18",
+   "intro": true,
+   "words": 131,
    "illegible": 0,
    "unsure": 0,
    "underlined": []
@@ -612,11 +683,39 @@
    "marks": null,
    "limit": null,
    "startPage": 60,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    61
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "(c) women as only have \"idols\" in Governance.",
+     "p": 61
+    },
+    {
+     "k": "para",
+     "text": "It is very important to note that women having no knowledge of Governance or administration, don't serve the purpose of women empowerment, even if the get elected.",
+     "p": 61
+    },
+    {
+     "k": "para",
+     "text": "The following reforms must be done to ensure their true participation $\\rightarrow$",
+     "p": 61
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(a) Awareness: Many rural & uneducated women are even not aware of the how.",
+      "(b) Training: Women organizations & NGO, can be pooled in to provide training to women about the nuances of Governance & administration.",
+      "(c) Education: Government needs to lay more emphasis on girl child education. e.g: \"Beti Bachao, Beti Padhao\" abhiyan of Union Govt is a right step in this direction.",
+      "(d) Also, the husbands & father's of women have to be encouraged to promote their spouse / daughter to fight elective."
+     ],
+     "p": 61
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
+   "words": 128,
    "illegible": 0,
    "unsure": 0,
    "underlined": []

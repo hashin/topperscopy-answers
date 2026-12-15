@@ -1,5 +1,5 @@
 {
- "made": "2026-12-15T14:59:49.724Z",
+ "made": "2026-12-15T20:50:47.342Z",
  "summary": {
   "gemini-3.5-flash-lite": {
    "copies": 9,
@@ -13,19 +13,19 @@
    "figs": 44
   },
   "gemma-4-26b-a4b-it": {
-   "copies": 4,
-   "answers": 78,
-   "ok": 8,
-   "uncertain": 2,
-   "empty": 12,
-   "gap": 56,
-   "words": 4706,
+   "copies": 5,
+   "answers": 96,
+   "ok": 14,
+   "uncertain": 3,
+   "empty": 9,
+   "gap": 70,
+   "words": 6677,
    "illegible": 0,
-   "figs": 11
+   "figs": 12
   }
  },
  "figures": {
-  "files": 61,
-  "bytes": 687614
+  "files": 62,
+  "bytes": 718352
  }
 }

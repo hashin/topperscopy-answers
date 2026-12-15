@@ -1,0 +1,226 @@
+{
+ "model": "gemma-4-26b-a4b-it",
+ "cid": "7cqg14k6x",
+ "pages": {
+  "3": {
+   "ms": 697398,
+   "inTok": 855,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "4": {
+   "ms": 732093,
+   "inTok": 888,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "5": {
+   "ms": 732613,
+   "inTok": 905,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "6": {
+   "ms": 716895,
+   "inTok": 893,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "7": {
+   "ms": 744209,
+   "inTok": 916,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "8": {
+   "ms": 211280,
+   "inTok": 899,
+   "outTok": 206,
+   "thinkTok": 4182,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "① implementation paralysis",
+         "② underutilization of funds",
+         "③ Lack of pre-budgeting surveys and __appraisals__",
+         "④ Presence of other schemes (from states) for women with similar mandates"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Measures to counteract the issues__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Advisory committee consisting of eminent women to the Dept. of economic affairs which prepares the budget",
+         "② mechanism for monitoring, implementation of schemes like the E-Samiksha portal",
+         "③ A grievance redressal portal on lines of CPGRAMS for citizens to raise issues pertaining to allocating funds and their __utilization__"
+        ]
+       }
+      ]
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 697816,
+   "inTok": 906,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "10": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "11": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "12": {
+   "ms": 716831,
+   "inTok": 891,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "13": {
+   "ms": 701360,
+   "inTok": 900,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "14": {
+   "ms": 711403,
+   "inTok": 885,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "15": {
+   "ms": 707724,
+   "inTok": 890,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "16": {
+   "ms": 707835,
+   "inTok": 881,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "17": {
+   "ms": 102146,
+   "inTok": 898,
+   "outTok": 179,
+   "thinkTok": 3488,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The NPA crisis, Twin balance sheet problem, and global trade war have all imparted the infrastructure sector in India, in the following ways."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Availability of credit__ - The IL&FS bust and other NBFCs becoming NPAs have been detrimental to credit availability for infrastructure sector.",
+         "② __Lack of Foreign investment__ - The dip in sovereign credit ratings of India, the NPAs and international absconders like Vijay Mallya have brought confidence of foreign investors down.",
+         "③ __High rates for corporate bonds issued by these companies__, brings down their profit."
+        ]
+       }
+      ],
+      "role_first": "intro"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 701213,
+   "inTok": 893,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "19": {
+   "ms": 701461,
+   "inTok": 899,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "20": {
+   "ms": 701389,
+   "inTok": 882,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  }
+ }
+}
