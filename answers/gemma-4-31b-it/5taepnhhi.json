@@ -9,15 +9,12 @@
  "model": "gemma-4-31b-it",
  "pages": 62,
  "unreadPages": [
-  5,
-  6,
   13,
   14,
   15,
   21,
   36,
   42,
-  44,
   45,
   49,
   50
@@ -31,7 +28,8 @@
    "startPage": 3,
    "pages": [
     3,
-    4
+    4,
+    5
    ],
    "blocks": [
     {
@@ -85,13 +83,18 @@
      "k": "para",
      "text": "Art 169 of the Constitution - states that - for the creation [illegible] or abolition of a Legislative Council, the State Assemble has to pass a resolution and forward it to the Union parliament. If, the Union Parliament also passes a resolution in their effect, then a",
      "p": 4
+    },
+    {
+     "k": "para",
+     "text": "Legislative Council can be created in a state.",
+     "p": 5
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "1",
    "intro": true,
-   "words": 282,
+   "words": 290,
    "illegible": 2,
    "unsure": 0,
    "underlined": [
@@ -107,9 +110,41 @@
    "limit": null,
    "startPage": 6,
    "pages": [
+    6,
     7
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Article 3 of the Indian Constitution provides that the Union Parliament will have the power to create, abolish or alter the boundaries of a State.",
+     "p": 6
+    },
+    {
+     "k": "heading",
+     "text": "Apprehension of States in this respect of Article 3 $\\rightarrow$",
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(a) __Insecurity__: State Governments feel very insecure and bounded by the powers enshrined in Article 3.",
+      "(b) __Independence__: India is a Federal Country, where ideally the States should be free & sovereign to run their Gover- meat under the larger Union of India.",
+      "(c) __Raises__ - The Govt of India may have a bias against the Opposition Party ruled states & thus it may take the revenge by tinkering with Article 3."
+     ],
+     "p": 6
+    },
+    {
+     "k": "heading",
+     "text": "Positives of Articles 3 $\\rightarrow$",
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(a) India is a Union of States & hence the Union needs to be stronger to Control & coordinate with the States."
+     ],
+     "p": 6
+    },
     {
      "k": "bullets",
      "items": [
@@ -125,12 +160,17 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "2",
+   "intro": true,
    "conclusion": true,
-   "words": 102,
+   "words": 231,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "Insecurity",
+    "Independence",
+    "Raises",
     "Diversity",
     "Inter-State Coordination"
    ]

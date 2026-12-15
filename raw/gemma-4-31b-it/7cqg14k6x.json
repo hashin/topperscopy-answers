@@ -7,11 +7,58 @@
    "inTok": 855,
    "outTok": 369,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\n \"kind\": \"answer\",\n \"segments\": [\n   {\n     \"starts\": true,\n     \"qno\": \"1\",\n     \"blocks\": [\n       {\n         \"k\": \"para\",\n         \"text\": \"Microcredit refers to providing loans to __small farmers__, and __merchants__ without __collaterals__ or elaborate demands.\"\n       },\n       {\n         \"k\": \"para\",\n         \"text\": \"Are microcredits effective?\"\n       },\n       {\n         \"k\": \"heading\",\n         \"text\": \"YES\"\n       },\n       {\n         \"k\": \"bullets\",\n         \"items\": [\n           \"$\\rightarrow$ agricultural sector had boomed although marginally till recently, was the only sector that had __positive growth rate__ amid COVID-19\",\n           \"$\\rightarrow$ Increased __financial inclusion__\",\n           \"$\\rightarrow$ credit now available to previously ineligible citizens.\"\n         ]\n       },\n       {\n         \"k\": \"heading\",\n         \"text\": \"NO\"\n       },\n       {\n         \"k\": \"bullets\",\n         \"items\": [\n           \"$\\rightarrow$ collateral free $\\Rightarrow$ risky loans\",\n           \"$\\rightarrow$ lack of __financial literacy__\",\n           \"$\\rightarrow$ lack of trust in __financial system__ to avail credit\",\n           \"$\\rightarrow$ Digital divide\",\n           \"$\\rightarrow$ NO surplus to save or invest even after credit availability\"\n         ]\n       }\n     ],\n     \"role_first\": \"intro\",\n     \"role_last\": \"conclusion\"\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Microcredit refers to providing loans to __small farmers__, and __merchants__ without __collaterals__ or elaborate demands."
+       },
+       {
+        "k": "para",
+        "text": "Are microcredits effective?"
+       },
+       {
+        "k": "heading",
+        "text": "YES"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ agricultural sector had boomed although marginally till recently, was the only sector that had __positive growth rate__ amid COVID-19",
+         "$\\rightarrow$ Increased __financial inclusion__",
+         "$\\rightarrow$ credit now available to previously ineligible citizens."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "NO"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ collateral free $\\Rightarrow$ risky loans",
+         "$\\rightarrow$ lack of __financial literacy__",
+         "$\\rightarrow$ lack of trust in __financial system__ to avail credit",
+         "$\\rightarrow$ Digital divide",
+         "$\\rightarrow$ NO surplus to save or invest even after credit availability"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   },
+   "rescued": true
   },
   "4": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: timeout, HTTP 503, HTTP 503, timeout"
   },
   "5": {
    "ms": 158034,
@@ -630,7 +677,7 @@
    }
   },
   "21": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, timeout, timeout, HTTP 503"
   },
   "22": {
    "ms": 119402,
@@ -710,7 +757,39 @@
    }
   },
   "24": {
-   "error": "gave up after retries"
+   "ms": 126326,
+   "inTok": 892,
+   "outTok": 302,
+   "thinkTok": 2414,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "proven to increase __ease of access__ to services and contributed to valuable hours saved from long ques and comption"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(4) __Fast-track grievance redresnal portals__ like CP-GRAMS has made citizens even of lowest ring to trust the govt.",
+         "(5) __Startup India__ scheme aimed at entrepreneurship and industries have brought to the foray, thousands of earlier deposed youth. (due to lack of support)",
+         "(6) __Assemble in India__ scheme - has created new employment oppustunitiz available to skilled and semi skilled workers of the country.",
+         "(7) __Digital literacy programs__ like the __National Strategy for financial education__ (NSFE) has created __awareness__ about investments, insurance and pensions amongst the common man.",
+         "(8) __cheapest mobile data__ in the world is provided by India, this has created a"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "25": {
    "ms": 109596,
@@ -809,13 +888,64 @@
    }
   },
   "27": {
-   "error": "gave up after retries"
+   "ms": 253996,
+   "inTok": 892,
+   "outTok": 351,
+   "thinkTok": 4622,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "lower credit ratings",
+         "__COVID - 19__ pandemic and subsequent lockdown."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "How will the __fiscal stimulus__ help ?"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① improve consumption demand",
+         "② Reducing interest-rates will help __disburse__ more credit",
+         "③ Instill confidence in foreign investors by relaxing __FDI norms__",
+         "④ Increase __exports and imports__ by relaxing __customs duty__ and __excise duty__.",
+         "⑤ Higher demand will drive up __MSP__ and render revenue for farmers.",
+         "⑥ credit availability to corporates will"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Caveats for __Fiscal stimulus__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "- Economic Survey 2019-20 noted that that created exacerbated __fiscal deficit__",
+         "- __fiscal profligacy__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "28": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, HTTP 503"
   },
   "29": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: timeout, timeout, HTTP 503, HTTP 503"
   },
   "30": {
    "ms": 170353,
@@ -859,7 +989,46 @@
    }
   },
   "31": {
-   "error": "gave up after retries"
+   "ms": 71102,
+   "inTok": 893,
+   "outTok": 286,
+   "thinkTok": 1354,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Way Ahead__"
+       },
+       {
+        "k": "para",
+        "text": "For PPP model in Railways to succeed the following can be done"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Hybrid annuity model__",
+         "2) __Regulae performance and quality audits__",
+         "3) __govt. can put \"caps\" on fares, ticket and concessions can be mandatory__",
+         "4) __Establish an independent grievance redresnal portal with Ministry of Railways__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "with __8.5 billion passengers in a year__, the Railway is a __humongous entity providing service to the poorest of the poor too, hence any modernisation must be judiciously implemented__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "32": {
    "ms": 116671,
@@ -1183,7 +1352,7 @@
    }
   },
   "39": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: timeout, timeout, timeout, timeout"
   },
   "40": {
    "ms": 138838,

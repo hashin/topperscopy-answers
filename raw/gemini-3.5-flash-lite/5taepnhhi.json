@@ -114,8 +114,47 @@
    "inTok": 1767,
    "outTok": 301,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"2\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Ans. Article 3 of the Indian Constitution provides that the Union Parliament will have the power to create, abolish or alter the boundaries of a State.\"},\n      {\"k\": \"heading\", \"text\": \"Apprehension of States in respect of Article 3 →\"},\n      {\"k\": \"bullets\", [\n        \"(a) Insecurity: State Governments feel very insecure and bounded by the powers enshrined in Article 3.\",\n        \"(b) Independence: India is a federal country, where ideally the States should be free & sovereign to run their Government under the larger Union of India.\",\n        \"(c) Biases: The Govt of India may have a bias against the Opposition party ruled states & thus it may take the revenge by tinkering with Article 3.\"\n      ]},\n      {\"k\": \"heading\", \"text\": \"Positives of Articles 3 →\"},\n      {\"k\": \"bullets\", [\n        \"(a) India is a Union of States & hence the Union needs to be stronger to control & coordinate with the States.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans. Article 3 of the Indian Constitution provides that the Union Parliament will have the power to create, abolish or alter the boundaries of a State."
+       },
+       {
+        "k": "heading",
+        "text": "Apprehension of States in respect of Article 3 →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) Insecurity: State Governments feel very insecure and bounded by the powers enshrined in Article 3.",
+         "(b) Independence: India is a federal country, where ideally the States should be free & sovereign to run their Government under the larger Union of India.",
+         "(c) Biases: The Govt of India may have a bias against the Opposition party ruled states & thus it may take the revenge by tinkering with Article 3."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Positives of Articles 3 →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) India is a Union of States & hence the Union needs to be stronger to control & coordinate with the States."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   },
+   "rescued": true
   },
   "7": {
    "ms": 16698,
@@ -1396,8 +1435,36 @@
    "inTok": 1754,
    "outTok": 273,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"16\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Ans 16.) In Indian Political system, Elections at all the three levels of Government are are held according to \\\"First past the Post\\\" system - acc. to which the one who gets more no. of votes as compared to other candidates, wins the elections, even if, only 30% people vote for him.\"},\n      {\"k\": \"heading\", \"text\": \"Problems with First past the Post system →\"},\n      {\"k\": \"bullets\", [\n        \"1.) It is not fully representative - as a person with only, say, 20% votes can also win the election, even if the rest [illegible] 80% voters never wanted him to be elected.\",\n        \"2.) It encourages Criminals to contest elections - The criminals get maximum advantage from such a system, as they can get the required votes by threatening the people of the constituency.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 16.) In Indian Political system, Elections at all the three levels of Government are are held according to \"First past the Post\" system - acc. to which the one who gets more no. of votes as compared to other candidates, wins the elections, even if, only 30% people vote for him."
+       },
+       {
+        "k": "heading",
+        "text": "Problems with First past the Post system →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1.) It is not fully representative - as a person with only, say, 20% votes can also win the election, even if the rest [illegible] 80% voters never wanted him to be elected.",
+         "2.) It encourages Criminals to contest elections - The criminals get maximum advantage from such a system, as they can get the required votes by threatening the people of the constituency."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   },
+   "rescued": true
   },
   "49": {
    "ms": 20828,

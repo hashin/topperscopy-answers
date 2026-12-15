@@ -9,13 +9,10 @@
  "model": "gemma-4-31b-it",
  "pages": 62,
  "unreadPages": [
-  3,
   7,
   8,
   17,
-  51,
-  53,
-  56
+  51
  ],
  "answers": [
   {
@@ -25,9 +22,25 @@
    "limit": null,
    "startPage": 3,
    "pages": [
+    3,
     4
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Equatorial regions are endowed with rich tropical rainforests which supplies good quality hardwood. However, the logged woods are not commercially used in these regions, rather they are exported to developed nations.",
+     "p": 3
+    },
+    {
+     "k": "para",
+     "text": "The lumbering industry has not been properly developed in these regions because of lack of capital, lack of appropriate technology and expertise. These regions are among the developing countries or even the least developed countries.",
+     "p": 3
+    },
+    {
+     "k": "para",
+     "text": "Plantation Agriculture should not be introduced in equatorial regions as they it will result in widescale deforestation",
+     "p": 3
+    },
     {
      "k": "para",
      "text": "of the Tropical Rain forests which will have huge environmental implications . Valuable Carbon sinks will be destroyed . Although plantations of tropical crops like rubber , coffee , cashew nuts etc. can be suitably cultivated in these reasons , it should not be encouraged .",
@@ -35,9 +48,11 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
    "conclusion": true,
-   "words": 40,
+   "words": 123,
    "illegible": 0,
    "unsure": 0,
    "underlined": []
@@ -1007,7 +1022,7 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "uncertain",
    "conclusion": true,
    "qno": "1B",
    "words": 225,

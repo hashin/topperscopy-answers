@@ -39,7 +39,7 @@
    }
   },
   "3": {
-   "error": "gave up after retries: network: fetch failed, network: fetch failed, network: fetch failed, network: fetch failed"
+   "error": "gave up after retries: timeout, timeout, timeout, HTTP 503"
   },
   "4": {
    "ms": 215611,
@@ -528,7 +528,7 @@
    }
   },
   "15": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, HTTP 503"
+   "error": "gave up after retries: timeout, timeout, timeout, HTTP 503"
   },
   "16": {
    "ms": 239062,
@@ -784,7 +784,7 @@
    }
   },
   "22": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, network: fetch failed, network: fetch failed"
+   "error": "gave up after retries: timeout, timeout, HTTP 503, timeout"
   },
   "23": {
    "ms": 263521,
@@ -1140,7 +1140,7 @@
    }
   },
   "32": {
-   "error": "gave up after retries: network: fetch failed, network: fetch failed, network: fetch failed, network: fetch failed"
+   "error": "gave up after retries: timeout, HTTP 503, timeout, HTTP 503"
   },
   "33": {
    "ms": 165416,
@@ -1227,7 +1227,72 @@
    }
   },
   "35": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, HTTP 503"
+   "ms": 92567,
+   "inTok": 878,
+   "outTok": 383,
+   "thinkTok": 2101,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Judiciary is one of the most important organs of Indian State"
+       },
+       {
+        "k": "para",
+        "text": "However, it is at __crossroads__ today because of various problems"
+       },
+       {
+        "k": "para",
+        "text": "Most prominent problem is of __increasing pendency of cases__."
+       },
+       {
+        "k": "para",
+        "text": "More than 3.5 crore cases are pending across courts"
+       },
+       {
+        "k": "heading",
+        "text": "Reasons"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       740,
+       155,
+       895,
+       885
+      ],
+      "kind": "flowchart",
+      "caption": "Reasons for judicial pendency",
+      "labels": [
+       "Low number of judges",
+       "Low number of appointments",
+       "Vacancy of Judges"
+      ],
+      "mermaid": "graph TD\n  A[Low number of judges] --> B[Low number of appointments]\n  B --> C[Vacancy of Judges]",
+      "file": {
+       "key": "f/3f3b41e835265b43b17e.png",
+       "w": 682,
+       "h": 218,
+       "bytes": 5952
+      }
+     }
+    ]
+   }
   },
   "36": {
    "ms": 189495,
@@ -1393,7 +1458,7 @@
    }
   },
   "40": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, timeout, timeout, timeout"
   },
   "41": {
    "ms": 61540,
@@ -1435,7 +1500,7 @@
    }
   },
   "42": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, timeout, HTTP 503, HTTP 503"
   },
   "43": {
    "ms": 89151,
@@ -1536,7 +1601,42 @@
    }
   },
   "46": {
-   "error": "gave up after retries"
+   "ms": 147472,
+   "inTok": 889,
+   "outTok": 217,
+   "thinkTok": 1878,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Constitution of India is a blend of __flenibility__ & __rigidity__"
+       },
+       {
+        "k": "heading",
+        "text": "Various typper of Amendments"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Simple Majority__",
+         "Not considered as Amendment as per Article 368",
+         "Requires simple majority (50%. present and voting)",
+         "Ex. Formation of new states, official language"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "47": {
    "ms": 107231,
@@ -1725,10 +1825,10 @@
    }
   },
   "52": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: timeout, timeout, HTTP 503, timeout"
   },
   "53": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, HTTP 503"
   },
   "54": {
    "ms": 39153,
@@ -1762,15 +1862,77 @@
    }
   },
   "55": {
-   "error": "gave up after retries"
+   "ms": 79374,
+   "inTok": 877,
+   "outTok": 225,
+   "thinkTok": 1940,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Article 123 deals with the __promulgation of Ordinances by the President__."
+       },
+       {
+        "k": "heading",
+        "text": "Features"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Power of an __Act passed by the Parliament__",
+         "Temporary __law__.",
+         "Can be passed only when one or both __houses of Parliament are__ not in session",
+         "Helps to increase ease of __governance__ $\\rightarrow$ Usage of quick laws"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "56": {
    "ms": 62178,
    "inTok": 879,
    "outTok": 218,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\n \"kind\": \"answer\",\n \"segments\": [\n   {\n    \"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\n       \"k\": \"heading\",\n       \"text\": \"Limitations\"\n      },\n      {\n       \"k\": \"bullets\",\n       \"items\": [\n         \"Against __Doctrine of separation of powers__.\",\n         \"__Subject to Judicial Review__\\n$\\hookrightarrow$ Ground of malafide\\nEg. DC Wadhwa case, Cooper case\",\n         \"Ordinances can be __made only on Union list__\",\n         \"Ordinance cannot take away or __abridge fundamental rights__\",\n         \"It needs to be passed by both the Houses within __6 weeks__ of reassembly.\"\n       ]\n      }\n    ],\n    \"role_first\": null,\n    \"role_last\": null\n   }\n  ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Limitations"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Against __Doctrine of separation of powers__.",
+         "__Subject to Judicial Review__\n$\\hookrightarrow$ Ground of malafide\nEg. DC Wadhwa case, Cooper case",
+         "Ordinances can be __made only on Union list__",
+         "Ordinance cannot take away or __abridge fundamental rights__",
+         "It needs to be passed by both the Houses within __6 weeks__ of reassembly."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   },
+   "rescued": true
   },
   "57": {
    "ms": 195538,

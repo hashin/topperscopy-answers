@@ -86,10 +86,76 @@
    }
   },
   "5": {
-   "error": "gave up after retries"
+   "ms": 58835,
+   "inTok": 889,
+   "outTok": 86,
+   "thinkTok": 455,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Legislative Council can be created in a state."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "6": {
-   "error": "gave up after retries"
+   "ms": 109725,
+   "inTok": 933,
+   "outTok": 362,
+   "thinkTok": 1750,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Article 3 of the Indian Constitution provides that the Union Parliament will have the power to create, abolish or alter the boundaries of a State."
+       },
+       {
+        "k": "heading",
+        "text": "Apprehension of States in this respect of Article 3 $\\rightarrow$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) __Insecurity__: State Governments feel very insecure and bounded by the powers enshrined in Article 3.",
+         "(b) __Independence__: India is a Federal Country, where ideally the States should be free & sovereign to run their Gover- meat under the larger Union of India.",
+         "(c) __Raises__ - The Govt of India may have a bias against the Opposition Party ruled states & thus it may take the revenge by tinkering with Article 3."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Positives of Articles 3 $\\rightarrow$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) India is a Union of States & hence the Union needs to be stronger to Control & coordinate with the States."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "7": {
    "ms": 90415,
@@ -291,28 +357,13 @@
    }
   },
   "13": {
-   "ms": 300408,
-   "inTok": 888,
-   "outTok": 0,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "text": ""
+   "error": "gave up after retries: HTTP 503, timeout, HTTP 503, HTTP 503"
   },
   "14": {
-   "ms": 520670,
-   "inTok": 888,
-   "outTok": 0,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "text": ""
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, HTTP 503"
   },
   "15": {
-   "ms": 990782,
-   "inTok": 915,
-   "outTok": 0,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "text": ""
+   "error": "gave up after retries: HTTP 503, timeout, HTTP 503, timeout"
   },
   "16": {
    "ms": 267516,
@@ -467,7 +518,7 @@
    }
   },
   "21": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: timeout, timeout, HTTP 503, HTTP 503"
   },
   "22": {
    "ms": 124159,
@@ -883,7 +934,7 @@
    }
   },
   "36": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, HTTP 503, timeout, HTTP 503"
   },
   "37": {
    "ms": 223740,
@@ -1046,7 +1097,7 @@
    }
   },
   "42": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: timeout, HTTP 503, HTTP 503, timeout"
   },
   "43": {
    "ms": 43599,
@@ -1084,15 +1135,19 @@
    }
   },
   "44": {
-   "error": "gave up after retries"
+   "ms": 51147,
+   "inTok": 888,
+   "outTok": 22,
+   "thinkTok": 170,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
   },
   "45": {
-   "ms": 766819,
-   "inTok": 899,
-   "outTok": 0,
-   "finish": "MAX_TOKENS",
-   "error": "unparseable reply",
-   "text": ""
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, timeout"
   },
   "46": {
    "ms": 48730,
@@ -1174,10 +1229,10 @@
    }
   },
   "49": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, HTTP 503, timeout, timeout"
   },
   "50": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, HTTP 503"
   },
   "51": {
    "ms": 98759,

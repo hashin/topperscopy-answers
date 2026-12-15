@@ -3,7 +3,37 @@
  "cid": "1msamms2mq",
  "pages": {
   "3": {
-   "error": "gave up after retries"
+   "ms": 45846,
+   "inTok": 869,
+   "outTok": 234,
+   "thinkTok": 570,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Equatorial regions are endowed with rich tropical rainforests which supplies good quality hardwood. However, the logged woods are not commercially used in these regions, rather they are exported to developed nations."
+       },
+       {
+        "k": "para",
+        "text": "The lumbering industry has not been properly developed in these regions because of lack of capital, lack of appropriate technology and expertise. These regions are among the developing countries or even the least developed countries."
+       },
+       {
+        "k": "para",
+        "text": "Plantation Agriculture should not be introduced in equatorial regions as they it will result in widescale deforestation"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "4": {
    "ms": 66335,
@@ -73,10 +103,10 @@
    }
   },
   "7": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, HTTP 503"
   },
   "8": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, HTTP 503"
   },
   "9": {
    "ms": 129425,
@@ -310,7 +340,7 @@
    }
   },
   "17": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503, timeout"
   },
   "18": {
    "ms": 101253,
@@ -1305,7 +1335,7 @@
    }
   },
   "51": {
-   "error": "gave up after retries"
+   "error": "gave up after retries: HTTP 503, timeout, timeout, timeout"
   },
   "52": {
    "ms": 87632,
@@ -1332,7 +1362,16 @@
    }
   },
   "53": {
-   "error": "gave up after retries"
+   "ms": 38457,
+   "inTok": 891,
+   "outTok": 22,
+   "thinkTok": 94,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
   },
   "54": {
    "ms": 198139,
@@ -1397,7 +1436,16 @@
    }
   },
   "56": {
-   "error": "gave up after retries"
+   "ms": 36318,
+   "inTok": 891,
+   "outTok": 22,
+   "thinkTok": 137,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
   },
   "57": {
    "ms": 61101,

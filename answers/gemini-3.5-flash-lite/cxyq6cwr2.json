@@ -8,16 +8,7 @@
  "source": "VisionIAS",
  "model": "gemini-3.5-flash-lite",
  "pages": 52,
- "unreadPages": [
-  3,
-  13,
-  17,
-  23,
-  38,
-  42,
-  47,
-  49
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -26,9 +17,33 @@
    "limit": 150,
    "startPage": 3,
    "pages": [
+    3,
     4
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Archaeological Survey of India (ASI), is a __Statutory body__ under __Ministry of Culture__, formed for scientifically protect national monuments.",
+     "p": 3
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 3
+    },
+    {
+     "k": "heading",
+     "text": "Challenges.",
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Quantum__- As per Niti aayog, India has more than __5 lakh heritage sites__ in India.",
+      "Political interference - Due to populism, & communal vote bank polities ASI"
+     ],
+     "p": 3
+    },
     {
      "k": "bullets",
      "items": [
@@ -56,13 +71,41 @@
      "p": 4
     }
    ],
-   "figs": [],
-   "link": "gap",
+   "figs": [
+    {
+     "page": 3,
+     "kind": "flowchart",
+     "caption": "Flowchart showing the role of ASI",
+     "labels": [
+      "Role",
+      "Help states and government forming policies regarding monuments & cultural heritage.",
+      "Perform on site and off site experiments to gather information about monuments.",
+      "raise awareness about importance of monuments.",
+      "ensure sanctity of monuments is in maintained."
+     ],
+     "mermaid": "graph TD;\nA[Role] --> B[Help states and government forming policies regarding monuments & cultural heritage.];\nA --> C[Perform on site and off site experiments to gather information about monuments.];\nA --> D[raise awareness about importance of monuments.];\nA --> E[ensure sanctity of monuments is in maintained.];",
+     "file": "f/699f5f2976d63c94eb7b.png",
+     "box": [
+      386,
+      96,
+      597,
+      792
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
    "conclusion": true,
-   "words": 85,
+   "words": 130,
    "illegible": 1,
    "unsure": 1,
-   "underlined": []
+   "underlined": [
+    "Statutory body",
+    "Ministry of Culture",
+    "Quantum",
+    "5 lakh heritage sites"
+   ]
   },
   {
    "i": 1,
@@ -478,9 +521,37 @@
    "limit": 150,
    "startPage": 13,
    "pages": [
+    13,
     14
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "India has world's 3 largest number of dams, after US & China. They are very important for India socio-economic context. Eg. Tehri (UK).",
+     "p": 13
+    },
+    {
+     "k": "heading",
+     "text": "Challenges to Dam Safety",
+     "p": 13
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Political - Political Strife between State-state, entre-state eg. Mullaperiyar dam issue between Kerala & Tamil Nadu.",
+      "Technical - Ageing. Dams are designed only for 100 yrs, and after that they lose strength due to thermal expansion. &",
+      "Lack of real time forecasting systems.",
+      "Dam Safety organisation lacks manpower."
+     ],
+     "p": 13
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Ecological - Siltation decreases capacity, deforestation."
+     ],
+     "p": 13
+    },
     {
      "k": "bullets",
      "items": [
@@ -510,9 +581,11 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "6",
+   "intro": true,
    "conclusion": true,
-   "words": 87,
+   "words": 165,
    "illegible": 0,
    "unsure": 1,
    "underlined": [
@@ -554,6 +627,7 @@
    "pages": [
     15,
     16,
+    17,
     18
    ],
    "blocks": [
@@ -606,6 +680,30 @@
      "p": 16
     },
     {
+     "k": "para",
+     "text": "Social mobility, as per __Pitrim Sorokin__, refers to trasaction of Humauss [?humans] or individuals, social groups, objects or values of human creation from one social strata to another.",
+     "p": 17
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 17
+    },
+    {
+     "k": "heading",
+     "text": "Relationship with equality,",
+     "p": 17
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Social mobility is an avenue to attain equality. The very existence of mobility shows existence presence of equality and meritocentric Society.",
+      "__Equality of opportunities__ is a __precondition__ for mobility. It ensures tools of mobility are accessible to all.",
+      "However, equality of outcomes does not promote mobility, thus __equity__ is more important for mobility."
+     ],
+     "p": 17
+    },
+    {
      "k": "heading",
      "text": "$\\rightarrow$ __Impediments.__",
      "p": 18
@@ -648,15 +746,33 @@
       608,
       818
      ]
+    },
+    {
+     "page": 17,
+     "kind": "flowchart",
+     "caption": "Flowchart showing types of social mobility: Vertical and Horizontal",
+     "labels": [
+      "Social mobility",
+      "Vertical",
+      "Horizontal"
+     ],
+     "mermaid": "graph TD\n    A[Social mobility] --> B[Vertical]\n    A --> C[Horizontal]",
+     "file": "f/063ac7f8e4759119794a.png",
+     "box": [
+      390,
+      196,
+      477,
+      825
+     ]
     }
    ],
-   "link": "gap",
+   "link": "uncertain",
    "qno": "7",
    "intro": true,
    "conclusion": true,
-   "words": 218,
+   "words": 302,
    "illegible": 1,
-   "unsure": 1,
+   "unsure": 2,
    "underlined": [
     "Political",
     "Panchamrita",
@@ -669,6 +785,10 @@
     "aim",
     "sustainable",
     "development",
+    "Pitrim Sorokin",
+    "Equality of opportunities",
+    "precondition",
+    "equity",
     "Impediments.",
     "Poverty.",
     "education",
@@ -853,10 +973,43 @@
    "limit": 250,
    "startPage": 23,
    "pages": [
+    23,
     24,
     25
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Art and religion, forming the keystone of Indian culture have a unique relation, whereby both influence both in some way or another.",
+     "p": 23
+    },
+    {
+     "k": "heading",
+     "text": "Art is religion:",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Bharat Muni's Natyashastra mentions a high reverence to dance and other art forms, calling it sacred.",
+      "Abul Fazl calls painting as means to communicate to God.",
+      "Just like a religion, every __art-forms__ have __set of sacred codes__, a __Guru-Shishya parampara__ that can't be negated."
+     ],
+     "p": 23
+    },
+    {
+     "k": "heading",
+     "text": "Religion is art.",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Religious elements__ since palaeolithic age have been __central elements__ of __art-forms__.",
+      "__Religious__ messages uses art forms like __stta__ music, dance etc to preach the"
+     ],
+     "p": 23
+    },
     {
      "k": "para",
      "text": "idea of God.",
@@ -925,12 +1078,22 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "11",
+   "intro": true,
    "conclusion": true,
-   "words": 180,
+   "words": 279,
    "illegible": 2,
    "unsure": 1,
    "underlined": [
+    "art-forms",
+    "set of sacred codes",
+    "Guru-Shishya parampara",
+    "Religious elements",
+    "central elements",
+    "art-forms",
+    "Religious",
+    "stta",
     "Gr",
     "Saracenic",
     "Rajasthani",
@@ -1385,10 +1548,30 @@
    "limit": 250,
    "startPage": 38,
    "pages": [
+    38,
     39,
     40
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "__Cross border flood management__ refers to a bilateral and multilateral cooperation on transborder rivers. (eg. Brahmaputra, Indus) ensuring sustain-able flood mitigation.",
+     "p": 38
+    },
+    {
+     "k": "heading",
+     "text": "⇒ Need for India",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Brahmaputra, coming from _china_, have downstream impact on India, and every year Assam and nearby region faces flood due to poor information dissemination.",
+      "Most of the Himalayan rivers comes from Nepal into India, and causes widespread devastation eg. Kosi - called _sorrow of Bihar_ too has source in Nepal.",
+      "__Bilateral relations with neighbours__ - eg. Teesta, & Padma issues with"
+     ],
+     "p": 38
+    },
     {
      "k": "para",
      "text": "Bangladesh are influencing diplomatic relations.",
@@ -1454,12 +1637,16 @@
      ]
     }
    ],
-   "link": "gap",
+   "link": "ok",
+   "qno": "16",
+   "intro": true,
    "conclusion": true,
-   "words": 92,
+   "words": 174,
    "illegible": 1,
    "unsure": 0,
    "underlined": [
+    "Cross border flood management",
+    "Bilateral relations with neighbours",
     "Security",
     "Turning crisis into opportunity",
     "Institutional Support",
@@ -1480,6 +1667,7 @@
    "startPage": 41,
    "pages": [
     41,
+    42,
     43
    ],
    "blocks": [
@@ -1506,6 +1694,30 @@
     {
      "k": "bullets",
      "items": [
+      "events like __Earthquake__, __Tsunami__, too affect __water table__ level."
+     ],
+     "p": 42
+    },
+    {
+     "k": "heading",
+     "text": "Short-sighted government policies.",
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Farm subsidies__ → on __electricity__- due to which more and more ground water is being exhausted.",
+      "→ on __fertilisers__ - excessive use of these needs to be accompanied by water.",
+      "→ on seeds - HYV seeds, introduced in Green revolution, __needs more water__.",
+      "__MSP__ policies - disproportionately favour water intensive crops eg. __rice__ (1 kg rice cultivation in India needs 3000 litres).",
+      "__Virtual water__ - India is a virtual water surplus countries i.e. our __trade__ includes water intensive goods.",
+      "__Unequal distribution__ - Areas like __Vidharbha__ and __Saurashtra__ are bearing governance neglect."
+     ],
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
       "__National water policy__ is now outdated and still haven't been updated.",
       "__energy intensive economy__-needs too much water.",
       "Industrial policy is unable to implement ZLD (zero liquid discharge). In order to attract more foreign companies in Make in India, govt administration is lenient on ecological laws.",
@@ -1521,11 +1733,11 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "17",
    "intro": true,
    "conclusion": true,
-   "words": 175,
+   "words": 272,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -1536,6 +1748,20 @@
     "as geo-climatic phenomenon:",
     "water evaporation",
     "68%",
+    "Earthquake",
+    "Tsunami",
+    "water table",
+    "Farm subsidies",
+    "electricity",
+    "fertilisers",
+    "needs more water",
+    "MSP",
+    "rice",
+    "Virtual water",
+    "trade",
+    "Unequal distribution",
+    "Vidharbha",
+    "Saurashtra",
     "National water policy",
     "energy intensive economy",
     "ROs"
@@ -1695,9 +1921,42 @@
    "limit": 250,
    "startPage": 47,
    "pages": [
-    48
+    47,
+    48,
+    49
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Secularism in India, as per Rojeev Bhargava, is a '__principled distance__' between State and religion. It is different from western secularism.",
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "Constitutionally professed Secularism.",
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Preamble__ of India explicitly mentions India as a Secular country",
+      "It allows freedom based on '__Sarva dharma sambhav__' i.e. coexistence of all religions.",
+      "__non-biasedness__ of state towards any religion and __freedom of religion__ to all $\\{$, as per Ar. 19."
+     ],
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "Secularism in Practice.",
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Rising __Hindutva__ ideology and __right wing politics__ is allegedly biased towards Hinduism."
+     ],
+     "p": 47
+    },
     {
      "k": "bullets",
      "items": [
@@ -1708,15 +1967,43 @@
       "State based __religious intolerance__ and __pogroms, hate speech__ etc. too on a rise."
      ],
      "p": 48
+    },
+    {
+     "k": "para",
+     "text": "However, Indian secularism is still not all gone.",
+     "p": 49
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "most of political clamours are by and large __vote bank political algorithm__ and also most political parties don't adhure to such ideology.",
+      "__civil society of India__ is still by and large secular.",
+      "Non-election phases of see __political parties & state__ adhering to secular principles. eg. PMJAY, PMAY. etc. has most of muslim beneficiaries."
+     ],
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "Therefore, need of the hour is to rectify political opportunism that tends to make it appear __secularism__ is diluting, as deep down __secularism__ is very fabric of Indian Society and still intact.",
+     "p": 49
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "19",
+   "intro": true,
    "conclusion": true,
-   "words": 104,
+   "words": 277,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "principled distance",
+    "Preamble",
+    "Sarva dharma sambhav",
+    "non-biasedness",
+    "freedom of religion",
+    "Hindutva",
+    "right wing politics",
     "Triple Talaq",
     "islamophobic",
     "latest",
@@ -1725,7 +2012,12 @@
     "secular",
     "religious minority",
     "religious intolerance",
-    "pogroms, hate speech"
+    "pogroms, hate speech",
+    "vote bank political algorithm",
+    "civil society of India",
+    "political parties & state",
+    "secularism",
+    "secularism"
    ]
   },
   {

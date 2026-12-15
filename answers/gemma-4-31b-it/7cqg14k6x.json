@@ -9,14 +9,10 @@
  "model": "gemma-4-31b-it",
  "pages": 46,
  "unreadPages": [
-  3,
   4,
   21,
-  24,
-  27,
   28,
   29,
-  31,
   39,
   42,
   44
@@ -28,14 +24,68 @@
    "marks": null,
    "limit": 150,
    "startPage": 3,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    3
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Microcredit refers to providing loans to __small farmers__, and __merchants__ without __collaterals__ or elaborate demands.",
+     "p": 3
+    },
+    {
+     "k": "para",
+     "text": "Are microcredits effective?",
+     "p": 3
+    },
+    {
+     "k": "heading",
+     "text": "YES",
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ agricultural sector had boomed although marginally till recently, was the only sector that had __positive growth rate__ amid COVID-19",
+      "$\\rightarrow$ Increased __financial inclusion__",
+      "$\\rightarrow$ credit now available to previously ineligible citizens."
+     ],
+     "p": 3
+    },
+    {
+     "k": "heading",
+     "text": "NO",
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ collateral free $\\Rightarrow$ risky loans",
+      "$\\rightarrow$ lack of __financial literacy__",
+      "$\\rightarrow$ lack of trust in __financial system__ to avail credit",
+      "$\\rightarrow$ Digital divide",
+      "$\\rightarrow$ NO surplus to save or invest even after credit availability"
+     ],
+     "p": 3
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 88,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "small farmers",
+    "merchants",
+    "collaterals",
+    "positive growth rate",
+    "financial inclusion",
+    "financial literacy",
+    "financial system"
+   ]
   },
   {
    "i": 1,
@@ -718,6 +768,7 @@
    "startPage": 23,
    "pages": [
     23,
+    24,
     25
    ],
    "blocks": [
@@ -744,6 +795,22 @@
       "Income-tax filing, GSTN compliance and MCA-21 filing has all been"
      ],
      "p": 23
+    },
+    {
+     "k": "para",
+     "text": "proven to increase __ease of access__ to services and contributed to valuable hours saved from long ques and comption",
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(4) __Fast-track grievance redresnal portals__ like CP-GRAMS has made citizens even of lowest ring to trust the govt.",
+      "(5) __Startup India__ scheme aimed at entrepreneurship and industries have brought to the foray, thousands of earlier deposed youth. (due to lack of support)",
+      "(6) __Assemble in India__ scheme - has created new employment oppustunitiz available to skilled and semi skilled workers of the country.",
+      "(7) __Digital literacy programs__ like the __National Strategy for financial education__ (NSFE) has created __awareness__ about investments, insurance and pensions amongst the common man.",
+      "(8) __cheapest mobile data__ in the world is provided by India, this has created a"
+     ],
+     "p": 24
     },
     {
      "k": "para",
@@ -782,11 +849,11 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "12",
    "intro": true,
    "conclusion": true,
-   "words": 191,
+   "words": 313,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -794,6 +861,14 @@
     "social",
     "educational",
     "technological",
+    "ease of access",
+    "Fast-track grievance redresnal portals",
+    "Startup India",
+    "Assemble in India",
+    "Digital literacy programs",
+    "National Strategy for financial education",
+    "awareness",
+    "cheapest mobile data",
     "Direct Benefit Transfers",
     "taegeting",
     "unworthy beneficiaries",
@@ -814,7 +889,8 @@
    "limit": 250,
    "startPage": 26,
    "pages": [
-    26
+    26,
+    27
    ],
    "blocks": [
     {
@@ -846,13 +922,51 @@
       "$\\rightarrow$ High Capital- output ratio"
      ],
      "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "lower credit ratings",
+      "__COVID - 19__ pandemic and subsequent lockdown."
+     ],
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "How will the __fiscal stimulus__ help ?",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① improve consumption demand",
+      "② Reducing interest-rates will help __disburse__ more credit",
+      "③ Instill confidence in foreign investors by relaxing __FDI norms__",
+      "④ Increase __exports and imports__ by relaxing __customs duty__ and __excise duty__.",
+      "⑤ Higher demand will drive up __MSP__ and render revenue for farmers.",
+      "⑥ credit availability to corporates will"
+     ],
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Caveats for __Fiscal stimulus__",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "- Economic Survey 2019-20 noted that that created exacerbated __fiscal deficit__",
+      "- __fiscal profligacy__"
+     ],
+     "p": 27
     }
    ],
    "figs": [],
    "link": "gap",
    "qno": "13",
    "intro": true,
-   "words": 94,
+   "words": 173,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -862,7 +976,18 @@
     "demand and growth",
     "Why the talk of a fiscal stimulus ?",
     "world economy",
-    "de-globalisation"
+    "de-globalisation",
+    "COVID - 19",
+    "fiscal stimulus",
+    "disburse",
+    "FDI norms",
+    "exports and imports",
+    "customs duty",
+    "excise duty",
+    "MSP",
+    "Fiscal stimulus",
+    "fiscal deficit",
+    "fiscal profligacy"
    ]
   },
   {
@@ -872,7 +997,8 @@
    "limit": 250,
    "startPage": 29,
    "pages": [
-    30
+    30,
+    31
    ],
    "blocks": [
     {
@@ -898,11 +1024,37 @@
       "⑤ __crony-capitalism and anti-competition__ if private players become \"Too big to fail?\""
      ],
      "p": 30
+    },
+    {
+     "k": "heading",
+     "text": "__Way Ahead__",
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "For PPP model in Railways to succeed the following can be done",
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1) __Hybrid annuity model__",
+      "2) __Regulae performance and quality audits__",
+      "3) __govt. can put \"caps\" on fares, ticket and concessions can be mandatory__",
+      "4) __Establish an independent grievance redresnal portal with Ministry of Railways__"
+     ],
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "with __8.5 billion passengers in a year__, the Railway is a __humongous entity providing service to the poorest of the poor too, hence any modernisation must be judiciously implemented__",
+     "p": 31
     }
    ],
    "figs": [],
    "link": "gap",
-   "words": 77,
+   "conclusion": true,
+   "words": 155,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -912,7 +1064,14 @@
     "substandard infrastructure",
     "environment regulations",
     "inclusiveness and social welfare",
-    "crony-capitalism and anti-competition"
+    "crony-capitalism and anti-competition",
+    "Way Ahead",
+    "Hybrid annuity model",
+    "Regulae performance and quality audits",
+    "govt. can put \"caps\" on fares, ticket and concessions can be mandatory",
+    "Establish an independent grievance redresnal portal with Ministry of Railways",
+    "8.5 billion passengers in a year",
+    "humongous entity providing service to the poorest of the poor too, hence any modernisation must be judiciously implemented"
    ]
   },
   {

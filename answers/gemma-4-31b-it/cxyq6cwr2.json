@@ -9,28 +9,17 @@
  "model": "gemma-4-31b-it",
  "pages": 52,
  "unreadPages": [
-  3,
   4,
-  5,
   7,
   9,
-  10,
-  15,
   17,
-  18,
   19,
   20,
-  23,
-  24,
-  26,
-  27,
   31,
   38,
   39,
-  41,
   43,
-  44,
-  46
+  44
  ],
  "answers": [
   {
@@ -39,14 +28,69 @@
    "marks": null,
    "limit": 150,
    "startPage": 3,
-   "pages": [],
-   "blocks": [],
-   "figs": [],
+   "pages": [
+    3
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Archaeological Survey of India (ASI), is a __Statutory body__ under __Ministry of Culture__, formed for __scientifically protect national monuments__.",
+     "p": 3
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 3
+    },
+    {
+     "k": "heading",
+     "text": "$\\Rightarrow$ __challenges__.",
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Quantum- As per Niti aayog, India has more than 5 Lakh Heritage sites in India.",
+      "__Political interference__- Due to populism, & communal vote bank politics ASI"
+     ],
+     "p": 3
+    }
+   ],
+   "figs": [
+    {
+     "page": 3,
+     "kind": "flowchart",
+     "caption": "Role of ASI",
+     "labels": [
+      "Role",
+      "Help states and government forming polives regarding monuments & cultural heritage.",
+      "Performs on-site and off-site experiments to gather information about monuments.",
+      "raise awareness about importance of monuments.",
+      "ensure sanctity of monuments is maintained."
+     ],
+     "mermaid": "graph TD\nRole[Role] --> A[Help states and government forming polives regarding monuments & cultural heritage.]\nRole --> B[Performs on-site and off-site experiments to gather information about monuments.]\nRole --> C[raise awareness about importance of monuments.]\nRole --> D[ensure sanctity of monuments is maintained.]",
+     "file": "f/dd3270363a879a611d78.png",
+     "box": [
+      385,
+      105,
+      688,
+      795
+     ]
+    }
+   ],
    "link": "gap",
-   "words": 0,
+   "qno": "1",
+   "intro": true,
+   "words": 46,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "Statutory body",
+    "Ministry of Culture",
+    "scientifically protect national monuments",
+    "challenges",
+    "Political interference"
+   ]
   },
   {
    "i": 1,
@@ -55,9 +99,42 @@
    "limit": 150,
    "startPage": 5,
    "pages": [
+    5,
     6
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Tribals constitute around 8% of our population and have some __distinct art forms__ including __paintings__, __dance__, __music__ etc, __puppetry__ etc.",
+     "p": 5
+    },
+    {
+     "k": "heading",
+     "text": "$\\Rightarrow$ As an economic resource",
+     "p": 5
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ Some tribal art forms eg. __chenchus__, __gond's__ are very ornate and detailed and aesthetically appealing.",
+      "$\\rightarrow$ These could be brought into __mainstream market__ to capitalise.",
+      "$\\rightarrow$ Particularly, __Western & Eurasian markets__ are could be explored to exports. eg. Pottery, beads, ornaments, paintings, sculptures etc.",
+      "$\\rightarrow$ __Institutions__ could be open to teach these art forms both in domestic & international markets."
+     ],
+     "p": 5
+    },
+    {
+     "k": "heading",
+     "text": "$\\Rightarrow$ Transformation of tribals",
+     "p": 5
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "a) __social__ $\\rightarrow$ Tribal culture would be elated and given due respect."
+     ],
+     "p": 5
+    },
     {
      "k": "bullets",
      "items": [
@@ -104,12 +181,25 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "2",
+   "intro": true,
    "conclusion": true,
-   "words": 106,
+   "words": 206,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "distinct art forms",
+    "paintings",
+    "dance",
+    "music",
+    "puppetry",
+    "chenchus",
+    "gond's",
+    "mainstream market",
+    "Western & Eurasian markets",
+    "Institutions",
+    "social",
     "Generate employment",
     "tourism",
     "cultural exploitation",
@@ -181,14 +271,43 @@
    "marks": null,
    "limit": 150,
    "startPage": 9,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    10
+   ],
+   "blocks": [
+    {
+     "k": "bullets",
+     "items": [
+      "$1^{st}$ action of __Truman doctrine__ - Policy of __containment__.",
+      "manifested Policy of __rolling back communism__ - as massive retaliation by US.",
+      "__UN exposed as a tool of capitalist power__. Since US sent its forces without UN approval.",
+      "china's military strength got worldwide recognition and it increased its ambition which materialized as __Indo china war__.",
+      "India's __NAM got reinforced__ and owing to India's neutral position, it was made chairperson in peace process.",
+      "Perpetual tension between North Korea and South Korea."
+     ],
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Korean war ended without any peace treaty and its repercussions are visible till now at $38^{th}$ parallel. yet, it increased India's __Soft power__ at Global level.",
+     "p": 10
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
+   "conclusion": true,
+   "words": 105,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "Truman doctrine",
+    "containment",
+    "rolling back communism",
+    "UN exposed as a tool of capitalist power",
+    "Indo china war",
+    "NAM got reinforced",
+    "Soft power"
+   ]
   },
   {
    "i": 4,
@@ -406,9 +525,42 @@
    "limit": 150,
    "startPage": 15,
    "pages": [
-    16
+    15,
+    16,
+    18
    ],
    "blocks": [
+    {
+     "k": "heading",
+     "text": "__Carbon compensation depth.__",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "refers to a ground Horizon level marking the Saturation of ground with Green carbon, and carbon seques tued & stored.",
+     "p": 15
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 15
+    },
+    {
+     "k": "heading",
+     "text": "$\\Rightarrow$ __Implications.__",
+     "p": 15
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ __Ecological__ $\\rightarrow$ loss of green carbon",
+      "$\\rightarrow$ more Green House gas emissions.",
+      "$\\rightarrow$ Soil degradation.",
+      "$\\rightarrow$ affects nearby aquatic ecosystem.",
+      "$\\rightarrow$ loss of natural carbon sinks."
+     ],
+     "p": 15
+    },
     {
      "k": "para",
      "text": "$\\rightarrow$ increases climate change.",
@@ -429,21 +581,77 @@
      "k": "para",
      "text": "Therefore, need of hour is to aim __sustainable development__ to correct CCD.",
      "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "Impediments",
+     "p": 18
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Poverty- It blocks tools like __education__, job etc for mobility.",
+      "lack of __social capital__- eg __lower caste__ and __lower class__ face this.",
+      "Elite self recruitment & __Nepotism__ blocks mobility.",
+      "race- 'Hamilton project' Study found Blacks are more prone to remain poor, in USA.",
+      "Political will- eg. impediments in __State Sponsored mobility__ eg. reservation.",
+      "lack of will- eg. Dalits after long trying to get temple entry, started creating own temples.",
+      "Gender - Global Social mobility report identified women have low access to mobility."
+     ],
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "Therefore, goal should be __Social equality__ instead __social mobility__, as latter accepts __Stratifications__ in society.",
+     "p": 18
     }
    ],
-   "figs": [],
+   "figs": [
+    {
+     "page": 15,
+     "kind": "diagram",
+     "caption": "Diagram showing the rise in Carbon Compensation Depth (CCD) due to anthropogenic activities",
+     "labels": [
+      "ccd",
+      "new ccd.",
+      "due to Anthropogenic activities."
+     ],
+     "mermaid": null,
+     "file": "f/5ce0732c80d6517eb069.png",
+     "box": [
+      430,
+      245,
+      620,
+      820
+     ]
+    }
+   ],
    "link": "gap",
+   "qno": "7",
+   "intro": true,
    "conclusion": true,
-   "words": 86,
+   "words": 233,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "Carbon compensation depth.",
+    "Implications.",
+    "Ecological",
     "Political",
     "Panchamrit",
     "Economic",
     "Social",
     "Energy",
-    "sustainable development"
+    "sustainable development",
+    "education",
+    "social capital",
+    "lower caste",
+    "lower class",
+    "Nepotism",
+    "State Sponsored mobility",
+    "Social equality",
+    "social mobility",
+    "Stratifications"
    ]
   },
   {
@@ -556,9 +764,78 @@
    "limit": 250,
    "startPage": 23,
    "pages": [
+    23,
+    24,
     25
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Art and religion, forming the Keystone of Indian culture have a unique relation, whereby both influence both in some way or another.",
+     "p": 23
+    },
+    {
+     "k": "heading",
+     "text": "$\\Rightarrow$ __Art is religion.__",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ Bharat Muni's Natya shastra.. mentions a high reverence to dance and other art forms, calling it sacred.",
+      "$\\rightarrow$ Abul Fazl, calls Painting as means to communicate to God.",
+      "$\\rightarrow$ Just like a religion, every art-forms have set of sacred codes, a Guru-Shishya parampara that cannot be negated."
+     ],
+     "p": 23
+    },
+    {
+     "k": "heading",
+     "text": "$\\Rightarrow$ __Religion is art.__",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ Religious elements since palaeolithic age have been central elements of art forms.",
+      "$\\rightarrow$ Religious messages uses art forms like music, dance etc to preach the"
+     ],
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "idea of god.",
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "$\\rightarrow$ Art forms too have been segrotated on religious lines eg. Gandhara art of Buddhism, Saracenic art of Islam",
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "$\\Rightarrow$ __Impacts of various religions on art.__",
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "a) __Hinduism__",
+      "$\\rightarrow$ carnatic music emuged by impact of Bhakti movement:",
+      "$\\rightarrow$ various dance forms developed under temple patronages - eg. __Bharatnatyam__, __Mohiniattom__",
+      "$\\rightarrow$ __Mathura & school__, __Sarnath school__ of sculpture inspired from Buddhist Hinduism",
+      "$\\rightarrow$ __Rajasthani school of paintings__ by & large revolve around Lord krishna. eg. Kishangarh's Bani thami",
+      "$\\rightarrow$ __Nagara style of temple architecture__, Rajasthani architecture depicts Hindu elements."
+     ],
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "b) __Buddhism__",
+      "$\\rightarrow$ __Pala school of Painting__ followed Buddha's Precepts eg. using leaves to avoid killing."
+     ],
+     "p": 24
+    },
     {
      "k": "bullets",
      "items": [
@@ -599,12 +876,26 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "11",
+   "intro": true,
    "conclusion": true,
-   "words": 81,
+   "words": 291,
    "illegible": 1,
    "unsure": 0,
    "underlined": [
+    "Art is religion.",
+    "Religion is art.",
+    "Impacts of various religions on art.",
+    "Hinduism",
+    "Bharatnatyam",
+    "Mohiniattom",
+    "Mathura & school",
+    "Sarnath school",
+    "Rajasthani school of paintings",
+    "Nagara style of temple architecture",
+    "Buddhism",
+    "Pala school of Painting",
     "Jainism",
     "Islam"
    ]
@@ -616,9 +907,60 @@
    "limit": 250,
    "startPage": 26,
    "pages": [
+    26,
+    27,
     28
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Indian National congress(INC) in its formative years was cynic about supporting working class movement due to many factors.",
+     "p": 26
+    },
+    {
+     "k": "heading",
+     "text": "Reasons for organisational apathy.",
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ Moderates didn't want to create a division in national movement on class.",
+      "$\\rightarrow$ They differentiated between British owned factories & Indian owned factories",
+      "$\\rightarrow$ did not support Indian factories out 1881 & 1891.",
+      "$\\rightarrow$ Believed in modernising mission of __Brit__."
+     ],
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow$ Despite this working class participated in nationalist movements.",
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ 1905 Swadeshi movement :- working"
+     ],
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "class organised itself and participated in strikes, hartals, also attempt took a failed attempt to form Trade Union",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\hookrightarrow$ Biggest Strike organised in Bengal after Tilak's arrest.",
+      "$\\rightarrow$ __World war I__ - getting reenergized by __Russian revolution__, war time miseries and ILO formation, working class actively participated in various movements eg - __Rowlatt Satyagraha__.",
+      "$\\hookrightarrow$ Also __Madras labour union__ formed in 1918, led strong movement in Madras.",
+      "$\\rightarrow$ __Non-cooperation__ - They responded positively to Gandhi's call, as seen in __Ahmedabad mill Satyagraha__ & later during Non cooperation movement.",
+      "$\\rightarrow$ __AITUC__ formed in 1920. worked in close contact with __INC__, even during __Constructive work period__.",
+      "$\\rightarrow$ __civil disobedience__ - After Gandhiji's arrest, in __Sholapur__, and other"
+     ],
+     "p": 27
+    },
     {
      "k": "para",
      "text": "areas of Maharashtra, workers called out a largest Strike.",
@@ -640,12 +982,26 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "12",
+   "intro": true,
    "conclusion": true,
-   "words": 85,
+   "words": 272,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "Brit",
+    "World war I",
+    "Russian revolution",
+    "Rowlatt Satyagraha",
+    "Madras labour union",
+    "Non-cooperation",
+    "Ahmedabad mill Satyagraha",
+    "AITUC",
+    "INC",
+    "Constructive work period",
+    "civil disobedience",
+    "Sholapur",
     "congress ministries",
     "Quit India movement",
     "relation between working class & national movement was very dynamic and enriched both"
@@ -984,9 +1340,30 @@
    "limit": 250,
    "startPage": 41,
    "pages": [
+    41,
     42
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "India constitutes __18% of world's population__ and merely __4% of water resources__ and thus __water depletion__ is on rise, due to many factors.",
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "$\\Rightarrow$ __as geo-climatic phenomenon__.",
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "$\\rightarrow$ rise in extreme weather events eg. __heat waves, marine heat waves__, etc. it increases water evaporation disrupt- ing __hydrological cycle__;",
+      "$\\rightarrow$ __Flash droughts__; and __droughts__-- Around __68% of country's area__ is prone to it.",
+      "$\\rightarrow$ __High rainfall variability__. Eg. Jaisalmer cherapunji's one day rainfall is equal to Jaisalmer's annual precipitation.",
+      "$\\rightarrow$ __changing monsoon patterns__ due to natural patterns eg. __Sun spots__ et."
+     ],
+     "p": 41
+    },
     {
      "k": "para",
      "text": "$\\rightarrow$ Events like Earthquake; Tsunamis too affect water table level.",
@@ -1012,10 +1389,24 @@
    ],
    "figs": [],
    "link": "gap",
-   "words": 102,
+   "qno": "17",
+   "intro": true,
+   "words": 193,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "18% of world's population",
+    "4% of water resources",
+    "water depletion",
+    "as geo-climatic phenomenon",
+    "heat waves, marine heat waves",
+    "hydrological cycle",
+    "Flash droughts",
+    "droughts",
+    "68% of country's area",
+    "High rainfall variability",
+    "changing monsoon patterns",
+    "Sun spots",
     "Farm Subsidies",
     "MSP policies",
     "Virtual water",
@@ -1029,7 +1420,8 @@
    "limit": 250,
    "startPage": 44,
    "pages": [
-    45
+    45,
+    46
    ],
    "blocks": [
     {
@@ -1066,6 +1458,16 @@
      "k": "figure",
      "fig": 2,
      "p": 45
+    },
+    {
+     "k": "para",
+     "text": "Inside mantle owing to the residual heat and radioactive energy __convectional currents__ are in operation forming converging and diverging limbs on crust This causes plate tectonics in operation i.e __diversion and conversion of plate__. Thus movement is facilitated by the __aesthenosphere layer__, which allows mobility thereby lithosphere plates moves over it causing plate dynamics.",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "Such movement of plates is major reason of world's relief eg. mountains, valleys etc.",
+     "p": 46
     }
    ],
    "figs": [
@@ -1133,14 +1535,18 @@
     }
    ],
    "link": "gap",
-   "words": 56,
+   "conclusion": true,
+   "words": 125,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
     "oceanic plate",
     "continental plate",
     "Moving of plates.",
-    "aesthenosphere"
+    "aesthenosphere",
+    "convectional currents",
+    "diversion and conversion of plate",
+    "aesthenosphere layer"
    ]
   },
   {

@@ -7,8 +7,65 @@
    "inTok": 1716,
    "outTok": 377,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"1\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Archaeological Survey of India (ASI), is a __Statutory body__ under __Ministry of Culture__, formed for scientifically protect national monuments.\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"heading\", \"text\": \"Challenges.\"},\n      {\"k\": \"bullets\", [\n        \"__Quantum__- As per Niti aayog, India has more than __5 lakh heritage sites__ in India.\",\n        \"Political interference - Due to populism, & communal vote bank polities ASI\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\"box\": [386, 96, 597, 792],\n    \"kind\": \"flowchart\",\n    \"caption\": \"Flowchart showing the role of ASI\",\n    \"labels\": [\"Role\", \"Help states and government forming policies regarding monuments & cultural heritage.\", \"Perform on site and off site experiments to gather information about monuments.\", \"raise awareness about importance of monuments.\", \"ensure sanctity of monuments is in maintained.\"],\n    \"mermaid\": \"graph TD;\\nA[Role] --> B[Help states and government forming policies regarding monuments & cultural heritage.];\\nA --> C[Perform on site and off site experiments to gather information about monuments.];\\nA --> D[raise awareness about importance of monuments.];\\nA --> E[ensure sanctity of monuments is in maintained.];\"\n   }\n ]\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Archaeological Survey of India (ASI), is a __Statutory body__ under __Ministry of Culture__, formed for scientifically protect national monuments."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Challenges."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Quantum__- As per Niti aayog, India has more than __5 lakh heritage sites__ in India.",
+         "Political interference - Due to populism, & communal vote bank polities ASI"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       386,
+       96,
+       597,
+       792
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the role of ASI",
+      "labels": [
+       "Role",
+       "Help states and government forming policies regarding monuments & cultural heritage.",
+       "Perform on site and off site experiments to gather information about monuments.",
+       "raise awareness about importance of monuments.",
+       "ensure sanctity of monuments is in maintained."
+      ],
+      "mermaid": "graph TD;\nA[Role] --> B[Help states and government forming policies regarding monuments & cultural heritage.];\nA --> C[Perform on site and off site experiments to gather information about monuments.];\nA --> D[raise awareness about importance of monuments.];\nA --> E[ensure sanctity of monuments is in maintained.];",
+      "file": {
+       "key": "f/699f5f2976d63c94eb7b.png",
+       "w": 601,
+       "h": 290,
+       "bytes": 13106
+      }
+     }
+    ]
+   },
+   "rescued": true
   },
   "4": {
    "ms": 9031,
@@ -454,12 +511,48 @@
    }
   },
   "13": {
-   "ms": 14618,
+   "ms": 3758,
    "inTok": 1748,
-   "outTok": 265,
+   "outTok": 264,
+   "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"6\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"India has world's 3 [?largest] number of dams. after US & China. They are very important for India socio-economic context. Eg. Tehri (UK).\"},\n      {\"k\": \"heading\", \"text\": \"Challenges to Dam Safety\"},\n      {\"k\": \"bullets\",\n       \"items\": [\n         \"__Political__ - Political Strife between State-state, centre-state eg. Mullaperiyar dam issue between Kerala & Tamil Nadu.\",\n         \"__Technical__ -__Ageing__. Dams are designed only for 100 yrs, and after that they lose strength due to thermal expansion. & \\u2192 lack of real time forecasting systems. \\u2192 Dam Safety organisation lacks __manpower__.\"},\n         \"__Ecological__ - Siltation decreases capacity, deforestation.\"\n       ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India has world's 3 largest number of dams, after US & China. They are very important for India socio-economic context. Eg. Tehri (UK)."
+       },
+       {
+        "k": "heading",
+        "text": "Challenges to Dam Safety"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Political - Political Strife between State-state, entre-state eg. Mullaperiyar dam issue between Kerala & Tamil Nadu.",
+         "Technical - Ageing. Dams are designed only for 100 yrs, and after that they lose strength due to thermal expansion. &",
+         "Lack of real time forecasting systems.",
+         "Dam Safety organisation lacks manpower."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Ecological - Siltation decreases capacity, deforestation."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "14": {
    "ms": 33458,
@@ -614,8 +707,64 @@
    "inTok": 1712,
    "outTok": 346,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"8\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Social mobility, as per __Pitrim Sorokin__, refers to trasaction of Humauss [?humans] or individuals, social groups, objects or values of human creation from one social strata to another.\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"heading\", \"text\": \"Relationship with equality,\"},\n      {\"k\": \"bullets\", [\n        \"Social mobility is an avenue to attain equality. The very existence of mobility shows existence presence of equality and meritocentric Society.\",\n        \"__Equality of opportunities__ is a __precondition__ for mobility. It ensures tools of mobility are accessible to all.\",\n        \"However, equality of outcomes does not promote mobility, thus __equity__ is more important for mobility.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\"box\": [390, 196, 477, 825],\n    \"kind\": \"flowchart\",\n    \"caption\": \"Flowchart showing types of social mobility: Vertical and Horizontal\",\n    \"labels\": [\"Social mobility\", \"Vertical\", \"Horizontal\"],\n    \"mermaid\": \"graph TD\\n    A[Social mobility] --> B[Vertical]\\n    A --> C[Horizontal]\"\n   }\n ]\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Social mobility, as per __Pitrim Sorokin__, refers to trasaction of Humauss [?humans] or individuals, social groups, objects or values of human creation from one social strata to another."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Relationship with equality,"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Social mobility is an avenue to attain equality. The very existence of mobility shows existence presence of equality and meritocentric Society.",
+         "__Equality of opportunities__ is a __precondition__ for mobility. It ensures tools of mobility are accessible to all.",
+         "However, equality of outcomes does not promote mobility, thus __equity__ is more important for mobility."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       390,
+       196,
+       477,
+       825
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing types of social mobility: Vertical and Horizontal",
+      "labels": [
+       "Social mobility",
+       "Vertical",
+       "Horizontal"
+      ],
+      "mermaid": "graph TD\n    A[Social mobility] --> B[Vertical]\n    A --> C[Horizontal]",
+      "file": {
+       "key": "f/063ac7f8e4759119794a.png",
+       "w": 576,
+       "h": 130,
+       "bytes": 4394
+      }
+     }
+    ]
+   },
+   "rescued": true
   },
   "18": {
    "ms": 11441,
@@ -835,8 +984,48 @@
    "inTok": 1727,
    "outTok": 295,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"11\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Art and religion, forming the keystone of Indian culture have a unique relation, whereby both influence both in some way or another.\"},\n      {\"k\": \"heading\", \"text\": \"Art is religion:\"},\n      {\"k\": \"bullets\", [\n        \"Bharat Muni's Natyashastra mentions a high reverence to dance and other art forms, calling it sacred.\",\n        \"Abul Fazl calls painting as means to communicate to God.\",\n        \"Just like a religion, every __art-forms__ have __set of sacred codes__, a __Guru-Shishya parampara__ that can't be negated.\"\n      ]},\n      {\"k\": \"heading\", \"text\": \"Religion is art.\"},\n      {\"k\": \"bullets\", [\n        \"__Religious elements__ since palaeolithic age have been __central elements__ of __art-forms__.\",\n        \"__Religious__ messages uses art forms like __stta__ music, dance etc to preach the\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Art and religion, forming the keystone of Indian culture have a unique relation, whereby both influence both in some way or another."
+       },
+       {
+        "k": "heading",
+        "text": "Art is religion:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Bharat Muni's Natyashastra mentions a high reverence to dance and other art forms, calling it sacred.",
+         "Abul Fazl calls painting as means to communicate to God.",
+         "Just like a religion, every __art-forms__ have __set of sacred codes__, a __Guru-Shishya parampara__ that can't be negated."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Religion is art."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Religious elements__ since palaeolithic age have been __central elements__ of __art-forms__.",
+         "__Religious__ messages uses art forms like __stta__ music, dance etc to preach the"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   },
+   "rescued": true
   },
   "24": {
    "ms": 16991,
@@ -1410,8 +1599,37 @@
    "inTok": 1746,
    "outTok": 236,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"16\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__Cross border flood management__ refers to a bilateral and multilateral cooperation on transborder rivers. (eg. Brahmaputra, Indus) ensuring sustain-able flood mitigation.\"},\n      {\"k\": \"heading\", \"text\": \"⇒ Need for India\"},\n      {\"k\": \"bullets\", [\n        \"Brahmaputra, coming from _china_, have downstream impact on India, and every year Assam and nearby region faces flood due to poor information dissemination.\",\n        \"Most of the Himalayan rivers comes from Nepal into India, and causes widespread devastation eg. Kosi - called _sorrow of Bihar_ too has source in Nepal.\",\n        \"__Bilateral relations with neighbours__ - eg. Teesta, & Padma issues with\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Cross border flood management__ refers to a bilateral and multilateral cooperation on transborder rivers. (eg. Brahmaputra, Indus) ensuring sustain-able flood mitigation."
+       },
+       {
+        "k": "heading",
+        "text": "⇒ Need for India"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Brahmaputra, coming from _china_, have downstream impact on India, and every year Assam and nearby region faces flood due to poor information dissemination.",
+         "Most of the Himalayan rivers comes from Nepal into India, and causes widespread devastation eg. Kosi - called _sorrow of Bihar_ too has source in Nepal.",
+         "__Bilateral relations with neighbours__ - eg. Teesta, & Padma issues with"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   },
+   "rescued": true
   },
   "39": {
    "ms": 16097,
@@ -1556,8 +1774,42 @@
    "inTok": 1727,
    "outTok": 288,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"bullets\", \"items\": [\"events like __Earthquake__, __Tsunami__, too affect __water table__ level.\"]},\n      {\"k\": \"heading\", \"text\": \"Short-sighted government policies.\"},\n      {\"k\": \"bullets\", [\n        \"__Farm subsidies__ → on __electricity__- due to which more and more ground water is being exhausted.\",\n        \"→ on __fertilisers__ - excessive use of these needs to be accompanied by water.\",\n        \"→ on seeds - HYV seeds, introduced in Green revolution, __needs more water__.\",\n        \"__MSP__ policies - disproportionately favour water intensive crops eg. __rice__ (1 kg rice cultivation in India needs 3000 litres).\",\n        \"__Virtual water__ - India is a virtual water surplus countries i.e. our __trade__ includes water intensive goods.\",\n        \"__Unequal distribution__ - Areas like __Vidharbha__ and __Saurashtra__ are bearing governance neglect.\"\n      ]}\n    ],\n    \"role_first\": null,\n    \"role_last\": null}\n ],\n \"figs\": []}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "events like __Earthquake__, __Tsunami__, too affect __water table__ level."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Short-sighted government policies."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Farm subsidies__ → on __electricity__- due to which more and more ground water is being exhausted.",
+         "→ on __fertilisers__ - excessive use of these needs to be accompanied by water.",
+         "→ on seeds - HYV seeds, introduced in Green revolution, __needs more water__.",
+         "__MSP__ policies - disproportionately favour water intensive crops eg. __rice__ (1 kg rice cultivation in India needs 3000 litres).",
+         "__Virtual water__ - India is a virtual water surplus countries i.e. our __trade__ includes water intensive goods.",
+         "__Unequal distribution__ - Areas like __Vidharbha__ and __Saurashtra__ are bearing governance neglect."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   },
+   "rescued": true
   },
   "43": {
    "ms": 15571,
@@ -1764,8 +2016,47 @@
    "inTok": 1730,
    "outTok": 273,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"19\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Secularism in India, as per Rojeev Bhargava, is a '__principled distance__' between State and religion. It is different from western secularism.\"},\n      {\"k\": \"heading\", \"text\": \"Constitutionally professed Secularism.\"},\n      {\"k\": \"bullets\", [\n        \"__Preamble__ of India explicitly mentions India as a Secular country\",\n        \"It allows freedom based on '__Sarva dharma sambhav__' i.e. coexistence of all religions.\",\n        \"__non-biasedness__ of state towards any religion and __freedom of religion__ to all $\\\\{$, as per Ar. 19.\"\n      ]},\n      {\"k\": \"heading\", \"text\": \"Secularism in Practice.\"},\n      {\"k\": \"bullets\", [\n        \"Rising __Hindutva__ ideology and __right wing politics__ is allegedly biased towards Hinduism.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null}\n ],\n \"figs\": []}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Secularism in India, as per Rojeev Bhargava, is a '__principled distance__' between State and religion. It is different from western secularism."
+       },
+       {
+        "k": "heading",
+        "text": "Constitutionally professed Secularism."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Preamble__ of India explicitly mentions India as a Secular country",
+         "It allows freedom based on '__Sarva dharma sambhav__' i.e. coexistence of all religions.",
+         "__non-biasedness__ of state towards any religion and __freedom of religion__ to all $\\{$, as per Ar. 19."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Secularism in Practice."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Rising __Hindutva__ ideology and __right wing politics__ is allegedly biased towards Hinduism."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   },
+   "rescued": true
   },
   "48": {
    "ms": 15764,
@@ -1798,12 +2089,41 @@
    }
   },
   "49": {
-   "ms": 10717,
+   "ms": 8286,
    "inTok": 1700,
-   "outTok": 241,
+   "outTok": 238,
+   "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"However, Indian Secularism is still not all gone.\"},\n      {\"k\": \"bullets\", \"items\": [\"most of political clamours are __by and large vote bank political__ algorithm, and [?the] most political parties don't adhure to such ideology.\"},\n       \"civil __society of India is still__ by and large secular.\",\n       \"Non-election phases of see politral parties & state adhering to __secular principles__. eg. PMJAY, PMAY, etc. has most of Muslim beneficiaries.\"]},\n      {\"k\": \"para\", \"text\": \"Therefore, need of the hour is to rectify political opportunism that tends to make it appear __Secularism__ is diluting, as deep down __Secularism__ is very fabric of Indian __Society__ and still intact.\"}\n    ],\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": []}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, Indian secularism is still not all gone."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "most of political clamours are by and large __vote bank political algorithm__ and also most political parties don't adhure to such ideology.",
+         "__civil society of India__ is still by and large secular.",
+         "Non-election phases of see __political parties & state__ adhering to secular principles. eg. PMJAY, PMAY. etc. has most of muslim beneficiaries."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, need of the hour is to rectify political opportunism that tends to make it appear __secularism__ is diluting, as deep down __secularism__ is very fabric of Indian Society and still intact."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "50": {
    "ms": 16857,
