@@ -10,7 +10,7 @@ This repo is separate from `topperscopy` on purpose. It reads that site's public
 
 50 copies, drawn at random (seed `20261214`), stratified 8 each from GS1–4 and Essay plus 10 optionals (≤ 2 per subject),
 from copies whose questions are already read and whose PDF still downloads. Every page is read by **two models**
-(`gemma-4-26b-a4b-it`, `gemini-3.5-flash-lite`; Gemma 4 31B until Dec 15, when its free endpoint kept answering 503), and a person grades them blind on the review page.
+(`gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`; Gemma 4 31B and 26B until Dec 15, dropped for HTTP 503s, timeouts and 26B thinking without answering), and a person grades them blind on the review page.
 
 | Step | Command | Writes |
 |---|---|---|

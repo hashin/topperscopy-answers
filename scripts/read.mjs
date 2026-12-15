@@ -1,7 +1,7 @@
 // Reads the pilot copies page by page with every model in --models, saves each model's raw reply per copy under
 // raw/<model>/<cid>.json (committed: resumable, and the record of what each model said), crops the figures it boxed to
 // out/f/<hash>.png, and writes a small review image per page to out/p/<cid>/<page>.jpg. `publish` uploads out/.
-//   node scripts/read.mjs [--models gemma-4-26b-a4b-it,gemini-3.5-flash-lite] [--minutes 330] [--copies 50] [--par 4]
+//   node scripts/read.mjs [--models gemini-3.1-flash-lite,gemini-3.5-flash-lite] [--minutes 330] [--copies 50] [--par 4]
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -12,7 +12,7 @@ import { pacer, ask, parseJson } from '../lib/gemini.mjs';
 import { answerPrompt } from '../lib/prompt.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i < 0 ? d : process.argv[i + 1]; };
-const MODELS = arg('models', 'gemma-4-26b-a4b-it,gemini-3.5-flash-lite').split(',');
+const MODELS = arg('models', 'gemini-3.1-flash-lite,gemini-3.5-flash-lite').split(',');
 const DEADLINE = Date.now() + 60000 * +arg('minutes', 330);
 const LIMIT = +arg('copies', 50), PAR = +arg('par', 4);
 const KEY = process.env.GEMINI_API_KEY;
@@ -101,47 +101,75 @@ async function crop(out, png) {
 const MAX_RUNS = 2;
 const todo = rec => !rec || (rec.error && (rec.runs || 1) < MAX_RUNS);
 
-for (const c of sample) {
-  if (Date.now() > DEADLINE || MODELS.every(m => pacers[m].dead)) break;
-  const raws = Object.fromEntries(MODELS.map(m => [m, loadRaw(m, c.cid)]));
-  let pdf, n;
-  try { pdf = await pdfOf(c); n = pageCount(pdf); } catch (e) { console.log(`${c.cid} ${c.topper} ${c.paper}: ${e.message}`); continue; }
-  // Pages before the first question are cover, instructions and marks tables: not read, to save quota.
-  const first = Math.max(1, Math.min(...c.questions.map(q => q.page).filter(Boolean)));
-  const pages = Array.from({ length: n - first + 1 }, (_, k) => first + k);
-  index[c.cid] = { pages: n, first };
-  if (MODELS.every(m => pages.every(p => !todo(raws[m].pages[p]) && !(raws[m].pages[p]?.text && parseJson(raws[m].pages[p].text))))) continue;
-  const png = render(pdf, c.cid, first, n);
-  for (const p of pages) if (png[p]) await reviewImage(png[p], c.cid, p);
-  console.log(`${c.cid} ${c.topper} ${c.paper} (${c.source}): pages ${first}–${n}`);
-
-  await Promise.all(MODELS.map(m => pool(pages.filter(p => png[p] && (todo(raws[m].pages[p]) || raws[m].pages[p]?.text && parseJson(raws[m].pages[p].text))), PAR, async p => {
-    // A reply stored as unparseable may parse now that parseJson repairs more: use it without spending a request.
-    const old = raws[m].pages[p];
-    if (old?.text && parseJson(old.text)) { const out = parseJson(old.text); await crop(out, png[p]); const { error, text, ...rest } = old; raws[m].pages[p] = { ...rest, out, rescued: true }; saveRaw(raws[m]); return; }
-    if (pacers[m].dead) return;
-    const here = c.questions.filter(q => q.page === p);
-    const prev = c.questions.filter(q => q.page && q.page < p).pop();
-    const img = fs.readFileSync(png[p]).toString('base64');
-    const t0 = Date.now();
-    const r = await ask(pacers[m], [{ text: answerPrompt({ paper: c.paper, questionsHere: here, prevQuestion: prev?.text }) }, { inline_data: { mime_type: 'image/png', data: img } }], KEY);
-    const runs = old?.error ? (old.runs || 1) + 1 : 1;
-    if (r.error) { stats[m].failed++; raws[m].pages[p] = { error: r.error, runs }; saveRaw(raws[m]); return; }
-    const parsed = parseJson(r.text);
-    const rec = { ms: Date.now() - t0, inTok: r.usage.promptTokenCount || 0, outTok: r.usage.candidatesTokenCount || 0, thinkTok: r.usage.thoughtsTokenCount || 0, finish: r.finish || null };
-    if (!parsed) Object.assign(rec, { error: 'unparseable reply', runs, text: r.text.slice(0, 4000) });
-    else {
-      rec.out = parsed;
-      await crop(parsed, png[p]);
-    }
-    raws[m].pages[p] = rec; saveRaw(raws[m]);
-    Object.assign(stats[m], { pages: stats[m].pages + 1, inTok: stats[m].inTok + rec.inTok, outTok: stats[m].outTok + rec.outTok });
-  })));
-  fs.writeFileSync('pilot/pages.json', JSON.stringify(index, null, 1));
-  fs.rmSync(path.join(CACHE, 'pg', c.cid), { recursive: true, force: true });
-  // With --publish-every N, assemble and upload after every N copies, so the review page fills in while a 5-hour run goes on.
-  if (EVERY && ++sinceUpload >= EVERY) { sinceUpload = 0; await sub('scripts/assemble.mjs'); await sub('scripts/publish.mjs'); }
+// Each model walks the copies on its own (Dec 15: one copy at a time for both models let a slow Gemma hold Flash-Lite
+// idle for a whole run). A copy is downloaded and rendered once, by whichever model gets there first; its page images
+// are deleted once every model has passed it.
+const prepared = new Map(), passed = new Map();
+function prepare(c) {
+  if (!prepared.has(c.cid)) prepared.set(c.cid, (async () => {
+    let pdf, n;
+    try { pdf = await pdfOf(c); n = pageCount(pdf); } catch (e) { console.log(`${c.cid} ${c.topper} ${c.paper}: ${e.message}`); return null; }
+    // Pages before the first question are cover, instructions and marks tables: not read, to save quota.
+    const first = Math.max(1, Math.min(...c.questions.map(q => q.page).filter(Boolean)));
+    const pages = Array.from({ length: n - first + 1 }, (_, k) => first + k);
+    index[c.cid] = { pages: n, first };
+    const png = render(pdf, c.cid, first, n);
+    for (const p of pages) if (png[p]) await reviewImage(png[p], c.cid, p);
+    console.log(`${c.cid} ${c.topper} ${c.paper} (${c.source}): pages ${first}–${n}`);
+    return { pages, png };
+  })());
+  return prepared.get(c.cid);
 }
+function pass(c) {
+  passed.set(c.cid, (passed.get(c.cid) || 0) + 1);
+  if (passed.get(c.cid) === MODELS.length) fs.rmSync(path.join(CACHE, 'pg', c.cid), { recursive: true, force: true });
+}
+// With --publish-every N, assemble and upload after every N copies a model finishes, one upload at a time.
+let uploading = null;
+async function maybeUpload() {
+  if (!EVERY || ++sinceUpload < EVERY || uploading) return;
+  sinceUpload = 0;
+  fs.writeFileSync('pilot/pages.json', JSON.stringify(index, null, 1));
+  uploading = (async () => { await sub('scripts/assemble.mjs'); await sub('scripts/publish.mjs'); })();
+  await uploading; uploading = null;
+}
+const pending = (raw, p) => todo(raw.pages[p]) || !!(raw.pages[p]?.text && parseJson(raw.pages[p].text));
+
+async function readWith(m) {
+  for (const c of sample) {
+    if (Date.now() > DEADLINE || pacers[m].dead) break;
+    const raw = loadRaw(m, c.cid);
+    // A copy this model has finished is skipped without downloading it (index.json says which pages it has).
+    const known = index[c.cid];
+    if (known && Array.from({ length: known.pages - known.first + 1 }, (_, k) => known.first + k).every(p => !pending(raw, p))) { pass(c); continue; }
+    const got = await prepare(c);
+    if (!got) { pass(c); continue; }
+    const { pages, png } = got;
+    await pool(pages.filter(p => png[p] && pending(raw, p)), PAR, async p => {
+      // A reply stored as unparseable may parse now that parseJson repairs more: use it without spending a request.
+      const old = raw.pages[p];
+      if (old?.text && parseJson(old.text)) { const out = parseJson(old.text); await crop(out, png[p]); const { error, text, ...rest } = old; raw.pages[p] = { ...rest, out, rescued: true }; saveRaw(raw); return; }
+      if (pacers[m].dead) return;
+      const here = c.questions.filter(q => q.page === p);
+      const prev = c.questions.filter(q => q.page && q.page < p).pop();
+      const img = fs.readFileSync(png[p]).toString('base64');
+      const t0 = Date.now();
+      const r = await ask(pacers[m], [{ text: answerPrompt({ paper: c.paper, questionsHere: here, prevQuestion: prev?.text }) }, { inline_data: { mime_type: 'image/png', data: img } }], KEY);
+      const runs = old?.error ? (old.runs || 1) + 1 : 1;
+      if (r.error) { stats[m].failed++; raw.pages[p] = { error: r.error, runs }; saveRaw(raw); return; }
+      const parsed = parseJson(r.text);
+      const rec = { ms: Date.now() - t0, inTok: r.usage.promptTokenCount || 0, outTok: r.usage.candidatesTokenCount || 0, thinkTok: r.usage.thoughtsTokenCount || 0, finish: r.finish || null };
+      if (!parsed) Object.assign(rec, { error: 'unparseable reply', runs, text: r.text.slice(0, 4000) });
+      else { rec.out = parsed; await crop(parsed, png[p]); }
+      raw.pages[p] = rec; saveRaw(raw);
+      Object.assign(stats[m], { pages: stats[m].pages + 1, inTok: stats[m].inTok + rec.inTok, outTok: stats[m].outTok + rec.outTok });
+    });
+    if (Date.now() > DEADLINE) break;   // a copy cut off by the deadline is not passed: its images stay for the next run's model
+    pass(c);
+    await maybeUpload();
+  }
+}
+await Promise.all(MODELS.map(readWith));
 fs.writeFileSync('pilot/pages.json', JSON.stringify(index, null, 1));
 console.log(JSON.stringify(stats));
 for (const m of MODELS) if (pacers[m].dead) console.log(`${m}: day's quota spent — the next run continues`);
