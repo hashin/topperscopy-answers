@@ -10,7 +10,9 @@ import path from 'node:path';
 
 const sample = JSON.parse(fs.readFileSync('pilot/sample.json', 'utf8')).copies;
 const pagesIx = fs.existsSync('pilot/pages.json') ? JSON.parse(fs.readFileSync('pilot/pages.json', 'utf8')) : {};
-const models = fs.existsSync('raw') ? fs.readdirSync('raw') : [];
+// The review page compares two models. raw/ also keeps Gemma 4 31B's reads (dropped Dec 15), which stay out of it.
+const REVIEW = (process.env.REVIEW_MODELS || 'gemini-3.5-flash-lite,gemma-4-26b-a4b-it').split(',');
+const models = (fs.existsSync('raw') ? fs.readdirSync('raw') : []).filter(m => REVIEW.includes(m) || process.env.MOCK);
 const wordsOf = s => (String(s).match(/[A-Za-z0-9]+(?:['’][A-Za-z]+)?/g) || []).length;
 const blockText = b => b.k === 'bullets' ? (b.items || []).join(' ') : b.k === 'table' ? (b.rows || []).flat().join(' ') : b.text || '';
 
@@ -96,6 +98,6 @@ for (const m of models) for (const f of fs.readdirSync(`raw/${m}`)) {
   for (const rec of Object.values(raw.pages)) for (const fg of rec.out?.figs || []) if (fg.file?.key) figKeys.set(fg.file.key, fg.file.bytes);
 }
 const figN = figKeys.size, figBytes = [...figKeys.values()].reduce((a, b) => a + b, 0);
-fs.writeFileSync('out/r/index.json', JSON.stringify({ made: new Date().toISOString(), models, copies: index, summary, figures: { files: figN, bytes: figBytes } }));
+fs.writeFileSync('out/r/index.json', JSON.stringify({ made: new Date().toISOString(), models: process.env.MOCK ? models : REVIEW, copies: index, summary, figures: { files: figN, bytes: figBytes } }));
 fs.writeFileSync('pilot/summary.json', JSON.stringify({ made: new Date().toISOString(), summary, figures: { files: figN, bytes: figBytes } }, null, 1));
 console.log(JSON.stringify(summary, null, 1), `\nfigures on disk: ${figN} files, ${(figBytes / 1024).toFixed(0)} KB`);

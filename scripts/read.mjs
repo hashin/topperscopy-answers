@@ -1,7 +1,7 @@
 // Reads the pilot copies page by page with every model in --models, saves each model's raw reply per copy under
 // raw/<model>/<cid>.json (committed: resumable, and the record of what each model said), crops the figures it boxed to
 // out/f/<hash>.png, and writes a small review image per page to out/p/<cid>/<page>.jpg. `publish` uploads out/.
-//   node scripts/read.mjs [--models gemma-4-31b-it,gemini-3.5-flash-lite] [--minutes 330] [--copies 50] [--par 4]
+//   node scripts/read.mjs [--models gemma-4-26b-a4b-it,gemini-3.5-flash-lite] [--minutes 330] [--copies 50] [--par 4]
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -12,7 +12,7 @@ import { pacer, ask, parseJson } from '../lib/gemini.mjs';
 import { answerPrompt } from '../lib/prompt.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i < 0 ? d : process.argv[i + 1]; };
-const MODELS = arg('models', 'gemma-4-31b-it,gemini-3.5-flash-lite').split(',');
+const MODELS = arg('models', 'gemma-4-26b-a4b-it,gemini-3.5-flash-lite').split(',');
 const DEADLINE = Date.now() + 60000 * +arg('minutes', 330);
 const LIMIT = +arg('copies', 50), PAR = +arg('par', 4);
 const KEY = process.env.GEMINI_API_KEY;
@@ -95,6 +95,12 @@ async function crop(out, png) {
   for (const fg of out.figs || []) { try { fg.file = await saveFigure(png, fg.box); } catch (e) { fg.file = null; fg.cropError = String(e.message).slice(0, 80); } }
 }
 
+// Gemma 4 31B answered 15 pages and failed 37 in a whole run on Dec 15 (HTTP 503 and 15-minute timeouts), and since every
+// run re-tried failed pages before new copies, the pilot never got past its first 9. A page now gets one try per run, in
+// at most MAX_RUNS runs; after that it stays a gap and the run moves on.
+const MAX_RUNS = 2;
+const todo = rec => !rec || (rec.error && (rec.runs || 1) < MAX_RUNS);
+
 for (const c of sample) {
   if (Date.now() > DEADLINE || MODELS.every(m => pacers[m].dead)) break;
   const raws = Object.fromEntries(MODELS.map(m => [m, loadRaw(m, c.cid)]));
@@ -104,12 +110,12 @@ for (const c of sample) {
   const first = Math.max(1, Math.min(...c.questions.map(q => q.page).filter(Boolean)));
   const pages = Array.from({ length: n - first + 1 }, (_, k) => first + k);
   index[c.cid] = { pages: n, first };
-  if (MODELS.every(m => pages.every(p => raws[m].pages[p] && !raws[m].pages[p].error))) continue;
+  if (MODELS.every(m => pages.every(p => !todo(raws[m].pages[p]) && !(raws[m].pages[p]?.text && parseJson(raws[m].pages[p].text))))) continue;
   const png = render(pdf, c.cid, first, n);
   for (const p of pages) if (png[p]) await reviewImage(png[p], c.cid, p);
   console.log(`${c.cid} ${c.topper} ${c.paper} (${c.source}): pages ${first}–${n}`);
 
-  await Promise.all(MODELS.map(m => pool(pages.filter(p => png[p] && (!raws[m].pages[p] || raws[m].pages[p].error)), PAR, async p => {
+  await Promise.all(MODELS.map(m => pool(pages.filter(p => png[p] && (todo(raws[m].pages[p]) || raws[m].pages[p]?.text && parseJson(raws[m].pages[p].text))), PAR, async p => {
     // A reply stored as unparseable may parse now that parseJson repairs more: use it without spending a request.
     const old = raws[m].pages[p];
     if (old?.text && parseJson(old.text)) { const out = parseJson(old.text); await crop(out, png[p]); const { error, text, ...rest } = old; raws[m].pages[p] = { ...rest, out, rescued: true }; saveRaw(raws[m]); return; }
@@ -119,10 +125,11 @@ for (const c of sample) {
     const img = fs.readFileSync(png[p]).toString('base64');
     const t0 = Date.now();
     const r = await ask(pacers[m], [{ text: answerPrompt({ paper: c.paper, questionsHere: here, prevQuestion: prev?.text }) }, { inline_data: { mime_type: 'image/png', data: img } }], KEY);
-    if (r.error) { stats[m].failed++; raws[m].pages[p] = { error: r.error }; saveRaw(raws[m]); return; }
+    const runs = old?.error ? (old.runs || 1) + 1 : 1;
+    if (r.error) { stats[m].failed++; raws[m].pages[p] = { error: r.error, runs }; saveRaw(raws[m]); return; }
     const parsed = parseJson(r.text);
     const rec = { ms: Date.now() - t0, inTok: r.usage.promptTokenCount || 0, outTok: r.usage.candidatesTokenCount || 0, thinkTok: r.usage.thoughtsTokenCount || 0, finish: r.finish || null };
-    if (!parsed) Object.assign(rec, { error: 'unparseable reply', text: r.text.slice(0, 4000) });
+    if (!parsed) Object.assign(rec, { error: 'unparseable reply', runs, text: r.text.slice(0, 4000) });
     else {
       rec.out = parsed;
       await crop(parsed, png[p]);
