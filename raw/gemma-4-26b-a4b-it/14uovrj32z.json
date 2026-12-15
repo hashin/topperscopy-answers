@@ -1,0 +1,1135 @@
+{
+ "model": "gemma-4-26b-a4b-it",
+ "cid": "14uovrj32z",
+ "pages": {
+  "2": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "3": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "4": {
+   "ms": 741201,
+   "inTok": 878,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "5": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "6": {
+   "ms": 774493,
+   "inTok": 874,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "7": {
+   "ms": 745704,
+   "inTok": 874,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "8": {
+   "ms": 839756,
+   "inTok": 904,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "9": {
+   "ms": 738157,
+   "inTok": 906,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "10": {
+   "ms": 741660,
+   "inTok": 906,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "11": {
+   "ms": 745335,
+   "inTok": 901,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "12": {
+   "ms": 740600,
+   "inTok": 871,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "13": {
+   "ms": 772819,
+   "inTok": 871,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "14": {
+   "ms": 1283167,
+   "inTok": 877,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "15": {
+   "ms": 754602,
+   "inTok": 882,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "16": {
+   "ms": 725868,
+   "inTok": 882,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "17": {
+   "ms": 712598,
+   "inTok": 891,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "18": {
+   "ms": 728811,
+   "inTok": 885,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "19": {
+   "ms": 737044,
+   "inTok": 885,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "20": {
+   "ms": 735222,
+   "inTok": 886,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "21": {
+   "ms": 174705,
+   "inTok": 877,
+   "outTok": 298,
+   "thinkTok": 7437,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(3) __Approval of laws__"
+       },
+       {
+        "k": "para",
+        "text": "Need the __assent of Parliament__"
+       },
+       {
+        "k": "heading",
+        "text": "(4) __Committee system__"
+       },
+       {
+        "k": "para",
+        "text": "To check __efficiency of government__"
+       },
+       {
+        "k": "para",
+        "text": "eg. Public Accounts Committee"
+       },
+       {
+        "k": "para",
+        "text": "checks for financial __mis-"
+       },
+       {
+        "k": "para",
+        "text": "appropriation."
+       },
+       {
+        "k": "heading",
+        "text": "(5) __No- Confidence Motion__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ can lead to __resignation__",
+         "of __entire government__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "(6) __Motion of Thanks__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ If not passed, government",
+         "is __morally bound to resign.__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 708284,
+   "inTok": 877,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "23": {
+   "ms": 736894,
+   "inTok": 870,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "24": {
+   "ms": 707397,
+   "inTok": 869,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "25": {
+   "ms": 328802,
+   "inTok": 869,
+   "outTok": 202,
+   "thinkTok": 4646,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __Emergency Powers__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "It can be used to establish central of Union over State. e.g. Article 352, 356; 360"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Powers of Union are greater__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Both Politically & economically__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(4) Union can take over State __subjects__ $\\rightarrow$ Special Resulution in Rajya Sabha"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, Indian Constitution was described as \"__Federal but with a Unitary Bias__\""
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 712267,
+   "inTok": 864,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "27": {
+   "ms": 181584,
+   "inTok": 871,
+   "outTok": 695,
+   "thinkTok": 7297,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "① Judiciary appointed by Executive"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Difference"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① System of __Judiciary__"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "India: Single integrated __Judiciary__"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "USA: Judiciary at 2 levels i.e. Federal level & State __level__"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "② __Jurisdiction of Supreme Court__"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "India: Over __territory__ of India"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "USA: Only over the __state__, each state has its own __courts__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       330,
+       200,
+       490,
+       860
+      ],
+      "kind": "flowchart",
+      "caption": "Comparison of judicial systems",
+      "labels": [
+       "System of Judiciary",
+       "India: Single integrated Judiciary",
+       "USA: Judiciary at 2 levels i.e. Federal level & State level"
+      ],
+      "mermaid": "graph TD\nA[System of Judiciary] --> B[India: Single integrated Judiciary]\nA --> C[USA: Judiciary at 2 levels i.e. Federal level & State level]",
+      "file": {
+       "key": "f/b6ac2fbcae7afc7a107b.png",
+       "w": 618,
+       "h": 224,
+       "bytes": 6008
+      }
+     },
+     {
+      "box": [
+       680,
+       185,
+       875,
+       900
+      ],
+      "kind": "flowchart",
+      "caption": "Comparison of jurisdictions",
+      "labels": [
+       "Jurisdiction of Supreme Court",
+       "India: Over territory of India",
+       "USA: Only over the state, each state has its own courts"
+      ],
+      "mermaid": "graph TD\nA[Jurisdiction of Supreme Court] --> B[India: Over territory of India]\nA --> C[USA: Only over the state, each state has its own courts]",
+      "file": {
+       "key": "f/8c7e0cf967f06a9a4c5f.png",
+       "w": 668,
+       "h": 269,
+       "bytes": 6710
+      }
+     }
+    ]
+   }
+  },
+  "28": {
+   "ms": 211184,
+   "inTok": 871,
+   "outTok": 587,
+   "thinkTok": 7623,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(3) __Power of Judicial Review__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(4) __Other powers__"
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(5) __Advisory Function__"
+       },
+       {
+        "k": "figure",
+        "fig": 2
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(6) __Appointment__ $\\rightarrow$ India: Collegium"
+       },
+       {
+        "k": "para",
+        "text": "USA: President"
+       },
+       {
+        "k": "para",
+        "text": "However, both the systems are powerful in their own right."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       115,
+       160,
+       305,
+       815
+      ],
+      "kind": "flowchart",
+      "caption": "Comparison of judicial review powers",
+      "labels": [
+       "__India__: Narrower",
+       "__USA__: Judicial supremacy"
+      ],
+      "mermaid": "graph TD; A[Power of Judicial Review] --> B[__India__: Narrower]; A --> C[__USA__: Judicial supremacy];",
+      "file": {
+       "key": "f/51993fca28be7ba67af5.png",
+       "w": 614,
+       "h": 263,
+       "bytes": 6639
+      }
+     },
+     {
+      "box": [
+       375,
+       135,
+       565,
+       845
+      ],
+      "kind": "flowchart",
+      "caption": "Comparison of other judicial powers",
+      "labels": [
+       "__India__: Special leave petition, can discuss civil & criminal cases",
+       "__USA__: No power of special leave petition, only discuss constitutional cases"
+      ],
+      "mermaid": "graph TD; A[Other powers] --> B[__India__: Special leave petition, can discuss civil & criminal cases]; A --> C[__USA__: No power of special leave petition, only discuss constitutional cases];",
+      "file": {
+       "key": "f/2c310a48f70aa125b307.png",
+       "w": 664,
+       "h": 263,
+       "bytes": 7426
+      }
+     },
+     {
+      "box": [
+       710,
+       215,
+       795,
+       830
+      ],
+      "kind": "flowchart",
+      "caption": "Comparison of advisory functions",
+      "labels": [
+       "__India__: can advise to President",
+       "__USA__: Cannot advise"
+      ],
+      "mermaid": "graph TD; A[Advisory Function] --> B[__India__: can advise to President]; A --> C[__USA__: Cannot advise];",
+      "file": {
+       "key": "f/ab4ba51c285e95fb9145.png",
+       "w": 577,
+       "h": 128,
+       "bytes": 3403
+      }
+     }
+    ]
+   }
+  },
+  "29": {
+   "ms": 208097,
+   "inTok": 868,
+   "outTok": 250,
+   "thinkTok": 6069,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "National Commission for backward classes (NCBC) was formed by 102nd Amendment Act (2018)"
+       },
+       {
+        "k": "heading",
+        "text": "Functions"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Monitors all schemes and __provision__ for upliftment of social & economic Backward classes (SEBC)",
+         "② __Investigation__"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       750,
+       210,
+       910,
+       855
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the powers of the National Commission for Backward Classes under investigation.",
+      "labels": [
+       "__Investigation__",
+       "Power of civil court",
+       "Can look into violation of __rights__ of Backward classes"
+      ],
+      "mermaid": "graph TD\n__Investigation__ --> Power of civil court\n__Investigation__ --> Can look into violation of __rights__ of Backward classes",
+      "file": {
+       "key": "f/831192e72a516adabe89.png",
+       "w": 604,
+       "h": 224,
+       "bytes": 6071
+      }
+     }
+    ]
+   }
+  },
+  "30": {
+   "ms": 713028,
+   "inTok": 873,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "31": {
+   "ms": 735744,
+   "inTok": 873,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "32": {
+   "ms": 197172,
+   "inTok": 869,
+   "outTok": 228,
+   "thinkTok": 2926,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The local bodies were formally introduced in India with the 73rd & 74th amendment act."
+       },
+       {
+        "k": "para",
+        "text": "It provided for a 3 tier body on local levels in rural & urban areas"
+       },
+       {
+        "k": "heading",
+        "text": "__Significance__"
+       },
+       {
+        "k": "para",
+        "text": "It has strengthened democracy in following ways:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Grassroots Participation__",
+         "__Involvement of local people__",
+         "② __Decentralization__ $\\rightarrow$ Of powers & finance"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 712277,
+   "inTok": 872,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "34": {
+   "ms": 152618,
+   "inTok": 872,
+   "outTok": 254,
+   "thinkTok": 5458,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, in order to strengthen demoucracy, such grassroots intervention can create __meaningful change__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       115,
+       55,
+       385,
+       835
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing limitations and criminalisation",
+      "labels": [
+       "Criminalisation",
+       "Limitation",
+       "Non-adequate devolution of revenue & finances",
+       "Power of bureaucrats",
+       "Use of unfair means in elections"
+      ],
+      "mermaid": "graph TD\nA(Criminalisation) --> B(Limitation)\nB --> C(Non-adequate devolution of revenue & finances)\nB --> D(Power of bureaucrats)\nB --> E(Use of unfair means in elections)",
+      "file": {
+       "key": "f/23f18f3c341ec71ce107.png",
+       "w": 727,
+       "h": 365,
+       "bytes": 12884
+      }
+     }
+    ]
+   }
+  },
+  "35": {
+   "ms": 713736,
+   "inTok": 878,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "36": {
+   "ms": 740522,
+   "inTok": 882,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "37": {
+   "ms": 697843,
+   "inTok": 882,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "38": {
+   "ms": 711344,
+   "inTok": 885,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "39": {
+   "ms": 735395,
+   "inTok": 879,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "40": {
+   "ms": 742384,
+   "inTok": 879,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "41": {
+   "ms": 723954,
+   "inTok": 886,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "42": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "43": {
+   "ms": 710999,
+   "inTok": 883,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "44": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "45": {
+   "ms": 744907,
+   "inTok": 888,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "46": {
+   "ms": 750649,
+   "inTok": 889,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "47": {
+   "ms": 177096,
+   "inTok": 877,
+   "outTok": 252,
+   "thinkTok": 7858,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "② __Special Majority__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ Dealt with in __Article 368__",
+         "$\\rightarrow$ It is required to be passed. by a majority of __total membership__ __2/3rd majority of members of House present 2 voting__",
+         "$\\rightarrow$ e.g. __National Emergency__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "③ __Special Majority with ratification of States__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\rightarrow$ As per __Article 368__",
+         "$\\rightarrow$ __Special Majority + ratification by half of state Legislative Assemblies__",
+         "$\\rightarrow$ e.g. __GST Act__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "49": {
+   "ms": 773769,
+   "inTok": 881,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "50": {
+   "ms": 731345,
+   "inTok": 880,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "51": {
+   "ms": 726159,
+   "inTok": 880,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "52": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "53": {
+   "ms": 698971,
+   "inTok": 874,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "54": {
+   "ms": 149499,
+   "inTok": 874,
+   "outTok": 246,
+   "thinkTok": 6456,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Power separation is not <u>strict</u> $\\rightarrow$ Due to functional"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "[ overlap. L Increase cooperation between various organs. Eg. Passing of reservation, land reforms etc."
+       },
+       {
+        "k": "para",
+        "text": "Seeing the importance of separation of <u>power</u>, Supreme Court has made it a <u>part of basic structure</u>."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       135,
+       185,
+       425,
+       235
+      ],
+      "kind": "diagram",
+      "caption": "A bracket grouping reasons for non-strict separation of powers",
+      "labels": [
+       "overlap.",
+       "Increase cooperation between various organs. Eg. Passing of reservation, land reforms etc."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ac2ce7bff2bd77a19ee2.png",
+       "w": 63,
+       "h": 391,
+       "bytes": 1355
+      }
+     }
+    ]
+   }
+  },
+  "55": {
+   "ms": 705723,
+   "inTok": 877,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "56": {
+   "ms": 723790,
+   "inTok": 879,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "57": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "58": {
+   "ms": 106987,
+   "inTok": 899,
+   "outTok": 229,
+   "thinkTok": 3978,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Prime Minister is the leader of Council of Ministers appointed by the __Nominal head__ in __Parliamentary system__."
+       },
+       {
+        "k": "para",
+        "text": "In theory, he is '__primus inter pares__' (first among equals) but in practice he is the '__moon among the stars__'."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Leader of the Council of Ministers & the Cabinet__",
+         "② __Leader of the dominant party in lower house, Face of the__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "59": {
+   "ms": 731270,
+   "inTok": 896,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "60": {
+   "ms": 706124,
+   "inTok": 896,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  }
+ }
+}

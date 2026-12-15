@@ -1,0 +1,889 @@
+{
+ "model": "gemma-4-26b-a4b-it",
+ "cid": "5taepnhhi",
+ "pages": {
+  "3": {
+   "ms": 706626,
+   "inTok": 862,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "4": {
+   "ms": 703083,
+   "inTok": 889,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "5": {
+   "ms": 29885,
+   "inTok": 889,
+   "outTok": 82,
+   "thinkTok": 817,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Legislative Council can be created in a\nstate."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 182249,
+   "inTok": 933,
+   "outTok": 325,
+   "thinkTok": 6359,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans) __Article 3 of the Indian Constitution provides that the Union Parliament will have the power to create, abolish or alter the boundaries of a State.__"
+       },
+       {
+        "k": "heading",
+        "text": "__Apprehension of States in respect of Article 3 $\\rightarrow$__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) Insecurity : State Governments feel very insecure and bounded by the power enshrined in Article 3.",
+         "(b) Independence : India is a Federal Country, where ideally the States should be free & sovereign to run their Gover- ment under the larger Union of India.",
+         "(c) Baises - The Govt of India may have a bias against the Opposition Party ruled states & thus it may take the revenge by tinkering with Article 3."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Positives of Article 3 $\\rightarrow$__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) __India is a Union of States & hence the Union needs to be stronger to control & co-ordinate with the States.__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 710411,
+   "inTok": 896,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "8": {
+   "ms": 83375,
+   "inTok": 896,
+   "outTok": 20,
+   "thinkTok": 3361,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 700768,
+   "inTok": 924,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "10": {
+   "ms": 714088,
+   "inTok": 898,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "11": {
+   "ms": 11482,
+   "inTok": 898,
+   "outTok": 22,
+   "thinkTok": 405,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 112535,
+   "inTok": 910,
+   "outTok": 297,
+   "thinkTok": 4625,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Ans 4.)"
+       },
+       {
+        "k": "para",
+        "text": "The Fundamental rights are the very basis & natural rights which constitute the soul of the Constitution. The Fundamental Rights are there since the inception of the Constitution. They are incorporated in Part III of the Constitution & range from Right to Equality to Cultural & Educational Rights. If any right is violated, the victim can move the SC directly."
+       },
+       {
+        "k": "para",
+        "text": "On the other hand, Directive Principles of state policy (DPSP)"
+       },
+       {
+        "k": "para",
+        "text": "On the other hand Fundamental Duties were inserted into the Constitution by 42nd Amendment Act, 1976. These include a list of duties which the citizen need to follow. These are non-enforceable but moral. These are incorporated in Constitution. Article 51 A of the Constitution. Some of the Fundamental Duties are as follows -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. To respect the National flag & National Anthem.",
+         "2. To preserve & protect the cultural monuments, lakes & rivers.",
+         "3. To provide National service when asked to do so."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 731340,
+   "inTok": 888,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "14": {
+   "ms": 53520,
+   "inTok": 888,
+   "outTok": 83,
+   "thinkTok": 1253,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "duties to the citizens."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 720979,
+   "inTok": 915,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "16": {
+   "ms": 719382,
+   "inTok": 890,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "17": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "18": {
+   "ms": 259379,
+   "inTok": 914,
+   "outTok": 298,
+   "thinkTok": 4103,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 6) The Model Code of Conduct (MCC) is a protocol, released by the Election commission, which is to be followed by all the political parties contesting Election. It is enforceable right from the day of announcement of Election to the day of Election."
+       },
+       {
+        "k": "para",
+        "text": "Recently, in the State election of Tamil Nadu, West Bengal, Kerala & Assam, there were frequent news regarding the violation of MCC by political parties."
+       },
+       {
+        "k": "para",
+        "text": "Reasons for the violation of MCC $\\rightarrow$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) It __Non-enforceable nature__ - MCC being non-enforceable in the Court of law does not deter the political parties to follow it.",
+         "(b) __Political gain__ - Nowadays, political parties, as seen in Bihar & Tamil Nadu, are more dependent on caste politics & distributing freebies, in order to gain votes. It could potentially disrupt social harmony & also bring a huge toll"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 317148,
+   "inTok": 900,
+   "outTok": 338,
+   "thinkTok": 7859,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "on the State exchequer."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(c) Social media - It is used as an instrument by political parties to mobilise voters & reach out to the voters, in election period, social media is also used by political parties to strengthen their caste & religious propaganda."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Making MCC a part of RPA, 1951 $\\rightarrow$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. This can be counterproductive as it will lead to biases by the ruling Government in prosecuting the offenders.",
+         "2. A large no. of petitions could delay the Election process in the Court.",
+         "3. This could be against free and fair elections. The EC can be coerced by the ruling Govt to charge frivolous cases on the opposition parties."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Suggestions -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. The MCC can be made enforceable by IPC & CrPC to prevent improper activities during elections.",
+         "2. MCC political parties could be trained about following the provisions of the MCC by EC.",
+         "3. Awareness in people can also play a bigger role to stop the malpractices in Elections."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 66123,
+   "inTok": 900,
+   "outTok": 22,
+   "thinkTok": 791,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 747315,
+   "inTok": 912,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "22": {
+   "ms": 102489,
+   "inTok": 888,
+   "outTok": 294,
+   "thinkTok": 3366,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "subsidy & kerosene subsidy only - provided no one will be denied services for not having an Aadhaar card."
+       },
+       {
+        "k": "para",
+        "text": "The following issues have propped up in recent times $\\rightarrow$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) The Aadhaar bill passed by the Govt does not contain any solution for the issue of privacy.",
+         "(b) Sec 7 of the Aadhaar bill allow the Govt to impose the need of Aadhaar Card to avail any Govt service.",
+         "(c) due to weak IT infrastructure of India, the biometric information can be misused.",
+         "(d) It comes into direct conflict with Right to privacy as implicit in Article 21 of the Constitution."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Aadhaar card is definitely an useful instrument to provide public services to the poor people in a very efficient manner, but sufficient safeguard should be there to protect the citizen's fundamental right to privacy."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 118386,
+   "inTok": 888,
+   "outTok": 22,
+   "thinkTok": 383,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 715965,
+   "inTok": 918,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "25": {
+   "ms": 699911,
+   "inTok": 891,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "26": {
+   "ms": 35148,
+   "inTok": 891,
+   "outTok": 22,
+   "thinkTok": 712,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 722315,
+   "inTok": 912,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "28": {
+   "ms": 704645,
+   "inTok": 896,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "29": {
+   "ms": 18165,
+   "inTok": 896,
+   "outTok": 22,
+   "thinkTok": 711,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "30": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "31": {
+   "ms": 728203,
+   "inTok": 898,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "32": {
+   "ms": 39042,
+   "inTok": 898,
+   "outTok": 22,
+   "thinkTok": 635,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 1971245,
+   "inTok": 918,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "34": {
+   "ms": 697065,
+   "inTok": 896,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "35": {
+   "ms": 61471,
+   "inTok": 896,
+   "outTok": 73,
+   "thinkTok": 1172,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": [
+     {
+      "box": [
+       168,
+       183,
+       777,
+       671
+      ],
+      "kind": "other",
+      "caption": "A single diagonal line",
+      "labels": [],
+      "mermaid": null,
+      "file": {
+       "key": "f/93cf278a826d47c73997.png",
+       "w": 462,
+       "h": 804,
+       "bytes": 65686
+      }
+     }
+    ]
+   }
+  },
+  "36": {
+   "ms": 108874,
+   "inTok": 924,
+   "outTok": 250,
+   "thinkTok": 4789,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans. 12) PIL is an innovation of the Indian Judiciary itself. It provided the right to any citizen or organization to file a petition in \"Public Interest\" for any other individual or organization. In this way, nowadays, the NGO, has become a \"proxy-litigant\" - for other vested interests. This defeats the actual purpose of PIL to deliver justice to the poor & weaker people."
+       },
+       {
+        "k": "heading",
+        "text": "PIL as a tool of Social Justice $\\rightarrow$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. It provides justice to and voice to the disabled ones who do not have the money & resources to approach the courts.",
+         "2. It addresses quick & strong action to various social ills in the country. Ep: Rape, Dowry, Domestic violence, etc.",
+         "3. Judicial Activism - It provides the Judiciary to uphold the law & further strengthen the law by releasing guidelines."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ]
+   }
+  },
+  "37": {
+   "ms": 1688607,
+   "inTok": 893,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "38": {
+   "ms": 26163,
+   "inTok": 893,
+   "outTok": 81,
+   "thinkTok": 1047,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": [
+     {
+      "box": [
+       208,
+       183,
+       808,
+       661
+      ],
+      "kind": "other",
+      "caption": "A single diagonal line drawn from top-left to bottom-right.",
+      "labels": [],
+      "mermaid": null,
+      "file": {
+       "key": "f/2edb4c5f92b32cf757c7.png",
+       "w": 453,
+       "h": 793,
+       "bytes": 60243
+      }
+     }
+    ]
+   }
+  },
+  "39": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "40": {
+   "ms": 696249,
+   "inTok": 895,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "41": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "42": {
+   "ms": 738488,
+   "inTok": 907,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "43": {
+   "ms": 717346,
+   "inTok": 888,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "44": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "45": {
+   "ms": 713512,
+   "inTok": 899,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "46": {
+   "ms": 734955,
+   "inTok": 887,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "47": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "48": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "49": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "50": {
+   "ms": 53616,
+   "inTok": 897,
+   "outTok": 17,
+   "thinkTok": 706,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": []
+   }
+  },
+  "51": {
+   "ms": 111249,
+   "inTok": 919,
+   "outTok": 268,
+   "thinkTok": 4320,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans 17.) Recently, a Constitutional bench of SC struck down the NJAC Act with 4-1 majority. The supreme struck down the constitutional amendment on the argument of Independence of Judiciary & separation of powers."
+       },
+       {
+        "k": "para",
+        "text": "The NJAC Act, was setup by the 99th Constitutional Amendment Act, which would be responsible for the appointment of Judges in the SC & High Court of India. The NJAC would make recommendations to the president, which would be binding for the appointment of Judges."
+       },
+       {
+        "k": "heading",
+        "text": "Composition of NJAC $\\rightarrow$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. CJI (Chairman)",
+         "2. 2 SC Judges",
+         "3. Union Law Minister",
+         "4. 2 Eminent Jurists."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Subsequently, under Judicial review of the 99th Constitutional Amendment Act, the NJAC was struck down on the following grounds $\\rightarrow$"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "53": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "54": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "55": {
+   "ms": 709397,
+   "inTok": 886,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "56": {
+   "ms": 54336,
+   "inTok": 886,
+   "outTok": 22,
+   "thinkTok": 577,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "57": {
+   "ms": 701619,
+   "inTok": 905,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "58": {
+   "ms": 151535,
+   "inTok": 895,
+   "outTok": 212,
+   "thinkTok": 2696,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(d) The Govt itself has opened up a lot of Tribunal for varied purposes to de-burden the Judiciary."
+       },
+       {
+        "k": "heading",
+        "text": "__Demerit of Increasing Tribunalisation__ -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Due to lack of Public exposure some Tribunals are a place for corrupt practices.",
+         "2. In Administrative Tribunals, many Judicial posts are also held by Administration. This is a breach of Separation of power.",
+         "3. __Burden on Exchequer__ - A large no. of specialised Tribunals have put a heavy toll on the Exchequer."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "59": {
+   "ms": 62689,
+   "inTok": 895,
+   "outTok": 22,
+   "thinkTok": 384,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "60": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "61": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "62": {
+   "ms": 73601,
+   "inTok": 898,
+   "outTok": 22,
+   "thinkTok": 655,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

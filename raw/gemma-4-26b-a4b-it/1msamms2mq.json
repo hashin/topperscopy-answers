@@ -1,0 +1,1374 @@
+{
+ "model": "gemma-4-26b-a4b-it",
+ "cid": "1msamms2mq",
+ "pages": {
+  "3": {
+   "ms": 55882,
+   "inTok": 869,
+   "outTok": 230,
+   "thinkTok": 1918,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Equatorial regions are endowed with rich tropical rainforests which supplies good quality hardwood. However, the logged woods are not commercially used in these regions, rather they are exported to developed nations."
+       },
+       {
+        "k": "para",
+        "text": "The lumbering industry has not been properly developed in these regions because of lack of capital, lack of appropriate technology and expertise. These regions are among the developing countries or even the least developed countries."
+       },
+       {
+        "k": "para",
+        "text": "Plantation Agriculture should not be introduced in equatorial regions as they it will result in widescale deforestation"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 717603,
+   "inTok": 892,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "5": {
+   "ms": 39362,
+   "inTok": 892,
+   "outTok": 21,
+   "thinkTok": 319,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "6": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "7": {
+   "ms": 110671,
+   "inTok": 890,
+   "outTok": 292,
+   "thinkTok": 3268,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "as follows :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) ACCESS TO MARKETS\nthis is the most dominant locational factor as markets are needed for these manufactured goods. However, by \"MARKET\", they mean DEMAND FOR THE GOODS as well as PURCHASING POWER. So, they would not locate in small regions with limited populations, but in those areas where they are large good markets with high purchasing powers, such as India.",
+         "(ii) ACCESS TO CHEAPEST RAW MATERIALS\nThey would concentrate purchase raw materials from those regions which will be priced most cheaply. Developing countries like India offer this.",
+         "(iii) ACCESS TO CHEAP LABOUR\nSince footloose industries aim at finding locations where there is abundant cheap labour, India and other developing countries is one such destination, where strict labour standards of developed countries can be avoided.",
+         "(iv) ACCESS TO TRANSPORT TERMINALS AND LOGISTICS PARKS .\nsince different components of a product have to be transferred from"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 104722,
+   "inTok": 890,
+   "outTok": 181,
+   "thinkTok": 4368,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "different locations to the centry of assembly, LOGISTICS PARKS and their services become essential. India is taking huge efforts to develop this sector."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(v) ACCESS TO Due to development of global communication systems, services related to industry can now be outsourced to countries like India which offer cheap and reasonably skilled english speaking so workers."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "It is for all of the above reasons that footloose industries find developing countries like India an attractive destination."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 69757,
+   "inTok": 888,
+   "outTok": 252,
+   "thinkTok": 2453,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Due to the earth being spherical in shape, the sunlight received from the sun varies across different latitudes, with the tropics (23½° North and south latitude) receiving the maximum insolation, and the poles receiving the least."
+       },
+       {
+        "k": "para",
+        "text": "It is due to this variation of insolation which determines the temperature and vegetation of each latitudinal zone. The tropics receiving the maximum insolation are very hot and wet with very diverse and abundant vegetation. The temperate zone (40° North to 60° North, and 40° south to 60° south) due to lesser insolation are warm in the summers but cool in the winters. Their vegetation also is less diverse than the equatorial regions. The polar zone (60° North and 60° South and beyond) receive the least amount of insolation and thus"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 129218,
+   "inTok": 874,
+   "outTok": 204,
+   "thinkTok": 3353,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "are very cold with sparse vegetation\nsuch as mossel and ferns.\n\nAlexandar Von Humboldt pointed\nout that \"ALTITUDE MIMICS LATITUDE\".\nIt is for this reason that as\naltitude increases, we find\nconditions of temperature and\nvegetation of those of higher latitudes\n, regardless of which latitude zone\nthe area belongs to. A case\nin point is Mt. Kenya and\nMt. Chimbarazo, which located\non the have their foot on the\nequator, but due to their altitude\nthey have snow covered peaks."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "12": {
+   "ms": 75305,
+   "inTok": 910,
+   "outTok": 221,
+   "thinkTok": 1904,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Jute is derived from the bast or inner bark of trees in jute growing regions from the tedious process of retting."
+       },
+       {
+        "k": "para",
+        "text": "Jute enjoys significant ecological and economic advantages. Jute is environmental friendly, as opposed to plastic or polythene. It is economical because its production cost is quite less and its selling price is also very modest."
+       },
+       {
+        "k": "para",
+        "text": "However, this 'Golden Fibre' is facing threats to its very survival. It is no longer being seen competitive when compared to Nylon and Synthetics. Complaints are also being made about its quality with respect to other fibres against parameters of strength and durability."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 47418,
+   "inTok": 896,
+   "outTok": 274,
+   "thinkTok": 1614,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Jute Industry in India is facing the crunch in demand, so much so that now there is a wide gap between demand & and supply. Due to loss of revenues they are also unable to meet the cost of production especially that of retting process, which requires a huge amoung of water. This is leading to shut down of factories and unemployment for the displaced workers. Loss of revenue is also posing a problem in importing jute itself from Bangladesh (since post partition, jute producing areas went to East Pakistan)."
+       },
+       {
+        "k": "para",
+        "text": "The Jute Technology Mission 2005 however falls short of addressing all the problems. It merely prescribes jute packaging to be made mandatory for certain products bought or sold by the Government. what is actually needed the most is to make people aware of the benefits of this \"golden fibre\" to generate demand. Research needs to be promoted to improve the quality to jute to allow it to compete with other fibres."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "15": {
+   "ms": 74932,
+   "inTok": 893,
+   "outTok": 217,
+   "thinkTok": 2602,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Global Pressure belts have a huge role in the formation of climatic regions across the world."
+       },
+       {
+        "k": "para",
+        "text": "The __TRADE EASTERIES__, which blow over the lower latitudes significantly determine the climate of the region since the direction of their flow is from East to west, they are onshore on the east coast of all continents bringing abundant precipitation and cool climatic conditions, while they are off shore on the west coast of all continents bringing aridity and desert like conditions."
+       },
+       {
+        "k": "para",
+        "text": "The __WESTERLIES__, which blow over the middle latitudes have given a typical Mediterranean type of climate. Since the westerlies are onshore on the west coast"
+       }
+      ],
+      "role_first": "intro"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 820271,
+   "inTok": 873,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "17": {
+   "ms": 707906,
+   "inTok": 873,
+   "outTok": 0,
+   "thinkTok": 32765,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": ""
+  },
+  "18": {
+   "ms": 108280,
+   "inTok": 881,
+   "outTok": 338,
+   "thinkTok": 2124,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Extra Tropical cyclones, also known as TEMPERATE CYCLONES are cyclones which originate in the temperate regions. They are a wind system having a low pressure system at the centre (ZONE OF CONVERGENCE). They move anticlockwise in Northern Hemisphere and clockwise in the Southern hemisphere. Temperate cyclones share all these characteristics with Tropical cyclones."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "DIFFERENCE BETWEEN TEMPERATE AND TROPICAL CYCLONES"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       565,
+       208,
+       778,
+       763
+      ],
+      "kind": "diagram",
+      "caption": "Working of a cyclone showing high pressure divergence and low pressure convergence",
+      "labels": [
+       "HIGH PRESSURE",
+       "ZONE OF DIVERGENCE",
+       "LOW PRESSURE",
+       "ZONE OF CONVERGENCE",
+       "WORKING OF A CYCLONE"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/94e609f4174d9d4c5e36.png",
+       "w": 521,
+       "h": 296,
+       "bytes": 5264
+      }
+     }
+    ]
+   }
+  },
+  "19": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "20": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "21": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "22": {
+   "ms": 155432,
+   "inTok": 894,
+   "outTok": 346,
+   "thinkTok": 4554,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "any medium - solid, liquid or gaseous. Their movement is back-and-forth and therefore, they are also known as PUSH-PULL OR COMPRESSIONAL WAVES."
+       },
+       {
+        "k": "para",
+        "text": "secondary waves are those [?eq] earthquake waves which can move only in [?] solid medium. They cant move in Asthenosphere as it is not solid enough. They are also called SHEAR WAVES and they move in [horizor] vertically perpendicular direction."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "II. SURFACE WAVES"
+       },
+       {
+        "k": "para",
+        "text": "Surface waves are waves which move on the surface of the earth. They come after Body waves and therefore they are also called Long Period Waves. They are the most destructive."
+       },
+       {
+        "k": "para",
+        "text": "Raileigh Waves are the waves to arrive at the last. They move in elliptical motion."
+       },
+       {
+        "k": "para",
+        "text": "Love Waves are the most destructive waves, they move in a horizontally perpendicular direction."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 113870,
+   "inTok": 894,
+   "outTok": 188,
+   "thinkTok": 1846,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Earthquakes occurring in the Fold Mountains are TECTONIC IN ORIGIN, while those occurring at large reservoirs and dams are HUMAN INDUCED. Being tectonic in origin, earthquakes of the Fold Mountains are much more destructive than the human induced earthquakes at reservoirs."
+       },
+       {
+        "k": "para",
+        "text": "Shallow Earthquakes are those which have a focal depth of 70 km. They are the most destructive. Deep Focus Earthquakes are those which have a focal depth between 300 km to 700 km."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 62753,
+   "inTok": 912,
+   "outTok": 244,
+   "thinkTok": 1377,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The other prominent monsoon regions other than the Indian sub continent is South Western Australia, South East Asia and Eastern Africa. All these regions have hot and wet summer due to the shift of global pressure belts, and similarly cold and dry winter for the same reason. All these regions experience seasonal reversal of winds during monsoons, especially the regions lying in South Asia, due to migration of pressure belts by over 27°."
+       },
+       {
+        "k": "para",
+        "text": "TIBETAN PLATEAU plays a very important role in regulating monsoons over the sub continent. The plateau acts both as a mechanical barrier and a heat reservoir. The plateau is at 4500 metre elevation and 600 metre width in the east and 1000 metre width in the west. During the monsoon season, an anti"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 53512,
+   "inTok": 894,
+   "outTok": 106,
+   "thinkTok": 1960,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "cyclonic circulation develops over Indonesia and starts moving North West. By June, it situates itself over the Tibetan Plateau, This anticyclonic circulation then becomes the high pressure system for the low pressure system causing precipitation over the Indian sub continent."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 70713,
+   "inTok": 894,
+   "outTok": 22,
+   "thinkTok": 360,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 113194,
+   "inTok": 899,
+   "outTok": 292,
+   "thinkTok": 2268,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Rare Earth Elements (REES) are elements similar in chemical composition and occur together in the periodic table. However, they are not rare as their name suggests. In fact their crustal abundance is 200 times that of Gold. They are relatively widespread globally however their extraction is limited by the fact that they are often not concentrated in one place to make their extraction economically viable."
+       },
+       {
+        "k": "para",
+        "text": "REES are widely used in everyday devices like computer memory, DVDs, mobile devices. Their use is also in the defence sector - night vision goggles, precision weapons. They are used in RECHARGEABLE BATTERIES in electric & hybrid vehicles. With growing concerns about energy security and climate change, its importance will only increase with respect to hybrid electric vehicles."
+       },
+       {
+        "k": "para",
+        "text": "China is the number one producer"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "29": {
+   "ms": 13132,
+   "inTok": 881,
+   "outTok": 22,
+   "thinkTok": 269,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 87537,
+   "inTok": 916,
+   "outTok": 181,
+   "thinkTok": 1303,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Inland Water Transport can offer a great alternative to traditional means of transport. It will be cost effective, less polluting and environmental friendly. In fact, the present government has taken efforts towards this direction. They have proposed a bill in the Parliament to convert 101 waterways Rivers and streams in the country into waterways."
+       },
+       {
+        "k": "para",
+        "text": "However, Inland water Transport (IWT) has been not utilized to its potential till now. Many factors are responsible for"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 51641,
+   "inTok": 895,
+   "outTok": 143,
+   "thinkTok": 1662,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "this . First , many rivers and streams are really small and narrow to be converted into economically viable projects . Second , such a move [poses] may result into Inter State River waters Disputes . It may also lead to federalization challenges as Inland waterways is a state subject , and the states may see it as encroachment of the Centre ."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 27238,
+   "inTok": 895,
+   "outTok": 22,
+   "thinkTok": 278,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 90868,
+   "inTok": 921,
+   "outTok": 251,
+   "thinkTok": 3710,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Lakshadweep Islands, being submarine platforms and extension of Arkan Yoma Ranges, have an abundunt coral cover. However, recently, their CORAL ATOLLS are facing a drastic decline. There are many reasons behind this."
+       }
+      ],
+      "role_first": "intro"
+     },
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "1. __ENVIRONMENTAL FACTORS__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) change in temperature due to seasonal variation. Corals are temperature sensitive. They require temperature between 25° to 30° celsius."
+        ]
+       }
+      ]
+     },
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "2. __ANTHROPOGENIC FACTORS__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) change in temperature due to Global Warming destroys corals.",
+         "(ii) Marine follution such as OIL SPILLS also kill the corals."
+        ]
+       }
+      ]
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 106811,
+   "inTok": 895,
+   "outTok": 230,
+   "thinkTok": 3404,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(iii) Overexploitation during fishing is also another cause. Use of dynamite and cynide during fishing releases toxic chemicals, which are harmful to corals.",
+         "(iv) Ocean Acidification weakens the process of calcification, thereby rendering corals weak.",
+         "(v) Cultural Eutrophication is another big factor. Addition of excessive nitrates and phosphates to water harms the corals extensively."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "El Nino can be disastrous for the world's coral reefs. El Nino raises the temperature of the ocean abnormally. The corals being temperature sensitive are negatively impacted. The symbiotic algae Zooxanthelle of coral polyps are heat sensitive and they die. Since these algae provide colour to corals, discolouration happens on their death, which is called \"CORAL BLEACHING\". Thus, El Nino"
+       }
+      ]
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 72032,
+   "inTok": 895,
+   "outTok": 91,
+   "thinkTok": 730,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "can also enhance the phenomena of\ncoral bleaching and put the corals\nof the world in peril."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 88915,
+   "inTok": 932,
+   "outTok": 206,
+   "thinkTok": 2389,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Municipal Solid Waste Management"
+       },
+       {
+        "k": "para",
+        "text": "is a big problem in cities today and lack of a coherent strategy to tackle mounting wastes is further aggravating the problem. It is causing environmental damage, economic losses and even affecting the landscape. It poses huge negative health threats for the population."
+       },
+       {
+        "k": "para",
+        "text": "Municipal bodies are tackling this problem by the following measures:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __LANDFILLS__\nThe disposed waste is buried in landfills and covered. Such landfills are located outside city borders."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 83445,
+   "inTok": 891,
+   "outTok": 240,
+   "thinkTok": 3455,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "2. __INCERINATION__ \n To eliminate the wastes, Municipalities are going for direct burning to destroy them.",
+         "3. __PROPER MAINTENANCE OF DRAINAGE SYSTEM__ to prevent clogging and proper channelization of wastes in the dumping pits.",
+         "4. Municipalities have started door to door waste collection trucks to combat this menace.",
+         "5. Dustbins have also been placed at nooks & and crannies to avoid all important places which see maximum waste. etc"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Waste to Energy (W + E) can be a very good solution to this problem as not only will the waste get eliminated, but also energy security challenges of the nation will be adaresed."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 14037,
+   "inTok": 891,
+   "outTok": 22,
+   "thinkTok": 190,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 126813,
+   "inTok": 919,
+   "outTok": 198,
+   "thinkTok": 4195,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ozone hole is defined as depletion of stratospheric ozone to an extent that its concentration falls below 220 dobson units."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Ozone hole is found specifically developing over Antarctica and not over manufacturing centres of CFCs due to 2 reasons :",
+         "1. Intense cold conditions exist over the Antarctica which gives rise to polar Stratospheric clouds. These clouds contain Ice crystals that act as substrates for breakdown of CFCs to cleorine atoms, which then reacts with Ozone, disturbs the Chapman cycle's equillirium, and destroys ozone.",
+         "2. The Polar Vortex over Antarctica remains throughout the year due to less thermal contrasts. This further"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ]
+   }
+  },
+  "40": {
+   "ms": 63809,
+   "inTok": 895,
+   "outTok": 237,
+   "thinkTok": 2315,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "cools the Antarctica and increases the amount of Ice crystals in the Polar stratospheric clouds."
+       },
+       {
+        "k": "heading",
+        "text": "Health Impacts of Ozone Depletion"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) SKIN CANCER\nThe Ozone layer absorbs UV rays which are harmful to the human skin. Its depletion will increase the exposure to UV rays and cause diseases like skin cancer."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Environmental Impacts of Ozone Depletion :"
+       },
+       {
+        "k": "para",
+        "text": "The Ozone layer which used to absorb UV Rays, used to keep the atmosphere warm. In its absence, cold conditions would increase and this in turn will impact climate, vegetation, soil, flora and fauna."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 20759,
+   "inTok": 895,
+   "outTok": 22,
+   "thinkTok": 257,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "42": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "43": {
+   "ms": 104493,
+   "inTok": 895,
+   "outTok": 22,
+   "thinkTok": 353,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 21238,
+   "inTok": 895,
+   "outTok": 22,
+   "thinkTok": 271,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 57994,
+   "inTok": 905,
+   "outTok": 295,
+   "thinkTok": 1970,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Hydrofluorocarbons (HFCs) were mooted as alternative to Ozone depleling substances like CFCs and HCFCs. However, HFCs are having huge global warming potential, that of 20,000 times of that of CO2. Therefore, HFCs have now come under the scanner of climate talks."
+       },
+       {
+        "k": "para",
+        "text": "The Developed countries allege that HFCs are a big source of Global Warming and therefore should be brought under MONTREAL PROTOCOL because Montreal Protocol is binding on all countries, developed and developing alike, while KYOTO PROTOCOL is binding only on developed nations."
+       },
+       {
+        "k": "para",
+        "text": "Developing countries, like India, are resisting such an attempt. However now, looking at the gravity of the situation and being a responsible nation, India has approved the"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 93332,
+   "inTok": 886,
+   "outTok": 188,
+   "thinkTok": 1539,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "move to include HFCs under Montreal Protocol, but only on the following conditions :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) There should be different targets for developed and developing countries.",
+         "(ii) Technology transfers from developed to developing countries as a must."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, HFCs should be brought under Montreal Protocol so that legal commitments are put on nations to phase it out. However, concerns of developing nations like India must be taken into consideration."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 18433,
+   "inTok": 886,
+   "outTok": 20,
+   "thinkTok": 431,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "48": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "49": {
+   "ms": 110686,
+   "inTok": 894,
+   "outTok": 207,
+   "thinkTok": 2720,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(iv) Unsustainable agricultural practices"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "To conserve wetlands, India has undertaken National Wetland Conservation Programme 1985-1986. It aims to preserve, protect and naturally restore over 200 wetland sites in India."
+       },
+       {
+        "k": "para",
+        "text": "International efforts include RAMSAR CONVENTION ON WETLANDS 1971, which gives international recognition to chosen important wetland sites in each country ratifying country, puts binding commitment on each ratifying country to preserve and protect it. India has 26 Ramsar convention sites"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 17929,
+   "inTok": 894,
+   "outTok": 22,
+   "thinkTok": 272,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "51": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "52": {
+   "ms": 71784,
+   "inTok": 891,
+   "outTok": 122,
+   "thinkTok": 2704,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "by being an orogenetic barrier and thus aid precipitation. They block the movement of air currents and force them to move move to get adiabatically cooled and cause rain. therefore, mountains aid and enhance cloud burst and therefore hilly areas are so vulnerable."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 14565,
+   "inTok": 891,
+   "outTok": 22,
+   "thinkTok": 322,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 151011,
+   "inTok": 891,
+   "outTok": 241,
+   "thinkTok": 6391,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1B",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Tsunamigenic zones are zones which frequently witness Tsunami. Tsunamis are 'HARBOUR WAVES' are huge waves (reaching height upto 60 metres) due to movement in the earth's crust along a fault plane."
+       },
+       {
+        "k": "para",
+        "text": "Since Tsunamis are tectonic in or. origin and are often even induced by earthquakes, they are located near to margins of tectonic (lithospheric plates). such zones in the Indian coastal Regions are near the coast of Tamil Nadu and Andaman and Nicobar Islands. As a result, both these places witnessed the Tsunami of 2004."
+       },
+       {
+        "k": "para",
+        "text": "Since the Tsunami Disaster of 2004, India has scaled up its preparation ;"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "55": {
+   "ms": 61281,
+   "inTok": 891,
+   "outTok": 203,
+   "thinkTok": 1559,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "1. India has installed Tsunami Early Warning Systems to give warnings to coastal locations in local languages.",
+         "2. It is promoting research and documentation for proper planning to mitigate the impacts of Tsunamis. For this, traditional knowledge of people are being incorporated.",
+         "3. Capacity building Activities have also been undertaken to train the local people.",
+         "4. GeoSpatial Imagery, Remote sensing by satellites, Live simulation Models etc. are being used to predict Tsunami.",
+         "5. Satellite based global communication systems are also being used to share Tsunami information across vulnerable countries."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "56": {
+   "ms": 38822,
+   "inTok": 891,
+   "outTok": 20,
+   "thinkTok": 471,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "57": {
+   "ms": 68558,
+   "inTok": 899,
+   "outTok": 244,
+   "thinkTok": 2551,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Community based disaster management means involving the community in identifying, assessing and jointly acting towards disaster reduction and disaster mitigation."
+       },
+       {
+        "k": "para",
+        "text": "Community based disaster management is very critical to the success of any disaster mitigation strategies since it is the community which is the FIRST RESPONDER to any crisis."
+       },
+       {
+        "k": "para",
+        "text": "The strategies used in community based disaster management aim at empowering people to increase the resilience of the community and reduce vulnerabilities. The most easiest way to do this is by strengthening the indigenous coping mechanisms of the community."
+       },
+       {
+        "k": "para",
+        "text": "Community based disaster management empowers the indigenous coping mechanisms of the community in the following ways:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) INCREASING PUBLIC AWARENESS. This is the first step to create a local"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "58": {
+   "ms": 63455,
+   "inTok": 884,
+   "outTok": 343,
+   "thinkTok": 2186,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "demand for disaster reduction efforts. It can be achieved by organizing community meetings, promoting NGOs in the field and awareness intervention by the government."
+       },
+       {
+        "k": "heading",
+        "text": "(ii) RESEARCH & AND DOCUMENTATION"
+       },
+       {
+        "k": "para",
+        "text": "this involves giving due credence to traditional knowledge systems of the community which has evolved over centuries and synchronising it with & relevant data and historical experiences."
+       },
+       {
+        "k": "heading",
+        "text": "(iii) CAPACITY BUILDING"
+       },
+       {
+        "k": "para",
+        "text": "This can be done by COMMUNITY OUTREACH PROGRAMMES which aim at training the community, strengthening their resilience. It aims at building long term partnerships via NETWORKING, so that as first responders they are able to help themselves till help arrives."
+       },
+       {
+        "k": "heading",
+        "text": "(iv) SUSTAINABILITY"
+       },
+       {
+        "k": "para",
+        "text": "The community based disaster management should be ever lasting."
+       },
+       {
+        "k": "para",
+        "text": "Thus, it is clear that community based disaster management and their indigenous coping mechanisms strengthened by the above steps can considerably increase the resilience of the community, allow them to help themselves till outside help arrives and develops a \"culture of preparedness\""
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "59": {
+   "ms": 37894,
+   "inTok": 884,
+   "outTok": 131,
+   "thinkTok": 1295,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Hence, community based disaster management is a critical component of the 1st stage of disaster management, i.e., RISK REDUCTION, without which, a crucial link would be missing in the cycle of the \"3 Rs\" (Risk Reduction, Response and Recovery) of Disaster Management."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "60": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "61": {
+   "ms": 120515,
+   "inTok": 895,
+   "outTok": 321,
+   "thinkTok": 2834,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "State Disaster Management Authority (SDMA) to coordinate with the NDMA"
+       },
+       {
+        "k": "para",
+        "text": "Third, the 2013 CAG Performance Audit of NDMA revealed that :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) The National Executive committee (NEC) had not met even once since 2008 (which therefore impacted the disaster response strategis in Uttarakhand in 2013).",
+         "(ii) No National Disaster Management Plan has been formulated till no. This has cost the country heavily.",
+         "(iii) Mismanagement and misutilization of funds of State Disaster Relief Fund."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, all is not lost. The workings of NDMA are now steadily improving. It has been able to gradually inculcate a \"spirit of preparedness\", as can be seen from the successful handling of cyclone Phalin (2013) and cyclone Hudhud (2014). The NDMA closely monitored, coordinated actions at all levels (centre, state and district) and was successful in averting the disaster."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "62": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  }
+ }
+}
