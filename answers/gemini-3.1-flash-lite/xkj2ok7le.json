@@ -1,0 +1,852 @@
+{
+ "cid": "xkj2ok7le",
+ "url": "https://next-ias-appsquadz.s3.ap-south-1.amazonaws.com/file_library/pdf/original/ff162fc0430025272826e0c794787a7c/29/mt23rcapa111_tc705-test-03-gs-3.pdf",
+ "topper": "Areeba Nomaan",
+ "air": 339,
+ "year": 2023,
+ "paper": "GS3",
+ "source": "NextIAS",
+ "model": "gemini-3.1-flash-lite",
+ "pages": 56,
+ "unreadPages": [
+  17,
+  18
+ ],
+ "answers": [
+  {
+   "i": 0,
+   "q": "What do you understand by Windfall tax? Do you think that windfall taxes can effectively redistribute wealth and promote greater economic equality? (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 6,
+   "pages": [
+    6,
+    7
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Windfall tax__ refers to progressive taxation regime in which income rise contributes to gain in taxes.",
+     "p": 6
+    },
+    {
+     "k": "heading",
+     "text": "__Redistribution of wealth__:",
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) tax/GDP ratio is just ~17% which can be __improved by__ windfall tax.",
+      "(ii) can increase the 'size of pie' for redistribution i.e. increase revenue from taxable income.",
+      "(iii) __reduces fiscal deficit__ thereby government can spend in creating"
+     ],
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "physical and social infrastructure.",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "Eg: current fiscal deficit ~6.4%.",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "__promote greater economic equality__ :",
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) wealth redistribution in line with Preamble and DPSP (Art 38, 39)",
+      "(ii) socio-economic development of vulnerable sections",
+      "(iii) reduce crowding out and government borrowing. Eg: recent debt/GDP ratio of central government is ~60%."
+     ],
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "However, __inheritance tax__, __wealth tax__ etc can also improve __government revenue__.",
+     "p": 7
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 120,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Windfall tax",
+    "Redistribution of wealth",
+    "improved by",
+    "reduces fiscal deficit",
+    "promote greater economic equality",
+    "inheritance tax",
+    "wealth tax",
+    "government revenue"
+   ]
+  },
+  {
+   "i": 1,
+   "q": "Discuss the perceived successes and challenges of implementing inflation targeting under the new Monetary Policy Committee (MPC) regime. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 8,
+   "pages": [
+    8,
+    9
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Monetary Policy Committee was constituted in 2016 was an objective of keeping inflation in desired bracket i.e __4% \\u00b1 2%__ [2% - 6%]",
+     "p": 8
+    },
+    {
+     "k": "heading",
+     "text": "Perceived success",
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) addressed __high inflation__ in country which is a __hidden tax on poor__.",
+      "Eg: before MPC inflation > 10%.",
+      {
+       "k": "figure",
+       "fig": 0
+      },
+      "(ii) __trickle down effect on savings, investments__.",
+      "Eg: __improved savings and investments to ~ 30%__."
+     ],
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "iii) __stabilised rupee fluctuations__ and foreign exchange reserves.",
+      "iv) __improved net exports__",
+      "v) __improved aggregate demand in economy.__"
+     ],
+     "p": 9
+    },
+    {
+     "k": "heading",
+     "text": "challenges :",
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "i) __supply side inflation__ needs structural measures like capital expenditure, agriculture supply chain improvement. Eg: recent food inflation, tomato ~300/kg",
+      "ii) __imported inflation__ (fuel, fertilizer) cant be catered by MPC.",
+      "iii) __logistics cost increases rural inflation__ . Eg: recently 8% in rural areas"
+     ],
+     "p": 9
+    },
+    {
+     "k": "para",
+     "text": "Thus __both monetary policy and fiscal policy needs to work in harmony for desired results.__",
+     "p": 9
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "Q.2",
+   "intro": true,
+   "conclusion": true,
+   "words": 136,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "4% \\u00b1 2%",
+    "high inflation",
+    "hidden tax on poor",
+    "trickle down effect on savings, investments",
+    "improved savings and investments to ~ 30%",
+    "stabilised rupee fluctuations",
+    "improved net exports",
+    "improved aggregate demand in economy.",
+    "supply side inflation",
+    "imported inflation",
+    "logistics cost increases rural inflation",
+    "both monetary policy and fiscal policy needs to work in harmony for desired results."
+   ]
+  },
+  {
+   "i": 2,
+   "q": "Assess the potential of millet production in promoting sustainable agriculture and improving food security in India. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 10,
+   "pages": [
+    10,
+    11
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Millets are coarse grains referred to as __NUTRI CEREALS__ and __SHREE ANNA__ in recent Budget.",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Eg: ragi, jowar, bajre.",
+     "p": 10
+    },
+    {
+     "k": "heading",
+     "text": "Potential in promoting sustainable agriculture",
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__climate resilient crops__ : farmers may lose 15% - 25% income due to climate change",
+      "__drought resilient__ : hence suitable for 60% rainfed and dryland areas. Eg: Vidharbha",
+      "__improves soil health__ by enriching nutrients like zinc, magnesium",
+      "__less water, fertilizer requirment__ : other crops like rice and sugarcane are water guzzling"
+     ],
+     "p": 10
+    },
+    {
+     "k": "heading",
+     "text": "Improving food security :",
+     "p": 11
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) __hits on hidden hunger and malnutrition__",
+      "eg: __37% stunting among children & 57% anaemia among women.__",
+      "(ii) since climate resilient, therefore __stable crop in times of erratic monsoon etc__",
+      "(iii) 85% farmers are small and marginal, __millets reduces input cost.__"
+     ],
+     "p": 11
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "Thus, __MSP needs to be increased for millets__ > G20 initiatives for promoting millet worldwide and FAO : __International year for Millets 2023__ need to be promoted.",
+     "p": 11
+    }
+   ],
+   "figs": [
+    {
+     "page": 11,
+     "kind": "diagram",
+     "caption": "A triangle diagram showing the benefits of millets",
+     "labels": [
+      "Economic justice",
+      "social justice",
+      "sustainability",
+      "MILLETS"
+     ],
+     "mermaid": null,
+     "file": "f/13d6036fea58fb1ed7f3.png",
+     "box": [
+      548,
+      335,
+      660,
+      810
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "Q.3",
+   "intro": true,
+   "conclusion": true,
+   "words": 139,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "NUTRI CEREALS",
+    "SHREE ANNA",
+    "climate resilient crops",
+    "drought resilient",
+    "improves soil health",
+    "less water, fertilizer requirment",
+    "hits on hidden hunger and malnutrition",
+    "37% stunting among children & 57% anaemia among women.",
+    "stable crop in times of erratic monsoon etc",
+    "millets reduces input cost.",
+    "MSP needs to be increased for millets",
+    "International year for Millets 2023"
+   ]
+  },
+  {
+   "i": 3,
+   "q": "Jal Jeevan Mission has the potential to end the regional disparity in the availability and accessibility of drinking water. Highlighting the significance of the mission, discuss the underlying impediments in achieving the desired objectives. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 12,
+   "pages": [
+    12,
+    13
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Jal Jeevan Mission was launched to cater to growing water scarcity in country",
+     "p": 12
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 12
+    },
+    {
+     "k": "heading",
+     "text": "Significance :",
+     "p": 12
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) important for __accessibility of clean drinking water__. Eg; Rajasthan desert",
+      "(ii) for __hearth benefits__ clean water is sin qua non. Eg: absorption of nutrients",
+      "(iii) reduces __regional disparity__ in terms"
+     ],
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "of __availability of water__.",
+     "p": 13
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Eg: rural and urban divide ↓.",
+      "(iv) saves __women__ from time poverty. Eg: carry water from distant wells.",
+      "(v) industrial, MSME development in rural areas."
+     ],
+     "p": 13
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 13
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "Thus, timely __social audits__, geotagging and monitoring on __PRAGATI portal__ can help achieve target.",
+     "p": 13
+    }
+   ],
+   "figs": [
+    {
+     "page": 12,
+     "kind": "flowchart",
+     "caption": "Objectives of Jal Jeevan Mission",
+     "labels": [
+      "Objectives",
+      "55lts water per day per person",
+      "completion by 2024 in rural areas",
+      "clean and drinking water"
+     ],
+     "mermaid": "graph TD\n    A[Objectives] --> B[55lts water per day per person]\n    A --> C[completion by 2024 in rural areas]\n    A --> D[clean and drinking water]",
+     "file": "f/c26ba7e85ace59230863.png",
+     "box": [
+      375,
+      135,
+      585,
+      835
+     ]
+    },
+    {
+     "page": 13,
+     "kind": "map",
+     "caption": "water scarcity",
+     "labels": [
+      "Rajasthan",
+      "Ladakh",
+      "Vidharbha",
+      "Rayal-seema",
+      "Tamil Nadu"
+     ],
+     "mermaid": null,
+     "file": "f/a2371475e499ad150e03.png",
+     "box": [
+      95,
+      525,
+      395,
+      845
+     ]
+    },
+    {
+     "page": 13,
+     "kind": "mindmap",
+     "caption": "Impediments to Jal Jeevan Mission",
+     "labels": [
+      "lack of proper infrastructure in rural areas",
+      "private investments are less",
+      "delay in completion",
+      "misutilisation of funds",
+      "skilled workforce also an issue",
+      "lack of awareness among citizens",
+      "Impediments"
+     ],
+     "mermaid": "graph TD\n    Impediments --> A[lack of proper infrastructure in rural areas]\n    Impediments --> B[private investments are less]\n    Impediments --> C[delay in completion]\n    Impediments --> D[misutilisation of funds]\n    Impediments --> E[skilled workforce also an issue]\n    Impediments --> F[lack of awareness among citizens]",
+     "file": "f/9e35c8fbea83bf6ad60c.png",
+     "box": [
+      485,
+      345,
+      805,
+      765
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "Q.4",
+   "intro": true,
+   "conclusion": true,
+   "words": 87,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "accessibility of clean drinking water",
+    "hearth benefits",
+    "regional disparity",
+    "availability of water",
+    "women",
+    "social audits",
+    "PRAGATI portal"
+   ]
+  },
+  {
+   "i": 4,
+   "q": "What do you understand by Battery Energy Storage Systems (BESS)? Discuss its applications and how it can revolutionize the energy program of India. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 14,
+   "pages": [
+    14,
+    15
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Battery Energy Storage Systems (BESS) refers to storage equipments for energy derived through renewable and non-renewable energy sources.",
+     "p": 14
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "Revolutionise energy programme",
+     "p": 15
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "reduces __intermittency__ in renewable energy. (eg): __sola and wind energy__",
+      "makes India achieve target of __net zero by 2070__ and other __Panchamrit__ goals.",
+      "__indigenous domestic manufacturing__ of equipments.",
+      "__skilled employment__ in the sector",
+      "__investments in R&D sector__"
+     ],
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "For __decarbonisation__ of economy and __abating climate change__ BESS can be revolutionary, Thereby achieving __SDG-13 (climate change)__ and __SDG-9 (industries)__",
+     "p": 15
+    }
+   ],
+   "figs": [
+    {
+     "page": 14,
+     "kind": "mindmap",
+     "caption": "Applications of BESS",
+     "labels": [
+      "1) renewable energy storage (Eg: Solar energy)",
+      "2) industrial purposes (Eg: Iron and steel industries)",
+      "3) defense equipments",
+      "4) space missions (Eg: rocket launch and propulsion)",
+      "5) communication systems"
+     ],
+     "mermaid": "graph TD\n  A[Applications] --> B[1) renewable energy storage (Eg: Solar energy)]\n  A --> C[2) industrial purposes (Eg: Iron and steel industries)]\n  A --> D[3) defense equipments]\n  A --> E[4) space missions (Eg: rocket launch and propulsion)]\n  A --> F[5) communication systems]",
+     "file": "f/c3f259416302ce12db9c.png",
+     "box": [
+      545,
+      312,
+      755,
+      655
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "Q.5",
+   "intro": true,
+   "conclusion": true,
+   "words": 82,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "intermittency",
+    "sola and wind energy",
+    "net zero by 2070",
+    "Panchamrit",
+    "indigenous domestic manufacturing",
+    "skilled employment",
+    "investments in R&D sector",
+    "decarbonisation",
+    "abating climate change",
+    "SDG-13 (climate change)",
+    "SDG-9 (industries)"
+   ]
+  },
+  {
+   "i": 5,
+   "q": "Discuss in brief developments and challenges in the Gaganyaan mission of ISRO. What are the possible benefits of the mission for the society? (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 16,
+   "pages": [
+    16
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Gaganyaan Mission of__ __Isro is first human space flight__ __mission from India.__",
+     "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "__Developments__ :",
+     "p": 16
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) __Reusable launch vehicle - Technology__ __Demonstrator (RLV-TD) being__ __successfully tested.__",
+      "(ii) __GSLV-MK III__ for launch being successfully built.",
+      "(iii) __cryogenic technology__ __obtained.__",
+      "(iv) __training of IAF personnel__ __being carried for simulating__ __space conditions__"
+     ],
+     "p": 16
+    }
+   ],
+   "figs": [],
+   "link": "gap",
+   "qno": "Q.6",
+   "intro": true,
+   "words": 48,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Gaganyaan Mission of",
+    "Isro is first human space flight",
+    "mission from India.",
+    "Developments",
+    "Reusable launch vehicle - Technology",
+    "Demonstrator (RLV-TD) being",
+    "successfully tested.",
+    "GSLV-MK III",
+    "cryogenic technology",
+    "obtained.",
+    "training of IAF personnel",
+    "being carried for simulating",
+    "space conditions"
+   ]
+  },
+  {
+   "i": 6,
+   "q": "\"Green hydrogen can be the silver bullet in our quest to tackle climate change and pollution\". Critically analyze the statement in light of India's National Green Hydrogen mission. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 18,
+   "pages": [
+    19
+   ],
+   "blocks": [
+    {
+     "k": "bullets",
+     "items": [
+      "iii) Industries amount for 28% total emission and transport 9% of emissions in India. Thus, green hydrogen can revolutionise it",
+      "iv) reduce global warming, achieve net zero by 2070.",
+      "v) reduces fossil fuel waste etc"
+     ],
+     "p": 19
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 19
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "Production linked Incentive Scheme (PLI) can help in growth of renewable energy sector and achieve SDG-7.",
+     "p": 19
+    }
+   ],
+   "figs": [
+    {
+     "page": 19,
+     "kind": "diagram",
+     "caption": "fig: process of obtaining green hydrogen",
+     "labels": [
+      "renewable energy",
+      "green hydrogen",
+      "electrolysis",
+      "H2O + energy"
+     ],
+     "mermaid": "graph TD\n  A[renewable energy] --> B[electrolysis]\n  B --> C[green hydrogen]\n  B --> D[H2O + energy]",
+     "file": "f/1ee243e82b2494e63fb2.png",
+     "box": [
+      95,
+      415,
+      285,
+      845
+     ]
+    },
+    {
+     "page": 19,
+     "kind": "flowchart",
+     "caption": "tackle pollution",
+     "labels": [
+      "reduces air pollution",
+      "PM 2.5, PM 10",
+      "tackle pollution",
+      "soil pollution",
+      "reduces water pollution and carbon footprint",
+      "as waste will not be dumped"
+     ],
+     "mermaid": "graph TD\n  A[tackle pollution] --> B[reduces air pollution]\n  B --> C[PM 2.5, PM 10]\n  A --> D[reduces water pollution and carbon footprint]\n  A --> E[soil pollution]\n  E --> F[as waste will not be dumped]",
+     "file": "f/37c747ccde6978955cad.png",
+     "box": [
+      585,
+      265,
+      835,
+      855
+     ]
+    }
+   ],
+   "link": "gap",
+   "conclusion": true,
+   "words": 52,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 7,
+   "q": "What are the key lessons for disaster management and environmental conservation in the Himalayan region, in light of the recent disaster in Joshimath, Uttarakhand? (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 20,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 8,
+   "q": "\"The recent radical trends in Punjab show that the Khalistan issue is still simmering.\" Discuss the statement with respect to recent developments and suggest measures to handle it. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 22,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 9,
+   "q": "The anonymity and ease of drone operation contribute to the challenges of India's border security. Elaborate and give suggestions to tackle the drone problem in border areas. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 24,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 10,
+   "q": "Electricity Amendment Bill, 2022 brings several advantages for consumers, DISCOMs as well as the environment. Elaborate. Also, list out its shortcomings and suggest some measures to overcome them. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 26,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 11,
+   "q": "Securities and Exchange Board of India (SEBI) plays an important role in the regulation of the share market and safeguarding the interests of investors. In the light of given statement, highlight the challenges faced by the SEBI and suggest reforms in this regard. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 29,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 12,
+   "q": "Despite being a major contributor to the Indian economy, the agriculture sector is plagued by several constraints that impede its growth and development. Discuss the role of technology in overcoming these constraints. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 32,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 13,
+   "q": "Evaluate the impact of irrigation on the environment and natural resources, and suggest measures to ensure the sustainability and equity of irrigation practices in agriculture. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 35,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 14,
+   "q": "How India benefitted strategically from the contributions of Dr. Homi Jehangir Bhabha and Dr. Vikram Ambalal Sarabhai in the fields of atomic energy and space technology respectively? (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 38,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 15,
+   "q": "Genreative AI holds the potential to push the boundaries of innovation in the near future, yet its societal impact raises substantial challenges. Elaborate. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 41,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 16,
+   "q": "Explain the purpose of the \"Mangrove Alliance for Climate\" launched at the COP27 UN Climate Change Conference in Egypt in November 2022. Elaborate on the importance of mangroves in maintaining the coastal ecology of tropical nations. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 44,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 17,
+   "q": "The Formation of the Coalition for Disaster Resilient Infrastructure brings more robustness to the Disaster Management approach in India. Comment and justify the need for a new strategy to tackle Disasters in India. (Answer in 250 words).",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 47,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 18,
+   "q": "The recent rise in ransomware attacks targeting critical infrastructure and major corporations has highlighted the urgent need for stronger cybersecurity measures and policies. Discussing the key factors contributing to this trend, analyze the impact of these attacks on various sectors. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 50,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 19,
+   "q": "In the context of border security, how can cooperation and coordination between different security agencies be improved to ensure effective and efficient management of coastal and terrestrial borders? (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 53,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  }
+ ]
+}

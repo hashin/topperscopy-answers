@@ -8,10 +8,7 @@
  "source": "NextIAS",
  "model": "gemini-3.5-flash-lite",
  "pages": 56,
- "unreadPages": [
-  43,
-  52
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -2055,7 +2052,8 @@
    "startPage": 41,
    "pages": [
     41,
-    42
+    42,
+    43
    ],
    "blocks": [
     {
@@ -2109,14 +2107,44 @@
       "__Digital Media / social Media__\n↳ Information but also challenges of allowed hate speech & Security."
      ],
      "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Space Technologies__ e.g. Chandrayaan-3.",
+      "__Optical fibre__ e.g. High speed Internet."
+     ],
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "They don't only impact people but also __changed the way industries operate__",
+     "p": 43
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__shift to digital world__\n\n↳ account of companies, functioning of various [illegible]",
+      "__Demand of products__\n\n↳ digital goods required.",
+      "companies starting to use __Disruptive Technologies__\n\n↳ e.g. digital media marketing.",
+      "__Threat to companies__\n\n↳ e.g. Zomato Data breach.",
+      "__asset for building security__"
+     ],
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "But we have to take innovative steps to control these __\"Creative Disruptions\"__ and generalise __Sushash Garg Committee on digital economy__ to all such sectors.",
+     "p": 43
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "16",
    "intro": true,
-   "words": 156,
-   "illegible": 1,
+   "conclusion": true,
+   "words": 244,
+   "illegible": 2,
    "unsure": 0,
    "underlined": [
     "Disruptive Innovations",
@@ -2137,7 +2165,17 @@
     "Cryptography",
     "blockchain",
     "Information",
-    "Digital Media / social Media"
+    "Digital Media / social Media",
+    "Space Technologies",
+    "Optical fibre",
+    "changed the way industries operate",
+    "shift to digital world",
+    "Demand of products",
+    "Disruptive Technologies",
+    "Threat to companies",
+    "asset for building security",
+    "\"Creative Disruptions\"",
+    "Sushash Garg Committee on digital economy"
    ]
   },
   {
@@ -2416,7 +2454,8 @@
    "startPage": 50,
    "pages": [
     50,
-    51
+    51,
+    52
    ],
    "blocks": [
     {
@@ -2472,16 +2511,66 @@
       "__Use digital space for positive speech__ \n& __deradicalisation__"
      ],
      "p": 51
+    },
+    {
+     "k": "para",
+     "text": "- warfare simulation _e.g._ metaverse simulation by Interpol recently.",
+     "p": 52
+    },
+    {
+     "k": "heading",
+     "text": "significance of __Delhi Declaration__",
+     "p": 52
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "It was recently adopted to counter new __Cyber Terrorism__ & impacts on the global peace.",
+      "global Cybersecurity Architecture like CCIT proposed by India.",
+      "Inter-agency collaboration & data sharing.",
+      "define Terrorism and use of [illegible] [?every] [illegible] [?year] comm __cyber space__ & it use in terrorism."
+     ],
+     "p": 52
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "⇒ Technology is a __double edged__ __sword__ which can both aid & curb terrorist activities. We must take early steps.",
+     "p": 52
     }
    ],
-   "figs": [],
-   "link": "gap",
+   "figs": [
+    {
+     "page": 52,
+     "kind": "flowchart",
+     "caption": "Key issues raised & adopted",
+     "labels": [
+      "Key issues raised & adopted",
+      "Global Cybersecurity Architecture like CCIT proposed by India.",
+      "Inter-agency collaboration & data sharing.",
+      "define Terrorism and use of every [illegible] [?year] comm cyber space & it use in terrorism."
+     ],
+     "mermaid": "graph TD\n    A[Key issues raised & adopted] --> B[Global Cybersecurity Architecture like CCIT proposed by India.]\n    A --> C[Inter-agency collaboration & data sharing.]\n    A --> D[define Terrorism and use of every year comm cyber space & it use in terrorism.]",
+     "file": "f/e7ce5c397d81b672ce42.png",
+     "box": [
+      454,
+      219,
+      775,
+      856
+     ]
+    }
+   ],
+   "link": "ok",
    "qno": "19",
    "intro": true,
    "conclusion": true,
-   "words": 139,
-   "illegible": 0,
-   "unsure": 0,
+   "words": 211,
+   "illegible": 2,
+   "unsure": 2,
    "underlined": [
     "Terrorism",
     "violence",
@@ -2495,7 +2584,12 @@
     "Protective Measures",
     "To attack terrorist groups",
     "Use digital space for positive speech",
-    "deradicalisation"
+    "deradicalisation",
+    "Delhi Declaration",
+    "Cyber Terrorism",
+    "cyber space",
+    "double edged",
+    "sword"
    ]
   },
   {

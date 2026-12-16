@@ -264,14 +264,69 @@
    }
   },
   "8": {
-   "ms": 18510,
+   "ms": 2187,
    "inTok": 1734,
-   "outTok": 391,
+   "outTok": 360,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": \"4\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Eg __asking individual__ to sign pledges to quit smoking → cognitive load if doesnt follow → stops smoking.\"},\n      {\"k\": \"para\", \"text\": \"2) Use of __role models__ in social [illegible] observational learning Eg Amitabh's Bachan's __\"do boondh zindagi ki\"__ → positive attitude towards polio vaccine\"},\n      {\"k\": \"heading\", \"text\": \"Elements of effective persuasion.\"},\n      {\"k\": \"bullets\",\n       \"items\": [\n         \"__Ethos__ i.e. credibility of the persuador. Eg __Akshay Kumar__ to spread __awareness__ regarding menstrual hygiene\",\n         \"__Pathos__ :- __Emotional appeal__ to persuade Eg Insurance companies → __\"Zindagi ke sath bhi zindagi ke baad bhi\"__.\",\n         \"__Logos__ i.e. use of __logic__ to persuade Eg caste census data to bing reservation\",\n         \"__Receiver characteristics__: Age, gender etc\"\n       ]}\n    ],\n    \"role_first\": null,\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\"box\": [471, 650, 629, 831],\n    \"kind\": \"flowchart\",\n    \"caption\": \"Aristotle's persuasion elements\",\n    \"labels\": [\"ethos\", \"logos\", \"pathos\", \"Aristotle's persuarion\"],\n    \"mermaid\": \"graph TD;\\n  Ethos --> logos;\\n  Ethos --> pathos;\"\n   }\n]}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Eg asking individual to sign pledges to quit smoking $\\rightarrow$ cognitive load if doesnot follow $\\rightarrow$ stops smoking.",
+         "(8) Use of role models in social observational learning eg Amitabh's Bachan's \"do boondh zindagi ki\" $\\rightarrow$ positive attitude towards polio vaccine"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Elements of effective persuasion."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Ethos__ i.e. credibility of the persuador. \nEg Akshay kumar to spread awareness regarding menstrual hygiene",
+         "(2) __Pathos__: Emotional appeal to persuade\nEg insurance company $\\rightarrow$ \"Zindagi ke sath bhi, zindagi ke baad bhi\".",
+         "(3) __Logos__ i.e use of logic to persuade\nEg caste census data to bing reservation",
+         "(4) __Receiver characteristics__: Age, gender etc"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       471,
+       622,
+       608,
+       810
+      ],
+      "kind": "flowchart",
+      "caption": "Aristotle's persuasion",
+      "labels": [
+       "ethos",
+       "logos",
+       "pathos",
+       "Aristotle's persuasion"
+      ],
+      "mermaid": "graph TD\n  Ethos --> Logos\n  Ethos --> Pathos",
+      "file": {
+       "key": "f/030ade8777f2ef07125e.png",
+       "w": 189,
+       "h": 194,
+       "bytes": 3130
+      }
+     }
+    ]
+   }
   },
   "9": {
    "ms": 16867,
@@ -994,14 +1049,57 @@
    }
   },
   "24": {
-   "ms": 14471,
+   "ms": 7885,
    "inTok": 1725,
-   "outTok": 350,
+   "outTok": 431,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"nuclear states demorged by Nuclear states.\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"learning through example of __transformational leadership__\",\n        \"__India's__ __No-first__ __use__ __policy__\",\n        \"__Means__ __should__ __justify__ __ends__ (__Mahatma__ __Gandhi__) not vice versa & hence destructive consequences are unethical. ends\",\n        \"__Treating__ humans as ____themselves__ and __not__ as __means__.\"\n      ]},\n      {\"k\": \"heading\", \"text\": \"Balancing by international community\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"following principles of __Jus__ __in__ __Bello__ and __Jus__ __in__ __Bellum__ i.e. war for __right__ __reasons__ & __right__ __methods__.\",\n        \"__Upholding__ __international__ agreements ____Geneva__ __convention__ & __NPT__\"\n      ]},\n      {\"k\": \"para\", \"text\": \"This is a __world__ __of__ __guided__ __missiles__ & __misguided__ __men__\" \" & new principles of Just war must be followed.\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": []}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "nuclear states demarized by Nuclear states."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "leaming through example of __transformational__ leadership",
+         "__India's__ __No-first__ __use__ policy",
+         "__Means__ __should__ __justify__ __ends__ (__Mahatma__ __Gandhi__) not vice versa & hence destructive consequences are unethical.",
+         "Treating humans as __ends__ themselves and __not__ __as__ __means__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Balancing by International community"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "following principles of __Jus__ __in__ __Bello__ and __Jus__ __in__ __Bellum__ i.e. war for __right__ __reasons__ & __right__ __methods__.",
+         "__Upholding__ __international__ __agreements__ __Geneva__ __conventions__ & __NPT__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "This is a __world__ __of__ __guided__ __missiles__ __&__ __misguided__ __men__"
+       },
+       {
+        "k": "para",
+        "text": "i.e. new principles of __Jus__ __war__ __must__ __be__ __followed__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "25": {
    "ms": 19058,

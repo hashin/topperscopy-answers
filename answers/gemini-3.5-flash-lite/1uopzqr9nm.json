@@ -9,7 +9,6 @@
  "model": "gemini-3.5-flash-lite",
  "pages": 68,
  "unreadPages": [
-  55,
   57,
   58
  ],
@@ -2242,9 +2241,52 @@
    "limit": null,
    "startPage": 54,
    "pages": [
-    56
+    55,
+    56,
+    59
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "servant. The transfer is without reason is violation of __decision in spirit__.",
+     "p": 55
+    },
+    {
+     "k": "heading",
+     "text": "Issues",
+     "p": 55
+    },
+    {
+     "k": "heading",
+     "text": "(A) Administrative Issues",
+     "p": 55
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Violation of rules__ eg. 2 year period",
+      "__work culture issue__",
+      "pressure on efficient __RDO__.",
+      "__Non-recognition of good work & merit__.",
+      "__political pressure__ on administration",
+      "__No safeguards__ against transfer"
+     ],
+     "p": 55
+    },
+    {
+     "k": "heading",
+     "text": "(B) Ethical Issues",
+     "p": 55
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Violation__ of __principle of Nishkama Karma__ → punishment for good work.",
+      "Violation of __consequentialist approach__",
+      "__Partisaned approach__ of __senior__"
+     ],
+     "p": 55
+    },
     {
      "k": "para",
      "text": "in transfer process",
@@ -2285,14 +2327,62 @@
       "following rules (2year) & Supreme"
      ],
      "p": 56
+    },
+    {
+     "k": "para",
+     "text": "As the Zonal Commissioner, the situation presents a classic dilemma between __Rule of Law__ and __Humanitarian concerns__. The administrative & ethical issues involved are:",
+     "p": 59
+    },
+    {
+     "k": "heading",
+     "text": "Administrative Issues:",
+     "p": 59
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Policy Implementation vs Ground Reality__: Evicting 800+ families without prior rehabilitation plan will cause massive administrative chaos.",
+      "__Inter-departmental Coordination__: Coordination with police, municipal authorities, health & transport departments for forceful eviction.",
+      "__Alternative Land Crunch__: Lack of prepared resettlement sites in urban areas.",
+      "__Judicial Compliance__: Balancing 30-day strict HC deadline with procedural [illegible] demands."
+     ],
+     "p": 59
+    },
+    {
+     "k": "heading",
+     "text": "Ethical Issues:",
+     "p": 59
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Legality vs Morality__: Lack of legal title vs 20 years of de facto acceptance (evidenced by voter/ration cards & municipal water/electricity connections).",
+      "__Justice vs Compassion__: Strict adherence to court order vs empathy for vulnerable sections (migrants, domestic workers).",
+      "__Distributive Justice__: Right to city and housing for poor vs planned urban development for larger public good.",
+      "__Trust in Governance__: Loss of faith of marginalized in the state machinery, which earlier provided utility connections."
+     ],
+     "p": 59
     }
    ],
    "figs": [],
    "link": "gap",
-   "words": 64,
-   "illegible": 0,
+   "qno": "12",
+   "words": 282,
+   "illegible": 1,
    "unsure": 0,
    "underlined": [
+    "decision in spirit",
+    "Violation of rules",
+    "work culture issue",
+    "RDO",
+    "Non-recognition of good work & merit",
+    "political pressure",
+    "No safeguards",
+    "Violation",
+    "principle of Nishkama Karma",
+    "consequentialist approach",
+    "Partisaned approach",
+    "senior",
     "Ethical agony",
     "RDO",
     "officer",
@@ -2315,7 +2405,17 @@
     "transfer",
     "set",
     "right",
-    "precedent"
+    "precedent",
+    "Rule of Law",
+    "Humanitarian concerns",
+    "Policy Implementation vs Ground Reality",
+    "Inter-departmental Coordination",
+    "Alternative Land Crunch",
+    "Judicial Compliance",
+    "Legality vs Morality",
+    "Justice vs Compassion",
+    "Distributive Justice",
+    "Trust in Governance"
    ]
   },
   {

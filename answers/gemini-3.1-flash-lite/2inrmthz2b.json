@@ -9,8 +9,7 @@
  "model": "gemini-3.1-flash-lite",
  "pages": 53,
  "unreadPages": [
-  27,
-  53
+  27
  ],
  "answers": [
   {
@@ -901,7 +900,8 @@
     49,
     50,
     51,
-    52
+    52,
+    53
    ],
    "blocks": [
     {
@@ -1290,6 +1290,11 @@
      "k": "para",
      "text": "Thus, __implementing recommendation of Shetkatkar committee can improve internal security__ -",
      "p": 52
+    },
+    {
+     "k": "para",
+     "text": "Drought resistant crops to ensure food security in climate change scenario.",
+     "p": 53
     }
    ],
    "figs": [
@@ -1415,11 +1420,11 @@
      ]
     }
    ],
-   "link": "gap",
+   "link": "uncertain",
    "qno": "15",
    "intro": true,
    "conclusion": true,
-   "words": 993,
+   "words": 1004,
    "illegible": 1,
    "unsure": 0,
    "underlined": [

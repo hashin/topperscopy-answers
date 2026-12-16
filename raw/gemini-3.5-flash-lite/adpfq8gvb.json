@@ -569,14 +569,82 @@
    }
   },
   "16": {
-   "ms": 13530,
+   "ms": 2351,
    "inTok": 1729,
-   "outTok": 364,
+   "outTok": 343,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"of Team India.\"},\n      {\"k\": \"bullets\", \"items\": [\"For sustainable development.\\n__Eg__ → Understanding the concerns of tribals about a project.\"]},\n      {\"k\": \"heading\", \"text\": \"Misuse of EI to manipulate people →\"},\n      {\"k\": \"bullets\", \"items\": [\"To secure personal goals.\\n__Eg__ → Politicians during elections.\", \"To promote racism, casteism,\\n__Eg__ → Hitler in Nazi Germany etc.\"]},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"bullets\", \"items\": [\"people to be treated\\nas an end in their be maintained.\\nown\", \"Integrity must\"]},\n      {\"k\": \"para\", \"text\": \"EI as a tool must be used for\\n__larger good__ to realise the aim of __public welfare__.\"]\n    ],\n    \"role_first\": null, \"role_last\": \"conclusion\"}\n ],\n \"figs\": [ {\"box\":[632, 319, 715, 608], \"kind\": \"flowchart\", \"caption\": \"way forward\", \"labels\": [\"way Forward\", \"people to be treated as an end in their own\", \"Integrity must be maintained.\"], \"mermaid\": \"graph TD;\\nA[way Forward] --> B[people to be treated as an end in their own];\\nA --> C[Integrity must be maintained.];\"} ]}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of Team India."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "For sustainable development.",
+         "Eg-> Understanding the concerns of tribals about a project."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Misuse of EI to manipulate people__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "To secure personal goals. Eg-> Politicians during elections",
+         "To promote racism, casteism, etc. Eg-> Hitler in Nazi Germany."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Way Forward__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "EI as a tool must be used for __larger good__ to realise the aim of public welfare."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       629,
+       319,
+       707,
+       570
+      ],
+      "kind": "flowchart",
+      "caption": "Way Forward flowchart",
+      "labels": [
+       "Way Forward",
+       "People to be treated as an end in their own",
+       "Integrity must be maintained."
+      ],
+      "mermaid": "graph TD\nA[Way Forward] --> B[People to be treated as an end in their own]\nA --> C[Integrity must be maintained.]",
+      "file": {
+       "key": "f/b01753fe3b9cd1cee796.png",
+       "w": 246,
+       "h": 118,
+       "bytes": 3695
+      }
+     }
+    ]
+   }
   },
   "17": {
    "ms": 15660,

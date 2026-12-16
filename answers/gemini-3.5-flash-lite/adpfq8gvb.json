@@ -8,9 +8,7 @@
  "source": "VisionIAS",
  "model": "gemini-3.5-flash-lite",
  "pages": 59,
- "unreadPages": [
-  16
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -537,7 +535,8 @@
    "limit": 150,
    "startPage": 15,
    "pages": [
-    15
+    15,
+    16
    ],
    "blocks": [
     {
@@ -558,16 +557,81 @@
       "To promote team work. Ex → MS Dhone as Captain"
      ],
      "p": 15
+    },
+    {
+     "k": "para",
+     "text": "of Team India.",
+     "p": 16
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "For sustainable development.",
+      "Eg-> Understanding the concerns of tribals about a project."
+     ],
+     "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "__Misuse of EI to manipulate people__",
+     "p": 16
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "To secure personal goals. Eg-> Politicians during elections",
+      "To promote racism, casteism, etc. Eg-> Hitler in Nazi Germany."
+     ],
+     "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "__Way Forward__",
+     "p": 16
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "EI as a tool must be used for __larger good__ to realise the aim of public welfare.",
+     "p": 16
     }
    ],
-   "figs": [],
-   "link": "gap",
+   "figs": [
+    {
+     "page": 16,
+     "kind": "flowchart",
+     "caption": "Way Forward flowchart",
+     "labels": [
+      "Way Forward",
+      "People to be treated as an end in their own",
+      "Integrity must be maintained."
+     ],
+     "mermaid": "graph TD\nA[Way Forward] --> B[People to be treated as an end in their own]\nA --> C[Integrity must be maintained.]",
+     "file": "f/b01753fe3b9cd1cee796.png",
+     "box": [
+      629,
+      319,
+      707,
+      570
+     ]
+    }
+   ],
+   "link": "ok",
    "qno": "4(a)",
    "intro": true,
-   "words": 58,
+   "conclusion": true,
+   "words": 116,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "Misuse of EI to manipulate people",
+    "Way Forward",
+    "larger good"
+   ]
   },
   {
    "i": 7,

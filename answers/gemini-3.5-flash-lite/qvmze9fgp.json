@@ -8,9 +8,7 @@
  "source": "VisionIAS",
  "model": "gemini-3.5-flash-lite",
  "pages": 58,
- "unreadPages": [
-  22
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -932,7 +930,8 @@
    "limit": 150,
    "startPage": 21,
    "pages": [
-    21
+    21,
+    22
    ],
    "blocks": [
     {
@@ -952,15 +951,31 @@
       "__no VIP culture__ - eg __insisting on sitting on a__ __cha common chair__ with other dignatories."
      ],
      "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Visionary__ - eg writing books like __Vision India 2020__ and having farsightedness.",
+      "__Simple living and high thinking__.",
+      "__Pursuit for excellence__ eg he's __the father of the missile program of India__",
+      "__Relation with superior__ eg. __Satish Dhawan__ took responsibility of failure of mission and brought __Kalam__ forward for the __sucess__."
+     ],
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "__Abdul Kalam__ will inspire the generations of not only __upcoming__ civil servants but also the [?co] __\"We the people of India\"__",
+     "p": 22
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "5(b)",
    "intro": true,
-   "words": 63,
+   "conclusion": true,
+   "words": 132,
    "illegible": 0,
-   "unsure": 0,
+   "unsure": 1,
    "underlined": [
     "was a",
     "repository of",
@@ -971,7 +986,19 @@
     "subordinate",
     "no VIP culture",
     "insisting on sitting on a",
-    "cha common chair"
+    "cha common chair",
+    "Visionary",
+    "Vision India 2020",
+    "Simple living and high thinking",
+    "Pursuit for excellence",
+    "the father of the missile program of India",
+    "Relation with superior",
+    "Satish Dhawan",
+    "Kalam",
+    "sucess",
+    "Abdul Kalam",
+    "upcoming",
+    "\"We the people of India\""
    ]
   },
   {

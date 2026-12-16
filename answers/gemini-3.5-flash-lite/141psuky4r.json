@@ -8,10 +8,7 @@
  "source": "ForumIAS",
  "model": "gemini-3.5-flash-lite",
  "pages": 62,
- "unreadPages": [
-  8,
-  24
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -213,7 +210,8 @@
    "limit": 150,
    "startPage": 7,
    "pages": [
-    7
+    7,
+    8
    ],
    "blocks": [
     {
@@ -250,6 +248,29 @@
       "__Through__ introducing __cognitive dissonance__ persuasion brings attitude change -"
      ],
      "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Eg asking individual to sign pledges to quit smoking $\\rightarrow$ cognitive load if doesnot follow $\\rightarrow$ stops smoking.",
+      "(8) Use of role models in social observational learning eg Amitabh's Bachan's \"do boondh zindagi ki\" $\\rightarrow$ positive attitude towards polio vaccine"
+     ],
+     "p": 8
+    },
+    {
+     "k": "heading",
+     "text": "Elements of effective persuasion.",
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Ethos__ i.e. credibility of the persuador. \nEg Akshay kumar to spread awareness regarding menstrual hygiene",
+      "(2) __Pathos__: Emotional appeal to persuade\nEg insurance company $\\rightarrow$ \"Zindagi ke sath bhi, zindagi ke baad bhi\".",
+      "(3) __Logos__ i.e use of logic to persuade\nEg caste census data to bing reservation",
+      "(4) __Receiver characteristics__: Age, gender etc"
+     ],
+     "p": 8
     }
    ],
    "figs": [
@@ -273,10 +294,10 @@
      ]
     }
    ],
-   "link": "gap",
+   "link": "ok",
    "qno": "4",
    "intro": true,
-   "words": 79,
+   "words": 180,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -289,7 +310,11 @@
     "Behaviour",
     "cognitive",
     "Through",
-    "cognitive dissonance"
+    "cognitive dissonance",
+    "Ethos",
+    "Pathos",
+    "Logos",
+    "Receiver characteristics"
    ]
   },
   {
@@ -1040,7 +1065,8 @@
    "limit": 150,
    "startPage": 23,
    "pages": [
-    23
+    23,
+    24
    ],
    "blocks": [
     {
@@ -1060,13 +1086,52 @@
       "Principle of __Matsyanyaya__, i.e. tyranny of majority should not [?subdue] the minority & __non__-"
      ],
      "p": 23
+    },
+    {
+     "k": "para",
+     "text": "nuclear states demarized by Nuclear states.",
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "leaming through example of __transformational__ leadership",
+      "__India's__ __No-first__ __use__ policy",
+      "__Means__ __should__ __justify__ __ends__ (__Mahatma__ __Gandhi__) not vice versa & hence destructive consequences are unethical.",
+      "Treating humans as __ends__ themselves and __not__ __as__ __means__."
+     ],
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "Balancing by International community",
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "following principles of __Jus__ __in__ __Bello__ and __Jus__ __in__ __Bellum__ i.e. war for __right__ __reasons__ & __right__ __methods__.",
+      "__Upholding__ __international__ __agreements__ __Geneva__ __conventions__ & __NPT__"
+     ],
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "This is a __world__ __of__ __guided__ __missiles__ __&__ __misguided__ __men__",
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "i.e. new principles of __Jus__ __war__ __must__ __be__ __followed__.",
+     "p": 24
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "1. b",
    "intro": true,
-   "words": 65,
+   "conclusion": true,
+   "words": 152,
    "illegible": 0,
    "unsure": 1,
    "underlined": [
@@ -1079,7 +1144,49 @@
     "Right to life",
     "Summum Bonum",
     "Matsyanyaya",
-    "non"
+    "non",
+    "transformational",
+    "India's",
+    "No-first",
+    "use",
+    "Means",
+    "should",
+    "justify",
+    "ends",
+    "Mahatma",
+    "Gandhi",
+    "ends",
+    "not",
+    "as",
+    "means",
+    "Jus",
+    "in",
+    "Bello",
+    "Jus",
+    "in",
+    "Bellum",
+    "right",
+    "reasons",
+    "right",
+    "methods",
+    "Upholding",
+    "international",
+    "agreements",
+    "Geneva",
+    "conventions",
+    "NPT",
+    "world",
+    "of",
+    "guided",
+    "missiles",
+    "&",
+    "misguided",
+    "men",
+    "Jus",
+    "war",
+    "must",
+    "be",
+    "followed"
    ]
   },
   {

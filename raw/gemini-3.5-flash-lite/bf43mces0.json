@@ -2028,14 +2028,49 @@
    }
   },
   "43": {
-   "ms": 164997,
+   "ms": 2048,
    "inTok": 1731,
-   "outTok": 281,
+   "outTok": 289,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"bullets\", \"items\": [\"__Space Technologies__ e.g. Chandrayaan 3\", \"__Optical fibre__ e.g. High speed Internet\"]},\n      {\"k\": \"para\", \"text\": \"They don't only impart people but also __changed the way industries operate__\"},\n      {\"k\": \"bullets\", \"items\": [\"__shift to Digital world__\\n└ account of companies, functioning of various [illegible]\", \"__Demand of products__\\n└ digital goods required\", \"Companies starting to use __Disruptive Technologies__\\n└ e.g. digital Media Marketing.\", \"__Threat to companies__\\n└ e.g. Zomato Data breach.\", \"__Asset for building Security__\"]},\n      {\"k\": \"para\", \"text\": \"But we have to take innovative steps to control these __\"Creative Disruptions\"__ and generalise __Subhash Garg Committee__ on digital economy to all [illegible] sectors.\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Space Technologies__ e.g. Chandrayaan-3.",
+         "__Optical fibre__ e.g. High speed Internet."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "They don't only impact people but also __changed the way industries operate__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__shift to digital world__\n\n↳ account of companies, functioning of various [illegible]",
+         "__Demand of products__\n\n↳ digital goods required.",
+         "companies starting to use __Disruptive Technologies__\n\n↳ e.g. digital media marketing.",
+         "__Threat to companies__\n\n↳ e.g. Zomato Data breach.",
+         "__asset for building security__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "But we have to take innovative steps to control these __\"Creative Disruptions\"__ and generalise __Sushash Garg Committee on digital economy__ to all such sectors."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "44": {
    "ms": 158602,
@@ -2399,8 +2434,74 @@
    }
   },
   "52": {
-   "error": "gave up after retries: HTTP 503, HTTP 429, HTTP 503",
-   "runs": 1
+   "ms": 25816,
+   "inTok": 1727,
+   "outTok": 454,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "- warfare simulation _e.g._ metaverse simulation by Interpol recently."
+       },
+       {
+        "k": "heading",
+        "text": "significance of __Delhi Declaration__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It was recently adopted to counter new __Cyber Terrorism__ & impacts on the global peace.",
+         "global Cybersecurity Architecture like CCIT proposed by India.",
+         "Inter-agency collaboration & data sharing.",
+         "define Terrorism and use of [illegible] [?every] [illegible] [?year] comm __cyber space__ & it use in terrorism."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "⇒ Technology is a __double edged__ __sword__ which can both aid & curb terrorist activities. We must take early steps."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       454,
+       219,
+       775,
+       856
+      ],
+      "kind": "flowchart",
+      "caption": "Key issues raised & adopted",
+      "labels": [
+       "Key issues raised & adopted",
+       "Global Cybersecurity Architecture like CCIT proposed by India.",
+       "Inter-agency collaboration & data sharing.",
+       "define Terrorism and use of every [illegible] [?year] comm cyber space & it use in terrorism."
+      ],
+      "mermaid": "graph TD\n    A[Key issues raised & adopted] --> B[Global Cybersecurity Architecture like CCIT proposed by India.]\n    A --> C[Inter-agency collaboration & data sharing.]\n    A --> D[define Terrorism and use of every year comm cyber space & it use in terrorism.]",
+      "file": {
+       "key": "f/e7ce5c397d81b672ce42.png",
+       "w": 598,
+       "h": 431,
+       "bytes": 13501
+      }
+     }
+    ]
+   }
   },
   "53": {
    "ms": 16120,

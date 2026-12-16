@@ -1,0 +1,696 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "xkj2ok7le",
+ "pages": {
+  "6": {
+   "ms": 6716,
+   "inTok": 1693,
+   "outTok": 197,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Windfall tax__ refers to progressive taxation regime in which income rise contributes to gain in taxes."
+       },
+       {
+        "k": "heading",
+        "text": "__Redistribution of wealth__:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) tax/GDP ratio is just ~17% which can be __improved by__ windfall tax.",
+         "(ii) can increase the 'size of pie' for redistribution i.e. increase revenue from taxable income.",
+         "(iii) __reduces fiscal deficit__ thereby government can spend in creating"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 6768,
+   "inTok": 1726,
+   "outTok": 241,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "physical and social infrastructure."
+       },
+       {
+        "k": "para",
+        "text": "Eg: current fiscal deficit ~6.4%."
+       },
+       {
+        "k": "para",
+        "text": "__promote greater economic equality__ :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) wealth redistribution in line with Preamble and DPSP (Art 38, 39)",
+         "(ii) socio-economic development of vulnerable sections",
+         "(iii) reduce crowding out and government borrowing. Eg: recent debt/GDP ratio of central government is ~60%."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, __inheritance tax__, __wealth tax__ etc can also improve __government revenue__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 11713,
+   "inTok": 1738,
+   "outTok": 334,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Monetary Policy Committee was constituted in 2016 was an objective of keeping inflation in desired bracket i.e __4% \\u00b1 2%__ [2% - 6%]"
+       },
+       {
+        "k": "heading",
+        "text": "Perceived success"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) addressed __high inflation__ in country which is a __hidden tax on poor__.",
+         "Eg: before MPC inflation > 10%.",
+         {
+          "k": "figure",
+          "fig": 0
+         },
+         "(ii) __trickle down effect on savings, investments__.",
+         "Eg: __improved savings and investments to ~ 30%__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       590,
+       440,
+       885,
+       840
+      ],
+      "kind": "graph",
+      "caption": "Line graph showing inflation trends from 2016 to 2022",
+      "labels": [
+       "Inflation in %",
+       "2016",
+       "2022",
+       "7.4%",
+       "Fin. Year"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/5bae559554fdacc3b5c7.png",
+       "w": 382,
+       "h": 397,
+       "bytes": 4808
+      }
+     }
+    ]
+   }
+  },
+  "9": {
+   "ms": 37042,
+   "inTok": 1722,
+   "outTok": 266,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "iii) __stabilised rupee fluctuations__ and foreign exchange reserves.",
+         "iv) __improved net exports__",
+         "v) __improved aggregate demand in economy.__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "challenges :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "i) __supply side inflation__ needs structural measures like capital expenditure, agriculture supply chain improvement. Eg: recent food inflation, tomato ~300/kg",
+         "ii) __imported inflation__ (fuel, fertilizer) cant be catered by MPC.",
+         "iii) __logistics cost increases rural inflation__ . Eg: recently 8% in rural areas"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus __both monetary policy and fiscal policy needs to work in harmony for desired results.__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 37474,
+   "inTok": 1730,
+   "outTok": 260,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Millets are coarse grains referred to as __NUTRI CEREALS__ and __SHREE ANNA__ in recent Budget."
+       },
+       {
+        "k": "para",
+        "text": "Eg: ragi, jowar, bajre."
+       },
+       {
+        "k": "heading",
+        "text": "Potential in promoting sustainable agriculture"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__climate resilient crops__ : farmers may lose 15% - 25% income due to climate change",
+         "__drought resilient__ : hence suitable for 60% rainfed and dryland areas. Eg: Vidharbha",
+         "__improves soil health__ by enriching nutrients like zinc, magnesium",
+         "__less water, fertilizer requirment__ : other crops like rice and sugarcane are water guzzling"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 33244,
+   "inTok": 1718,
+   "outTok": 318,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Improving food security :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) __hits on hidden hunger and malnutrition__",
+         "eg: __37% stunting among children & 57% anaemia among women.__",
+         "(ii) since climate resilient, therefore __stable crop in times of erratic monsoon etc__",
+         "(iii) 85% farmers are small and marginal, __millets reduces input cost.__"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, __MSP needs to be increased for millets__ > G20 initiatives for promoting millet worldwide and FAO : __International year for Millets 2023__ need to be promoted."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       548,
+       335,
+       660,
+       810
+      ],
+      "kind": "diagram",
+      "caption": "A triangle diagram showing the benefits of millets",
+      "labels": [
+       "Economic justice",
+       "social justice",
+       "sustainability",
+       "MILLETS"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/13d6036fea58fb1ed7f3.png",
+       "w": 450,
+       "h": 162,
+       "bytes": 3049
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 27266,
+   "inTok": 1748,
+   "outTok": 339,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Jal Jeevan Mission was launched to cater to growing water scarcity in country"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Significance :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) important for __accessibility of clean drinking water__. Eg; Rajasthan desert",
+         "(ii) for __hearth benefits__ clean water is sin qua non. Eg: absorption of nutrients",
+         "(iii) reduces __regional disparity__ in terms"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       375,
+       135,
+       585,
+       835
+      ],
+      "kind": "flowchart",
+      "caption": "Objectives of Jal Jeevan Mission",
+      "labels": [
+       "Objectives",
+       "55lts water per day per person",
+       "completion by 2024 in rural areas",
+       "clean and drinking water"
+      ],
+      "mermaid": "graph TD\n    A[Objectives] --> B[55lts water per day per person]\n    A --> C[completion by 2024 in rural areas]\n    A --> D[clean and drinking water]",
+      "file": {
+       "key": "f/c26ba7e85ace59230863.png",
+       "w": 656,
+       "h": 288,
+       "bytes": 6373
+      }
+     }
+    ]
+   }
+  },
+  "13": {
+   "ms": 4852,
+   "inTok": 1726,
+   "outTok": 456,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of __availability of water__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Eg: rural and urban divide ↓.",
+         "(iv) saves __women__ from time poverty. Eg: carry water from distant wells.",
+         "(v) industrial, MSME development in rural areas."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Thus, timely __social audits__, geotagging and monitoring on __PRAGATI portal__ can help achieve target."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       95,
+       525,
+       395,
+       845
+      ],
+      "kind": "map",
+      "caption": "water scarcity",
+      "labels": [
+       "Rajasthan",
+       "Ladakh",
+       "Vidharbha",
+       "Rayal-seema",
+       "Tamil Nadu"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/a2371475e499ad150e03.png",
+       "w": 309,
+       "h": 404,
+       "bytes": 5934
+      }
+     },
+     {
+      "box": [
+       485,
+       345,
+       805,
+       765
+      ],
+      "kind": "mindmap",
+      "caption": "Impediments to Jal Jeevan Mission",
+      "labels": [
+       "lack of proper infrastructure in rural areas",
+       "private investments are less",
+       "delay in completion",
+       "misutilisation of funds",
+       "skilled workforce also an issue",
+       "lack of awareness among citizens",
+       "Impediments"
+      ],
+      "mermaid": "graph TD\n    Impediments --> A[lack of proper infrastructure in rural areas]\n    Impediments --> B[private investments are less]\n    Impediments --> C[delay in completion]\n    Impediments --> D[misutilisation of funds]\n    Impediments --> E[skilled workforce also an issue]\n    Impediments --> F[lack of awareness among citizens]",
+      "file": {
+       "key": "f/9e35c8fbea83bf6ad60c.png",
+       "w": 400,
+       "h": 430,
+       "bytes": 8485
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 5760,
+   "inTok": 1744,
+   "outTok": 308,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Battery Energy Storage Systems (BESS) refers to storage equipments for energy derived through renewable and non-renewable energy sources."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       545,
+       312,
+       755,
+       655
+      ],
+      "kind": "mindmap",
+      "caption": "Applications of BESS",
+      "labels": [
+       "1) renewable energy storage (Eg: Solar energy)",
+       "2) industrial purposes (Eg: Iron and steel industries)",
+       "3) defense equipments",
+       "4) space missions (Eg: rocket launch and propulsion)",
+       "5) communication systems"
+      ],
+      "mermaid": "graph TD\n  A[Applications] --> B[1) renewable energy storage (Eg: Solar energy)]\n  A --> C[2) industrial purposes (Eg: Iron and steel industries)]\n  A --> D[3) defense equipments]\n  A --> E[4) space missions (Eg: rocket launch and propulsion)]\n  A --> F[5) communication systems]",
+      "file": {
+       "key": "f/c3f259416302ce12db9c.png",
+       "w": 331,
+       "h": 288,
+       "bytes": 4513
+      }
+     }
+    ]
+   }
+  },
+  "15": {
+   "ms": 91258,
+   "inTok": 1728,
+   "outTok": 245,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Revolutionise energy programme"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "reduces __intermittency__ in renewable energy. (eg): __sola and wind energy__",
+         "makes India achieve target of __net zero by 2070__ and other __Panchamrit__ goals.",
+         "__indigenous domestic manufacturing__ of equipments.",
+         "__skilled employment__ in the sector",
+         "__investments in R&D sector__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "For __decarbonisation__ of economy and __abating climate change__ BESS can be revolutionary, Thereby achieving __SDG-13 (climate change)__ and __SDG-9 (industries)__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 94463,
+   "inTok": 1746,
+   "outTok": 216,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Gaganyaan Mission of__ __Isro is first human space flight__ __mission from India.__"
+       },
+       {
+        "k": "heading",
+        "text": "__Developments__ :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) __Reusable launch vehicle - Technology__ __Demonstrator (RLV-TD) being__ __successfully tested.__",
+         "(ii) __GSLV-MK III__ for launch being successfully built.",
+         "(iii) __cryogenic technology__ __obtained.__",
+         "(iv) __training of IAF personnel__ __being carried for simulating__ __space conditions__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "18": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "19": {
+   "ms": 2683,
+   "inTok": 1734,
+   "outTok": 482,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "iii) Industries amount for 28% total emission and transport 9% of emissions in India. Thus, green hydrogen can revolutionise it",
+         "iv) reduce global warming, achieve net zero by 2070.",
+         "v) reduces fossil fuel waste etc"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Production linked Incentive Scheme (PLI) can help in growth of renewable energy sector and achieve SDG-7."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       95,
+       415,
+       285,
+       845
+      ],
+      "kind": "diagram",
+      "caption": "fig: process of obtaining green hydrogen",
+      "labels": [
+       "renewable energy",
+       "green hydrogen",
+       "electrolysis",
+       "H2O + energy"
+      ],
+      "mermaid": "graph TD\n  A[renewable energy] --> B[electrolysis]\n  B --> C[green hydrogen]\n  B --> D[H2O + energy]",
+      "file": {
+       "key": "f/1ee243e82b2494e63fb2.png",
+       "w": 410,
+       "h": 263,
+       "bytes": 5249
+      }
+     },
+     {
+      "box": [
+       585,
+       265,
+       835,
+       855
+      ],
+      "kind": "flowchart",
+      "caption": "tackle pollution",
+      "labels": [
+       "reduces air pollution",
+       "PM 2.5, PM 10",
+       "tackle pollution",
+       "soil pollution",
+       "reduces water pollution and carbon footprint",
+       "as waste will not be dumped"
+      ],
+      "mermaid": "graph TD\n  A[tackle pollution] --> B[reduces air pollution]\n  B --> C[PM 2.5, PM 10]\n  A --> D[reduces water pollution and carbon footprint]\n  A --> E[soil pollution]\n  E --> F[as waste will not be dumped]",
+      "file": {
+       "key": "f/37c747ccde6978955cad.png",
+       "w": 555,
+       "h": 340,
+       "bytes": 9063
+      }
+     }
+    ]
+   }
+  }
+ }
+}

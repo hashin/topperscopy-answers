@@ -2278,8 +2278,60 @@
    }
   },
   "55": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 10164,
+   "inTok": 1703,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "servant. The transfer is without reason is violation of __decision in spirit__."
+       },
+       {
+        "k": "heading",
+        "text": "Issues"
+       },
+       {
+        "k": "heading",
+        "text": "(A) Administrative Issues"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Violation of rules__ eg. 2 year period",
+         "__work culture issue__",
+         "pressure on efficient __RDO__.",
+         "__Non-recognition of good work & merit__.",
+         "__political pressure__ on administration",
+         "__No safeguards__ against transfer"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "(B) Ethical Issues"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Violation__ of __principle of Nishkama Karma__ → punishment for good work.",
+         "Violation of __consequentialist approach__",
+         "__Partisaned approach__ of __senior__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "56": {
    "ms": 16525,
@@ -2339,11 +2391,62 @@
   },
   "57": {
    "error": "quota (per day)",
-   "runs": 1
+   "runs": 2
   },
   "58": {
    "error": "quota (per day)",
-   "runs": 1
+   "runs": 2
+  },
+  "59": {
+   "ms": 15600,
+   "inTok": 1703,
+   "outTok": 384,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "As the Zonal Commissioner, the situation presents a classic dilemma between __Rule of Law__ and __Humanitarian concerns__. The administrative & ethical issues involved are:"
+       },
+       {
+        "k": "heading",
+        "text": "Administrative Issues:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Policy Implementation vs Ground Reality__: Evicting 800+ families without prior rehabilitation plan will cause massive administrative chaos.",
+         "__Inter-departmental Coordination__: Coordination with police, municipal authorities, health & transport departments for forceful eviction.",
+         "__Alternative Land Crunch__: Lack of prepared resettlement sites in urban areas.",
+         "__Judicial Compliance__: Balancing 30-day strict HC deadline with procedural [illegible] demands."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Ethical Issues:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Legality vs Morality__: Lack of legal title vs 20 years of de facto acceptance (evidenced by voter/ration cards & municipal water/electricity connections).",
+         "__Justice vs Compassion__: Strict adherence to court order vs empathy for vulnerable sections (migrants, domestic workers).",
+         "__Distributive Justice__: Right to city and housing for poor vs planned urban development for larger public good.",
+         "__Trust in Governance__: Loss of faith of marginalized in the state machinery, which earlier provided utility connections."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   }
  }
 }

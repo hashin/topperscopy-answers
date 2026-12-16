@@ -971,14 +971,38 @@
    }
   },
   "22": {
-   "ms": 14106,
+   "ms": 2092,
    "inTok": 1730,
-   "outTok": 257,
+   "outTok": 223,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\n \"kind\": \"answer\",\n \"segments\": [\n   {\n    \"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\n       \"k\": \"bullets\",\n       \"items\": [\n         \"__Visionary__ -\\neg writing books like __Vision India\\n2020__. and having farsightedness.\",\n         \"__Simple living and high thinking__.\",\n         \"__Pursuit for excellence__ eg he's\\nthe __father of the missile program\\nof India__\",\n         \"__Relation with superior__ eg\\n__Satish Dhawan__ took responsibility\\nof failure of mission and brought\\n__Kalam__ forward for the __success__.\"\n       ]\n      },\n      {\n       \"k\": \"para\",\n       \"text\": \"__Abdul Kalam__ will inspire\\nthe generations of not only\\nupcoming __civil servants__ but\\nalso the __\"We the people of\\nIndia\"__.\"\n      }\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Visionary__ - eg writing books like __Vision India 2020__ and having farsightedness.",
+         "__Simple living and high thinking__.",
+         "__Pursuit for excellence__ eg he's __the father of the missile program of India__",
+         "__Relation with superior__ eg. __Satish Dhawan__ took responsibility of failure of mission and brought __Kalam__ forward for the __sucess__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Abdul Kalam__ will inspire the generations of not only __upcoming__ civil servants but also the [?co] __\"We the people of India\"__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "23": {
    "ms": 18092,

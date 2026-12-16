@@ -404,14 +404,14 @@
    }
   },
   "10": {
-   "ms": 17312,
+   "ms": 1957,
    "inTok": 1714,
-   "outTok": 255,
+   "outTok": 235,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"for a multinational firm\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"Brought into notice of my boss some misappropriation of funds in the health insurance claims\",\n        \"worked deligently to __deliner__ the project before __deadline__ → reputation of the company saved.\"},\n        {\"k\": \"heading\", \"text\": \"School / University level\"},\n        {\"k\": \"bullets\", \"items\": [\n          \"Did not allow the group who was found cheating during the quiz as a quiz master.\",\n          \"As a member of the __student council__, listened to the grevences of all students → forwarded and adressed them through concued authouly\"]}\n      ]},\n      {\"k\": \"para\", \"text\": \"\\\"Service to the mankind is the service to the nation\\\" - Mahatma Gandhi\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": []}\n```"
+   "runs": 2,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"for a multinational firm\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"Brought into notice of my boss some misappropriation of funds in the health insurance claims\",\n        \"worked deligently to __deliner the project before deadline__ → reputation of the company saved.\"},\n        \"school / university level\",\n        \"Did not allow the group who was found cheating during the quiz as a quiz master.\",\n        \"As a member of the student council listened to the grievances of all students → forwarded and adressed them through concued authourty\"\n      ]},\n      {\"k\": \"para\", \"text\": \"__\"6ervice to the mankind is the service to the nation\"_ \\n -Mahatane Gandhi_\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": []}\n```"
   },
   "11": {
    "ms": 16772,
