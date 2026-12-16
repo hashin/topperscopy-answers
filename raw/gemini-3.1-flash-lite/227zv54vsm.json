@@ -1,0 +1,382 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "227zv54vsm",
+ "pages": {
+  "3": {
+   "ms": 2306,
+   "inTok": 1687,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Spanish civil war was a conflict between the __fascist__ forces led by military dictator General Franco and the __Republicans__ in Spain starting in 1937."
+       },
+       {
+        "k": "heading",
+        "text": "Spanish civil war as opening act of WWII"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It was a conflict between __authoritarianism__ and __democracy__ (reflected later between Axis and Allied powers)",
+         "Spanish civil war drew other countries into the conflict giving it an __international effect__ (Germany and Italy supported Franco)",
+         "The conflict also had an __ideological component__ (Franco - right wing capitalism Republicans - anarcho-communism)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 5838,
+   "inTok": 1720,
+   "outTok": 278,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Violence spread to __other parts of Europe__ (where conservatives were trying to stop the socialists)",
+         "5) __Persecution of dissent__ __increased__ in authoritarian regimes as a result of civil war"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Therefore, Spanish civil war __initiated a struggle__ between __authoritarianism and democracy__ in Europe which later got morphed into the second world war."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       180,
+       560,
+       670
+      ],
+      "kind": "map",
+      "caption": "Map of Spain showing areas controlled by Republicans and Franco",
+      "labels": [
+       "SPAIN",
+       "Barcelona",
+       "catalunya (area controlled by the republicans)",
+       "Madrid",
+       "Areas controlled by Franco"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/2eb5585ef740ec0443a0.png",
+       "w": 464,
+       "h": 263,
+       "bytes": 8371
+      }
+     }
+    ]
+   }
+  },
+  "5": {
+   "ms": 12254,
+   "inTok": 1735,
+   "outTok": 259,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Buddhism and Jainism were two major __Shramana__ movements the emerged in the 5th - 6th century B.C. India."
+       },
+       {
+        "k": "heading",
+        "text": "Different fate of Jainism and Buddhism"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Buddhism recieved more __royal patronage__ than Jainism",
+         "Buddhism travelled far across the world (to Central Asia and Gandhara in the West and South East Asia in the east) while Jainism __remained confined to India__",
+         "Buddhism had a __large following__ while __Jainism remains a minority religion__ in India",
+         "Buddhism had more impact on __art, architecture and education__ (Ajanta caves, Gandhara Art, __Nalanda Mahavihara__)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 14758,
+   "inTok": 1725,
+   "outTok": 267,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Factors behind different fates"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Buddhism adopted a more __organised missionary movement__ (through formation of Sanghas)",
+         "Buddhism, compared to Jainism, was __easier to follow__ due to its __moderation__ (such as the __Madhyamika school of Nagarjuna__)",
+         "Buddhism was more __organised and bureaucratic__ in functioning (Vinaya Pitaka has elaborate rules for monks)",
+         "Buddhism received patronage of large and powerful empires such as __Mauryans__, Jainism early patrons were smaller kings such as __Kharvela of Kalinga__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, it was a __combination of theological, political and social factors__ that Buddhism and Jainism had different fates despite emerging around the same time."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 58438,
+   "inTok": 1738,
+   "outTok": 231,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Non-cooperation movement was one of the first pan-India anti-colonial struggle which saw participation from different wakes of life."
+       },
+       {
+        "k": "heading",
+        "text": "__Democratization of freedom struggle__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Included __new actors in the national movement__",
+         "→ Khilafat movement included the Muslims",
+         "→ Large scale participation of women",
+         "→ Working class and peasant participation increased",
+         "__Popular control of the movement__",
+         "→ local leadership became crucial in non-cooperation movement (__Madari Pasi in United Province__)",
+         "→ People made decisions at __village level__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 57263,
+   "inTok": 1723,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3) __Inclusion of marginalised sections__ (Alluri Sitaram Raju started __Rampa rebellion__ among tribals in conjunction with the NCM)",
+         "4) __Constructive work__ led by common people (National education, Swadeshi, prohibition)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, NCM suffered from several limitations"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Loss of control of central leadership (violence broke out in Chauri Chaura)",
+         "2) Failed to address the __question of caste__ (untouchables remained largely outside)",
+         "3) Did not address the __domestic contradictions__ (Peasants vs Zamindars; __Workers vs. Factory owners__)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, the non-cooperation movement was suffering from several limitations. However, it laid the __foundations of future mass struggle__ against colonial rule."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 50068,
+   "inTok": 1739,
+   "outTok": 236,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__State Reorganization Act, 1956__ acknowledged the linguistic homogeneity of various regions while reorganising the states in independent India."
+       },
+       {
+        "k": "heading",
+        "text": "__Success of lingiustic reorganisation__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Provided __cultural safeguard__ to various lingiustic groups (Tamil, Andhra Pradesh(Telugu))",
+         "2) __Administrative convinience__ - governments could mould administration based on language",
+         "3) __Reduced lingiustic conflicts__ (Marathi-gujarati conflict in the Bombay State)",
+         "4) Served as a __template for preserving__ the \"__mosaic model__\" of Indian multiculturalism"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "11": {
+   "ms": 4012,
+   "inTok": 1749,
+   "outTok": 312,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Plate tectonics refers to the __movement of lithosphere chunks (called plates)__ which create variety of landforms on earth."
+       },
+       {
+        "k": "heading",
+        "text": "Volcanic formations in plate tectonic theory"
+       },
+       {
+        "k": "para",
+        "text": "Following types of tectonic activity can create volcanic landforms"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Convergence of Oceanic and Oceanic plate"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "The denser plate subducts and releases magma creating __oceanic islands__"
+       },
+       {
+        "k": "para",
+        "text": "→ __Philippines island is an example__"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       725,
+       95,
+       815,
+       375
+      ],
+      "kind": "diagram",
+      "caption": "Diagram showing subduction of oceanic plate and upward movement of magma",
+      "labels": [
+       "oceanic",
+       "Magma",
+       "oceanic",
+       "upward movement of magma"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/27f602fbe2a9a81cd79d.png",
+       "w": 273,
+       "h": 133,
+       "bytes": 2579
+      }
+     }
+    ]
+   }
+  }
+ }
+}

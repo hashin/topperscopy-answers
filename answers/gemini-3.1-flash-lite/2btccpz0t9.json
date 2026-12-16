@@ -1,0 +1,1696 @@
+{
+ "cid": "2btccpz0t9",
+ "url": "https://forumias.com/blog/wp-content/uploads/2024/04/SHIVIKA-HANS-UPSC-2023-Rank-300-MGP-Answer-Copy-GS-Paper-2.pdf",
+ "topper": "Shivika Hans",
+ "air": 300,
+ "year": 2023,
+ "paper": "GS2",
+ "source": "ForumIAS",
+ "model": "gemini-3.1-flash-lite",
+ "pages": 43,
+ "unreadPages": [
+  22
+ ],
+ "answers": [
+  {
+   "i": 0,
+   "q": "Indian classical dances not just represent epitome of aesthetic brilliance in performing arts but also showcase divine and spiritual aspects of Indian culture. Elaborate with suitable examples. Also, explain how are classical dances different from folk dances. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 3,
+   "pages": [
+    3,
+    4
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "India has a list of classical dances. Some of these are.",
+     "p": 3
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 3
+    },
+    {
+     "k": "heading",
+     "text": "How Indian classical dances show.",
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Aesthetic Brilliance.__",
+      "Kathak showing 'jugalbandi' between dance & tabla player.",
+      "Odissi showing various positions in 'tribhanga'.",
+      "Mohiniyattam aves theter in golden borde saree, etc."
+     ],
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Dancing on brass plate (Kuchipudi).",
+      "strict following of rules eg various mudras."
+     ],
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "2. showcase divine & spiritual aspect",
+     "p": 4
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Kathakali - showing victory of good over evil.",
+      "Dances showing avatars of gods like Vishnu, Shiva."
+     ],
+     "p": 4
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Classical Dances",
+       "Folk Dances."
+      ],
+      [
+       "strict rule following",
+       "Not so extreme rules."
+      ],
+      [
+       "show seen at a larger level. eg Kathak",
+       "local in nature eg Gidda in Punjab (women)."
+      ],
+      [
+       "",
+       "Performed during festivals. eg Chhau"
+      ]
+     ],
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "Indian dances are thus an example of huge diversity of art.",
+     "p": 4
+    }
+   ],
+   "figs": [
+    {
+     "page": 3,
+     "kind": "map",
+     "caption": "Map of India showing locations of various classical dances",
+     "labels": [
+      "Kathak",
+      "Manipuri",
+      "Odissi",
+      "Kuchipudi",
+      "Bharatanatyam",
+      "Kathakali",
+      "Classical Dances"
+     ],
+     "mermaid": null,
+     "file": "f/474bfed98064a7edfef1.png",
+     "box": [
+      345,
+      215,
+      563,
+      645
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 114,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Aesthetic Brilliance."
+   ]
+  },
+  {
+   "i": 1,
+   "q": "The accounts of foreign travellers are seminal in reconstructing the history of India; however, these accounts are not without their shortcomings. Discuss. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 5,
+   "pages": [
+    5,
+    6
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The history of India saw many foreign travellers who showcased their diverse perspectives on India in their works.",
+     "p": 5
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 5
+    },
+    {
+     "k": "heading",
+     "text": "How these account have helped reconstruct history of India.",
+     "p": 5
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Economy \\u21d2 Eg. Account of __Ibn Battuta__ talks of flourishing economy.",
+      "Political Administration eg. Megasthenes talks of __Political Administration__ under Mauryas.",
+      "__Religious life__ - Eg. Fa Hein mentions decline"
+     ],
+     "p": 5
+    },
+    {
+     "k": "para",
+     "text": "of Budhism during __Gupta period__.",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "Huien Tsang mentions about king Harsha and his Kannauj Assembly",
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "4. __Social life__: Eg FaHein writes about caste discrimination",
+      "But Francis Bernier critics Indian society by comparison with west."
+     ],
+     "p": 6
+    },
+    {
+     "k": "heading",
+     "text": "Shortcomings of these Accounts",
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __unreliable information__ \\u21d2 Megasthenes Indica criticised for this.",
+      "2. __Biased & subjective__ \\u21d2 eg Bernier showing superiority of west over India.",
+      "3. __Don't show complete picture of society__."
+     ],
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "Thus these accounts should be taken with caution while __constructing__ the __history of India__.",
+     "p": 6
+    }
+   ],
+   "figs": [
+    {
+     "page": 5,
+     "kind": "flowchart",
+     "caption": "List of foreign travellers",
+     "labels": [
+      "How Foreign Travellers",
+      "Ibn Battuta (Rihla)",
+      "Megasthenes (Indica)",
+      "Nicolo Conti",
+      "Abdur Razzak",
+      "Jean Baptiste Tavernier",
+      "Francois"
+     ],
+     "mermaid": "graph TD; A[How Foreign Travellers] --> B[Ibn Battuta (Rihla)]; A --> C[Megasthenes (Indica)]; A --> D[Nicolo Conti]; A --> E[Abdur Razzak]; A --> F[Jean Baptiste Tavernier]; A --> G[Francois];",
+     "file": "f/5d338e64d368c04c5348.png",
+     "box": [
+      370,
+      21,
+      545,
+      515
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "Q.2",
+   "intro": true,
+   "conclusion": true,
+   "words": 135,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Ibn Battuta",
+    "Political Administration",
+    "Religious life",
+    "Gupta period",
+    "Social life",
+    "unreliable information",
+    "Biased & subjective",
+    "Don't show complete picture of society",
+    "constructing",
+    "history of India"
+   ]
+  },
+  {
+   "i": 2,
+   "q": "Despite high hopes associated with it, the Shimla Agreement, 1972 failed to deliver on its initial promises. Examine. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 7,
+   "pages": [
+    7,
+    8
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Shimla Agreement__ was done between __India__ and __Pakistan__ among the __prime ministership of Indira Gandhi__.",
+     "p": 7
+    },
+    {
+     "k": "heading",
+     "text": "Background of shimla Agreement.",
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "After the Bangladesh liberation war of 1971.",
+      "India involved to ensure due to huge human develop security crisis in North East."
+     ],
+     "p": 7
+    },
+    {
+     "k": "heading",
+     "text": "High Hopes associated with shimla Agreement.",
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Focus on Normalisation of ties b/w India & Pakistan. {Already severe due to 1948 war, 1965 war}",
+      "LOC was not to be altered unilaterally & ceasefire line after 1971 war to be"
+     ],
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "3. Return of prisoner of war from both sides.",
+      "4. Agreements on restarting economic cooperation, trade, etc."
+     ],
+     "p": 8
+    },
+    {
+     "k": "heading",
+     "text": "Reasons for failure in delivery initial promises.",
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Violations along the border.\\neg Uri Attack, Pathankot Attack",
+      "2. Lack of Economic integration.\\neg India Pak cutting lack of cooperat in SAARC.",
+      "3. Kashmir issue unsettled.\\neg __Kargil war__\nCPEC."
+     ],
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "Thus there is a need of better diplomatic efforts in order to ensure normalcy in situation betw. Ind & Pak.",
+     "p": 8
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "3",
+   "intro": true,
+   "conclusion": true,
+   "words": 152,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Shimla Agreement",
+    "India",
+    "Pakistan",
+    "prime ministership of Indira Gandhi",
+    "Kargil war"
+   ]
+  },
+  {
+   "i": 3,
+   "q": "The roots of tolerance and inclusiveness which ran deep in Indian society in the ancient times continue to thrive in the modern period. Do you agree? Justify your answer. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 9,
+   "pages": [
+    9,
+    10
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Roots of tolerance and inclusiveness are an intrinsic feature of Indian society. Over the history, many traders, invaders coming from different parts of the world have become a part of India & Indian history.",
+     "p": 9
+    },
+    {
+     "k": "heading",
+     "text": "How Roots of tolerance have existed since history",
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Inclusiveness: Rulers like Kushanas, sakas, Parthians got well assimilated in Indian culture.",
+      "Religion as a source of tolerance: eg Buddhism & Jainism teach tolerance. Values from Gita & Vishnu Purana too stress on such values.",
+      "Diversity: Guptas being brahminical, yet encouraged growth of Jainism & Buddhism."
+     ],
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Hindustani classical Music combining indigenous & Persian elements",
+      "Akbar showing __Tolerance__ - discussion in Ibadatkhana"
+     ],
+     "p": 10
+    },
+    {
+     "k": "heading",
+     "text": "How they thrive in modern period",
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "India as showing __tolerance__ at international level. Idea of 'Vasudhaiva Kutumbkam'",
+      "__Unity in Diversity__ : >6000 Dialects, 22 languages, 6 religions in harmonious existence.",
+      "India as a 'melting pot' of various culture showing __Tolerance__.",
+      "Inclusivity seen in adopting western values but not leaving traditional values. Eg joint family in touch."
+     ],
+     "p": 10
+    },
+    {
+     "k": "heading",
+     "text": "__Decline of Tolerance__",
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Communalism (eg violence in Nuh, Haryana)",
+      "Manipur",
+      "Rising intolerance b/c social media"
+     ],
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "India needs to look into its traditional values & ensure that the culture is sustaned",
+     "p": 10
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "4",
+   "intro": true,
+   "conclusion": true,
+   "words": 182,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Tolerance",
+    "tolerance",
+    "Unity in Diversity",
+    "Tolerance",
+    "Decline of Tolerance"
+   ]
+  },
+  {
+   "i": 4,
+   "q": "Principles of sustainability are inbuilt in Indian social and cultural values. Explain with relevant examples. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 11,
+   "pages": [
+    11,
+    12
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Sustainability__ is at the core of __Indian Ethics__. It is a part of our social & culture values as:",
+     "p": 11
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Recycling \\u2192 sharing of clothes, electronics with siblings.",
+      "Focus on __Donations__ \\u2192 extra money to charity.",
+      "since history - Not much over consumption [fig] Gandhiji called Indian villages as self sufficient.",
+      "Festivals, Fasts, etc - promote sustainable eating & healthy lifestyle",
+      "vegetarianism \\u2192 __Low CO2 emissions__ from animals used as food."
+     ],
+     "p": 11
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "6) Traditional forms of cooking, etc",
+      "7) Tribals - sustainable dependence on forests."
+     ],
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "However, today __decline in sustainability__ is seen.",
+     "p": 12
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1) consumerist culture",
+      "eg Growth of market economy, income rise.",
+      "2) social media \\u21d2 creating a culture of 'missing out'. 'FOMO' causing sustainability issues.",
+      "3)"
+     ],
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "To ensure our needs don't overpower the __capacity of environmt__ sustainability is important.",
+     "p": 12
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "Q.5",
+   "intro": true,
+   "conclusion": true,
+   "words": 123,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Sustainability",
+    "Indian Ethics",
+    "Donations",
+    "Low CO2 emissions",
+    "decline in sustainability",
+    "capacity of environmt"
+   ]
+  },
+  {
+   "i": 5,
+   "q": "What do you understand by culture, customs, and traditions? Do you agree with the view that Indian society is increasingly becoming westernized under the influence of globalization and losing its customs and traditions? Justify. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 13,
+   "pages": [
+    13
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Culture is the complex whole of knowledge, belief, art, morals, law, custom and any other capabilities acquired by man as a member of society. __Customs__ are the established patterns of behaviour or social practices that have developed over time, while __traditions__ are the beliefs or behaviours passed down within a group or society with symbolic meaning or special significance with origins in the past.",
+     "p": 13
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "6",
+   "intro": true,
+   "words": 64,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Customs",
+    "traditions"
+   ]
+  },
+  {
+   "i": 6,
+   "q": "Natural resource-based planning is the key to achieving sustainability and addressing regional imbalances in development. Examine. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 14,
+   "pages": [
+    14
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Natural resource-based planning involves the systematic management and utilization of natural resources (land, water, minerals, forests) to achieve socio-economic development. It is crucial for __sustainability__ and __regional equity__.",
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "Role in Achieving Sustainability:",
+     "p": 14
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Resource Efficiency:__ Optimal use of resources prevents over-exploitation and depletion, ensuring availability for future generations (e.g., sustainable mining practices).",
+      "__Ecological Balance:__ Planning based on carrying capacity of ecosystems (e.g., watershed management) helps in maintaining biodiversity and climate resilience.",
+      "__Circular Economy:__ Encourages recycling and reuse of resources, reducing waste and environmental footprint."
+     ],
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "Role in Addressing Regional Imbalances:",
+     "p": 14
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Resource-Specific Development:__ Regions rich in specific resources (e.g., mineral-rich Odisha/Jharkhand) can be developed through value-addition industries, creating local employment.",
+      "__Decentralized Planning:__ District-level resource mapping allows for tailored interventions, addressing the unique needs of backward regions (e.g., drought-prone areas focusing on water conservation).",
+      "__Infrastructure Linkages:__ Planning helps in connecting resource-rich but infrastructure-poor regions to markets, reducing the development gap."
+     ],
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "Challenges and Way Forward:",
+     "p": 14
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Challenges:__ Data gaps, political interference, and conflict between industrialization and conservation.",
+      "__Way Forward:__ Integration of GIS and remote sensing for accurate mapping, community participation (Gram Sabhas), and strict adherence to environmental norms."
+     ],
+     "p": 14
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "7",
+   "intro": true,
+   "conclusion": true,
+   "words": 197,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "sustainability",
+    "regional equity",
+    "Resource Efficiency:",
+    "Ecological Balance:",
+    "Circular Economy:",
+    "Resource-Specific Development:",
+    "Decentralized Planning:",
+    "Infrastructure Linkages:",
+    "Challenges:",
+    "Way Forward:"
+   ]
+  },
+  {
+   "i": 7,
+   "q": "Explain the meaning of colour-coded weather warnings for: (10 marks, 150 words) a) Rainstorms b) Thunderstorms c) Duststorms",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 15,
+   "pages": [
+    15
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The India Meteorological Department (IMD) uses a __colour-coded system__ to alert the public about severe weather events. These warnings are issued to ensure preparedness and minimize loss of life and property.",
+     "p": 15
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "8",
+   "intro": true,
+   "words": 32,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "colour-coded system"
+   ]
+  },
+  {
+   "i": 8,
+   "q": "Describe different types of mass movements and their impacts. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 16,
+   "pages": [
+    16
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Mass movement refers to the __downward movement of rock, debris or earth__ under the direct influence of gravity. It is a geomorphic process that shapes the earth's surface.",
+     "p": 16
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "9",
+   "intro": true,
+   "words": 28,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "downward movement of rock, debris or earth"
+   ]
+  },
+  {
+   "i": 9,
+   "q": "Discuss the economic significance of the 'Chotanagpur Plateau' region. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 17,
+   "pages": [
+    17
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The Chotanagpur Plateau is often referred to as the __'Ruhr of India'__ due to its immense economic significance, particularly in the industrial and mineral sectors.",
+     "p": 17
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Mineral Wealth:__ It is a storehouse of minerals like coal, iron ore, manganese, mica, bauxite, copper, etc. This provides the raw material base for heavy industries.",
+      "__Industrial Hub:__ Presence of major steel plants (e.g., Bokaro, Jamshedpur, Durgapur) and heavy engineering industries (e.g., HEC Ranchi).",
+      "__Energy Security:__ Large coal reserves support thermal power plants, contributing significantly to India's energy needs.",
+      "__Employment Generation:__ The industrial belt provides direct and indirect employment to millions, supporting the regional economy.",
+      "__Infrastructure Development:__ The need to transport minerals and industrial goods has led to the development of extensive rail and road networks in the region."
+     ],
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "However, the region faces challenges like __displacement of tribal populations__, environmental degradation due to mining, and regional disparities. Sustainable development and inclusive growth are essential to harness its full potential.",
+     "p": 17
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "10",
+   "intro": true,
+   "conclusion": true,
+   "words": 156,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "'Ruhr of India'",
+    "Mineral Wealth:",
+    "Industrial Hub:",
+    "Energy Security:",
+    "Employment Generation:",
+    "Infrastructure Development:",
+    "displacement of tribal populations"
+   ]
+  },
+  {
+   "i": 10,
+   "q": "De-industrialization of India in 19th century was not accidental, rather it was a direct result of deliberate British policies in the country. Examine the statement and analyze the consequences of destruction of Indian industries. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 18,
+   "pages": [
+    18,
+    19,
+    20
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "British Industrialisation and Indian deindustrialisation went hand in hand.",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "The colonial mindset of white man's burden & civilising the natives in reality led to the ruin of Indian economy.",
+     "p": 18
+    },
+    {
+     "k": "heading",
+     "text": "Deliberate British Policies that led to deindustrialisation in India.",
+     "p": 18
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Mercantilism: maximising the profits of self, British tried to cut competition. eg - wars with Portuguese, etc.",
+      "Mercantilism made British sole buyer of Indian goods \\u2192 \\u2234 They decided the prices.",
+      "After Buxer \\u2192 Diwani rights meant that revenue from Indian state of Bengal could finance the British colonialism.",
+      "Administrative Policies \\u2192 Eg. New Bureaucracy"
+     ],
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "set up, police & judiciary → decline of traditional institutions.",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "5. Land Revenue System → focused on maximum extraction from land. and",
+      "6. Decline of industries post Industrial Revolution",
+      "→ New Industry could not grow as India made supplier of raw material",
+      "→ Indigenous industry could not compete with advance British capitalist.",
+      "[eg] Cotton mill opened as late as 1854 in Bombay.",
+      "→ only when demand rose during wars, Indian industry grew to an extent - [eg] Cotton, textiles, etc."
+     ],
+     "p": 19
+    },
+    {
+     "k": "heading",
+     "text": "Consequence of destruction of Indian industry",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Decline of Traditional Handicrafts:",
+      "2. Royal Patronage ended after subjugation of Indians by British.",
+      "3. Peasant → Traditional handicraft employees shifted to agriculture.",
+      "↓",
+      "burden increased → poor investment."
+     ],
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "→ Poor Agriculture return",
+      "4. Land lords under __Permanent settlement__ did not invest in land as there was no industrial economy to absorb the surplus (as in case of the Britain)",
+      "5. Deindustrialisation accompanied ruralisation of masses.",
+      "6. Dependency on Britain rose because finished / cheap goods came from Britain.",
+      "7. __Agriculture distress__ meant famines."
+     ],
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "Thus the colonial power in its alleged effort to civilise Indians caused to ruin the economy. The result being - an impetus to growth of Indian Nationalism.",
+     "p": 20
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 276,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Permanent settlement",
+    "Agriculture distress"
+   ]
+  },
+  {
+   "i": 11,
+   "q": "The Indian national movement went beyond being a struggle for political freedom and encompassed social regeneration and constructive programmes under its ambit. Comment. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 21,
+   "pages": [
+    21,
+    23
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The Indian National Movement started after the 1857 Revolt and encompassed various phases like moderates in congress, Exhemist, Gandhian,",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "Indian National Movement as a struggle for poutical freedom.",
+     "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Demand for Autonomy",
+      "Moderates demanding more say in legislature.",
+      "1906 session - Swaraj demanded.",
+      "Demand for Indianisation",
+      "of civil services. (S. Tagore 1st to clear exam)",
+      "of Army.",
+      "of Police.",
+      "sovereign Initially dominion status & later Purna Swaraj (1928 Lahore Session)"
+     ],
+     "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Focus on Khadi & Indian made goods.",
+      "Boycott of British schools, colleges, tits [?titles].",
+      "5. Constructive work after Non Coop\".",
+      "Focus on Harijans & boycott of untouchability.",
+      "(later 1932- Gandhiji est Harijan Sewak Sangh)",
+      "6. Civil Disobedience",
+      "women included on request of S. Naidu.",
+      "eg Dharsana Salt Raid",
+      "7. Revolutionaries.",
+      "→ Social Reform through women leaders like Pritilata Waddedar, U. Dutt.",
+      "8. __Widening mass base over the years__ = meant inclusion of women, dalits, tribal."
+     ],
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "The Indian National Movement thus expanded its __based__ over time.",
+     "p": 23
+    }
+   ],
+   "figs": [],
+   "link": "gap",
+   "qno": "12",
+   "intro": true,
+   "conclusion": true,
+   "words": 148,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "Widening mass base over the years",
+    "based"
+   ]
+  },
+  {
+   "i": 12,
+   "q": "The socio-religious reforms have been a continuous ongoing process since the nineteenth century. Discuss with examples (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 24,
+   "pages": [
+    24,
+    25,
+    26
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Socio religious reforms started with the emergence of New educated urban middle class under the British colonial rule. Since then as we move towards modernisation, agenda of reforms continues.",
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "Socio-religious reforms as an ongoing process",
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "19th century",
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "started under Raja Ram Mohan Roy. Agressive campaign against sati, led to passing of ban on sati (1829) under William Bentinck.",
+      "Ishwar Chandra Vidyasagar focused on banning allowing widow remarriage.",
+      "Women education focused on DK Karve, Vishnu shastri Pandit."
+     ],
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "women liberation through participation in Civil Disobedience & other movements",
+      "[eg] Sarojini Naidu in Dharsana Salt Raid",
+      "efforts to reforms lower Casts",
+      "Jyotiba Phule - wrote Gulamgiri.",
+      "Savitribai Phule - first opened girls school at Pune and night schools for untouchables.",
+      "movements like"
+     ],
+     "p": 25
+    },
+    {
+     "k": "heading",
+     "text": "20th Century",
+     "p": 25
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Pre Independence",
+      "efforts of BR Ambedkar → Nation - Independent labour Party formed.",
+      "Parti widened & Mass Base under National movement - focus on",
+      "Liquor Ban.",
+      "women emancipation.",
+      "scas Harijans efforts by Gandhiji",
+      "Post Independence",
+      "constitution as harbinger of social reforms. - Article 13, 14, 15 (equality)"
+     ],
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "Art 17 (Abolish untouchability), Tribal panchsheel,",
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "women → civi laws like Civil Rights Disabilities Act, 1955.",
+      "Reduction in marriageable age of women. (18 yrs (Female), 21 (men)]"
+     ],
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "3) 21st century.",
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Forest Rights Act, 2006__ → to recognise the tribal rights & their social reform.",
+      "Supreme court Judgements as social reform\n- Vishakha guidlines, Right to privacy, etc, sabrimala judgement",
+      "Laws bringing social reform\\neg Triple Talaq, etc"
+     ],
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "The Agenda of social reform continues till today and the need of the hour is to penetrate it down to masses and ensure `Sabka Saath Sabka Vikas`.",
+     "p": 26
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "13",
+   "intro": true,
+   "conclusion": true,
+   "words": 251,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Forest Rights Act, 2006"
+   ]
+  },
+  {
+   "i": 13,
+   "q": "Iranian revolution, 1979 was unique both in terms of its causes and consequences. Elaborate. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 27,
+   "pages": [
+    27
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The Iranian revolution of 1979 was a __watershed moment__ in the history of the Middle East. Unlike other revolutions which were primarily driven by socio-economic or political factors, the Iranian revolution was unique due to its __religious underpinnings__ and the establishment of a __theocratic state__.",
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Causes of Uniqueness:",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Rapid Westernization__: The Shah's 'White Revolution' aimed at rapid modernization and secularization, which alienated the traditional clergy and the conservative masses.",
+      "__Authoritarianism__: The suppression of political dissent through the SAVAK (secret police) created a vacuum of political space, leaving the mosque as the only platform for mobilization.",
+      "__Role of Ayatollah Khomeini__: The charismatic leadership of Khomeini, who provided a religious framework to the anti-Shah movement, was pivotal.",
+      "__Anti-Imperialism__: The revolution was also a reaction against the perceived __puppet status__ of the Shah under the US influence."
+     ],
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Consequences of Uniqueness:",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Establishment of Theocracy__: It led to the creation of a unique political system where the 'Velayat-e-Faqih' (Guardianship of the Jurist) became the supreme authority.",
+      "__Shift in Geopolitics__: It transformed Iran from a US ally to a staunch adversary, leading to the __hostage crisis__ and long-term regional instability.",
+      "__Export of Revolution__: The revolution sought to inspire similar movements across the Muslim world, leading to sectarian tensions (Sunni-Shia divide) in the region.",
+      "__Impact on Women__: While it mobilized women, the post-revolutionary state imposed strict __social codes__ and dress regulations."
+     ],
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "Thus, the Iranian revolution was a unique blend of anti-imperialist struggle and religious revivalism, which continues to shape the geopolitical landscape of the Middle East.",
+     "p": 27
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "14",
+   "intro": true,
+   "conclusion": true,
+   "words": 258,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "watershed moment",
+    "religious underpinnings",
+    "theocratic state",
+    "Rapid Westernization",
+    "Authoritarianism",
+    "Role of Ayatollah Khomeini",
+    "Anti-Imperialism",
+    "puppet status",
+    "Establishment of Theocracy",
+    "Shift in Geopolitics",
+    "hostage crisis",
+    "Export of Revolution",
+    "Impact on Women",
+    "social codes"
+   ]
+  },
+  {
+   "i": 14,
+   "q": "Bring out the differences between varna and jati. Also, analyse the impacts of British colonial rule on the caste system. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 28,
+   "pages": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Varna and jati__ are the manifestations of caste system in India. While varna is a macro level, jati is a much local concept.",
+     "p": 28
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Varna",
+       "Jati"
+      ],
+      [
+       "Macro level.",
+       "village concept"
+      ],
+      [
+       "Has 4 varnas. [Brahmin, Kshatriya, Shudra, Vaishya]",
+       "Includes many jatis & sub jatis."
+      ],
+      [
+       "Fixed Hierarchy. \n[fig:0]",
+       "Hierary not fixed. Some jati may consider self superior. Eg Yadavs trace geneology from krishn."
+      ],
+      [
+       "Untouchables not included. (Avarna).",
+       "Includes untouchables."
+      ],
+      [
+       "Mention in Rig veda - purushartha.",
+       "vary at village level."
+      ]
+     ],
+     "p": 28
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Hierarchy fixed.",
+       "Movement seen through __Sanskritisation__, etc."
+      ]
+     ],
+     "p": 29
+    },
+    {
+     "k": "heading",
+     "text": "Impact of British colonial rule on caste system.",
+     "p": 29
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Modern Education__ : Allowed lower castes to get educated in modern schools.",
+      "__Political system__ : egs Rule of law, liberty, equality - Avenue for lower caste to claim equality.",
+      "__Marketisation of land__ : Broke the power, wealth and status overlap of __higher castes__.",
+      "__Money economy__ \\u21d2 weakening of __Jajmani system__.",
+      "__Modern Transport & communication__ \\u21d2 Broke purity, impurity barriers as all castes travel together."
+     ],
+     "p": 29
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Social Reforms \\u2192 Initiated by leaders during british rule influenced by west ideology of liberty, equality.",
+      "eg Satyashodhak samaj (phules) \ncmway u saty aglaha [?].\nTemple entry movements.",
+      "eg BR MK Gandhi calling them 'Harijans'.",
+      "eg BR Ambedkar \\u2192 __All India scheduled castes Federation__."
+     ],
+     "p": 30
+    },
+    {
+     "k": "para",
+     "text": "While the above steps weakened the caste system, in many ways, it was sustained too.",
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "majority government posts occupied by __Brahmins__",
+      "low caste doing low end jobs.",
+      "lack of voice of for Dalits."
+     ],
+     "p": 30
+    },
+    {
+     "k": "para",
+     "text": "Thus while caste system showed changes, in many aspects like occupation, marriage, etc continuity exists.",
+     "p": 30
+    },
+    {
+     "k": "para",
+     "text": "The principle of __unity in diversity__ is an integral feature of Indian society often called a __melting pot__ of various cultures.",
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "Unity can be achieved in diversity as long as there are no __disparities__ between diverse groups on the basis of their __identities__.",
+     "p": 31
+    },
+    {
+     "k": "heading",
+     "text": "Manifestations of diversity in India",
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Religious Diversity:\n\\u25b7 Land where four major religion founded.\n- Hinduism, Jainism, Buddhism & Sikhism.\n- Multiple religions. #",
+      "Linguistic Diversity\n\\u25b7 > 8000 dialects spoken with __22__ language recognised in 8th schedule."
+     ],
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "3. __Ethnic diversity__ : various tribes in India.",
+      "Diversity within tribes. eg) some are christian, some follow Animism",
+      "4. __Diverse castes & jatis__.",
+      "5. __Diverse forms of marriage systems__.",
+      "eg) NE has matti dormitory system",
+      "6. __Cultural diversity__.",
+      "eg) North v/s south (Dravid culture)."
+     ],
+     "p": 32
+    },
+    {
+     "k": "heading",
+     "text": "__Disparity in diversity__",
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __Economic disparity__",
+      "eg) __Sachar committee__ shows high incidence of poverty among muslims.",
+      "eg) __Xaxa Committee__ shows disparity among tribals from mainsteam.",
+      "2. __Regional imbalance__.",
+      "eg) Imbalance development of Eastern Regions (Odisha, Jharkhand) even though rich in mineral room.",
+      "3. __Linguistic clashes__."
+     ],
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Egl. Dravida Movement in far S. India against Hindi imposition",
+      "Egl protests against Triple Language Formula.",
+      "__caste & tribal clashes__ \\u21d2 Mob lynchings, discrimination: eg. Manipur (Meitei Kuki Issue).",
+      "__Seperatist & secessionist Movements__ on basis of diversity: eg. Khalistan Movement (?), Demand for __greater Nagalim__ (Nagaland)"
+     ],
+     "p": 33
+    },
+    {
+     "k": "heading",
+     "text": "Impact on National unity",
+     "p": 33
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "shows cleavages",
+      "security concerns.",
+      "Further accentuation of divides will fuel these movement."
+     ],
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "To ensure __unity in diversity__ there is a need to ensure __balanced development__ and recognition of diversity (eg. Art 29,30)",
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "Since independence, and also before government has made efforts to combat gender discrimination at various levels, yet India stands low in various indices [Global gender gap report - 127 rank]",
+     "p": 34
+    },
+    {
+     "k": "heading",
+     "text": "How laws and regulations have addressed gender discrimination",
+     "p": 34
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Pre independence.",
+      "→ Sati Regulation",
+      "→ Age of Consent Act",
+      "2. Post independence.",
+      "→ Constitution → Art 14, 15, 16.",
+      "→ Age of Marriage inceased.",
+      "→ Dowry prohibition Act.",
+      "→ Prevention of women from domestic violence Act"
+     ],
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "→ prevention of sexual harassment at workplace (Vishakha guideline).",
+     "p": 35
+    },
+    {
+     "k": "heading",
+     "text": "Underlying structures that support gender discrimination",
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Patriarchal society: women as subordinate to men.",
+      "Supporting concepts like the dowry, etc.",
+      "Unequal marriage relationship: unpaid labour (Dual burden for working women).",
+      "Joint family system - hierarchy of individuals ('Karta' - male head at top).",
+      "Religion - endorsing gender discrimination",
+      "eg women not allowed in temples",
+      "- menstruating women considered impure.",
+      "Culture supporting discrimination",
+      "eg concepts like 'pativrata', fasting by women.",
+      "Structural discrimination"
+     ],
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Women until recently not allowed in combat roles.",
+      "In many places, women not allowed night shifts."
+     ],
+     "p": 36
+    },
+    {
+     "k": "heading",
+     "text": "How to dismantle these structures",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Community efforts: eg SHGs like SEWA supporting women's economic participation.",
+      "Behavioural change: eg through TV ads showing men doing house work like washing cloths.",
+      "Progressive steps like Period leave, Paternity leave for men. eg Virat Kohli",
+      "Role models in schools - eg women in science to encoury STEM."
+     ],
+     "p": 36
+    },
+    {
+     "k": "para",
+     "text": "While laws and Regulation can bring change to an extent, true change will come with an attitudinal change.",
+     "p": 36
+    }
+   ],
+   "figs": [],
+   "link": "uncertain",
+   "qno": "15",
+   "intro": true,
+   "conclusion": true,
+   "words": 711,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "Varna and jati",
+    "Sanskritisation",
+    "Modern Education",
+    "Political system",
+    "Marketisation of land",
+    "higher castes",
+    "Money economy",
+    "Jajmani system",
+    "Modern Transport & communication",
+    "All India scheduled castes Federation",
+    "Brahmins",
+    "unity in diversity",
+    "melting pot",
+    "disparities",
+    "identities",
+    "22",
+    "Ethnic diversity",
+    "Diverse castes & jatis",
+    "Diverse forms of marriage systems",
+    "Cultural diversity",
+    "Disparity in diversity",
+    "Economic disparity",
+    "Sachar committee",
+    "Xaxa Committee",
+    "Regional imbalance",
+    "Linguistic clashes",
+    "caste & tribal clashes",
+    "Seperatist & secessionist Movements",
+    "greater Nagalim",
+    "unity in diversity",
+    "balanced development"
+   ]
+  },
+  {
+   "i": 15,
+   "q": "What makes India one of the most vulnerable regions to climate change? Discuss the role of governments, citizens, and businesses in building climate resilience. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 37,
+   "pages": [
+    37,
+    38,
+    39
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The grim situation of climate change has been visible and proven by IPCC which has mentioned a __1.1\\u00b0C rise since pre industrial times__",
+     "p": 37
+    },
+    {
+     "k": "heading",
+     "text": "India and its vulnerability to climate change.",
+     "p": 37
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 37
+    },
+    {
+     "k": "heading",
+     "text": "other vulnerability",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Monsoon pattern changing \\u21d2 __rising intensity__.",
+      "eg NW floods due to heavy rain.",
+      "changing wind circulation",
+      "Rising sea level \\u21d2 vulnerability to coasts.",
+      "\\u21b3 high urbanisation at coast + population density \\u21d2 more vulnerability."
+     ],
+     "p": 38
+    },
+    {
+     "k": "heading",
+     "text": "Role of Govt, citizens & businesses in building climate resilience.",
+     "p": 38
+    },
+    {
+     "k": "heading",
+     "text": "Govt Role",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "NAPCC",
+      "Renewable Adoption",
+      "eg) Panchamrit Targets (Net Zero 2070)",
+      "National Solar Mission.",
+      "Climate Adaptation",
+      "eg) Smart cities mission",
+      "EIA practices."
+     ],
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "5. International effort → eg ISA (OSOWOG), CDRI.",
+      "6. DM Act 2005 → combined with provisions of Sendai Framework."
+     ],
+     "p": 39
+    },
+    {
+     "k": "heading",
+     "text": "Businesses Role.",
+     "p": 39
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Green Buildings →",
+      "2. Carbon trading through PAT, ESCerts."
+     ],
+     "p": 39
+    },
+    {
+     "k": "heading",
+     "text": "Citizen Efforts.",
+     "p": 39
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Nature Based solutions",
+      "2. efforts of NGOs like YUVA, SPARSH.",
+      "3. Traditional practices- eg Rainwater Harvesting.",
+      "4. LiFE."
+     ],
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "While __climate change__ is a global phenomenon, its impacts are very local & influence the economically & socially down trodden the __most__. Thus is a need of a concerted effort to stop the advancement towards a climate disaster.",
+     "p": 39
+    }
+   ],
+   "figs": [
+    {
+     "page": 37,
+     "kind": "map",
+     "caption": "Map of India showing various climate change vulnerabilities",
+     "labels": [
+      "Heat waves",
+      "CPB, HR, RJ",
+      "eg Ballia dist (UP)",
+      "Melting glaciers",
+      "Situation of floods",
+      "Seawater intrusion",
+      "Arabian Sea",
+      "Rising cyclone threat",
+      "NE -> change of flooding",
+      "eg NE floods",
+      "Cyclone RISK",
+      "(eg Amphan)",
+      "Islands -> Threat of submergence due to sea level rise"
+     ],
+     "mermaid": null,
+     "file": "f/ab029f7d7286a8bc6810.png",
+     "box": [
+      475,
+      100,
+      975,
+      875
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "18",
+   "intro": true,
+   "conclusion": true,
+   "words": 183,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "1.1\\u00b0C rise since pre industrial times",
+    "rising intensity",
+    "climate change",
+    "most"
+   ]
+  },
+  {
+   "i": 16,
+   "q": "Analyze the significance of topography of a region in determining its climatic conditions. Also, discuss the other factors that influence the climate of a region with relevant examples. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 40,
+   "pages": [
+    40,
+    41,
+    42
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Topography of a region plays a huge __influence__ on climate. The __Himalayas__ for eg play a seminal role in making india a __tropical country__ even though half of it is in the temperate zone.",
+     "p": 40
+    },
+    {
+     "k": "heading",
+     "text": "How topography determines climate conditions.",
+     "p": 40
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Coast",
+      "Western ghats \\u2192 orographic rainfall from SW Monsoon. eg Mumbai - situation of flooding while __Pune__ in rainshadow area.",
+      "Tamil Nadu - receives almost no rainfall due to SW . b/c rainshadow area.",
+      "Himalayas",
+      "Stop the __advance__ of cold siberian"
+     ],
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "waves from Russia",
+     "p": 41
+    },
+    {
+     "k": "para",
+     "text": "act as a barrier - orographic rainfall in __Gangetic valley__.",
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "3. Thar Desert",
+      "Aravallis parallel to SW Monsoon",
+      "∴ Thar Desert <50 cm rainfall."
+     ],
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "4. North East India - high rainfall",
+      "eg in Cherrapunji, Meghalay due to __funnelling effect__."
+     ],
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "Other factors that influence climate.",
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Altitude",
+      "eg Mahabaleshwar & Mumbai.",
+      "Low __temperature__ with rising altitude",
+      "(Lapse Rate)."
+     ],
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "2. Latitude",
+      "eg Higher __latitude__ - proximity to",
+      "poles - __low temperature__",
+      "↓ Norway, Sweden."
+     ],
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "3. Continentality",
+      "eg Formation of cold desert, Ladakh"
+     ],
+     "p": 41
+    },
+    {
+     "k": "para",
+     "text": "desut.",
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "4. Coastal influence.\\neg) Florida at coast \\u21d2 has to moderate temp values.",
+      "5. Ocean currents\\neg) meeting of cold & warm currents at __Newfoundland__ (Canada) \\u21d2 Fog situation.",
+      "6. Trade winds\\neg) westerlies.",
+      "7. Local winds\\neg) chinook melting snow"
+     ],
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "Climate is thus influenced by variety of factors. today due to intervention of humans, climate change is being witnessed.",
+     "p": 42
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "19",
+   "intro": true,
+   "conclusion": true,
+   "words": 214,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "influence",
+    "Himalayas",
+    "tropical country",
+    "Pune",
+    "advance",
+    "Gangetic valley",
+    "funnelling effect",
+    "temperature",
+    "latitude",
+    "low temperature",
+    "Newfoundland"
+   ]
+  },
+  {
+   "i": 17,
+   "q": "What are the reasons behind poor air quality in Delhi-NCR, especially during the winter months? Also, evaluating the efficacy of existing measures, suggest additional steps to control air pollution. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 43,
+   "pages": [
+    43
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The air quality in Delhi-NCR reaches hazardous levels during winter months due to a combination of __geographical, meteorological and anthropogenic factors__.",
+     "p": 43
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "20",
+   "intro": true,
+   "words": 22,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "geographical, meteorological and anthropogenic factors"
+   ]
+  }
+ ]
+}

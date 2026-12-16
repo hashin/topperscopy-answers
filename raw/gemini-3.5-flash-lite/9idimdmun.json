@@ -7,8 +7,66 @@
    "inTok": 1688,
    "outTok": 291,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"1\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Trade and Commerce of goods and services is not limited to __tangible__ things but have high potential of __cultural exchange and dissemination of culture__.\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"heading\", \"text\": \"__Trade Route contributing to Cultural exchange & cultural dissemination__\"},\n      {\"k\": \"bullets\", [\n        \"__Exchange of Food, Vegetables__\\n\\nMany fruits, vegetables came to India through traders.\\n\\n__ex__ Potato, Tomato from Europe\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\"box\": [425, 203, 649, 770],\n    \"kind\": \"map\",\n    \"caption\": \"Map showing global ancient trade routes connecting India to other continents\",\n    \"labels\": [\"Europe\", \"Asia\", \"Africa\", \"Australia\", \"N. America\", \"S. America\", \"trade routes\"],\n    \"mermaid\": null\n   }\n ]\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Trade and Commerce of goods and services is not limited to __tangible__ things but have high potential of __cultural exchange and dissemination of culture__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Trade Route contributing to Cultural exchange & cultural dissemination__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Exchange of Food, Vegetables__\n\nMany fruits, vegetables came to India through traders.\n\n__ex__ Potato, Tomato from Europe"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       425,
+       203,
+       649,
+       770
+      ],
+      "kind": "map",
+      "caption": "Map showing global ancient trade routes connecting India to other continents",
+      "labels": [
+       "Europe",
+       "Asia",
+       "Africa",
+       "Australia",
+       "N. America",
+       "S. America",
+       "trade routes"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/cee283f3c46e36de5257.png",
+       "w": 535,
+       "h": 307,
+       "bytes": 7870
+      }
+     }
+    ]
+   },
+   "rescued": true
   },
   "7": {
    "ms": 6908,
@@ -1007,8 +1065,39 @@
    "inTok": 1746,
    "outTok": 250,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"12\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"England's industrial revolution had __transferred__ economic landscape and also had __social & cultural__ impact.\"},\n      {\"k\": \"heading\", \"text\": \"__Social impacts & cultural impacts__\"},\n      {\"k\": \"bullets\", [\n        \"1) __High supply of resources__ - with __use of machines__.\",\n        \"2) __Growth of Capitalism__ $\\\\rightarrow$ leading to __poor condition of workers__.\",\n        \"3) Over [illegible] __crowding of factories__, and __lack of facilities__ also lead to __development of slums__.\",\n        \"4) The __gap between rich and poor__ __increased significantly__ in coming times.\",\n        \"5) led to __migration of workforce from rural region to industrial towns__.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "England's industrial revolution had __transferred__ economic landscape and also had __social & cultural__ impact."
+       },
+       {
+        "k": "heading",
+        "text": "__Social impacts & cultural impacts__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __High supply of resources__ - with __use of machines__.",
+         "2) __Growth of Capitalism__ $\\rightarrow$ leading to __poor condition of workers__.",
+         "3) Over [illegible] __crowding of factories__, and __lack of facilities__ also lead to __development of slums__.",
+         "4) The __gap between rich and poor__ __increased significantly__ in coming times.",
+         "5) led to __migration of workforce from rural region to industrial towns__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   },
+   "rescued": true
   },
   "30": {
    "ms": 27448,

@@ -1,0 +1,92 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "n4xmu85un",
+ "pages": {
+  "2": {
+   "ms": 1054,
+   "inTok": 1891,
+   "outTok": 24,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "question_paper",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "3": {
+   "ms": 5267,
+   "inTok": 1732,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 11519,
+   "inTok": 1732,
+   "outTok": 386,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Section 8 of RPA 1951 deals with disqualification of convicts. However, there are several ambiguities in it →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Different terms for different offences__ -> e.g. for __bribery__, disqualification is for 6 years __post-imprisonment__, whereas for __heinous offences__, it is for the __duration of sentence__.",
+         "__Undefined terms__ -> Terms like '__moral turpitude__' are not clearly defined, leading to judicial overreach.",
+         "__Undertrials__ -> Under section 8(3), only those convicted are disqualified. Undertrial politicians continue to contest elections.",
+         "__Internal party democracy__ -> No provision for disqualifying members facing corruption charges before conviction."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Forward:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__ECI recommendations__ -> Disqualification upon framing of charges for heinous crimes where punishment is > 5 years.",
+         "__Uniformity__ -> Rationalising the disqualification period across all economic and criminal offences.",
+         "__Fast track courts__ -> For speedy trial of politicians to prevent criminalisation of politics (as noted in __Lily Thomas case__)."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Clearing ambiguities is crucial for upholding __constitutional morality__ and probity in public life."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 14607,
+   "inTok": 1732,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

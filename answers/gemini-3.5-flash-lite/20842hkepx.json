@@ -9,11 +9,7 @@
  "model": "gemini-3.5-flash-lite",
  "pages": 56,
  "unreadPages": [
-  10,
-  11,
-  15,
-  38,
-  47
+  11
  ],
  "answers": [
   {
@@ -225,14 +221,54 @@
    "marks": 10,
    "limit": 150,
    "startPage": 10,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    10
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Gandhi and Tilak were both __great leaders__ of all times and sometimes we see many similarities between the two despite being different approach at different point of time.",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "(Gandhi successor of Tilak)",
+     "p": 10
+    },
+    {
+     "k": "heading",
+     "text": "Similarities",
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Use of Religious symbols__, tones, Bhajans\n→ __Tilak used Ganpati Festival__ to unite Indians, use of iconic Hindu figure Shivaji\n→ Gandhi used the concept of 'Ram-rajya' 'Raghupati Raghav Raja-Ram etc."
+     ],
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Concept of Swaraj__\n→ Tilak's concept of swaraj (self rule (AOS-Bengal)\nwas [?debuted] in Home-rule league (1916)\n→ Gandhi concept debuted in __Non-cooperation__ 1920, Civil Disobedience (1930), Quit India (1942) etc"
+     ],
+     "p": 10
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
+   "qno": "3",
+   "intro": true,
+   "words": 96,
    "illegible": 0,
-   "unsure": 0,
-   "underlined": []
+   "unsure": 1,
+   "underlined": [
+    "great leaders",
+    "Use of Religious symbols",
+    "Tilak used Ganpati Festival",
+    "Concept of Swaraj",
+    "Non-cooperation"
+   ]
   },
   {
    "i": 3,
@@ -336,7 +372,8 @@
    "limit": 150,
    "startPage": 14,
    "pages": [
-    14
+    14,
+    15
    ],
    "blocks": [
     {
@@ -363,6 +400,37 @@
       "__Doubling of farmers income__"
      ],
      "p": 14
+    },
+    {
+     "k": "para",
+     "text": "→ __Tackling soil erosion__ through changing soil profile",
+     "p": 15
+    },
+    {
+     "k": "heading",
+     "text": "Concerns associated with soil profile",
+     "p": 15
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "→ May cause __deforestation__ / barren lands",
+      "→ __Leaching of nutrient__ in water bodies viz __eutrophication__.",
+      "→ May lead to __gully__ and __sheet__ __erosion__ if changed for human needs like construction of houses, etc",
+      "→ May __be__ harmful to human health e.g. → __diseases__, __mineral accumulation__",
+      "→ In human body, __Itai-Itai disease__, __Minamata disease__, may be caused"
+     ],
+     "p": 15
+    },
+    {
+     "k": "heading",
+     "text": "Way Forward",
+     "p": 15
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 15
     }
    ],
    "figs": [
@@ -385,12 +453,30 @@
       411,
       808
      ]
+    },
+    {
+     "page": 15,
+     "kind": "flowchart",
+     "caption": "Way forward points",
+     "labels": [
+      "Sustainable development SDG7",
+      "# Save Soil Movement by Sadhguru"
+     ],
+     "mermaid": "graph TD\n    A[Way Forward] --> B[Sustainable development SDG7]\n    A --> C[# Save Soil Movement by Sadhguru]",
+     "file": "f/b1735c762b55ce331ab9.png",
+     "box": [
+      824,
+      252,
+      979,
+      888
+     ]
     }
    ],
-   "link": "gap",
+   "link": "ok",
    "qno": "5",
    "intro": true,
-   "words": 57,
+   "conclusion": true,
+   "words": 123,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -403,7 +489,19 @@
     "Food security",
     "Sustainable development",
     "rhizobium",
-    "Doubling of farmers income"
+    "Doubling of farmers income",
+    "Tackling soil erosion",
+    "deforestation",
+    "Leaching of nutrient",
+    "eutrophication",
+    "gully",
+    "sheet",
+    "erosion",
+    "be",
+    "diseases",
+    "mineral accumulation",
+    "Itai-Itai disease",
+    "Minamata disease"
    ]
   },
   {
@@ -1400,10 +1498,48 @@
    "limit": 250,
    "startPage": 38,
    "pages": [
+    38,
     39,
     40
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Arctic Paradox is defined as a paradox",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "where Arctic ocean is on one hand",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "frozen and on the other hand exploited",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "by countries surrounding it",
+     "p": 38
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 38
+    },
+    {
+     "k": "heading",
+     "text": "Spatial distribution of Resources → Minerals",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Arctic region is a store house of rare earth minerals. eg palladium-"
+     ],
+     "p": 38
+    },
     {
      "k": "bullets",
      "items": [
@@ -1427,11 +1563,34 @@
     },
     {
      "k": "figure",
-     "fig": 0,
+     "fig": 1,
      "p": 40
     }
    ],
    "figs": [
+    {
+     "page": 38,
+     "kind": "map",
+     "caption": "Map showing Arctic Ocean and surrounding countries",
+     "labels": [
+      "ARCTIC OCEAN",
+      "North Pole",
+      "Greenland",
+      "Canada",
+      "UK",
+      "Norway",
+      "Russia",
+      "China"
+     ],
+     "mermaid": null,
+     "file": "f/d9cf6ce52c525091076a.png",
+     "box": [
+      471,
+      142,
+      690,
+      878
+     ]
+    },
     {
      "page": 40,
      "kind": "flowchart",
@@ -1451,10 +1610,11 @@
      ]
     }
    ],
-   "link": "gap",
+   "link": "ok",
    "qno": "15",
+   "intro": true,
    "conclusion": true,
-   "words": 87,
+   "words": 129,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -1801,10 +1961,32 @@
    "limit": 250,
    "startPage": 47,
    "pages": [
+    47,
     48,
     49
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Sand is considered as '__minor mineral__' according to the 'Mines and Minerals Act' and hence sand regulation is completely __under state government__.",
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "Sand → __Important for __econonomic dev.",
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Helps improve the building/construction__ quality /real estate",
+      "Important source of __silica__ which is __an integral component of cement__",
+      "Sand __is used for__ making __bricks__ __flyash__ bricks",
+      "Sand is __used for maintenance__ of __urban and rural infrastructure__",
+      "__Thorium deposits__ of __Kerala in sand__ → __energy requirements__"
+     ],
+     "p": 47
+    },
     {
      "k": "heading",
      "text": "Sand $\\rightarrow$ Crucial for __ecosystem__ services",
@@ -1854,13 +2036,28 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "18",
+   "intro": true,
    "conclusion": true,
-   "words": 112,
+   "words": 184,
    "illegible": 1,
    "unsure": 0,
    "underlined": [
+    "minor mineral",
+    "under state government",
+    "Important for",
+    "Helps improve the building/construction",
+    "silica",
+    "an integral component of cement",
+    "is used for",
+    "bricks",
+    "flyash",
+    "used for maintenance",
+    "urban and rural infrastructure",
+    "Thorium deposits",
+    "Kerala in sand",
+    "energy requirements",
     "ecosystem",
     "regulation of the environment",
     "Home/Habitat",

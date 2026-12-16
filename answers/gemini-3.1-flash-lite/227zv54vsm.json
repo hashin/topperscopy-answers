@@ -1,0 +1,625 @@
+{
+ "cid": "227zv54vsm",
+ "url": "https://forumias.com/blog/wp-content/uploads/2024/04/SAYEM-RAZA-UPSC-2023-Rank-188-MGP-Answer-Copy-GS-Paper-2.pdf",
+ "topper": "Sayem Raza",
+ "air": 188,
+ "year": 2023,
+ "paper": "GS2",
+ "source": "ForumIAS",
+ "model": "gemini-3.1-flash-lite",
+ "pages": 54,
+ "unreadPages": [
+  10
+ ],
+ "answers": [
+  {
+   "i": 0,
+   "q": "In many ways, the Spanish civil war was the opening act of WWII. Comment. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 3,
+   "pages": [
+    3,
+    4
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Spanish civil war was a conflict between the __fascist__ forces led by military dictator General Franco and the __Republicans__ in Spain starting in 1937.",
+     "p": 3
+    },
+    {
+     "k": "heading",
+     "text": "Spanish civil war as opening act of WWII",
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "It was a conflict between __authoritarianism__ and __democracy__ (reflected later between Axis and Allied powers)",
+      "Spanish civil war drew other countries into the conflict giving it an __international effect__ (Germany and Italy supported Franco)",
+      "The conflict also had an __ideological component__ (Franco - right wing capitalism Republicans - anarcho-communism)"
+     ],
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "4) Violence spread to __other parts of Europe__ (where conservatives were trying to stop the socialists)",
+      "5) __Persecution of dissent__ __increased__ in authoritarian regimes as a result of civil war"
+     ],
+     "p": 4
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "Therefore, Spanish civil war __initiated a struggle__ between __authoritarianism and democracy__ in Europe which later got morphed into the second world war.",
+     "p": 4
+    }
+   ],
+   "figs": [
+    {
+     "page": 4,
+     "kind": "map",
+     "caption": "Map of Spain showing areas controlled by Republicans and Franco",
+     "labels": [
+      "SPAIN",
+      "Barcelona",
+      "catalunya (area controlled by the republicans)",
+      "Madrid",
+      "Areas controlled by Franco"
+     ],
+     "mermaid": null,
+     "file": "f/2eb5585ef740ec0443a0.png",
+     "box": [
+      370,
+      180,
+      560,
+      670
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 132,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "fascist",
+    "Republicans",
+    "authoritarianism",
+    "democracy",
+    "international effect",
+    "ideological component",
+    "other parts of Europe",
+    "Persecution of dissent",
+    "increased",
+    "initiated a struggle",
+    "authoritarianism and democracy"
+   ]
+  },
+  {
+   "i": 1,
+   "q": "How will you explain the different fates of Buddhism and Jainism despite a slew of similarities in the two religions? (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 5,
+   "pages": [
+    5,
+    6
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Buddhism and Jainism were two major __Shramana__ movements the emerged in the 5th - 6th century B.C. India.",
+     "p": 5
+    },
+    {
+     "k": "heading",
+     "text": "Different fate of Jainism and Buddhism",
+     "p": 5
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Buddhism recieved more __royal patronage__ than Jainism",
+      "Buddhism travelled far across the world (to Central Asia and Gandhara in the West and South East Asia in the east) while Jainism __remained confined to India__",
+      "Buddhism had a __large following__ while __Jainism remains a minority religion__ in India",
+      "Buddhism had more impact on __art, architecture and education__ (Ajanta caves, Gandhara Art, __Nalanda Mahavihara__)"
+     ],
+     "p": 5
+    },
+    {
+     "k": "heading",
+     "text": "Factors behind different fates",
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Buddhism adopted a more __organised missionary movement__ (through formation of Sanghas)",
+      "Buddhism, compared to Jainism, was __easier to follow__ due to its __moderation__ (such as the __Madhyamika school of Nagarjuna__)",
+      "Buddhism was more __organised and bureaucratic__ in functioning (Vinaya Pitaka has elaborate rules for monks)",
+      "Buddhism received patronage of large and powerful empires such as __Mauryans__, Jainism early patrons were smaller kings such as __Kharvela of Kalinga__"
+     ],
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "Therefore, it was a __combination of theological, political and social factors__ that Buddhism and Jainism had different fates despite emerging around the same time.",
+     "p": 6
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "2",
+   "intro": true,
+   "conclusion": true,
+   "words": 181,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Shramana",
+    "royal patronage",
+    "remained confined to India",
+    "large following",
+    "Jainism remains a minority religion",
+    "art, architecture and education",
+    "Nalanda Mahavihara",
+    "organised missionary movement",
+    "easier to follow",
+    "moderation",
+    "Madhyamika school of Nagarjuna",
+    "organised and bureaucratic",
+    "Mauryans",
+    "Kharvela of Kalinga",
+    "combination of theological, political and social factors"
+   ]
+  },
+  {
+   "i": 2,
+   "q": "Non-Cooperation Movement democratized India's freedom struggle but suffered from inherent limitations. Discuss. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 7,
+   "pages": [
+    7,
+    8
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Non-cooperation movement was one of the first pan-India anti-colonial struggle which saw participation from different wakes of life.",
+     "p": 7
+    },
+    {
+     "k": "heading",
+     "text": "__Democratization of freedom struggle__",
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Included __new actors in the national movement__",
+      "→ Khilafat movement included the Muslims",
+      "→ Large scale participation of women",
+      "→ Working class and peasant participation increased",
+      "__Popular control of the movement__",
+      "→ local leadership became crucial in non-cooperation movement (__Madari Pasi in United Province__)",
+      "→ People made decisions at __village level__."
+     ],
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "3) __Inclusion of marginalised sections__ (Alluri Sitaram Raju started __Rampa rebellion__ among tribals in conjunction with the NCM)",
+      "4) __Constructive work__ led by common people (National education, Swadeshi, prohibition)"
+     ],
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "However, NCM suffered from several limitations",
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1) Loss of control of central leadership (violence broke out in Chauri Chaura)",
+      "2) Failed to address the __question of caste__ (untouchables remained largely outside)",
+      "3) Did not address the __domestic contradictions__ (Peasants vs Zamindars; __Workers vs. Factory owners__)"
+     ],
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "Therefore, the non-cooperation movement was suffering from several limitations. However, it laid the __foundations of future mass struggle__ against colonial rule.",
+     "p": 8
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "3",
+   "intro": true,
+   "conclusion": true,
+   "words": 168,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Democratization of freedom struggle",
+    "new actors in the national movement",
+    "Popular control of the movement",
+    "Madari Pasi in United Province",
+    "village level",
+    "Inclusion of marginalised sections",
+    "Rampa rebellion",
+    "Constructive work",
+    "question of caste",
+    "domestic contradictions",
+    "Workers vs. Factory owners",
+    "foundations of future mass struggle"
+   ]
+  },
+  {
+   "i": 3,
+   "q": "Critically analyse the efficacy of linguistic reorganization of states in addressing the reasons for linguistic divides in post-independent India. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 9,
+   "pages": [
+    9
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__State Reorganization Act, 1956__ acknowledged the linguistic homogeneity of various regions while reorganising the states in independent India.",
+     "p": 9
+    },
+    {
+     "k": "heading",
+     "text": "__Success of lingiustic reorganisation__",
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1) Provided __cultural safeguard__ to various lingiustic groups (Tamil, Andhra Pradesh(Telugu))",
+      "2) __Administrative convinience__ - governments could mould administration based on language",
+      "3) __Reduced lingiustic conflicts__ (Marathi-gujarati conflict in the Bombay State)",
+      "4) Served as a __template for preserving__ the \"__mosaic model__\" of Indian multiculturalism"
+     ],
+     "p": 9
+    }
+   ],
+   "figs": [],
+   "link": "gap",
+   "qno": "4",
+   "intro": true,
+   "words": 68,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "State Reorganization Act, 1956",
+    "Success of lingiustic reorganisation",
+    "cultural safeguard",
+    "Administrative convinience",
+    "Reduced lingiustic conflicts",
+    "template for preserving",
+    "mosaic model"
+   ]
+  },
+  {
+   "i": 4,
+   "q": "Briefly discuss the role of plate tectonics theory in explaining the location of volcanoes. Also, explain the multifarious impacts of volcanoes on the surrounding regions. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 11,
+   "pages": [
+    11
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Plate tectonics refers to the __movement of lithosphere chunks (called plates)__ which create variety of landforms on earth.",
+     "p": 11
+    },
+    {
+     "k": "heading",
+     "text": "Volcanic formations in plate tectonic theory",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "Following types of tectonic activity can create volcanic landforms",
+     "p": 11
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1) Convergence of Oceanic and Oceanic plate"
+     ],
+     "p": 11
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "The denser plate subducts and releases magma creating __oceanic islands__",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "→ __Philippines island is an example__",
+     "p": 11
+    }
+   ],
+   "figs": [
+    {
+     "page": 11,
+     "kind": "diagram",
+     "caption": "Diagram showing subduction of oceanic plate and upward movement of magma",
+     "labels": [
+      "oceanic",
+      "Magma",
+      "oceanic",
+      "upward movement of magma"
+     ],
+     "mermaid": null,
+     "file": "f/27f602fbe2a9a81cd79d.png",
+     "box": [
+      725,
+      95,
+      815,
+      375
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "5",
+   "intro": true,
+   "words": 55,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "movement of lithosphere chunks (called plates)",
+    "oceanic islands",
+    "Philippines island is an example"
+   ]
+  },
+  {
+   "i": 5,
+   "q": "Taking further the success of Aspirational Districts Programme, Aspirational Blocks can help achieve the twin objectives of balanced growth and checking stress migration. Comment. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 13,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 6,
+   "q": "Describe the critical factors for location of defense industries and suggest measures to overcome the challenges. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 15,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 7,
+   "q": "To what extent can Socio-Economic-Caste Census (SECC) address the challenges in achieving equitable resource allocation and targeted welfare? (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 17,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 8,
+   "q": "Indian society is premised on some common values that give it a composite texture as well as some diverse practices that deepen its heterogeneity. Elucidate. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 19,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 9,
+   "q": "What are the factors that influence population growth in the country? In this perspective, examine the relevance and need of raising the minimum marriageable age of women for population development. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 21,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 10,
+   "q": "Bring out the reasons behind the tribal unrest in British India. Also, analyze the reasons for their limited success. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 23,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 11,
+   "q": "The independence of India was not a result of a forced expulsion of the Empire, as desired by the Quit India Movement; it was rather a confluence of domestic politics and global circumstances. Analyze. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 26,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 12,
+   "q": "Explain why Sufism, a liberal reform movement in Islam could deepen its roots in the Indian sub-continent, despite Islam being a foreign religion? Also, bring out the impacts of Sufism on Indian society. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 29,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 13,
+   "q": "Enumerate the reasons behind rising intensity and frequency of cyclones in the Arabian Sea in recent years. Giving special reference to NDMA guidelines, recommend measures to check the adverse impacts of cyclones. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 32,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 14,
+   "q": "Examine the impacts of climate change on the hydrological cycle and suggest suitable mitigation and adaptation strategies to contain the harmful implications. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 35,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 15,
+   "q": "Defining continental shelf, highlight its resource potential and ecological significance. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 38,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 16,
+   "q": "Rooted in patriarchal values, gender-based violence, in all its manifestations, is antithetical to societal growth. Explain. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 41,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 17,
+   "q": "The caste calculus in the Indian society remains predominant and continues to project its shadow on social, political, and economic domains. Do you agree? Substantiate your answer. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 44,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 18,
+   "q": "Discuss various factors contributing to the water woes faced by Indian cities. Also, explain complexities in implementing a comprehensive water management plan. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 47,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 19,
+   "q": "Though important elements of group identity, religion and region also run the risk of deepening communal cleavages. Comment. (15 marks, 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 50,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  }
+ ]
+}

@@ -1,0 +1,694 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "2inrmthz2b",
+ "pages": {
+  "11": {
+   "ms": 1745,
+   "inTok": 1724,
+   "outTok": 215,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recent train accidents - Balasore, Kanchanjunga train, etc have highlighted the need to improve rail safety."
+       },
+       {
+        "k": "heading",
+        "text": "__Challenges related to safety__ -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1 development and __maintenance__ of infrastructure - eg. tracks, etc",
+         "2 Over capacity utilization",
+         "3 __Rail area__ Unmanned level crossings",
+         "4 Violations of __Standard Operating procedures__",
+         "5 Overworked __rail staff__ - eg loco pilots",
+         "6 Lock of training and communication"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 6367,
+   "inTok": 1737,
+   "outTok": 425,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Slow adoption of safety technology - eg Kavach only on about 2.6% of track (Economic Survey 2024)"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "There is urgent need to address safety gaps - __Rashtriya Rail__ __Suraksha Kosh__ and __Mission Zero__ __Accidents__ are step in right __direction__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       275,
+       199,
+       734,
+       842
+      ],
+      "kind": "flowchart",
+      "caption": "Measures to address rail safety issues",
+      "labels": [
+       "Latest technology eg AI for track maintenance",
+       "Measures to address",
+       "outsource non-core jobs",
+       "Improve training and fill vaccancies",
+       "Regular infrastructure maintenance",
+       "formation of Rail Infrastructure Authority (Bibek Debroy Committee)"
+      ],
+      "mermaid": "graph TD\n  A[Measures to address] --> B[Latest technology eg AI for track maintenance]\n  A --> C[outsource non-core jobs]\n  A --> D[Improve training and fill vaccancies]\n  A --> E[Regular infrastructure maintenance]\n  A --> F[formation of Rail Infrastructure Authority (Bibek Debroy Committee)]",
+      "file": {
+       "key": "f/1492b641fa4c9bd86238.png",
+       "w": 603,
+       "h": 609,
+       "bytes": 52838
+      }
+     }
+    ]
+   }
+  },
+  "13": {
+   "ms": 11534,
+   "inTok": 1776,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian space agency __ISRO__ and __US's__ agency __NASA__ recently collaborated in __launching__ __NISAR__"
+       },
+       {
+        "k": "heading",
+        "text": "International cooperation →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "NISAR jointly build by NASA and ISRO",
+         "while NASA __has__ __provided__ __with__ S-band radars, __ISRO__ __provided__ __L-band__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "showcasing jointness in operations and scientific research ."
+       },
+       {
+        "k": "para",
+        "text": "for climate change monitoring and natural hazard management →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "NISAR will \"scan\" earth"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 17760,
+   "inTok": 1742,
+   "outTok": 250,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "surface twice __every__ 12 days."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__It will__ map changes in __earth surface__, ice caps, land forms over its lifetime of 5 years.",
+         "Under __open data__ policies, __this__ will be available to researchers.",
+         "It has capacity to scan beyond cloud cover i.e. __uninterrupted__ data about __Earth surface__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "⇒ __Able to map changes in__ Earth surface due to __climate change__ + __data used for__ better planning against natural hazards."
+       },
+       {
+        "k": "para",
+        "text": "Thus, NISAR mission will push __frontiers__ of science and human knowledge."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 17793,
+   "inTok": 1742,
+   "outTok": 226,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India is one of the largest producers of food in world yet ranks 111 out of 125 countries in Global Hunger Index."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Need to enhance food security and agriculture sustainability."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Role of Nuclear Technology -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1 use to __enhance shelf__ __life of food__ eg: onions with radiation that can delay decay process-",
+         "Balance demand - supply in agricultural markets",
+         "Income security for farmers and low, stable food prices",
+         "food security."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 20600,
+   "inTok": 1742,
+   "outTok": 479,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "2 Use of __Nuclear technology__"
+       },
+       {
+        "k": "para",
+        "text": "for pest management"
+       },
+       {
+        "k": "para",
+        "text": "eg- radioactive soil used\ninstead of pesticides -"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Improved yields\n+\nReduced use of chemicals\nthat pollute soil"
+       },
+       {
+        "k": "para",
+        "text": "3 Reduced food wastage"
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "less [?GHG] emissions from\nfood decay."
+       },
+       {
+        "k": "figure",
+        "fig": 2
+       },
+       {
+        "k": "para",
+        "text": "Sustainable agriculture"
+       },
+       {
+        "k": "para",
+        "text": "Thus, nuclear technology can\nrevolutionize agricultural\nproduction, enhance foods\nsecurity and reducing agricultural\nemissions."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       297,
+       432,
+       337,
+       482
+      ],
+      "kind": "flowchart",
+      "caption": "Down arrow",
+      "labels": [],
+      "mermaid": "graph TD\nA[pests] --> B[yields]",
+      "file": null
+     },
+     {
+      "box": [
+       512,
+       407,
+       545,
+       458
+      ],
+      "kind": "flowchart",
+      "caption": "Down arrow",
+      "labels": [],
+      "mermaid": "graph TD\nA[wastage] --> B[emissions]",
+      "file": null
+     },
+     {
+      "box": [
+       605,
+       433,
+       631,
+       477
+      ],
+      "kind": "flowchart",
+      "caption": "Down arrow",
+      "labels": [],
+      "mermaid": "graph TD\nA[emissions] --> B[sustainable agriculture]",
+      "file": null
+     }
+    ]
+   }
+  },
+  "17": {
+   "ms": 17707,
+   "inTok": 1765,
+   "outTok": 548,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Report by __FSR-2019__ shows that over __13%__ of Indian forests is vulnerable to forest fires."
+       },
+       {
+        "k": "para",
+        "text": "Recent incidents of forest fire in __Kerala__ and __Nainital__ highlight vulnerability."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Multidimensional impact__ -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Loss to __biodiversity__",
+         "② Impact on __forest animals, specially reptiles__ are highly [illegible]."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       454,
+       211,
+       740,
+       897
+      ],
+      "kind": "flowchart",
+      "caption": "Causes of forest fires divided into Natural and Human-made",
+      "labels": [
+       "Natural",
+       "- dry weather",
+       "- calm winds",
+       "- high temperatures",
+       "- lightening",
+       "- low humidity",
+       "Causes of forest fires",
+       "Human-made",
+       "- climate change",
+       "- agriculture practices",
+       "- camping / recreational, etc",
+       "- slash and burn, etc."
+      ],
+      "mermaid": "graph TD\n    N1[\"- dry weather\"]\n    N2[\"- calm winds\"]\n    N3[\"- high temperatures\"]\n    N4[\"- lightening\"]\n    N5[\"- low humidity\"]\n    Natural --> N1\n    Natural --> N2\n    Natural --> N3\n    Natural --> N4\n    Natural --> N5\n    \n    H1[\"- climate change\"]\n    H2[\"- agriculture practices\"]\n    H3[\"- camping / recreational, etc\"]\n    H4[\"- slash and burn, etc.\"]\n    Human --> H1\n    Human --> H2\n    Human --> H3\n    Human --> H4\n    \n    Natural --> C[\"Causes of forest fires\"]\n    Human --> C",
+      "file": {
+       "key": "f/29d886efb9a6dbb0fe5b.png",
+       "w": 642,
+       "h": 386,
+       "bytes": 29991
+      }
+     }
+    ]
+   }
+  },
+  "18": {
+   "ms": 14362,
+   "inTok": 1733,
+   "outTok": 423,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "vulnerable -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Loss of life and impact on__ __infrastructure__ ⇒ economic loss",
+         "Pollution - impact on ozone, releases stored $CO_2$"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, __measures__ like using __satellite__ __technology__ and addressing __human-__ __caused__ __climate change__ can reduce __incidents of forest fires__ ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       356,
+       201,
+       747,
+       903
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing measures for management and prevention of forest fires",
+      "labels": [
+       "Measures for management and prevention",
+       "Prevention",
+       "strict implementation of laws against starting fire",
+       "fire watchers",
+       "IMD - Excess heat factor",
+       "fire lines - to prevent spread",
+       "Bambi bucket method",
+       "Management - desilting of water bodies",
+       "fire safety equipment"
+      ],
+      "mermaid": "graph TD;\nA[\"Measures for management and prevention\"] --> B[\"Prevention\"];\nB --> B1[\"strict implementation of laws against starting fire\"];\nB --> B2[\"fire watchers\"];\nB --> B3[\"IMD - Excess heat factor\"];\nB --> B4[\"fire lines - to prevent spread\"];\nA --> C[\"Bambi bucket method\"];\nA --> D[\"Management - desilting of water bodies\"];\nD --> D1[\"fire safety equipment\"];\n",
+      "file": {
+       "key": "f/70727de03c622b702050.png",
+       "w": 657,
+       "h": 521,
+       "bytes": 48435
+      }
+     }
+    ]
+   }
+  },
+  "19": {
+   "ms": 17441,
+   "inTok": 1733,
+   "outTok": 241,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recently, there has been a __surge__ in terror attacks - Kathua, etc - in Jammu and Kashmir."
+       },
+       {
+        "k": "heading",
+        "text": "Reasons for recent surge -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Security forces deployed on China - border",
+         "② Attempts to disrupt upcoming elections in J&K.",
+         "③ Use of modern technology eg. drones, VPN, etc to evade security forces.",
+         "④ Increased infiltration from border.",
+         "⑤ Improper following of SOP and botched security operations $\\Rightarrow$ reduced trust"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 12293,
+   "inTok": 1733,
+   "outTok": 233,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "with locals."
+       },
+       {
+        "k": "heading",
+        "text": "Strategies to counter -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Increased forces deployment eg. Assam Rifles deployed in J&K [?area]",
+         "Increased __focus__ on __intelligence__ gathering",
+         "Building networks with locals - Op Sadbhavna.",
+         "Community-level support eg. Village defence councils.",
+         "Improve border surveillance - eg. CBIMS, __infrared__ technology, AI, etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "These measures along with ensuring __democratic engagement__ can address the issue of __scourge__ of terror attacks."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "22": {
+   "ms": 17992,
+   "inTok": 1733,
+   "outTok": 190,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Economic loss due to frauds, black mail, theft, etc",
+         "Limited control of police and agencies since not location - specific",
+         "Can pose threat to critical digital infrastructure",
+         "Requires international __cooperation__ - eg Interpol __Operation Thunderstrou__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Raising awareness and adapting __precautionary__ approach alongside strengthening cybersecurity (CERT-In) can enable India to deal with rising threat of cyber slavery."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 15750,
+   "inTok": 1743,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India introduced __Liberalisation__, __Privatisation__ and __Globalisation__ reforms in 1991 pushing economy on higher growth path."
+       },
+       {
+        "k": "heading",
+        "text": "__Enhanced Economic dynamism__ -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1 India was able to achieve its __highest growth rate of over 8%__ during __2003-08__",
+         "2 Services sector grew at over __8%__ post 1991 - forming __over 50% of GVA__",
+         "3 Increased __inflow of FDI__",
+         "4 __Improvement__ in __manufacturing__ - eg- capital intensive sectors → __cars__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 20584,
+   "inTok": 1720,
+   "outTok": 273,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Growth of Telecom services",
+         "__India forex reserves__ grew to over $ 600 b. at present - __9 months of import cover__.",
+         "__Growth in financial and business services__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Evolving landscapes__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "High young graduate unemployment at 27% (PLFS - 2022)",
+         "Low female labour force participation (37% - PLFS)",
+         "Casualisation of labour (90% - contract workers)",
+         "__Stagnant share of Manufacturing__ (16-17% of GVA)",
+         "__Vulnerability to supply chains__ due to disasters, COVID-19, wars.",
+         "__Unable to join Global Value chains__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

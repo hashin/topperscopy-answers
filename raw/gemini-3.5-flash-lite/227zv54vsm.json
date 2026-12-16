@@ -1,0 +1,2315 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "227zv54vsm",
+ "pages": {
+  "3": {
+   "ms": 2689,
+   "inTok": 1687,
+   "outTok": 236,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Spanish __civil__ war was a conflict between the __fascist__ forces led by military dictator __General Franco__ and the __Republicans__ in Spain starting in 1937."
+       },
+       {
+        "k": "heading",
+        "text": "Spanish civil war as opening act of WWII"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It was a conflict between __authoritarianism__ and __democracy__ (reflected later between Axis and Allied powers)",
+         "Spanish civil war drew other countries into the conflict giving it an __international effect__ (Germany and Italy supported Franco)",
+         "The conflict also had an __ideological component__ (Franco - right wing capitalism Republicans - anarcho-communism)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 7462,
+   "inTok": 1720,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Violence spread to __other parts of Europe__ (where conservatives were trying to stop the socialists)",
+         "5) __Persecution of dissent__ increased in authoritarian regimes as a result of civil war"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Therefore, Spanish civil war __initiated a struggle__ between authoritarianism and democracy in Europe which later got morphed into the second world war."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       346,
+       203,
+       584,
+       788
+      ],
+      "kind": "map",
+      "caption": "Map of Spain showing areas controlled by Republicans and Franco",
+      "labels": [
+       "SPAIN",
+       "Barcelona",
+       "catalunya (area controlled by the republicans)",
+       "Madrid",
+       "Areas controlled by Franco"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/666b1e3055ae74ffdf39.png",
+       "w": 551,
+       "h": 324,
+       "bytes": 11073
+      }
+     }
+    ]
+   }
+  },
+  "5": {
+   "ms": 10750,
+   "inTok": 1735,
+   "outTok": 267,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Buddhism and Jainism were two major Shramana __movements__ the emerged in the 5th-6th century B.C. India."
+       },
+       {
+        "k": "heading",
+        "text": "Different fate of Jainism and Buddhism"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Buddhism recieved more __royal patronage__ than Jainism",
+         "2) Buddhism travelled far __across the world__ (to Central Asia and Gandhara in the West and South East Asia in the east) while Jainism __remained confined to India__",
+         "3) Buddhism had a __large following__ while __Jainism remains a minority religion__ in India",
+         "4) Buddhism had more __impact__ on __art, architecture and education__ (Ajanta caves, Gandhara Art, Nalanda Mahavihara)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 18321,
+   "inTok": 1725,
+   "outTok": 285,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Factors behind different fates"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Buddhism adopted a more __organised missionary movement__ (__through formation of Sanghas__)",
+         "Buddhism, compared to Jainism, was __easier to follow__ due to its __moderation__ (__such as the__ __Madhyamika school of Nagarjuna__)",
+         "Buddhism was more __organised and bureaucratic__ in functioning ([illegible] __Vinaya Pitaka__ has elaborate rules for monks)",
+         "Buddhism received __patronage__ of large and powerful empires __such as__ __Mauryans__, Jainism early patrons were __smaller kings__ such as __Kharvela of Kalinga__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, __it was a combination of theological,__ __political and social factors__ that Buddhism and Jainism had different fates despite emerging around the same time_"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 16165,
+   "inTok": 1738,
+   "outTok": 237,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Non-cooperation movement was one of the first pan-India anti-colonial struggle which saw participation from different wakes of life."
+       },
+       {
+        "k": "heading",
+        "text": "__Democratization of freedom struggle__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Included __new actors__ in the __national movement__",
+         "↳ Khilafat movement included the Muslims",
+         "↳ Large scale participation of women",
+         "↳ Working class and peasant participation increased",
+         "Popular __control of the movement__",
+         "↳ local leadership became crucial in non-cooperation movement (__Madari Pasi__ in __United Province__)",
+         "↳ People made decisions at __village level__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 17281,
+   "inTok": 1723,
+   "outTok": 305,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3) __Inclusion of marginalised sections__\n(__Alluri Sitaram Raju__ started __Rampa rebellion__ among\ntribals in conjunction with the NCM)",
+         "4) __Constructive work__ led by common people\n(National education, Swadeshi, prohibition)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, NCM suffered from several limitations"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Loss of control of central leadership__\n(violence broke out in Chauri Chaura)",
+         "2) __Failed to address the question of caste__\n(untouchables remained largely outside)",
+         "3) Did not address the __domestic contradictions__\n(__Peasants vs Zamindars__; __Workers vs. Factory owners__)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, the non-cooperation movement was\nsuffering from several limitations. However, it\nlaid the __foundations of future mass struggle__\nagainst colonial rule."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 16649,
+   "inTok": 1739,
+   "outTok": 219,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__State Reorganization Act, 1956__ acknowledged the linguistic homogeneity of various regions while reorganising the states in independent India."
+       },
+       {
+        "k": "heading",
+        "text": "Success of linguistic reorganisation"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Provided __cultural safeguard__ to various linguistic groups (__Tamil__, Andhra Pradesh(Telugu))",
+         "__Administrative convenience__ - governments could mould administration based on language",
+         "__Reduced linguistic conflicts__ (__Marathi-Gujarati__ conflict in the Bombay State)",
+         "Served as a __template for preserving__ the __\"mosaic model\"__ of Indian multiculturalism"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 13379,
+   "inTok": 1726,
+   "outTok": 261,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, it also created several problems:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Linguistic political assertion__ and __opposition to Hindi__ (Tamil Nadu)",
+         "2) Increased __regional protectionism__ (Reservations in jobs)",
+         "3) __Inter-state disputes increased__ -> River water disputes (Kaveri dispute between Karnataka - Tamil Nadu) -> Border dispute (Maharashtra - Karnataka dispute over Belgavi)",
+         "4) __Regional politics__ increased regional cleavages (__anti-immigrant rhetoric__ in Maharashtra)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, __linguistic reorganisation did create several social and political tensions__. However, there are enough __safeguard mechanisms in our consti-tution__ to ensure __fraternity__ is maintained."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 17384,
+   "inTok": 1749,
+   "outTok": 313,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Plate tectonics refers to the __movement of lithosphere__ chunks (__called plates__) which create variety of landforms on earth."
+       },
+       {
+        "k": "heading",
+        "text": "Volcanic formations in plate tectonic theory"
+       },
+       {
+        "k": "para",
+        "text": "Following types of tectonic activity can create velcanic landforms"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Convergence of __Oceanic and Oceanic__ plate"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The denser plate subducts and releases magma creating __oceanic islands__",
+         "__Philippines island__ is an example"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       673,
+       98,
+       831,
+       626
+      ],
+      "kind": "diagram",
+      "caption": "Convergence of Oceanic and Oceanic plate showing subduction and magma release",
+      "labels": [
+       "oceanic",
+       "oceanic",
+       "Magma",
+       "upward movement of magma"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/099e00ff54f85fc09852.png",
+       "w": 499,
+       "h": 221,
+       "bytes": 6606
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 19341,
+   "inTok": 1733,
+   "outTok": 745,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "2) Convergence of oceanic and continental plates"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Here, __continental plate__ remains unaffected and __oceanic plate__ subducts creating __volcanic mountains__"
+       },
+       {
+        "k": "para",
+        "text": "↳ __Rockies__ mountain is an example"
+       },
+       {
+        "k": "heading",
+        "text": "3) Flood Basalt province"
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Here, __basaltic lava flows__ through a __mantle plume__ creating a __plateau__"
+       },
+       {
+        "k": "para",
+        "text": "↳ Deccan plateau is an example"
+       },
+       {
+        "k": "figure",
+        "fig": 2
+       },
+       {
+        "k": "para",
+        "text": "Hence, volcanism leads to multidimensional impact on the region."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       157,
+       64,
+       339,
+       384
+      ],
+      "kind": "diagram",
+      "caption": "Convergence of oceanic and continental plates",
+      "labels": [
+       "oceanic",
+       "Volcanic mountains formed",
+       "Magma"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/dfe534abbacfc324789c.png",
+       "w": 309,
+       "h": 252,
+       "bytes": 3152
+      }
+     },
+     {
+      "box": [
+       500,
+       114,
+       636,
+       526
+      ],
+      "kind": "diagram",
+      "caption": "Flood Basalt province",
+      "labels": [
+       "lava plateau",
+       "Mantle plume",
+       "Magma"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/2c8c10eba9a7662cb9c8.png",
+       "w": 393,
+       "h": 193,
+       "bytes": 5853
+      }
+     },
+     {
+      "box": [
+       697,
+       58,
+       800,
+       825
+      ],
+      "kind": "flowchart",
+      "caption": "Multifarious impacts of volcanoes",
+      "labels": [
+       "Multifarious impacts",
+       "Possible explosion of volcanoes (Indonesia)",
+       "Earthquakes (circum-pacific zone)",
+       "Formation of new islands (Hanga - Tonga island in Pacific)"
+      ],
+      "mermaid": "graph TD;\n  A[\"Multifarious impacts\"] --> B[\"Possible explosion of volcanoes (Indonesia)\"];\n  A --> C[\"Earthquakes (circum-pacific zone)\"];\n  A --> D[\"Formation of new islands (Hanga-Tonga island in Pacific)\"];",
+      "file": {
+       "key": "f/476121b67e74395b9757.png",
+       "w": 716,
+       "h": 150,
+       "bytes": 6888
+      }
+     }
+    ]
+   }
+  },
+  "13": {
+   "ms": 20764,
+   "inTok": 1755,
+   "outTok": 353,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Aspirational Block Programme (ABP)__ is an __initiative__ by the __NITI Ayog__ to develop the __backward__ blocks of the country."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "The __ABP programme__ thus has two major objectives"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Growth\n→ Identify blocks with high demographic potential\n→ Create human development\n→ Provide opportunities for employment"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       404,
+       107,
+       652,
+       493
+      ],
+      "kind": "flowchart",
+      "caption": "Aspirational Block Programme Key areas",
+      "labels": [
+       "Aspirational Block Programme",
+       "Key areas",
+       "Health & Nutrition",
+       "Water management",
+       "Education",
+       "Employment"
+      ],
+      "mermaid": "graph TD\n    A[Aspirational Block Programme] --> B[Key areas]\n    B --> C[Health & Nutrition]\n    B --> D[Water management]\n    B --> E[Education]\n    B --> F[Employment]",
+      "file": {
+       "key": "f/b5f325a2bbe1b1067799.png",
+       "w": 370,
+       "h": 337,
+       "bytes": 8835
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 17173,
+   "inTok": 1731,
+   "outTok": 326,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "↳ Helping small farmers and micro family based enterprises"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Prevent stress migration",
+         "Create enough employment opportunities",
+         "Provide right and quality education",
+         "Ensure clean water and sanitation",
+         "Provide a healthy life"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "ABP is a more decentralised approach than the ADP and is likely to create larger impact."
+       },
+       {
+        "k": "heading",
+        "text": "__Reform measures required__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Empower the institutions of __Panchayati Raj__",
+         "__Financial support__",
+         "__Social audit__ of programme",
+         "__Robust__ montoring measurement"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, the ABP has the ability to change the developmental approach in the country."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 18215,
+   "inTok": 1741,
+   "outTok": 192,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Defense industries are __located mainly in__ the __western countries__ such as USA, Russia and France."
+       },
+       {
+        "k": "heading",
+        "text": "Critical factors for location of defense industries"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Historical factors__: Industrialised nations who fought two world wars developed defense industry first (US, UK, France, Germany, Russia)",
+         "__Security factor__: Countries such as Israel developed defense industry because it is crucial for security"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 12737,
+   "inTok": 1720,
+   "outTok": 233,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3) __Technology and skill__ : Mainly dominated by western countries",
+         "4) __Export infrastructure__ : developed well in USA and Russia"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Recent development of defense industry in India :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ Development of __indigenous weapons__ such as LCA Tejas, Akash and Agni missiles",
+         "→ Increasing export of defense equipments",
+         "→ Support to local manufacturing companies under defense indigensation programme"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, there are __various changes going on__ in the location of defense industries due to __changes in geopolitical scenario__."
+       },
+       {
+        "k": "para",
+        "text": "___"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 13484,
+   "inTok": 1740,
+   "outTok": 257,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Socio - Economic - __Caste Census__ (SECC) seeks to enumerate people, __their caste__ and __their socio__ - __econ__-omic status."
+       },
+       {
+        "k": "heading",
+        "text": "Importance of SECC"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Evidence based policy making (most welfare policies are based on elder data or guess work)",
+         "Data driven __affirmative action__ (quotas in jobs can be given based on __socio__-__economic__ status of a group)",
+         "Re-__evaluate__ the __reservation__ scheme (SECC can help evaluate how much benefit has been received by communities availing __reservations__)",
+         "Help in identifying __backward communities__, __regions__ and __new dimensions of exclusion__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 19708,
+   "inTok": 1730,
+   "outTok": 271,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Challenges with SECC"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Caste is difficult to identify and harmonise (same caste can have different names and different castes can have same names)",
+         "Create rigid caste identities (increase the politicization of caste)",
+         "Socio-economic status may be difficult to determine (__surveys are disputed in capturing__ __social indicators__)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way forward"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Device a methodology that can effectively incorporate needs of survey",
+         "Ensure __data protection__ and __privacy of individuals__",
+         "Use the data strictly for __policy and welfare__ __purpose__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, if conducted properly SECC can be very effective in targeted welfare."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 173095,
+   "inTok": 1753,
+   "outTok": 218,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian society can be termed as a __rainforest__ containing a variety of __cultures co-existing while also maintaining its distinctiveness__."
+       },
+       {
+        "k": "heading",
+        "text": "Common values of Indian society"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Co-existence of modernity and tradition__\n↳ Modern political and economic institutions\n↳ Traditional structures of family, caste, religion and kinship",
+         "__Public morality and ethical conduct__\n↳ Indigenous ideas of public morality continue to inform our socio-political culture.",
+         "__Cultural conservation__ - will to conserve religion, language and culture. Puts break on hasty passages."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 172558,
+   "inTok": 1733,
+   "outTok": 254,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "4) __Hierarchies__ - social hierarchies of caste and gender operate across the country"
+       },
+       {
+        "k": "heading",
+        "text": "Presence of diversity"
+       },
+       {
+        "k": "para",
+        "text": "1) __Linguistic diversity__ - Thousands of languages spoken as mother tongue"
+       },
+       {
+        "k": "para",
+        "text": "2) __Religious diversity__ - various religions co-existing together"
+       },
+       {
+        "k": "para",
+        "text": "3) __Diversity in food, dress and art__"
+       },
+       {
+        "k": "para",
+        "text": "4) __Diversity of social and political ideologies__"
+       },
+       {
+        "k": "para",
+        "text": "Therefore, Indian society is a mosaic of various cultures that share a __common foundation__ but maintains their distinctiveness creating a sense of heterogeneity."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 169060,
+   "inTok": 1760,
+   "outTok": 226,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to UN __Global__ World Population Prospect, India is set of overtake China to become the most populous country of the world."
+       },
+       {
+        "k": "heading",
+        "text": "Factors influencing population growth:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Fertility and mortality (__current__ TFR = 2.1)",
+         "Level of __healthcare__",
+         "Education __standards__",
+         "Family __planning__ (__use__ of contraceptives)",
+         "__Migration__ (Migration outside the country is very low compared to population growth)",
+         "Economic __growth__ and __standard__ of living"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 163992,
+   "inTok": 1727,
+   "outTok": 283,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Need for raising the minimum age of marriage"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Late marriage $\\Rightarrow$ More __education__ $\\Rightarrow$ __Better family planning__",
+         "2) Early marriage has __detrimental impact on maternal health__",
+         "3) __Better economic status__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, only raising the minimum age will not help unless there is:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Effective education opportunity",
+         "2) Good employment for women",
+         "3) Change in patriarchal values"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "NFHS-5 surveys shows a __positive association between education and fertility and health__."
+       },
+       {
+        "k": "para",
+        "text": "Therefore, raising the standards of education should be the top priority for sustaining the population growth."
+       },
+       {
+        "role_last": "conclusion"
+       }
+      ]
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 1904,
+   "inTok": 1742,
+   "outTok": 251,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Tribal rebellions began in the British India during the early days of revenue farming with the Mal Pahariya revolt of 1773 in the Rajmahal hills."
+       },
+       {
+        "k": "heading",
+        "text": "Reasons behind tribal unrest"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Change in tribal economic system__\n↳ Tribal lands were given to the absentee landlords\n↳ Tribal artisans were reduced to casual labours\n↳ They became tenants on their land\n(These grievances stimulated the Pahariya revolt)",
+         "__Loss of forest control__\n↳ Grovernment declared ownership of forests"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 4098,
+   "inTok": 1725,
+   "outTok": 219,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "→ Forest laws enacted to ban Jhum cultivation (__Indian Forest Act, 1864__)",
+         "→ Forest Department established to oversee tribal activities"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "3) __Threat to religion and culture__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ Missionaries were resented",
+         "→ Forest was worshipped as sacred spirit (__Munda rebellion__ acquired a distinct religious orientation)",
+         "4) __Mistrust of colonial government__",
+         "→ Government settled __retired military officers__ on fringes of forests to keep tribals under control",
+         "→ __Demarcation of tribal areas__ and their __isolation__ from larger society."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 9673,
+   "inTok": 1725,
+   "outTok": 250,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Reasons for limited success"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Highly localised movement__ $\\Rightarrow$ casier to crush and subjugate",
+         "__Primitive weapons and warfare methods__",
+         "__Lack of any support from intelligentsia__ or mainstream leaders.",
+         "__less organised structure__ $\\Rightarrow$ often centred around a messianic personality such as Briesa Munda or Alluri Sitarama Raju",
+         "British often __received support of local elites and zamindars__ (during Munda rebellion)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, the tribal arrests during British rule could achieve __limited success__. However, their __continuous struggle made crucial conteri__ - __butions to larger national movement__ ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 11344,
+   "inTok": 1756,
+   "outTok": 238,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India achieved independence in 1947 from the British as a result of various factors that evolved out of the national movement."
+       },
+       {
+        "k": "heading",
+        "text": "Limited success of Quit India Movement (QIM)"
+       },
+       {
+        "k": "para",
+        "text": "QIM sought to uproot the colonial empire by a popular upsurge. It was successful in creating pressure on British empire by :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Collapsing colonial structures__ in several regions",
+         "Establishing __indigenous structures and__ institutions such as __Jatiya sarkar in Satara__",
+         "__Violent uprising__ during the second world war"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 14658,
+   "inTok": 1729,
+   "outTok": 234,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, it died down by the end of 1943 and the entire national leadership was put in jail. But various other factors emerged which gave impetus to freedom movement :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Domestic politics__",
+         "↳ __Royal Indian Navy revolt__ ⇒ Created a suspicion of revolt in other institutions",
+         "↳ __Trial of INA soldiers__ ⇒ created new sense of fraternity and enthusiasm",
+         "↳ __Increasing conflict and violence over demand for Pakistan__"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__International factors__",
+         "↳ __Atlantic charter__ created pressure of decolonisation"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 17129,
+   "inTok": 1729,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "British were in __huge debt__ after second world war",
+         "__Focus shifted to reconstruction of Europe__",
+         "__American pressure to increase democracy__ in a bid to __counter Soviet Union__",
+         "__Cold war threat__ $\\Rightarrow$ __Soviet Union's support__ to the colonies in __national struggle__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, though the QIM was a major __upsurge (greatest since the 1857 revolt)__, it was a __combination__ of domestic politics and global circumstances that pushed Britain to __agree for transfer of power__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 15432,
+   "inTok": 1764,
+   "outTok": 230,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Sufism is an __ascetic__ and mystical strand of __Islam__ which is based on the idea of __devotion__ as the path of salvation."
+       },
+       {
+        "k": "heading",
+        "text": "Factors behind deepening of roots of Sufism"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It created a blend of Hinduism and Islam (Sofi order of Bayazid is known to have been inspired by Upanishads ; Kashmir Sufism is a blend of Islamic and Saivite traditions)",
+         "Use of __indigenous languages__ (Islamic clergy used Arabic and Persian, Sufis such as __Amir Khusro used Awadhi__)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 21019,
+   "inTok": 1734,
+   "outTok": 254,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3) Proximity to the __Bhakti movement__ (Salvation through devotion to God)",
+         "4) __Reformist orientation__ (rejected the caste taboos and ethnic hierarchies)",
+         "5) __Community service__ (Sufi saints preached service through events such as langar)",
+         "6) Incorporation of __local cultural elements__ such as festivals, idioms, dress, food, etc."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Impact of Sufism on Indian society"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Syncretic culture__ (poetry of Amir Khusro, Hindustani classical music)",
+         "2) __Communal harmony__ and __peaceful__ co-existence",
+         "3) Impact on __art and music__ (sufi music as a distinct genre)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 15603,
+   "inTok": 1734,
+   "outTok": 222,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Influence on indigenous religions (Guru Granth Sahib contains sayings of Sufi saints)",
+         "5) Impacted reformist orientation of __Bhakti__ movement (saints such as __kabir__ were influenced)",
+         "6) __Tradition of building__ mausouums of __Sufi__ __Saints__ which have become major pilgrimage __centre for all__ communities"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, __Sufism adapted to the local__ __conditions in India which led to the__ __creation of a new syncretic culture__ creating a new tradition of __Indian Sufism__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 17381,
+   "inTok": 1764,
+   "outTok": 300,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Cyclone is a __large air mass circulating around__ __an intense low pressure region__ formed over the sea."
+       },
+       {
+        "k": "heading",
+        "text": "Conditions for formation of cyclone"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Sea surface temperature above 26°C",
+         "Intense low pressure",
+         "Closed isobars",
+         "Coriolis force"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Reason behind rising intensity and frequency of cyclones in the Arabian sea"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Rising sea temperature__ ⇒ A consequence of global warming"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       504,
+       503,
+       679,
+       755
+      ],
+      "kind": "diagram",
+      "caption": "Cyclone formation diagram showing Low Pressure (LP) and air circulation",
+      "labels": [
+       "LP"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/621179c16955803d0c3a.png",
+       "w": 247,
+       "h": 243,
+       "bytes": 3477
+      }
+     }
+    ]
+   }
+  },
+  "33": {
+   "ms": 17852,
+   "inTok": 1726,
+   "outTok": 219,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "2) __Marine heat waves__ ⇒ exacerbated by climate change",
+         "3) El Nino can create mini - global warming ⇒ Increasing sea surface temperature"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Measures to check the adverse impacts of cyclones"
+       },
+       {
+        "k": "para",
+        "text": "About 5700 Km of Indian coastline is vulerable to cyclones. __National Disaster Management Authority (NDMA)__ has released following guidelines for dealing with cyclones:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) An effective early warning system ⇒ Proper information dissemination system",
+         "2) Creating __connectivity infrastructure__ for coastal communities to facilitate evacuation"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 13633,
+   "inTok": 1726,
+   "outTok": 190,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3) __Create shelters and cattle mounds__",
+         "4) __Structural solutions__ ⇒ creating __bioshields__ such as __Mangroves__",
+         "5) __Community awareness and participation__ in adaptation",
+         "6) __Skill and capacity development__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Increasing __intensity and frequency of cyclones__ on India's western coast demands a specialised focus __on preparing communities to deal with the disaster.__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 17234,
+   "inTok": 1742,
+   "outTok": 215,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Climate change refers to changes in the __pattern__ of global climate due to __increasing temperature__ of the atmosphere."
+       },
+       {
+        "k": "heading",
+        "text": "Impact on hydrological cycle"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Erratic monsoon pattern__ ⇒ Pressure belts may not shift as per known patterns causing intense droughts and flood.",
+         "2) __Flooding and eventual drying of rivers__ ↳ Himalayan rivers to recieve lots of water due to __glacier melting (ICIMOD predicts 2/3rd glacier melting by 2100)__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 17187,
+   "inTok": 1726,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Rivers to eventually __dry up__ due to __lack of replenishment__",
+         "__Lowering of water table__ $\\Rightarrow$ less water to percolate downward",
+         "__Untimely rainfall and hailstorms__ $\\Rightarrow$ __reduce crop yield__ $\\Rightarrow$ __Impact food security__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Suitable mitigation and adaptation strategies"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Mitigation__",
+         "__Reducing GHG emission__ to meet Paris agreement target",
+         "__Global cooperation__ to phase out inefficient fuel",
+         "__Finance mechanism__ for technology transition",
+         "__Consumption behaviour changes__ (Mission LiFE)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 16313,
+   "inTok": 1726,
+   "outTok": 231,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "2) __Adaptation__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ Revive __traditional water bodies__ (Jal Shakti Abhiyan)",
+         "→ __Water conservation__ (Rainwater harvesting, watershed management)",
+         "→ Regulating __groundwater extraction__",
+         "→ __Climate smart agriculture__ (__reducing water footprint__)",
+         "→ __Sustainable mountains development__ to save __Himalayan-Hindukush__ glaciers",
+         "→ __Awareness and preparedness__ at community level."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, the changes in hydrological cycle demands __slew of reforms__ involving __mitigating and adaptation__ ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 18509,
+   "inTok": 1731,
+   "outTok": 330,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Continental shelf is a part of continental land-mass which is submerged under water upto a depth of 200m."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Resource potential of continental shelf"
+       },
+       {
+        "k": "para",
+        "text": "Continental shelf is full of __sediments__ and __terrigenous__ deposits creating several resources:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Petroleum__ : 90% of crude oil resource found in continental shelf (Persian gulf,"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       390,
+       68,
+       597,
+       589
+      ],
+      "kind": "diagram",
+      "caption": "Diagram showing ocean-continent margin including continental shelf, continental slope and continental rise",
+      "labels": [
+       "200m",
+       "Continental Shelf",
+       "500m",
+       "Continental Slope",
+       "1500m",
+       "Continental rise",
+       "Ocean - continent Margin"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/917601e38d12d84bb195.png",
+       "w": 493,
+       "h": 285,
+       "bytes": 8967
+      }
+     }
+    ]
+   }
+  },
+  "39": {
+   "ms": 17360,
+   "inTok": 1715,
+   "outTok": 260,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Gulf of Khambat, etc.)"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "2) __Sulfur__ : found primarily in the ocean (Gulf of Mexico)",
+         "3) __Other minerals__ :",
+         "→ __Gold__ found in __Alaska__",
+         "→ Kerala monazite sand contains __Thorium__",
+         "→ __Zirconium__ found in continental shelf."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Ecological significance__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __High biodiversity__ $\\Rightarrow$ Because of high solar energy $\\Rightarrow$ good fishing ground",
+         "2) __Coral reefs__ $\\Rightarrow$ Rainforest of the ocean",
+         "3) ____Susceptible to small changes__ $\\Rightarrow$ __Marine organisms are sensitive to small changes__ __and in temperature & salinity__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 16516,
+   "inTok": 1715,
+   "outTok": 220,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Shelter for __seagrasses__ and __seaweeds__",
+         "⇒ Provides habitat to endangered species such as __Dugong__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Measures to safeguard continental shelf"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Responsible__ and __sustainable__ __mining__",
+         "2) __Improved__ __fishing__ techniques (replace bottom trawlers with sea cage culture)",
+         "3) __Green__ __Shipping__",
+         "4) __Measures__ __to__ __prevent__ __oil__ __spills__, __garbage__ __dump__ __and__ __marine__ __pollution__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 16054,
+   "inTok": 1733,
+   "outTok": 231,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to National Family Health Survey-5 (NFHS-5), about __30% of women of age groups__ 15-49 years have experienced violence."
+       },
+       {
+        "k": "heading",
+        "text": "Patriarchal roots of gender-based violence"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Power__ concentrated in the __hands__ of men",
+         "Women __coarced__ to believe they deserved to be punished",
+         "__Justice system__ dominated by men",
+         "__Restrictions on mobility and empowerment__ of women",
+         "Women's duty restricted as __wives and mothers__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 14045,
+   "inTok": 1728,
+   "outTok": 236,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "6) Women as __financial liability__ hence need to dutifully serve men"
+       },
+       {
+        "k": "heading",
+        "text": "Antithetical to societal growth"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Women make up __50% of the population__. Half the population, if oppressed, will stagnate social growth.",
+         "Inhibits __realisation of India's demographic dividend__. (Female LFPR in India very low ~24%)",
+         "Bad maternal health translates to bad health of children $\\Rightarrow$ __High prevelance of Anaemia__ among women and children (NFHS)",
+         "Against __constitutional values__ of __equality__ and __social justice__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 16185,
+   "inTok": 1728,
+   "outTok": 250,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Reform measures required"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Strengthening of laws__ dealing with gender based violence",
+         "2) __Empowering National Commission of Women__ to make it an autonomous institution",
+         "3) Women's __education and health__ should be the __focus of govt. policy__",
+         "4) __Gender budgeting__ should be mainstreamed at all level.",
+         "5) Govt. should invest in teaching __self defense__",
+         "6) __Empowering SHGs__ to create __financially empowered women__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, gender violence can be dealt with through __empowerment & education__ which will weaken __patriarchal values.__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 16709,
+   "inTok": 1754,
+   "outTok": 222,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Caste is a __hierarchical__ social stratification, unique to Indian society in which groups are placed and ranked in reference to each other with different __rights__ and __privileges__."
+       },
+       {
+        "k": "heading",
+        "text": "Caste calculus in modern society"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Social__ sphere",
+         "Prevelance of caste endogamy",
+         "__Clustering__ of migrants in urban areas around people of their caste",
+         "Rural habitation based on caste dynamics",
+         "Distances of __untouchability__ found against people from lowest caste"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 17678,
+   "inTok": 1735,
+   "outTok": 291,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "2) Political sphere"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ Caste based __political parties__, pressure groups",
+         "→ Caste __mobilization__ for vote bank",
+         "→ __Political competition__ among dominant castes",
+         "→ Demand for caste based __reservations__",
+         "→ __Caste census__ demand for __politicisation__ of caste."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "3) Economic __sphere__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ 98% of manual scavenger come from the so called untouchable castes",
+         "→ __Landownership among Dalits is merely 10%. compared to 40% among people of higher castes__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 19477,
+   "inTok": 1735,
+   "outTok": 247,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Dalit women are likely to __die younger__",
+         "Among __entrepreneurs__, Dalit representation is abysmally low."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, caste continues to keep its hold on almost all aspects of Indian society. However, there are several changes such as"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Increasing representation__ of Dalits in politics and administration (due to affirmative action)",
+         "Rural Dalits have __delinked__ themselves from agriculture and involved in non-farm jobs.",
+         "__Dalit political assertion__ has also increased since 1980s"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, trough __caste calculus remains predominant__, __there are changes__ in social, economic and political milieu as well."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 17688,
+   "inTok": 1753,
+   "outTok": 211,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to NITI Ayog __600 million Indians__ were facing __water crisis__ in 2017."
+       },
+       {
+        "k": "heading",
+        "text": "Factors contributing to water crisis in cities"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Encroachment of traditional__ water bodies (traditional lakes encroached in Bangalore)",
+         "__Groundwater extraction__ (India extracts 25% of global groundwater)",
+         "__Concretization__ (prevents groundwater discharge)",
+         "Population pressure, __water wastage__, behavioural issues"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 45162,
+   "inTok": 1728,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "5) __Water pollution__ (__Yamuna__ among most pollution rivers in the world)",
+         "6) __Climate change__ (__erratic__ rainfall patterns, heatwaves, drying up of lakes)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Complexities in implementing water management plan"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Balancing growth, __industrialization and urbanization__ with __ecosystem preservation__",
+         "2) __Slums__ developed over __encroached river floodplains__",
+         "3) __Agricultural__ groundwater use __is difficult to regulate__ (will put additional financial stress on farmers)",
+         "4) Difficult to inculcate __behavioural changes__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 16376,
+   "inTok": 1728,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Reform measures required"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Implementation of __Jal Shakti Abhiyan__ in spirit:\n↳ Rainwater harvesting\n↳ Watershed management\n↳ Reviving traditional water bodies\n↳ clean water & sanitation",
+         "2) Agricultural reforms,\n↳ crop diversification\n↳ use of drip irrigation",
+         "3) Behavioural reforms – promote __reuse of__\n__wastewater__, collaborate with civil society.",
+         "4) Better urban planning – create __sponge__\n__cities__ (using permeable materials)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, through proper vision and planning,\nwater woes of Indian cities can be reduced."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 17724,
+   "inTok": 1744,
+   "outTok": 268,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Social identity__ is __effective claim__ of belonging to a social category. It can be based on religion, region, language or ethnicity."
+       },
+       {
+        "k": "heading",
+        "text": "Religion and region as important elements of group identity"
+       },
+       {
+        "k": "heading",
+        "text": "1) Religion"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Provides a unified moral identity to a group",
+         "Social cohesion through congregational worship, festivals, etc.",
+         "__Aesthetics__ to cope up with the __homogenising__ effect of __modernity__",
+         "Strengthens __family__ and __kinship__ relations"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 15472,
+   "inTok": 1726,
+   "outTok": 247,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Region"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Helps in developing __collective interests__",
+         "Creates __regional brotherhood__ and __fraternity__",
+         "Helps organise to __demand__ issues and __policy__ of collective well being"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, __religion and region can deepen the communal cleavages__"
+       },
+       {
+        "k": "heading",
+        "text": "Religion"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Threats of conversion__ and __demographic change__",
+         "__Prosecution of religious minorities for politics__",
+         "__Cultural differences__ can create __moral conflict__ (beef eating)",
+         "Fight over __public space__ or __place of worship__ (Ram Mandir - Babri Masjid dispute)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 15890,
+   "inTok": 1726,
+   "outTok": 342,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "2) Region"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ Regional __protectionism__ (quotas for locals)",
+         "→ __Inter-state disputes__ (Assam - Mizoram)",
+         "→ __Linguistic assertion__ (Hindi - Tamil controversy)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, despite such issues there are enough constitutional provisions to maintain fraternity:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Freedom of conscience__, religion and faith",
+         "2) __Right to conserve__ culture",
+         "3) __Mechanism__ to resolve __inter-state disputes__",
+         "4) __Special status__ to __backward regions__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence, __Indian constitution__ is emblematic of the __mosaic model of Indian multiculturalism__ thus saving __India__ from __deepening of religious and regional__ communal cleavages."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 9567,
+   "inTok": 1726,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 11937,
+   "inTok": 1726,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

@@ -8,10 +8,7 @@
  "source": "NextIAS",
  "model": "gemini-3.5-flash-lite",
  "pages": 56,
- "unreadPages": [
-  6,
-  29
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -20,9 +17,32 @@
    "limit": 150,
    "startPage": 6,
    "pages": [
+    6,
     7
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Trade and Commerce of goods and services is not limited to __tangible__ things but have high potential of __cultural exchange and dissemination of culture__.",
+     "p": 6
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 6
+    },
+    {
+     "k": "heading",
+     "text": "__Trade Route contributing to Cultural exchange & cultural dissemination__",
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Exchange of Food, Vegetables__\n\nMany fruits, vegetables came to India through traders.\n\n__ex__ Potato, Tomato from Europe"
+     ],
+     "p": 6
+    },
     {
      "k": "heading",
      "text": "2) __Spread of Spices in Europe__",
@@ -62,13 +82,43 @@
      "p": 7
     }
    ],
-   "figs": [],
-   "link": "gap",
+   "figs": [
+    {
+     "page": 6,
+     "kind": "map",
+     "caption": "Map showing global ancient trade routes connecting India to other continents",
+     "labels": [
+      "Europe",
+      "Asia",
+      "Africa",
+      "Australia",
+      "N. America",
+      "S. America",
+      "trade routes"
+     ],
+     "mermaid": null,
+     "file": "f/cee283f3c46e36de5257.png",
+     "box": [
+      425,
+      203,
+      649,
+      770
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
    "conclusion": true,
-   "words": 99,
+   "words": 148,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "tangible",
+    "cultural exchange and dissemination of culture",
+    "Trade Route contributing to Cultural exchange & cultural dissemination",
+    "Exchange of Food, Vegetables",
+    "ex",
     "Spread of Spices in Europe",
     "trade",
     "Religious exchanges & spread",
@@ -986,10 +1036,32 @@
    "limit": 250,
    "startPage": 29,
    "pages": [
+    29,
     30,
     31
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "England's industrial revolution had __transferred__ economic landscape and also had __social & cultural__ impact.",
+     "p": 29
+    },
+    {
+     "k": "heading",
+     "text": "__Social impacts & cultural impacts__",
+     "p": 29
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1) __High supply of resources__ - with __use of machines__.",
+      "2) __Growth of Capitalism__ $\\rightarrow$ leading to __poor condition of workers__.",
+      "3) Over [illegible] __crowding of factories__, and __lack of facilities__ also lead to __development of slums__.",
+      "4) The __gap between rich and poor__ __increased significantly__ in coming times.",
+      "5) led to __migration of workforce from rural region to industrial towns__."
+     ],
+     "p": 29
+    },
     {
      "k": "bullets",
      "items": [
@@ -1017,12 +1089,27 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "12",
+   "intro": true,
    "conclusion": true,
-   "words": 133,
-   "illegible": 0,
+   "words": 209,
+   "illegible": 1,
    "unsure": 0,
    "underlined": [
+    "transferred",
+    "social & cultural",
+    "Social impacts & cultural impacts",
+    "High supply of resources",
+    "use of machines",
+    "Growth of Capitalism",
+    "poor condition of workers",
+    "crowding of factories",
+    "lack of facilities",
+    "development of slums",
+    "gap between rich and poor",
+    "increased significantly",
+    "migration of workforce from rural region to industrial towns",
     "Commercialisation of Agriculture",
     "Industrial Revolution - search for more raw material and resouces",
     "increase Colonialism",

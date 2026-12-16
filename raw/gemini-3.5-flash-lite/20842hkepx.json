@@ -145,20 +145,59 @@
    }
   },
   "10": {
-   "ms": 16822,
+   "ms": 3323,
    "inTok": 1721,
-   "outTok": 303,
+   "outTok": 322,
+   "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"3\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Gandhi and Tilak were both __great leaders__ of all times and sometimes we see many similarities between the two despite being different approach at different point of time. (__Gandhi successor of Tilak__)\"},\n      {\"k\": \"heading\", \"text\": \"Similarities\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"__Use of Religious symbols, tones, Bhajans__\\n→ __Tilak used Ganpati Festival__ to unite Indians, use of iconic Hindu figure Shivaji\\n→ Gandhi used the concept of 'Ram-rajya'\\n'Raghupati Raghav Raja-Ram etc.\"},\n        \"__Concept of Swaraj__\\n→ Tilak's concept of swaraj (self rule (__ROS-Bengal__ [?unknown]) was depuhed in Home-rule league (1916)\\n- Gandhi concept depuhed in __Non-cooperation__ 1920, __Civil Disobedience__ (1930), Quit India (1942) etc\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Gandhi and Tilak were both __great leaders__ of all times and sometimes we see many similarities between the two despite being different approach at different point of time."
+       },
+       {
+        "k": "para",
+        "text": "(Gandhi successor of Tilak)"
+       },
+       {
+        "k": "heading",
+        "text": "Similarities"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Use of Religious symbols__, tones, Bhajans\n→ __Tilak used Ganpati Festival__ to unite Indians, use of iconic Hindu figure Shivaji\n→ Gandhi used the concept of 'Ram-rajya' 'Raghupati Raghav Raja-Ram etc."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Concept of Swaraj__\n→ Tilak's concept of swaraj (self rule (AOS-Bengal)\nwas [?debuted] in Home-rule league (1916)\n→ Gandhi concept debuted in __Non-cooperation__ 1920, Civil Disobedience (1930), Quit India (1942) etc"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "11": {
-   "ms": 15959,
+   "ms": 6665,
    "inTok": 1739,
-   "outTok": 335,
+   "outTok": 344,
+   "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": \"3\",\n    \"blocks\": [\n      {\"k\": \"heading\", \"text\": \"3)__Social Reformer:__\"},\n      {\"k\": \"bullets\", \"items\": [\"Both Tilak and Gandhi focussed on __reforming__ Indian society by combatting __evils like caste system, untouchability, et__\"]},\n      {\"k\": \"heading\", \"text\": \"4) __Sedition__ →\"},\n      {\"k\": \"bullets\", \"items\": [\"Tilak was one of the first Indians __charged with sedition__. And Later, Gandhi was also charged with it muelple time\"]},\n      {\"k\": \"heading\", \"text\": \"5) __Mass leaders__ → __Before Tilak__, moderates were confined to only elite section of Indian society. Similarly, Gandhi also took Indian __Freedom Struggle to masses through Satyagraha__\"]},\n      {\"k\": \"heading\", \"text\": \"__Differences__\"},\n      {\"k\": \"bullets\", \"items\": [\"Tilak was an extremist, __Gandhi was abandoned violence in all forms__\", \"Due to Tilak, Congress Split in 1907 (Surat Split) Never happened during Gandhi\"]},\n      {\"k\": \"para\", \"text\": \"Nevertheless, both leaders contributed immensely in their own __significant ways__ to fight British Empire.\"}\n    ],\n    \"role_last\": \"conclusion\"\n   }\n ],\n \"figs\": []}\n```"
+   "runs": 2,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": \"3\",\n    \"blocks\": [\n      {\"k\": \"heading\", \"text\": \"3) Social Reformer:\"},\n      {\"k\": \"bullets\", \"items\": [\"Both __Tilak__ and __Gandhi__ focused on reforming Indian society by combating evils like caste-system, untouchability, et\"]},\n      {\"k\": \"heading\", \"text\": \"4) Sedition →\"},\n      {\"k\": \"bullets\", \"items\": [\"__Tilak__ was one of the first Indians charged with __sedition__. And Later, __Gandhi__ was also charged with it muelple time\"]},\n      {\"k\": \"heading\", \"text\": \"5) __Mass leaders__ → __Before Tilak__, moderates were confined to only elite section of Indian society. Similarly, __Gandhi__ also took Indian Freedom Struggle to masses through __Satyagraha__.\"]},\n      {\"k\": \"heading\", \"text\": \"__Differences__\"},\n      {\"k\": \"bullets\", \"items\": [\"__Tilak__ was an __extremist__, Gandhi was abandoned violence in all forms\", \"Due to Tilak, Congress Split in 1907 (Surat Split) Never happened during Gandhi\"]},\n      {\"k\": \"para\", \"text\": \"Nevertheless, both leaders contributed immensely in their own significant ways to fight Britsh Empire.\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": []}\n```"
   },
   "12": {
    "ms": 17042,
@@ -314,8 +353,68 @@
    "inTok": 1690,
    "outTok": 354,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": \"5\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"→ __Tackling soil erosion__ through changing soil profile\"},\n      {\"k\": \"heading\", \"text\": \"Concerns associated with soil profile\"},\n      {\"k\": \"bullets\", [\n        \"→ May cause __deforestation__ / barren lands\",\n        \"→ __Leaching of nutrient__ in water bodies viz __eutrophication__.\",\n        \"→ May lead to __gully__ and __sheet__ __erosion__ if changed for human needs like construction of houses, etc\",\n        \"→ May __be__ harmful to human health e.g. → __diseases__, __mineral accumulation__\",\n        \"→ In human body, __Itai-Itai disease__, __Minamata disease__, may be caused\"\n      ]},\n      {\"k\": \"heading\", \"text\": \"Way Forward\"},\n      {\"k\": \"figure\", \"fig\": 0}\n    ],\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": [\n   {\"box\": [824, 252, 979, 888], \"kind\": \"flowchart\", \"caption\": \"Way forward points\", \"labels\": [\"Sustainable development SDG7\", \"# Save Soil Movement by Sadhguru\"], \"mermaid\": \"graph TD\\n    A[Way Forward] --> B[Sustainable development SDG7]\\n    A --> C[# Save Soil Movement by Sadhguru]\"}\n]}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "→ __Tackling soil erosion__ through changing soil profile"
+       },
+       {
+        "k": "heading",
+        "text": "Concerns associated with soil profile"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ May cause __deforestation__ / barren lands",
+         "→ __Leaching of nutrient__ in water bodies viz __eutrophication__.",
+         "→ May lead to __gully__ and __sheet__ __erosion__ if changed for human needs like construction of houses, etc",
+         "→ May __be__ harmful to human health e.g. → __diseases__, __mineral accumulation__",
+         "→ In human body, __Itai-Itai disease__, __Minamata disease__, may be caused"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Forward"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       824,
+       252,
+       979,
+       888
+      ],
+      "kind": "flowchart",
+      "caption": "Way forward points",
+      "labels": [
+       "Sustainable development SDG7",
+       "# Save Soil Movement by Sadhguru"
+      ],
+      "mermaid": "graph TD\n    A[Way Forward] --> B[Sustainable development SDG7]\n    A --> C[# Save Soil Movement by Sadhguru]",
+      "file": {
+       "key": "f/b1735c762b55ce331ab9.png",
+       "w": 581,
+       "h": 202,
+       "bytes": 6018
+      }
+     }
+    ]
+   },
+   "rescued": true
   },
   "16": {
    "ms": 17248,
@@ -1269,8 +1368,79 @@
    "inTok": 1720,
    "outTok": 303,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"15\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Arctic Paradox is defined as a paradox\"},\n      {\"k\": \"para\", \"text\": \"where Arctic ocean is on one hand\"},\n      {\"k\": \"para\", \"text\": \"frozen and on the other hand exploited\"},\n      {\"k\": \"para\", \"text\": \"by countries surrounding it\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"heading\", \"text\": \"Spatial distribution of Resources → Minerals\"},\n      {\"k\": \"bullets\", [\n        \"Arctic region is a store house of rare earth minerals. eg palladium-\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\"box\": [471, 142, 690, 878],\n    \"kind\": \"map\",\n    \"caption\": \"Map showing Arctic Ocean and surrounding countries\",\n    \"labels\": [\"ARCTIC OCEAN\", \"North Pole\", \"Greenland\", \"Canada\", \"UK\", \"Norway\", \"Russia\", \"China\"],\n    \"mermaid\": null\n   }\n ]\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Arctic Paradox is defined as a paradox"
+       },
+       {
+        "k": "para",
+        "text": "where Arctic ocean is on one hand"
+       },
+       {
+        "k": "para",
+        "text": "frozen and on the other hand exploited"
+       },
+       {
+        "k": "para",
+        "text": "by countries surrounding it"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Spatial distribution of Resources → Minerals"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Arctic region is a store house of rare earth minerals. eg palladium-"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       471,
+       142,
+       690,
+       878
+      ],
+      "kind": "map",
+      "caption": "Map showing Arctic Ocean and surrounding countries",
+      "labels": [
+       "ARCTIC OCEAN",
+       "North Pole",
+       "Greenland",
+       "Canada",
+       "UK",
+       "Norway",
+       "Russia",
+       "China"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d9cf6ce52c525091076a.png",
+       "w": 662,
+       "h": 278,
+       "bytes": 6350
+      }
+     }
+    ]
+   },
+   "rescued": true
   },
   "39": {
    "ms": 12564,
@@ -1681,8 +1851,39 @@
    "inTok": 1729,
    "outTok": 242,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"18\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Sand is considered as '__minor mineral__' according to the 'Mines and Minerals Act' and hence sand regulation is completely __under state government__.\"},\n      {\"k\": \"heading\", \"text\": \"Sand → __Important for __econonomic dev.\"},\n      {\"k\": \"bullets\", [\n        \"__Helps improve the building/construction__ quality /real estate\",\n        \"Important source of __silica__ which is __an integral component of cement__\",\n        \"Sand __is used for__ making __bricks__ __flyash__ bricks\",\n        \"Sand is __used for maintenance__ of __urban and rural infrastructure__\",\n        \"__Thorium deposits__ of __Kerala in sand__ → __energy requirements__\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Sand is considered as '__minor mineral__' according to the 'Mines and Minerals Act' and hence sand regulation is completely __under state government__."
+       },
+       {
+        "k": "heading",
+        "text": "Sand → __Important for __econonomic dev."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Helps improve the building/construction__ quality /real estate",
+         "Important source of __silica__ which is __an integral component of cement__",
+         "Sand __is used for__ making __bricks__ __flyash__ bricks",
+         "Sand is __used for maintenance__ of __urban and rural infrastructure__",
+         "__Thorium deposits__ of __Kerala in sand__ → __energy requirements__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   },
+   "rescued": true
   },
   "48": {
    "ms": 6072,

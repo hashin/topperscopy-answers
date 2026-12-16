@@ -8,11 +8,7 @@
  "source": "ForumIAS",
  "model": "gemini-3.5-flash-lite",
  "pages": 43,
- "unreadPages": [
-  18,
-  24,
-  27
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -694,10 +690,36 @@
    "limit": 250,
    "startPage": 18,
    "pages": [
+    18,
     19,
     20
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "__British Industrialisation__ and Indian __deindustrialisation__ went __hand in hand__.",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "The colonial mindset of white man's burden & civilising the natives in reality led to the __ruin of Indian economy__.",
+     "p": 18
+    },
+    {
+     "k": "heading",
+     "text": "Deliberate British Policies that led to deindustrialisation in India.",
+     "p": 18
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __Mercantilism__: maximising the profits of self, British tried to cut competition. Eg - wars with Portuguese, etc.",
+      "2. __Mercantilism__ made British sole buyer of Indian goods $\\rightarrow$ They decided the prices.",
+      "3. __After Buxar $\\rightarrow$ Diwani rights__ meant that __revenue from Indian state of Bengal could finance the British colonialism__.",
+      "4. __Administrative Policies__ $\\rightarrow$ Eg. New Bureaucracy"
+     ],
+     "p": 18
+    },
     {
      "k": "para",
      "text": "set up, police & judiciary $\\rightarrow$ decline of\ntraditional institutions.",
@@ -750,12 +772,23 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
    "conclusion": true,
-   "words": 193,
+   "words": 287,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "British Industrialisation",
+    "deindustrialisation",
+    "hand in hand",
+    "ruin of Indian economy",
+    "Mercantilism",
+    "Mercantilism",
+    "After Buxar $\\rightarrow$ Diwani rights",
+    "revenue from Indian state of Bengal could finance the British colonialism",
+    "Administrative Policies",
     "Land Revenue System",
     "Decline of Industries post Industrial Revolution",
     "India made supplier of raw material",
@@ -907,10 +940,31 @@
    "limit": 250,
    "startPage": 24,
    "pages": [
+    24,
     25,
     26
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "__Socio-religious reforms__ started with the emergence of __New educated urban middle class__ under the British colonial rule. Since then as we move towards modernisation, agenda of reforms continues.",
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "Socio-religious reforms as an ongoing process",
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__19th Century__",
+      "started under __Raja Ram Mohan Roy__. Agressive campaign against sati, led to passing of ban on R sati (1928) under William Bentinck.",
+      "__Ishwar Chandra Vidyasagar__ focused on banning allowing widow remarriage.",
+      "__Women education__ focused on\nDK Karve.\n__Vishnu Shastri Pandit__."
+     ],
+     "p": 24
+    },
     {
      "k": "bullets",
      "items": [
@@ -966,12 +1020,21 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "13",
+   "intro": true,
    "conclusion": true,
-   "words": 179,
+   "words": 257,
    "illegible": 0,
    "unsure": 1,
    "underlined": [
+    "Socio-religious reforms",
+    "New educated urban middle class",
+    "19th Century",
+    "Raja Ram Mohan Roy",
+    "Ishwar Chandra Vidyasagar",
+    "Women education",
+    "Vishnu Shastri Pandit",
     "movements like",
     "Party widened & Mass base under",
     "Liquor Ban",
@@ -996,14 +1059,67 @@
    "marks": 15,
    "limit": 250,
    "startPage": 27,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    27
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Iranian Revolution, 1979__ was unique in history, as it led to establishment of first [illegible] theocratic state in modern times, unlike 1789 (French Rev.) or 1917 (Russian Rev.).",
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Unique Causes:",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Religious overtones__: While most revolutions were driven by economic or political factors, the 1979 Rev. was driven by Shiite clerics (Ayatollah Khomeini).",
+      "__Anti-Western sentiment__: Unlike revolutions seeking western-style democracy, it was against Westernization, modernization & US influence (referred to as 'Great Satan').",
+      "__Role of modern communication__: Use of cassette tapes to spread Khomeini's messages across Iran, uniting masses."
+     ],
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Unique Consequences:",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Rise of political Islam__: Shift from secular regimes to theocratic governance, inspiring Islamist movements globally.",
+      "__Geopolitical realignment__: Iran transformed from a close US ally to an anti-Western adversary, reshaping West Asian politics & fueling sectarian tensions (Saudi-Iran rivalry).",
+      "__Impact on women's rights__: Reversal of Pahlavi dynasty's modernization, leading to mandatory veiling & restrictions on women."
+     ],
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "Thus, the revolution was a watershed moment in history, as it challenged the inevitability of Western-style secular modernity and gave birth to __political Islam__ as a formidable global force.",
+     "p": 27
+    }
+   ],
    "figs": [],
-   "link": "gap",
-   "words": 0,
-   "illegible": 0,
+   "link": "ok",
+   "qno": "14",
+   "intro": true,
+   "conclusion": true,
+   "words": 175,
+   "illegible": 1,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "Iranian Revolution, 1979",
+    "Religious overtones",
+    "Anti-Western sentiment",
+    "Role of modern communication",
+    "Rise of political Islam",
+    "Geopolitical realignment",
+    "Impact on women's rights",
+    "political Islam"
+   ]
   },
   {
    "i": 14,
@@ -1013,7 +1129,14 @@
    "startPage": 28,
    "pages": [
     28,
-    29
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
    ],
    "blocks": [
     {
@@ -1082,15 +1205,208 @@
       "5. __Modern Transport & communication__ $\\Rightarrow$\nBroke purity, impurity barriers as\n__all caste ravel together__."
      ],
      "p": 29
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Social Reforms__ -> Initiated by leaders during British rule influenced by West ideology of liberty, equality.\\ne.g Satyashodhak Samaj (Phules)\n__Vaikom__ satyagraha.\nTemple entry movements\\ne.g B R M k Gandhi calling them 'Harijans'\\ne.g B R Ambedkar -> __All India Scheduled__ __castes Federation__."
+     ],
+     "p": 30
+    },
+    {
+     "k": "para",
+     "text": "While the above steps weakened the caste system, in many ways, it was sustained too. <s>#</s>\n- majority government posts occupied by __Brahmins__\n- low caste doing low end jobs.\n- lack of voice of for Dalits.",
+     "p": 30
+    },
+    {
+     "k": "para",
+     "text": "Thus while caste system showed changes, in many aspects like __occupation__, __marriage__, etc continuity exists.",
+     "p": 30
+    },
+    {
+     "k": "para",
+     "text": "The __principle of unity in diversity__ is an [illegible] integral feature of Indian society often called a __melting pot of various cultures.__",
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "Unity can be achieved in __diversity__ as long as there are no __disparities__ between diverse groups on the basis of their __identities__.",
+     "p": 31
+    },
+    {
+     "k": "heading",
+     "text": "Manifestations of diversity in India",
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Religious Diversity__:\n▷ land where four major religion founded -\nHinduism, Jainism, Buddhism & Sikhism.\nmultiple religions."
+     ],
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Linguistic Diversity__:\n▷ > 8000 dialects spoken with 22 language recognised in 8th schedule."
+     ],
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Ethnic Diversity__: various tribes in India.\n- diversity within tribes. eg) some are Christian, some follow Animism.",
+      "__Diverse castes & jatis__.",
+      "__Diverse forms of marriage systems__.\\neg) NE has __matti dormitory__ system.",
+      "__Cultural diversity__.\\neg) __North v/s south (Dravid culture)__."
+     ],
+     "p": 32
+    },
+    {
+     "k": "heading",
+     "text": "Disparity in diversity",
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Economic disparity__\\neg) __Sachar committee__ shows high incidence of poverty among Muslims.\\neg) __Xaxa Committee__ shows disparity among tribals from [?mainstream].",
+      "__Regional Imbalance__.\\neg) Imbalance development of Eastern Regions (Odisha, Jharkhand) even though rich __in mineral__ resources.",
+      "__Linguistic clashes__."
+     ],
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Egl. Dravida Movement in far S. India against Hindi imposition",
+      "Egl protests against Triple Langreag Formula."
+     ],
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "__4. caste & tribal clashes__ $\\Rightarrow$ mob lynchings,",
+     "p": 33
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "discrimination -",
+      "eg Manipur (Mei [?tree] kuki issue)."
+     ],
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "__5. Separatist & seccessionist Movements__ on basis of diversity -",
+     "p": 33
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "eg Khalistan Movement (k),",
+      "Demand for greater Nagalim. (Nagaland)"
+     ],
+     "p": 33
+    },
+    {
+     "k": "heading",
+     "text": "Impact on National unity -",
+     "p": 33
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "shows cleavages",
+      "security concerns.",
+      "Further accentuation of divides",
+      "will fuel these movement."
+     ],
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "To ensure 'unity in diversity' there is a need to ensure __balanced development__ and recognition of diversity (eg. Art 29,30)",
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "Since independence, and also before government has made efforts to combat gender discrimination at various levels, yet India stands low in various indices [Global Gender gap report - 127 rank]",
+     "p": 34
+    },
+    {
+     "k": "heading",
+     "text": "How laws and regulations have addressed gender discrimination.",
+     "p": 34
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Pre Independence. → Sati Regulation → Age of Consent Act.",
+      "Post Independence. → Constitution → Art 14, 15, 16. → Age of Marriage increased. → Dowry Prohibition Act. → Protection of Women from Domestic Violence Act."
+     ],
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "↳ prevention of sexual harassment at workplace (Vishakha guidelines).",
+     "p": 35
+    },
+    {
+     "k": "heading",
+     "text": "Underlying structures that support gender discrimination",
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Patriarchal society: Women as subordinate to men.\n↳ Supporting concepts like too dowry, etc.",
+      "Unequal Marriage relationship: unpaid labour (Dual Burden for working women).",
+      "Joint Family system - hierarchy of individuals ('Karta' - male head at top).",
+      "Religion - endorsing gender discrimination e.g women not allowed in temples - __menstruating__ women considered impure.",
+      "Culture supporting discriminatory e.g concepts like 'pativrata', fasting by women.",
+      "Structural discrimination"
+     ],
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Women until recently not allowed in combat roles.",
+      "In many places, women not allowed night shifts."
+     ],
+     "p": 36
+    },
+    {
+     "k": "heading",
+     "text": "__How to dismantle these structures__",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __Community efforts__: \n eg) SHGs like SEWA supporting women's economic participation.",
+      "2. __Behavioural change__: \n eg) Through TV ads showing men doing house work like washing clothes.",
+      "3. __Progressive steps__ like Period leave, Paternity leave for ~~women~~ men. \n eg Virat Kohli",
+      "4. __Role models__ in schools - eg) women [?and] in science to encoury STEM."
+     ],
+     "p": 36
+    },
+    {
+     "k": "para",
+     "text": "While laws and Regulations can bring change to an extent, true change will come with an atti[?tudinal] change.",
+     "p": 36
     }
    ],
    "figs": [],
-   "link": "ok",
+   "link": "uncertain",
    "qno": "15",
    "intro": true,
-   "words": 159,
-   "illegible": 0,
-   "unsure": 0,
+   "conclusion": true,
+   "words": 728,
+   "illegible": 1,
+   "unsure": 4,
    "underlined": [
     "Impact of British colonial rule on\ncaste system",
     "Modern Education",
@@ -1101,7 +1417,42 @@
     "Money economy",
     "Jajmani\nsystem",
     "Modern Transport & communication",
-    "all caste ravel together"
+    "all caste ravel together",
+    "Social Reforms",
+    "Vaikom",
+    "All India Scheduled",
+    "castes Federation",
+    "Brahmins",
+    "occupation",
+    "marriage",
+    "principle of unity in diversity",
+    "melting pot of various cultures.",
+    "diversity",
+    "disparities",
+    "identities",
+    "Religious Diversity",
+    "Linguistic Diversity",
+    "Ethnic Diversity",
+    "Diverse castes & jatis",
+    "Diverse forms of marriage systems",
+    "matti dormitory",
+    "Cultural diversity",
+    "North v/s south (Dravid culture)",
+    "Economic disparity",
+    "Sachar committee",
+    "Xaxa Committee",
+    "Regional Imbalance",
+    "in mineral",
+    "Linguistic clashes",
+    "4. caste & tribal clashes",
+    "5. Separatist & seccessionist Movements",
+    "balanced development",
+    "menstruating",
+    "How to dismantle these structures",
+    "Community efforts",
+    "Behavioural change",
+    "Progressive steps",
+    "Role models"
    ]
   },
   {
@@ -1110,14 +1461,147 @@
    "marks": 15,
    "limit": 250,
    "startPage": 37,
-   "pages": [],
-   "blocks": [],
-   "figs": [],
-   "link": "empty",
-   "words": 0,
+   "pages": [
+    37,
+    38,
+    39
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The __grim situation of climate__ change has been visible and proven by IPCC which has mentioned a __1.1°C rise since pre industrial times__.",
+     "p": 37
+    },
+    {
+     "k": "heading",
+     "text": "India and its vulnerability to __climate change.__",
+     "p": 37
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 37
+    },
+    {
+     "k": "heading",
+     "text": "Other vulnerability",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Monsoon pattern changing $\\Rightarrow$ __rising__ __intensity__.\\neg) NW floods due to heavy rain.",
+      "changing wind circulation",
+      "Rising sea level $\\Rightarrow$ vulnerability to coasts.\n↳ high urbanisation at coast + population density $\\Rightarrow$ more vulnerability."
+     ],
+     "p": 38
+    },
+    {
+     "k": "heading",
+     "text": "Role of Govts, citizens & businesses in building climate resilience.",
+     "p": 38
+    },
+    {
+     "k": "heading",
+     "text": "Govt Role",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. NAPCC",
+      "2. Renewable Adoption\\neg) Panchamrit Targets\n(Net Zero 2070)\n↳ National Solar Mission.",
+      "3. Climate Adaption\\neg) Smart cities mission",
+      "4. EIA practices."
+     ],
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "International efforts $\\rightarrow$ eg ISA (OSOWOG), CDRI.",
+      "DM Act 2005 $\\rightarrow$ combined with provisions of Sendai Framework."
+     ],
+     "p": 39
+    },
+    {
+     "k": "heading",
+     "text": "Businesses Role",
+     "p": 39
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Green Buildings $\\rightarrow$",
+      "Carbon trading through __PAT__ Escerts [?Escerts]."
+     ],
+     "p": 39
+    },
+    {
+     "k": "heading",
+     "text": "Citizen Efforts",
+     "p": 39
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Nature based solutions",
+      "efforts of NGOs like YUVA, SPARSH.",
+      "Traditional practices - eg Rainwater Harvesting",
+      "LiFE."
+     ],
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "While __climate change__ is a global phenomenon, its impacts are very local & influence the economically & socially down trodden the __most__: There is a need of a concerted effort to stop the advancement tow ards a climate disast.",
+     "p": 39
+    }
+   ],
+   "figs": [
+    {
+     "page": 37,
+     "kind": "map",
+     "caption": "Map of India showing vulnerabilities to climate change across regions",
+     "labels": [
+      "Heat waves",
+      "CPB, HR, RJ",
+      "g) Ballia dist (UP)",
+      "Melting glaciers.",
+      "→ Situation of floods",
+      "Seawater intrusion.",
+      "Arabian Sea → Rising cyclone threat",
+      "NE → change of flooding e) NE floods.",
+      "Cyclone RISK. (eg Amphan)",
+      "Islands → Threat of submergence due to sea level Rise."
+     ],
+     "mermaid": null,
+     "file": "f/8c7a211599ffa6f9eeb5.png",
+     "box": [
+      564,
+      182,
+      888,
+      775
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "18",
+   "intro": true,
+   "conclusion": true,
+   "words": 183,
    "illegible": 0,
-   "unsure": 0,
-   "underlined": []
+   "unsure": 1,
+   "underlined": [
+    "grim situation of climate",
+    "1.1°C rise since pre industrial times",
+    "climate change.",
+    "rising",
+    "intensity",
+    "PAT",
+    "climate change",
+    "most"
+   ]
   },
   {
    "i": 16,
@@ -1125,14 +1609,117 @@
    "marks": 15,
    "limit": 250,
    "startPage": 40,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    40,
+    41,
+    42
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Topography__ of a region plays a __huge__ influence on __climate__. The __Himalayas__ for eg play a seminal role in making __India__ a __tropical__ country even though half of it is in the temperate zone.",
+     "p": 40
+    },
+    {
+     "k": "heading",
+     "text": "How topography determines climate conditions.",
+     "p": 40
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Coast__\n(__Western__ __Ghats__ → orographic rainfall from SW Monsoon.\\neg) __Mumbai__ - situation of flooding while __Pune__ in rainshade area.\nTN Tamil Nadu - receivey almost no rainfall duey SW. b/c rainshade area.",
+      "__Himalayas__\nStop the __advance__ influence of cold siberian"
+     ],
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "waves from Russia.",
+     "p": 41
+    },
+    {
+     "k": "para",
+     "text": "act as a barrier - orographic rainfall in __Gangetic__ valley.",
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "3. Thar Desert\nAravalis parallel to SW Monsoon\n∴ Thar Desert <50 cm Rainfall.",
+      "4. __North East India__ - high rainfall\\ne.g in Cherrapunji, Meghalay due to __funnelling effect__."
+     ],
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "Other Factors that influence climate.",
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __Altitude__\\ne.g Mahabaleshwar & Mumbai.\nLow temperature with rising altitude (Lapse Rate).",
+      "2. __Latitude__\\ne.g __higher latitude__ - proximity to poles - low __temperature__\n↓ Norway, Sweden.",
+      "3. Continentality\\ne.g Formation of Gobi desert, Ladakh"
+     ],
+     "p": 41
+    },
+    {
+     "k": "para",
+     "text": "desert.",
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "4. __Coastal influence__.\negr Florida at coast ⇒ has to moderate temp nature.",
+      "5. Ocean currents\negy meeting of cold & warm currents at __Newfoundland__ (Canada) → Fog situation.",
+      "6. Trade winds __[?&]__ __[?westerlies]__\negy westerlies.",
+      "7. Local winds\negy chinook melting snow"
+     ],
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "Climate is thus influenced by variety of factors. today due to intervention of humans, climate change is being witnessed.",
+     "p": 42
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "ok",
+   "qno": "19",
+   "intro": true,
+   "conclusion": true,
+   "words": 217,
    "illegible": 0,
-   "unsure": 0,
-   "underlined": []
+   "unsure": 2,
+   "underlined": [
+    "Topography",
+    "huge",
+    "climate",
+    "Himalayas",
+    "India",
+    "tropical",
+    "Coast",
+    "Western",
+    "Ghats",
+    "Mumbai",
+    "Pune",
+    "Himalayas",
+    "advance",
+    "Gangetic",
+    "North East India",
+    "funnelling effect",
+    "Altitude",
+    "Latitude",
+    "higher latitude",
+    "temperature",
+    "Coastal influence",
+    "Newfoundland",
+    "[?&]",
+    "[?westerlies]"
+   ]
   },
   {
    "i": 17,
@@ -1143,7 +1730,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "uncertain",
    "words": 0,
    "illegible": 0,
    "unsure": 0,

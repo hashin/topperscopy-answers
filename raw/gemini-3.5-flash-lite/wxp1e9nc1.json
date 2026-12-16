@@ -1,0 +1,54 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "wxp1e9nc1",
+ "pages": {
+  "2": {
+   "ms": 2063,
+   "inTok": 1924,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "3": {
+   "ms": 6504,
+   "inTok": 1726,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 10914,
+   "inTok": 1726,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 16364,
+   "inTok": 1726,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}
