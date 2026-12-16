@@ -1117,13 +1117,13 @@
    }
   },
   "23": {
-   "ms": 50234,
+   "ms": 1767,
    "inTok": 1738,
    "outTok": 287,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": "{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": \"13\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Yet, need for __Reforms 2.0__ for viksit Bharat:\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"__Infrastructure__: 1/3rd of all __NPAS__ -\",\n        \"A) Physical infra for logistics - our logistics cost __14-15% of GDP__ (high).\",\n        \"B) __utilities__ sector problems crippling industrial growth - power, water.\",\n        \"C) __transportation__ - Multimodal mix skewed in favor of __roads (65%)__ - highest cost, least efficient, most polluting.\"},\n        \"__Social sector__ - human development:\",\n        \"A) __education sector__ - absence of __skilled workers__ suited to job demand due to shortage of vocational training.\",\n        \"B) __health sector__ - __dual burden__ of rising communicable and non communicable diseases, as well as malnutrition. health spending by government too low (__3% of GDP__).\"\n      ]}\n    ],\n    \"role_first\": null,\n    \"role_last\": null}\n ],\n \"figs\": []}"
   },
   "24": {

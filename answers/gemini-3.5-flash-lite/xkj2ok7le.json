@@ -9,8 +9,7 @@
  "model": "gemini-3.5-flash-lite",
  "pages": 56,
  "unreadPages": [
-  25,
-  26
+  25
  ],
  "answers": [
   {
@@ -1180,10 +1179,49 @@
    "limit": 250,
    "startPage": 26,
    "pages": [
+    26,
     27,
     28
    ],
    "blocks": [
+    {
+     "k": "heading",
+     "text": "Recent Electricity Amendment",
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "2022 took place :",
+     "p": 26
+    },
+    {
+     "k": "heading",
+     "text": "__Advantages for consumers__",
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __reduced intermittency__, 24*7 supply.",
+      "2. __cheaper rates__, __more competition__.",
+      "3. __increased transparency and__ __accountability__.",
+      "4. __online grievance redressal__."
+     ],
+     "p": 26
+    },
+    {
+     "k": "heading",
+     "text": "__Advantages for DISCOMS__",
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. level playing field, __smart meters__",
+      "2. __more competition__, thereby better __R&D__, investment."
+     ],
+     "p": 26
+    },
     {
      "k": "bullets",
      "items": [
@@ -1246,12 +1284,25 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "11",
+   "intro": true,
    "conclusion": true,
-   "words": 98,
+   "words": 144,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "Advantages for consumers",
+    "reduced intermittency",
+    "cheaper rates",
+    "more competition",
+    "increased transparency and",
+    "accountability",
+    "online grievance redressal",
+    "Advantages for DISCOMS",
+    "smart meters",
+    "more competition",
+    "R&D",
     "outstanding loans",
     "renewable",
     "fossil fuel",

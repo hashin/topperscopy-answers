@@ -1131,24 +1131,61 @@
    }
   },
   "25": {
-   "ms": 19701,
-   "inTok": 1733,
-   "outTok": 404,
-   "thinkTok": 0,
-   "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"bullets\", \"items\": [\"ii) __ease of usage__: remote control, no special skills.\", \"iii) __lack of jurisdiction issues__: airspace violation (eg): drone usage near __Aksai Chin__, __Pangong Tso lake__.\", \"iv) __radicalisation of border population__.\", \"v) __surveillance over critical infrastructure__, communication lines, weaponisation of airspace.\"]},\n      {\"k\": \"heading\", \"text\": \"Suggestions\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"para\", \"text\": \"__CBIMS__ Model for border area security as __recomended by Madhukar Committee__ needs to be implemented.\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": [\n   {\"box\": [521, 142, 853, 868],\n    \"kind\": \"mindmap\",\n    \"caption\": \"Suggestions for tackling drone problem\",\n    \"labels\": [\"Suggestions\", \"(1) Project NETRA \\\"Eye in Sky\\\" must be implemented.\", \"(2) radar to detect drones.\", \"(3) Digital sky platform for drone regulation\", \"Reconnaissance, Surveillance Capabilities to be improved\"],\n    \"mermaid\": \"graph TD\\n    Suggestions --> A[\\\"(1) Project NETRA \\\\\\\"Eye in Sky\\\\\\\" must be implemented.\\\"]\\n    Suggestions --> B[\\\"(2) radar to detect drones.\\\"]\\n    Suggestions --> C[\\\"(3) Digital sky platform for drone regulation\\\"]\\n    Suggestions --> D[\\\"Reconnaissance, Surveillance Capabilities to be improved\\\"]}\n ]}\n```"
+   "error": "quota (per day)",
+   "runs": 2
   },
   "26": {
-   "ms": 17865,
+   "ms": 75034,
    "inTok": 1765,
-   "outTok": 259,
+   "outTok": 263,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"11\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Recent electricity Amendmet 2022 took place :\"},\n      {\"k\": \"heading\", \"text\": \"Advantages for consumers\"},\n      {\"k\": \"bullets\",\n       items: [\n         \"1. reduced __intermittency__, 24*7 supply.\",\n         \"2. __cheaper rates__, more __competition__.\",\n         \"3. __increased transparency and__ __accountability__.\",\n         \"4. __online grievance redressal__.\"\n       ]\n      },\n      {\"k\": \"heading\", \"text\": \"Advantages for DISCOMS\"},\n      {\"k\": \"bullets\",\n       items: [\n         \"1. level playing field, __smart meters__\",\n         \"2. more competition, thereby better __R&D__, investment.\"\n       ]\n      }\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Recent Electricity Amendment"
+       },
+       {
+        "k": "para",
+        "text": "2022 took place :"
+       },
+       {
+        "k": "heading",
+        "text": "__Advantages for consumers__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __reduced intermittency__, 24*7 supply.",
+         "2. __cheaper rates__, __more competition__.",
+         "3. __increased transparency and__ __accountability__.",
+         "4. __online grievance redressal__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Advantages for DISCOMS__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. level playing field, __smart meters__",
+         "2. __more competition__, thereby better __R&D__, investment."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "27": {
    "ms": 16341,

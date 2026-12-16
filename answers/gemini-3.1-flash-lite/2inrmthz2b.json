@@ -10,8 +10,7 @@
  "pages": 53,
  "unreadPages": [
   27,
-  47,
-  48
+  53
  ],
  "answers": [
   {
@@ -897,8 +896,12 @@
     44,
     45,
     46,
+    47,
+    48,
     49,
-    50
+    50,
+    51,
+    52
    ],
    "blocks": [
     {
@@ -1158,6 +1161,61 @@
      "p": 46
     },
     {
+     "k": "para",
+     "text": "FICCI report on __Hidden Streams__ highlights presence of __connection__ between illicit financial flows, organised crime, terrorism, etc",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "Symbiotic relationship →",
+     "p": 47
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Financial Connection - Organised crime like blackmail, kidnapping, trafficking allows terrorists to diversify sources of finance.",
+      "They act as __couriers and clients__ for each other eg →"
+     ],
+     "p": 47
+    },
+    {
+     "k": "figure",
+     "fig": 3,
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "They both __operate in areas__ of weak government control eg: Afganistan has highest rank on terrorism index -",
+      "Both __utilize modern technology__ and internet - eg: cybercrime, dark net, cryptocurrency."
+     ],
+     "p": 48
+    },
+    {
+     "k": "figure",
+     "fig": 4,
+     "p": 48
+    },
+    {
+     "k": "heading",
+     "text": "Measures to address linkages →",
+     "p": 48
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Increase information sharing__ and cooperation between agencies - ED, NIA, CBI, etc",
+      "__Increase centre-state and inter-state cooperation__.",
+      "__Improve cybersecurity infrastructure__ (CERT-In)"
+     ],
+     "p": 48
+    },
+    {
      "k": "bullets",
      "items": [
       "eg. Cyber Surakshit Kendra",
@@ -1190,6 +1248,48 @@
       "__Develop infrastructure in border areas for __increased efficiency in movement of resources__ -"
      ],
      "p": 50
+    },
+    {
+     "k": "para",
+     "text": "eg. Sela Tunnel in Arunachal Pradesh",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Roads development__ - BRO"
+     ],
+     "p": 51
+    },
+    {
+     "k": "heading",
+     "text": "Forging developmental partnerships",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Vibrant Villages Program__ to develop infrastructure, internet connectivity, tourism in border villages",
+      "(2) Border Area development program for improving connectivity",
+      "(3) Winning Hearts and Minds strategy eg. Operation Sadhbhavna",
+      "(4) Utilising local level intelligence network and developing defensive capacity"
+     ],
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "eg Village defence council",
+     "p": 52
+    },
+    {
+     "k": "figure",
+     "fig": 5,
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "Thus, __implementing recommendation of Shetkatkar committee can improve internal security__ -",
+     "p": 52
     }
    ],
    "figs": [
@@ -1236,13 +1336,90 @@
       755,
       875
      ]
+    },
+    {
+     "page": 47,
+     "kind": "flowchart",
+     "caption": "Symbiotic relationship between finance, organised crime and terror groups",
+     "labels": [
+      "finance",
+      "Organised crime",
+      "Terror Groups",
+      "Operations"
+     ],
+     "mermaid": "graph TD\nfinance --> Organised crime\nfinance --> Terror Groups\nOrganised crime --> Operations\nTerror Groups --> Operations",
+     "file": "f/a47ed89f1f118f79e5de.png",
+     "box": [
+      445,
+      225,
+      555,
+      715
+     ]
+    },
+    {
+     "page": 47,
+     "kind": "flowchart",
+     "caption": "Relationship between organised crime and terrorist organisation",
+     "labels": [
+      "Organised Crime",
+      "Terrorist Organisation",
+      "drugs",
+      "guns"
+     ],
+     "mermaid": "graph LR\nOrganised Crime -- drugs --> Terrorist Organisation\nTerrorist Organisation -- guns --> Organised Crime",
+     "file": "f/7b879804b546a1c2e811.png",
+     "box": [
+      825,
+      235,
+      915,
+      875
+     ]
+    },
+    {
+     "page": 48,
+     "kind": "diagram",
+     "caption": "Venn diagram showing the symbiotic relationship between organised crime and terror groups",
+     "labels": [
+      "Organised Crime",
+      "Terror groups",
+      "Symbiotic relation",
+      "eg: Narco-Terrorism"
+     ],
+     "mermaid": null,
+     "file": "f/385b8fc51871eed6152b.png",
+     "box": [
+      370,
+      215,
+      525,
+      885
+     ]
+    },
+    {
+     "page": 52,
+     "kind": "flowchart",
+     "caption": "Further measures for internal security",
+     "labels": [
+      "diplomatic solution to border issues",
+      "eg Bangladesh Land Border Agreement 2015",
+      "Armed forces reforms",
+      "Theatre Commands",
+      "Integrated Battle Troops"
+     ],
+     "mermaid": "graph TD\nF[Further Measures] --> A[diplomatic solution to border issues]\nA --> B[eg Bangladesh Land Border Agreement 2015]\nF --> C[Armed forces reforms]\nC --> D[Theatre Commands]\nC --> E[Integrated Battle Troops]",
+     "file": "f/39a78d2b642562c8e899.png",
+     "box": [
+      185,
+      200,
+      535,
+      845
+     ]
     }
    ],
-   "link": "uncertain",
+   "link": "gap",
    "qno": "15",
    "intro": true,
    "conclusion": true,
-   "words": 828,
+   "words": 993,
    "illegible": 1,
    "unsure": 0,
    "underlined": [
@@ -1310,12 +1487,23 @@
     "Research",
     "International coordination",
     "Persistent challenges",
+    "Hidden Streams",
+    "connection",
+    "couriers and clients",
+    "operate in areas",
+    "utilize modern technology",
+    "Increase information sharing",
+    "Increase centre-state and inter-state cooperation",
+    "Improve cybersecurity infrastructure",
     "Interpol",
     "FATF",
     "Strengthening security apparatus",
     "Border specific forces",
     "Improve border infrastructure",
-    "Develop infrastructure in border areas for"
+    "Develop infrastructure in border areas for",
+    "- eg. Sela Tunnel in Arunachal Pradesh",
+    "- BRO Forging developmental partnerships (1)",
+    "to develop infrastructure, internet connectivity, tourism in border villages (2) Border Area development program for improving connectivity (3) Winning Hearts and Minds strategy eg. Operation Sadhbhavna (4) Utilising local level intelligence network and developing defensive capacity eg Village defence council  Thus,"
    ]
   }
  ]

@@ -1,31 +1,31 @@
 {
- "made": "2026-12-16T09:13:54.193Z",
+ "made": "2026-12-16T09:40:13.117Z",
  "summary": {
   "gemini-3.1-flash-lite": {
    "copies": 21,
    "answers": 362,
    "ok": 317,
-   "uncertain": 40,
+   "uncertain": 39,
    "empty": 0,
-   "gap": 5,
-   "words": 68873,
+   "gap": 6,
+   "words": 69038,
    "illegible": 18,
-   "figs": 219
+   "figs": 223
   },
   "gemini-3.5-flash-lite": {
    "copies": 29,
    "answers": 503,
-   "ok": 404,
+   "ok": 405,
    "uncertain": 85,
    "empty": 2,
-   "gap": 12,
-   "words": 82393,
+   "gap": 11,
+   "words": 82439,
    "illegible": 97,
    "figs": 336
   }
  },
  "figures": {
-  "files": 583,
-  "bytes": 8165552
+  "files": 587,
+  "bytes": 8243650
  }
 }
