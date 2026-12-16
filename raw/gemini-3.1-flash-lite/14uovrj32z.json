@@ -1537,14 +1537,14 @@
    }
   },
   "38": {
-   "ms": 13197,
+   "ms": 3363,
    "inTok": 1719,
-   "outTok": 262,
+   "outTok": 266,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
-   "text": "{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"13\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"The Rajya Sabha & Legislative Councils are the __second houses__ in Parliamentary democracy.\"},\n      {\"k\": \"para\", \"text\": \"prevent hasty decisions\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"para\", \"text\": \"However, the Rajya Sabha is __much more powerful and important than Legislative council__.\"},\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null}\n ],\n \"figs\": [\n   {\"box\": [445, 305, 685, 835],\n    \"kind\": \"flowchart\",\n    \"caption\": \"Functions of second houses\",\n    \"labels\": [\"Functions\", \"Increase debate\", \"Increase expertise in legislature\", \"Improve accountability of Executive\"],\n    \"mermaid\": \"graph TD\\nFunctions --> Increase_debate\\nFunctions --> Increase_expertise_in_legislature\\nFunctions --> Improve_accountability_of_Executive\"}\n ]}"
+   "runs": 2,
+   "text": "{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"13\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"The __Rajya Sabha & Legislative Councils__ are the __second houses__ in Parliamentary democracy.\"},\n      {\"k\": \"para\", \"text\": \"prevent hasty decisions\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"para\", \"text\": \"However, the __Rajya Sabha is much more powerful and important than Legislative council__.\"},\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null}\n ],\n \"figs\": [\n   {\"box\": [445, 305, 685, 835],\n    \"kind\": \"mindmap\",\n    \"caption\": \"Functions of second houses\",\n    \"labels\": [\"Functions\", \"Increase debate\", \"Increase expertise in legislature\", \"Improve accountability of Executive\"],\n    \"mermaid\": \"graph TD\\nFunctions --> Increase_debate\\nFunctions --> Increase_expertise_in_legislature\\nFunctions --> Improve_accountability_of_Executive\"}\n ]}"
   },
   "39": {
    "ms": 12325,

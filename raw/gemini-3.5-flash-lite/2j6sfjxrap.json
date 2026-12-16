@@ -1075,14 +1075,14 @@
    }
   },
   "26": {
-   "ms": 14027,
+   "ms": 5914,
    "inTok": 1756,
-   "outTok": 301,
+   "outTok": 300,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"12\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"The Quit India Movement, through its slogan of __\"Do or die\"__ forced the expulsion of Empire. However, there were __domestic and international factors__ which also contributed to independence of India.\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"bullets\", \"items\": [\n        \"__large scale arrests__ and courting arrests put a strain on law & order situation of British India\",\n        \"Forced Govt to put forward Cripps Mission, Cabinet Mission\",\n        \"__Rise of parallel governments__ in Ballia, Tamluk, Satara reduced the __legitimacy of Empire__\",\n        \"__Increased the difficulty__ of Empire to govern & administer India.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\"box\": [486, 237, 568, 760], \"kind\": \"diagram\", \"caption\": \"Quit India Movement - forcing the Empire to rethink\", \"labels\": [\"Quit India Movement - forcing the Empire to rethink\"], \"mermaid\": null}\n ]}\n```"
+   "runs": 2,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"12\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"The Quit India Movement, through its slogan of __\"DO or die\"__ forced the expulsion of Empire. However, there were domestic and international factors which also contributed to independence of India.\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"bullets\", \"items\": [\n        \"__large scale arrests__ and courting arrests put a strain on law & order situation of British India\",\n        \"Forced gout to put forward Cripps Mission, Cabinet Mission\",\n        \"Rise of __parallel governments__ in __Ballia__, Jamluk, Satara reduced the __legitimacy of Empire__\",\n        \"__Increased the difficulty__ of Empire to govern & administer India.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\"box\": [492, 246, 563, 755], \"kind\": \"diagram\", \"caption\": \"Quit India Movement - forcing the Empire to rethink\", \"labels\": [\"Quit India Movement - forcing the Empire to rethink\"], \"mermaid\": null}\n ]}\n```"
   },
   "27": {
    "ms": 16537,

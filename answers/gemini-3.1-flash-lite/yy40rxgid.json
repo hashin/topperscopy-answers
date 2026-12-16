@@ -1,0 +1,1156 @@
+{
+ "cid": "yy40rxgid",
+ "url": "https://forumias.com/blog/wp-content/uploads/2026/03/DEVYANSHI-KAURAUPSC-IAS-2025-Toppers-AIR-71-Sample-MGP-Copy-1.pdf",
+ "topper": "Devyanshi Kaura",
+ "air": 71,
+ "year": 2025,
+ "paper": "GS3",
+ "source": "ForumIAS",
+ "model": "gemini-3.1-flash-lite",
+ "pages": 27,
+ "unreadPages": [
+  23
+ ],
+ "answers": [
+  {
+   "i": 0,
+   "q": "Q.1) Differentiate between 'growth' and 'development'. What explains the phenomena of 'jobless growth' in the economy in the recent past? Suggest measures to meet the challenges therein.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 3,
+   "pages": [
+    3,
+    4
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Growth and development are part of same paradigms - absence of one constrains the other. India's jobless growth story is a case in point - without job creation, growth cannot be sustained and vice versa.",
+     "p": 3
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 3
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Refers to simple increase in aggregate economic activity across time.",
+       "Refers to the sum total of increase in quality of human life across time."
+      ],
+      [
+       "measured in terms of GDP/income alone.",
+       "measured through multiple indicators like health, education, amenities, income."
+      ]
+     ],
+     "p": 3
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "professional services like IT, finance - very low employment elasticity.",
+      "Manufacturing activity led by __capital intensive sectors__ based on productivity increase - automotives, pharmaceuticals.",
+      "rising __contractualisation__ in both formal and informal sector.."
+     ],
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "Essential, growth has been __productivity led__, not __employment led__.",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "Development of physical infrastructure to give boost to manufacturing",
+     "p": 4
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "Employment intensive manufacturing is the panacea to our unemployment as well as growth problem, we must focus all efforts for the same.",
+     "p": 4
+    }
+   ],
+   "figs": [
+    {
+     "page": 3,
+     "kind": "diagram",
+     "caption": "Growth vs Development comparison heading",
+     "labels": [
+      "Growth v/s Development"
+     ],
+     "mermaid": null,
+     "file": "f/d444f30dcae7b95a6772.png",
+     "box": [
+      422,
+      298,
+      463,
+      621
+     ]
+    },
+    {
+     "page": 3,
+     "kind": "flowchart",
+     "caption": "Causes of jobless growth",
+     "labels": [
+      "Jobless Growth since 2000s - causes",
+      "Stagnation of manufacturing - 16% of GDP since the 1990s - Main source of labor absorption.",
+      "Services share increasing - around 55% now - but mostly in"
+     ],
+     "mermaid": "graph TD\nA[Jobless Growth since 2000s - causes] --> B[Stagnation of manufacturing - 16% of GDP since the 1990s - Main source of labor absorption.]\nA --> C[Services share increasing - around 55% now - but mostly in]",
+     "file": "f/ceccef17252860bfb305.png",
+     "box": [
+      685,
+      115,
+      858,
+      695
+     ]
+    },
+    {
+     "page": 4,
+     "kind": "flowchart",
+     "caption": "Measures to meet the challenge of jobless growth",
+     "labels": [
+      "Incentive schemes like PLI to revive manufacturing",
+      "Measures to meet challenge of 'jobless growth'",
+      "Promoting use of labor using tech in production",
+      "Skilling and vocational education focus to bridge gap between unskilled and highly skilled workers.",
+      "Simplification of labor laws to encourage mass hiring"
+     ],
+     "mermaid": "graph TD\n  A[Measures to meet challenge of 'jobless growth'] --> B[Incentive schemes like PLI to revive manufacturing]\n  A --> C[Promoting use of labor using tech in production]\n  A --> D[Skilling and vocational education focus to bridge gap between unskilled and highly skilled workers.]\n  A --> E[Simplification of labor laws to encourage mass hiring]",
+     "file": "f/af6b3917546dd8d30c17.png",
+     "box": [
+      455,
+      100,
+      715,
+      705
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 143,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "capital intensive sectors",
+    "contractualisation",
+    "productivity led",
+    "employment led"
+   ]
+  },
+  {
+   "i": 1,
+   "q": "Q.2) Fiscal policy can serve as a vital instrument in diminishing income inequality and fostering inclusive development. Discuss in the context of India.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 5,
+   "pages": [
+    5,
+    6
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The government's ability to tax and spend is the __sine qua none__ of its capacity for development. challenges on both those fronts have resulted in failure to meet key objectives.",
+     "p": 5
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Role of Fiscal Policy in diminishing income inequality → Progressive taxation to redistribute income from the rich to the poor.",
+      "→ Subsidies like food, education, health to increase the overall income of the poor (2-3% of GDP).",
+      "→ Public investment - long term tool - to facilitate job creation directly and indirectly - __greater formalisation__.",
+      "→ Creation of __additional demand__ for MSMEs, farmers."
+     ],
+     "p": 5
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Fiscal policy for inclusive development → Public expenditure on health and education for the __Marginalised__ eg PM-JAY, Sarva Shiksha Abhyaan."
+     ],
+     "p": 5
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Investment in backward areas and regions - eg PIDAN scheme.",
+      "Innovative tools for inclusive fiscal policy - eg gender budgeting, __Subplans for SCs/STs__."
+     ],
+     "p": 6
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "Reforming our fiscal policy can be done through difficult and controversial measures, yet it must be done for the realisation of 'Viksit Bharat'.",
+     "p": 6
+    }
+   ],
+   "figs": [
+    {
+     "page": 6,
+     "kind": "mindmap",
+     "caption": "Challenges in attaining these goals via fiscal policy",
+     "labels": [
+      "only 6% of population files taxes, and only 3% pay.",
+      "low tax base",
+      "Fiscal stringency policies like FRBM - effect of reducing public expenditures",
+      "Policy capture by elite - eg input subsidies in agriculture make subsidies regressive",
+      "High levels of tax expenditure (money spent on tax collection)",
+      "Corruption and misuse of public funds - reduces efficacy of interventions"
+     ],
+     "mermaid": "graph TD\n  A[Challenges in attaining these goals via fiscal policy] --> B[low tax base]\n  B --> B1[only 6% of population files taxes, and only 3% pay.]\n  A --> C[Fiscal stringency policies like FRBM - effect of reducing public expenditures]\n  A --> D[Policy capture by elite - eg input subsidies in agriculture make subsidies regressive]\n  A --> E[High levels of tax expenditure (money spent on tax collection)]\n  A --> F[Corruption and misuse of public funds - reduces efficacy of interventions]",
+     "file": "f/e738d017260a57574822.png",
+     "box": [
+      375,
+      95,
+      705,
+      715
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "2",
+   "intro": true,
+   "conclusion": true,
+   "words": 152,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "sine qua none",
+    "greater formalisation",
+    "additional demand",
+    "Marginalised",
+    "Subplans for SCs/STs"
+   ]
+  },
+  {
+   "i": 2,
+   "q": "Outcome budget convert outlays into outcomes. Examine various advantages and disadvantages of outcome budgeting and assess its status in the country. (10 marks, 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 7,
+   "pages": [
+    7,
+    8
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Outcome budgeting is an approach which emphasises the __final outcome__ of the policy intervention over intermediate inputs. It has been adopted by various governments worldwide.",
+     "p": 7
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 7
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "Outcomes accrue over the longer term - cannot be fully monitored over a single budget cycle.",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "Focus needed on policy inputs over the shorter term to create sustainable systems.",
+     "p": 7
+    },
+    {
+     "k": "heading",
+     "text": "Status of outcome budgeting in India",
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Began in the 2000s when various CAG reports highligted deficiency in __impronement__ of key indicators of human development.",
+      "Reported by various departments to examine true impact of interventions. eg - __Right to education__ impacts on learning outcomes now reported by __National Achievement Survey (NAS)__.",
+      "Overall, there has been __steady improvement__ in various indicators like those of NFHS, highlighting positive effect of outcome budgeting approach."
+     ],
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "Hence one can say outcome budgeting has been successful in India and __improved the quality of public decision making and scrutiny__.",
+     "p": 8
+    }
+   ],
+   "figs": [
+    {
+     "page": 7,
+     "kind": "flowchart",
+     "caption": "Advantages of outcome budgeting",
+     "labels": [
+      "focus shifted to ultimate policy objectives - eg ICDS objective is nutritional outcome improvement.",
+      "Improves efficacy of policy inputs",
+      "Better monitoring by legislature else discussions get trapped around inputs."
+     ],
+     "mermaid": "graph TD\n  A[Advantages of outcome budgeting] --> B[focus shifted to ultimate policy objectives - eg ICDS objective is nutritional outcome improvement.]\n  A --> C[Improves efficacy of policy inputs]\n  A --> D[Better monitoring by legislature else discussions get trapped around inputs.]",
+     "file": "f/df3d1d5e9ffdb13925c7.png",
+     "box": [
+      405,
+      105,
+      595,
+      685
+     ]
+    },
+    {
+     "page": 7,
+     "kind": "flowchart",
+     "caption": "Disadvantages of outcome budgeting",
+     "labels": [
+      "Outcomes accrue over the longer term - cannot be fully monitored over a single budget cycle.",
+      "Focus needed on policy inputs over the shorter term to create sustainable systems."
+     ],
+     "mermaid": "graph TD\n  A[Disadvantages of outcome budgeting] --> B[Outcomes accrue over the longer term - cannot be fully monitored over a single budget cycle.]\n  A --> C[Focus needed on policy inputs over the shorter term to create sustainable systems.]",
+     "file": "f/6abf93a305fb0b8f7e9a.png",
+     "box": [
+      625,
+      475,
+      810,
+      695
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "3",
+   "intro": true,
+   "conclusion": true,
+   "words": 143,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "final outcome",
+    "impronement",
+    "Right to education",
+    "National Achievement Survey (NAS)",
+    "steady improvement",
+    "improved the quality of public decision making and scrutiny"
+   ]
+  },
+  {
+   "i": 3,
+   "q": "Q.4) Though a critical component of India's growth engine, MSMEs grapple with multitude of challenges. Discuss. Also, suggest measures to support the growth of the MSME sector.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 9,
+   "pages": [
+    9,
+    10
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Many commentators have talked about the 'missing middle' in India's growth story - despite their huge contribution, a large mass of MSMEs fail to increase scale and grow.",
+     "p": 9
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Physical infrastructure paucity - hits MSMEs the hardest as they don't have deep pockets for own private investment.",
+      "Utilities shortage - power, electricity",
+      "Poor access to credit - skewed in favor of large businesses."
+     ],
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Legal hurdles - land acquisition and clearances cost too high relative to scale of MSMEs",
+      "Skill dualism → unskilled workers - constrain actively",
+      "→ highly skilled - prefer to work with large firms.",
+      "Marketing channels and mechanisms - skewed to large business.",
+      "Labor laws compliance cost too high in relation to scale.",
+      "Government incentives - encourage staying small."
+     ],
+     "p": 10
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Given strategic role of MSMEs in our development, steps must be taken for their graduation.",
+     "p": 10
+    }
+   ],
+   "figs": [
+    {
+     "page": 9,
+     "kind": "diagram",
+     "caption": "MSMEs critical role in growth engine",
+     "labels": [
+      "45% of our manufacturing employment",
+      "30% share in GDP",
+      "MSMEs critical role in growth engine",
+      "inclusive to SC/STs, women, poor",
+      "60-70% of manufacturing and service exports"
+     ],
+     "mermaid": null,
+     "file": "f/c6b64e84f81e6a1e8621.png",
+     "box": [
+      415,
+      125,
+      605,
+      745
+     ]
+    },
+    {
+     "page": 10,
+     "kind": "mindmap",
+     "caption": "Measures for MSME sector",
+     "labels": [
+      "Increasing scale and investment limits periodically under MSME Act, 2006.",
+      "Infrastructure investment especially in utilities sector.",
+      "Rapid scaleup of vocational training - to bring professional standards in",
+      "Innovative mechanisms to incentivise scale up - eg funding conditional on scaling up.",
+      "linkages with large suppliers to create industrial depth and expertise eg in automobiles for auto parts sector."
+     ],
+     "mermaid": "graph TD\n  A[Measures for MSME sector] --> B[Increasing scale and investment limits periodically under MSME Act, 2006.]\n  A --> C[Infrastructure investment especially in utilities sector.]\n  A --> D[Rapid scaleup of vocational training - to bring professional standards in]\n  A --> E[Innovative mechanisms to incentivise scale up - eg funding conditional on scaling up.]\n  A --> F[linkages with large suppliers to create industrial depth and expertise eg in automobiles for auto parts sector.]",
+     "file": "f/77775bf9865bb62d4793.png",
+     "box": [
+      473,
+      100,
+      783,
+      695
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "4",
+   "intro": true,
+   "conclusion": true,
+   "words": 124,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 4,
+   "q": "Q.10) Fintech's transformative capacity in fostering financial inclusion is evident but unlocking its full potential demands addressing key challenges. Discuss.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 11,
+   "pages": [
+    11,
+    12
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The application of IT softwares to financial service delivery has __revolutionised__ this sector, with notable impacts on financial inclusion and poverty eradication.",
+     "p": 11
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 11
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "UPI - leading digital transactions now, __gamechanger for formalisation of small businesses__.",
+      "__Credit delivery landscape__ - changed due to emergence of __P2P lenders__ and intermediaries.",
+      "Borrower information and verification easily available on central database.",
+      "Rising access of banking services through __mobile banking__.",
+      "Jandhan - Aadhar - Mobile trinity"
+     ],
+     "p": 11
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Digital literacy challenge - very low in rural and backward areas.",
+      "Regulation of P2P lenders is tricky and poses a risk of emergence of a new shadow banking and financial risk (reckless lending)",
+      "Privacy risk and key information being exposed - scams targeting elderly, less literate.",
+      "Challenge of data storage - as large volumes are generated and currently there is n't adequate domestic storage capacity."
+     ],
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "Government and RBI's proactive response in the form of regulation of online lending, digital data privacy regulation and JAM leverage for inclusion are expected to overcome these problems.",
+     "p": 12
+    }
+   ],
+   "figs": [
+    {
+     "page": 11,
+     "kind": "other",
+     "caption": "Heading box for fintech's transformative capacity",
+     "labels": [
+      "Rising evidence of fintech's transformative capacity for financial inclusion"
+     ],
+     "mermaid": null,
+     "file": "f/39560c90febb133a63ce.png",
+     "box": [
+      403,
+      102,
+      478,
+      659
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "5",
+   "intro": true,
+   "conclusion": true,
+   "words": 156,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "revolutionised",
+    "gamechanger for formalisation of small businesses",
+    "Credit delivery landscape",
+    "P2P lenders",
+    "mobile banking"
+   ]
+  },
+  {
+   "i": 5,
+   "q": "Q.6) What are the reasons for the huge growth of services vis-a-vis industry in the country? Explain the significance of a strong industrial base for self-reliant India ('Atmanirbhar Bharat')?",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 13,
+   "pages": [
+    13,
+    14,
+    15
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Post the LPG reforms of 1991, India's growth became increasingly centred around service sector, particularly IT, and we are now dubbed 'backend office of the world'.",
+     "p": 13
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 13
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Land availability for industrial clusters is low - due to clearance delays, litigation.",
+      "Multitude of labor laws make compliance burden for manufacturers very high, whereas service sector is not so employment intensive.",
+      "Banking issues and twin balance sheet crisis limits capital in industry."
+     ],
+     "p": 13
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Dualist education sector - produces very high skilled workers or unskilled/low-skilled - suited for service sector than industry, vocational training absent.",
+      "Demand problem - high levels of inequality limits demand for mass consumer goods manufacturing.",
+      "Infrastructure paucity - bigger constraint for manufacturing than services.",
+      "external sector - Chinese creation of massive excess capacity - dumping of manufactures at ultra low prices - renders our industry less competitive"
+     ],
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "Significance of Strong Industrial Base for self reliant India",
+     "p": 14
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① Producers especially MSMEs will benefit from domestic industrial chain __supplying inputs__ cheaply and creation of a ready market. Eg - Pharmaceuticals will benefit from a domestic API sector (currently imported)",
+      "② Reducing our current account deficit (2% of GDP) to sustainable levels."
+     ],
+     "p": 14
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Integrating into global value chains.",
+      "Increasing revenue for government to spend on social services like health and education.",
+      "Job creation and tapping into India's demographic dividend before window closes.",
+      "Using our industrial capacity __as leverage__ in international relations with partners like USA, Europe Russia. eg - __Coproduction of BrahMos__ - India and Russia."
+     ],
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "A strong industrial base is the key to achieve __Swacchta + Samriddhi + Sushashan = Sarvodaya__",
+     "p": 15
+    }
+   ],
+   "figs": [
+    {
+     "page": 13,
+     "kind": "table",
+     "caption": "Comparison of GDP shares of industry and services between 1990 and 2020",
+     "labels": [
+      "Huge growth of service sector vis-a-vis industry",
+      "1990 shares in GDP",
+      "2020 shares in GDP",
+      "industry - 16%",
+      "services - 27-28%",
+      "industry - 16%",
+      "services - 53%"
+     ],
+     "mermaid": null,
+     "file": "f/c8b36ae91c0ae3974d4e.png",
+     "box": [
+      425,
+      145,
+      605,
+      695
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "6",
+   "intro": true,
+   "conclusion": true,
+   "words": 243,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "supplying inputs",
+    "as leverage",
+    "Coproduction of BrahMos",
+    "Swacchta + Samriddhi + Sushashan = Sarvodaya"
+   ]
+  },
+  {
+   "i": 6,
+   "q": "Q.7 UBI aims to empower India's diverse population by providing unconditional financial support, allowing individuals to fulfill their needs according to their unique circumstances and aspirations. In this context, assess the impact of replacing welfare schemes with a universal basic income.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 16,
+   "pages": [
+    16,
+    17,
+    18
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "UBI refers to adoption of some common minimum level of income to be distributed to citizens by the government. Given distortionary effects of existing schemes, various economists have advocated for shift to a UBI.",
+     "p": 16
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 16
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Progressive nature of transfer - same amount of UBI for all - greater benefits to the poorest sections.",
+      "Avoiding exclusion and inclusion errors associated with __welfare schemes__ eg under PDS and MGNREGA - poorest households often get excluded.",
+      "Avoiding distortionary effect of __welfare__ - eg rice-wheat dominant pattern due to MSP.",
+      "Households able to spend as per their diverse needs eg under PDS, rice,"
+     ],
+     "p": 16
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "wheat, sugar are sold - yet NFHS data and HCES 2022-23 shows declining preference for the same.",
+      "Welfare schemes get politicised and are vulnerable to elite capture."
+     ],
+     "p": 17
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 17
+    },
+    {
+     "k": "heading",
+     "text": "Way forward",
+     "p": 18
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Given important objectives of welfare schemes like child nutrition (ICDS), employment (MGNREGA) - they __shouldn't be fully replaced__.",
+      "Within existing welfare schemes, these should be identification of __demerit subsidies__ and those should be __phased out/modified/replaced with cash__. eg - power, fuel, fertilizer - promote overuse of natural resources.",
+      "Using the __excess amount__ from such restructuring for __cash transfers augmentation__ to poorest households, as identified by socio-economic caste census, 2011."
+     ],
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "Hence, our __focus should be on rationalise existing welfare schemes__ and improving their effectiveness.",
+     "p": 18
+    }
+   ],
+   "figs": [
+    {
+     "page": 16,
+     "kind": "diagram",
+     "caption": "A diagram showing the potential benefits of shifting to a UBI and replacing welfare schemes",
+     "labels": [
+      "Potential benefits of shifting to a UBI and replacing welfare schemes"
+     ],
+     "mermaid": null,
+     "file": "f/894d188b2cd17f9fd590.png",
+     "box": [
+      475,
+      125,
+      810,
+      247
+     ]
+    },
+    {
+     "page": 17,
+     "kind": "diagram",
+     "caption": "A diagram showing potential challenges of shifting to a UBI",
+     "labels": [
+      "Spending on non-essential items by households",
+      "Government also has other objectives under welfare schemes eg food production targets - can't be achieved by UBI.",
+      "Research shows that decision making in household is inequitable - men have greater say than women - spending on alcohol, drugs - non-merit goods.",
+      "Resource crunch - UBI for all would mean a much smaller amount per beneficiary - will lower impact.",
+      "Without targeting, welfare loses progressive character.",
+      "Potential challenges of shifting to a UBI"
+     ],
+     "mermaid": null,
+     "file": "f/03f7b3571b1f6a763685.png",
+     "box": [
+      355,
+      160,
+      858,
+      705
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "7",
+   "intro": true,
+   "conclusion": true,
+   "words": 207,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "welfare schemes",
+    "welfare",
+    "shouldn't be fully replaced",
+    "demerit subsidies",
+    "phased out/modified/replaced with cash",
+    "excess amount",
+    "cash transfers augmentation",
+    "focus should be on rationalise existing welfare schemes"
+   ]
+  },
+  {
+   "i": 7,
+   "q": "Q.8) Digital commerce is rapidly changing the way of doing business in the country, but its growth is beset with multiple challenges. Discussing the challenges, examine the role of Open Network Digital Commerce (ONDC) in addressing them.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 19,
+   "pages": [
+    19,
+    20
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Digital commerce refers to the use of digital platforms and technologies to connect buyers and sellers, and its impact can be felt in all spheres of economic activity.",
+     "p": 19
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "However, growth beset with multiple challenges",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Digital divide - rural and remote areas at disadvantage in digital age."
+     ],
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Low resource language speakers like Hindi, regional languages unable to access as most platforms digital dominated by English",
+      "__Unequal competition__ - between large players like Amazon and flipkart v/s MSMEs - lack of finance to invest, dependent on platforms.",
+      "Emergence of gig economy - has __worsened labor conditions__ eg swiggy, zomato, uber etc",
+      "__Data safety and privacy__ often compromised - 'Data is the new oil', especially in the world of digital commerce.",
+      "__Problem of data storage__ - requires infrastructure and massive energy requirements."
+     ],
+     "p": 20
+    }
+   ],
+   "figs": [
+    {
+     "page": 19,
+     "kind": "mindmap",
+     "caption": "How digital commerce is causing rapid changes in doing business",
+     "labels": [
+      "Directly connecting sellers and buyers",
+      "eg amazon and flipkart",
+      "Digitisation of entire supply chain - production, logistics, marketing",
+      "Digital trace",
+      "Transparency in revenue collection by government",
+      "Tapping international markets for local products",
+      "Opportunity for MSMEs and local businesses to expand footprint",
+      "Ease of payments and financial inclusion",
+      "eg - UPI"
+     ],
+     "mermaid": "graph TD\n    A[How digital commerce causing rapid changes in doing business] --> B[Directly connecting sellers and buyers]\n    B --> B1[eg amazon and flipkart]\n    A --> C[Digitisation of entire supply chain - production, logistics, marketing]\n    A --> D[Digital trace]\n    D --> D1[Transparency in revenue collection by government]\n    A --> E[Tapping international markets for local products]\n    A --> F[Opportunity for MSMEs and local businesses to expand footprint]\n    A --> G[Ease of payments and financial inclusion]\n    G --> G1[eg - UPI]",
+     "file": "f/0fa6efd966b2d86ef592.png",
+     "box": [
+      400,
+      105,
+      735,
+      705
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "8",
+   "intro": true,
+   "words": 124,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Unequal competition",
+    "worsened labor conditions",
+    "Data safety and privacy",
+    "Problem of data storage"
+   ]
+  },
+  {
+   "i": 8,
+   "q": "How ONDC can address these challenges",
+   "marks": null,
+   "limit": null,
+   "startPage": 20,
+   "pages": [
+    20,
+    21
+   ],
+   "blocks": [
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 20
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Creation of __open source platform for sellers__ - no longer dependent on Amazon, Flipkart (private sector) for reaching consumer."
+     ],
+     "p": 20
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "② Equal competition - private platforms have unequal competition - promote products which pay them fees, etc.",
+      "③ Data privacy standards since operation under the government.",
+      "④ Creation of content in __local languages__ to improve access."
+     ],
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "Hence __ONDC can help to mitigate__ the negative impacts on competition of digital commerce while __retaining its benefits__ for sellers to tap into a national market.",
+     "p": 21
+    }
+   ],
+   "figs": [
+    {
+     "page": 20,
+     "kind": "diagram",
+     "caption": "Heading for the next section",
+     "labels": [
+      "How ONDC can address these challenges"
+     ],
+     "mermaid": null,
+     "file": "f/4bf61dd1336266e2ebde.png",
+     "box": [
+      645,
+      185,
+      715,
+      695
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "8",
+   "conclusion": true,
+   "words": 75,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "open source platform for sellers",
+    "local languages",
+    "ONDC can help to mitigate",
+    "retaining its benefits"
+   ]
+  },
+  {
+   "i": 9,
+   "q": "Q.13) The economic reforms of 1991 marked a significant leap forward for India's economy, ushering in a new era of liberalization, privatization, and globalization; however, as India marches towards 'Viksit Bharat' (developed India), the need is felt for 'Reforms 2.0'. Comment.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 22,
+   "pages": [
+    22,
+    24
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "LPG reforms of 1991 have completely changed our __economic structure__ - from a __socialistic, state led model__ to a __private led, state facilitated model__.",
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "1991 reforms - __significant leap for Indian economy__:",
+     "p": 22
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "fastest growth period - 8% p.a between 2002-2008. currently we are world's fastest growing economy.",
+      "Service sector leapfrogged - 53% of GDP - India is world's 'backend office'.",
+      "Global integration :",
+      "- massive increase in FPI and FDI flows and 4th largest forex reserves.",
+      "- __rise in share of global trade__ - currently 2-3%."
+     ],
+     "p": 22
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Regulatory challenges :",
+      "A) __land__ - Multiple clearances, redtape, inspector raj, litigation and delay.",
+      "B) poor contract enforcement",
+      "C) __complex labor laws__ by both centre and state."
+     ],
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Innovation :",
+      "A) low levels of R&D spending (< 1% of GDP)",
+      "B) Reliance on external technology in key __emerging sectors__ like renewables, computing and AI, biotechnology."
+     ],
+     "p": 24
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 24
+    }
+   ],
+   "figs": [
+    {
+     "page": 24,
+     "kind": "flowchart",
+     "caption": "Way forward for economic reforms",
+     "labels": [
+      "way forward",
+      "infrastructure spend step up and reforms - as in recent budgets, eg - InvITs, REITs.",
+      "vocational training and improved policies - eg - NEP, PM Kaushal vikas yojana",
+      "Health spending increase - eg PM-JAY",
+      "R&D efforts eg - Anusandhan Research foundation (ARF)",
+      "regulatory simplification of land, labor laws and judicial reforms. eg - model land leasing law",
+      "Heme, saturation of such reforms can help us to transform into Viksit Bharat."
+     ],
+     "mermaid": "graph TD\n    A[way forward] --> B[infrastructure spend step up and reforms - as in recent budgets, eg - InvITs, REITs.]\n    A --> C[vocational training and improved policies - eg - NEP, PM Kaushal vikas yojana]\n    A --> D[Health spending increase - eg PM-JAY]\n    A --> E[R&D efforts eg - Anusandhan Research foundation (ARF)]\n    A --> F[regulatory simplification of land, labor laws and judicial reforms. eg - model land leasing law]\n    G[Heme, saturation of such reforms can help us to transform into Viksit Bharat.]",
+     "file": "f/7e527c838ca62b27063a.png",
+     "box": [
+      525,
+      130,
+      895,
+      775
+     ]
+    }
+   ],
+   "link": "gap",
+   "qno": "9",
+   "intro": true,
+   "conclusion": true,
+   "words": 131,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "economic structure",
+    "socialistic, state led model",
+    "private led, state facilitated model",
+    "significant leap for Indian economy",
+    "rise in share of global trade",
+    "land",
+    "complex labor laws",
+    "emerging sectors"
+   ]
+  },
+  {
+   "i": 10,
+   "q": "Q.10 Despite the recent rise in Female Labour Force Participation Rate (FLFPR), India has significant ground to cover in ensuring greater female participation in its labor force. Enumerating the reasons for low female labor force participation in the country, suggest remedial measures.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 25,
+   "pages": [
+    25,
+    26,
+    27
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "India's female LFPR has seen wide fluctuations with economic cycles - rising in a downturn and falling in recovery. Women have been treated as __reserve labor force__, hence demeaning it.",
+     "p": 25
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "Yet, lower than global Female LFPR of 47%.",
+     "p": 25
+    },
+    {
+     "k": "heading",
+     "text": "__Reasons behind India's low Female LFPR__:",
+     "p": 25
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Childhood conditioning of girls - to be primary __caregivers__ and __homemakers__ before career."
+     ],
+     "p": 25
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(2) __Early marriage__ and __childcare burden__ prevents women from obtaining higher education - '__mothery penalty__'",
+      "(3) __Poor working conditions__ for women:\n- assigned to lower value __contractual roles__\n- __discrimination__ in promotions.\n- absence of __childcare__ at offices (creche).\n- __Sexual harassment__ at workplace.",
+      "(4) Absence of suitable job opportunities\n- Many are __overqualified__ for the jobs being offered - substantiated by latest NCAER survey.",
+      "(5) __Patriarchy__ and __income effect__:\n- richer households - don't __permit__ their women to work.\n- poor households - treat women as supplementary income earners. Reason why __rural FLFPR > urban__."
+     ],
+     "p": 26
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "Improving political participation for ensuring gender sensitive policies and representation. eq: Nari shakti Adhiniyam bill, 2023 and 106 amendment act.",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "Wideranging social, political and economic changes are required to bring more women to work.",
+     "p": 27
+    }
+   ],
+   "figs": [
+    {
+     "page": 25,
+     "kind": "diagram",
+     "caption": "recent rise in female LFPR",
+     "labels": [
+      "recent rise in female LFPR",
+      "2017 - 22%",
+      "2023 - 38%"
+     ],
+     "mermaid": null,
+     "file": "f/034093a193b8104727f6.png",
+     "box": [
+      475,
+      127,
+      575,
+      530
+     ]
+    },
+    {
+     "page": 27,
+     "kind": "mindmap",
+     "caption": "Remedial measures for increasing female labour force participation",
+     "labels": [
+      "Remedial measures",
+      "Incentivising investment in girl's education - eq - Beti Bachao Beti Padhao",
+      "Policies to promote sharing of childcare between parents eq - paternal leave.",
+      "workplace faclities and policies",
+      "creche, ICDS.",
+      "diversity index for organisations.",
+      "implementation of POSH and setting up of Internal complaints committees."
+     ],
+     "mermaid": "graph TD\n    A[Remedial measures] --> B[Incentivising investment in girl's education - eq - Beti Bachao Beti Padhao]\n    A --> C[Policies to promote sharing of childcare between parents eq - paternal leave.]\n    A --> D[workplace faclities and policies]\n    D --> E[creche, ICDS.]\n    D --> F[diversity index for organisations.]\n    D --> G[implementation of POSH and setting up of Internal complaints committees.]",
+     "file": "f/8725f5569d417a0913fa.png",
+     "box": [
+      185,
+      83,
+      570,
+      675
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "10",
+   "intro": true,
+   "conclusion": true,
+   "words": 173,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "reserve labor force",
+    "Reasons behind India's low Female LFPR",
+    "caregivers",
+    "homemakers",
+    "Early marriage",
+    "childcare burden",
+    "mothery penalty",
+    "Poor working conditions",
+    "contractual roles",
+    "discrimination",
+    "childcare",
+    "Sexual harassment",
+    "overqualified",
+    "Patriarchy",
+    "income effect",
+    "permit",
+    "rural FLFPR > urban"
+   ]
+  }
+ ]
+}

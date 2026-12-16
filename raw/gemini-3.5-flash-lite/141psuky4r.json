@@ -1,0 +1,2553 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "141psuky4r",
+ "pages": {
+  "3": {
+   "ms": 3284,
+   "inTok": 1694,
+   "outTok": 230,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "With the rise in cybercrimes, for cybersecurity __Global ranking of India to be 7th__ has necessitated use of surveillance technologies to maintain law & order. However, it is a debatable issue."
+       },
+       {
+        "k": "heading",
+        "text": "Reasons for being debatable & questionable"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Against the rights based approach__ of Rawls invading right to privacy which is a __fundamental right__ (Article 21) by __K S Puttaswamy case__.",
+         "Reduces __autonomy__ of individual & puts them under constant scrutiny reducing individuality.",
+         "Misuse by government for own benefit"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 6493,
+   "inTok": 1727,
+   "outTok": 398,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "is unethical, reduces public trust and accountability __by selling of data to MNCS__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Security breaches into personal information data base__ → Against moral principles of __upholding rule of law & Responsibility__ (eg __Misuse of DPDP Act, 2023__)",
+         "__Giving way to crony capitalism__ → objectification of __personal data__ for profit making in garb of __surveillance__."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Hence, adiquate measures ensing transparency are necessary for ensuring __utilitarianism__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       643,
+       85,
+       874,
+       846
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the need for digital surveillance alongside safeguards",
+      "labels": [
+       "Need is also present",
+       "Tackle cyber threats such as digital arrest (Ankush Bahuguna case)",
+       "ensuring security, sovereignty & integrity of nation",
+       "upholding citizen protection"
+      ],
+      "mermaid": "graph TD;\nA[\"Need is also present\"] --> B[\"Tackle cyber threats such as digital arrest (Ankush Bahuguna case)\"];\nA --> C[\"ensuring security, sovereignty & integrity of nation\"];\nA --> D[\"upholding citizen protection\"];",
+      "file": {
+       "key": "f/ab6e1f3cc3becb8c0b3d.png",
+       "w": 710,
+       "h": 315,
+       "bytes": 17388
+      }
+     }
+    ]
+   }
+  },
+  "5": {
+   "ms": 10320,
+   "inTok": 1751,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"When a school door opens, a prison door closes\" - APJ Abdul Kalam. Hence, knowledge along with __intellectual ethics__ & __holistic development__ are prerequisite for true success."
+       },
+       {
+        "k": "heading",
+        "text": "Importance of ethics in education"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Ensuring __equity & equality of opportunity__ to all eg __mid day meals__, increasing attendance.",
+         "Ensuring upliftment of all in the society so that noone gets left behind. Eg __reservation for SC & ST in schools for education__.",
+         "Reduce prejudice & discrimination so development of fully functioning"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 14643,
+   "inTok": 1729,
+   "outTok": 301,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "being can take place through positive __self concept__ & __confidence development__."
+       },
+       {
+        "k": "para",
+        "text": "(4) Incorporation of __Nai Talim__ by __Mahatma Gandhi__ in education ie process of __learning by doing__."
+       },
+       {
+        "k": "para",
+        "text": "(5) __value education__ as bulwark of curriculum for sensitivity & evolving __common bonum__ (welfare all)"
+       },
+       {
+        "k": "heading",
+        "text": "Role of educational institution in values ⇒"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Role modelling by teachers__ → teaching respect to all students.",
+         "Building __emotional intelligence__ through team work and group activities.",
+         "__learning principles of Daridra Narayan__ ie service to mankind $\\boxed{\\rightarrow}$ __NSS__, Teach for India__ etc.__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, __education__ lays the foundation for human capital development achieving __SDG 4__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 16172,
+   "inTok": 1762,
+   "outTok": 432,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Persuasion__ refers to __verbal and non-__ __verbal method__ to guide the change in behaviour & attitude of an individual to one's one __own desirability__."
+       },
+       {
+        "k": "para",
+        "text": "Ex PM Modi persuading to participating in __Swacch Bharat Abhiyaan__"
+       },
+       {
+        "k": "heading",
+        "text": "Role of persuasion in changing attitude"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Bringing change in ABC components i.e. __emotional__, __Behaviour__ and __cognitive__.",
+         "Ex one persuaded to drive a car $\\rightarrow$ one feels good driving it, gets numeus and experiences comfort $\\rightarrow$ buys it"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Through__ introducing __cognitive dissonance__ persuasion brings attitude change -"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       564,
+       545,
+       693,
+       839
+      ],
+      "kind": "diagram",
+      "caption": "Venn diagram showing ABC model of attitude with affect, cognition, and behaviour",
+      "labels": [
+       "affect",
+       "cognition",
+       "Dehavio",
+       "Attitude"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f7f3f163e1707814e7e4.png",
+       "w": 285,
+       "h": 184,
+       "bytes": 3967
+      }
+     }
+    ]
+   }
+  },
+  "8": {
+   "ms": 18510,
+   "inTok": 1734,
+   "outTok": 391,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": \"4\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Eg __asking individual__ to sign pledges to quit smoking → cognitive load if doesnt follow → stops smoking.\"},\n      {\"k\": \"para\", \"text\": \"2) Use of __role models__ in social [illegible] observational learning Eg Amitabh's Bachan's __\"do boondh zindagi ki\"__ → positive attitude towards polio vaccine\"},\n      {\"k\": \"heading\", \"text\": \"Elements of effective persuasion.\"},\n      {\"k\": \"bullets\",\n       \"items\": [\n         \"__Ethos__ i.e. credibility of the persuador. Eg __Akshay Kumar__ to spread __awareness__ regarding menstrual hygiene\",\n         \"__Pathos__ :- __Emotional appeal__ to persuade Eg Insurance companies → __\"Zindagi ke sath bhi zindagi ke baad bhi\"__.\",\n         \"__Logos__ i.e. use of __logic__ to persuade Eg caste census data to bing reservation\",\n         \"__Receiver characteristics__: Age, gender etc\"\n       ]}\n    ],\n    \"role_first\": null,\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\"box\": [471, 650, 629, 831],\n    \"kind\": \"flowchart\",\n    \"caption\": \"Aristotle's persuasion elements\",\n    \"labels\": [\"ethos\", \"logos\", \"pathos\", \"Aristotle's persuarion\"],\n    \"mermaid\": \"graph TD;\\n  Ethos --> logos;\\n  Ethos --> pathos;\"\n   }\n]}\n```"
+  },
+  "9": {
+   "ms": 16867,
+   "inTok": 1753,
+   "outTok": 255,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Gandhiji's 7 sins propounds __Science__ without humanity & __knowledge__ without __morality__ as a sin. With less than 1% investment in R&D in India hence advocates for __increased__ ethical __investment__."
+       },
+       {
+        "k": "heading",
+        "text": "__Ethical concerns__ from __corporate__ __sponsorship__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Use as means of __crony capitalism__, to shirk away from __CSR__ responsibility and __diversion__ of profit margins.",
+         "__Corporate__ and __government__ nexus leads to __corruption__ & illegitimate money sources for sponsorship.",
+         "__Diversion__ of __tax__ __payers__ __money__ → misappropriation of funds. → erodes"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 19859,
+   "inTok": 1721,
+   "outTok": 326,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "transparency & accountability"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Used as means of __tax evasion__ $\\rightarrow$ against the __Kantian Duty of responsibility towards nation__.",
+         "Violation of __Social Contract__ with state when __black money__ used for funding. (__Thomas Hobbes__)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Measures to address these__ $\\rightarrow$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Background info & source of origin__ of money __being used for funding__",
+         "Implementing __code of ethics & code of__ conduct in __research institution__",
+         "__Multi-stakeholder approach__",
+         "__Ethics committee__ in organisation to curb inflow of illegitimate money.",
+         "Operationalisation of Anusandhan Reseach __Fund__ should be coupled with __audits__ & __third party__ checks to ensure transparency"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 16419,
+   "inTok": 1768,
+   "outTok": 333,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3a",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "APJ Abdul Kalam, our former president was a __visionary__ and individual of __high ethical__ & __integral values__."
+       },
+       {
+        "k": "para",
+        "text": "In the above quote, Mr. Kalam emphasizes on spirit of __giving__ to the society rather than taking from __the society__. One can not be content in __little__ & __definitely not content in too much__. The path to contentment lies in __serving__ the __mankind__ and __developing altruism__ to fight corruption."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       784,
+       76,
+       903,
+       804
+      ],
+      "kind": "flowchart",
+      "caption": "Reasons for corruption",
+      "labels": [
+       "Reasons for corruption",
+       "1 Materialism",
+       "2 Relative deprivation",
+       "3 Instant gratification."
+      ],
+      "mermaid": "graph TD;\n  A[\"Reasons for corruption\"] --> B[\"1 Materialism\"];\n  A --> C[\"2 Relative deprivation\"];\n  A --> D[\"3 Instant gratification.\"];",
+      "file": {
+       "key": "f/ce3861ae4cd9244e9d44.png",
+       "w": 680,
+       "h": 171,
+       "bytes": 7560
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 14652,
+   "inTok": 1737,
+   "outTok": 301,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3a",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "① __Greed for more more__ & failure __bring content in what we have__\nEg fast paced 21st century."
+       },
+       {
+        "k": "para",
+        "text": "② __Compassion__ which is the thief of joy by __Developed countries causing__ __environmental degradation for capital gain__"
+       },
+       {
+        "k": "para",
+        "text": "__Replacing greed with what can I give__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Developing __compassion__ & intellectual __altruism__ Eg charity drives, Teach for India mission.",
+         "② __external locus__ of control leads to deriving happiness in __serving__ than receiving Eg VISHWAMITRA India",
+         "③ __Emotional intelligence__ drives success not __materialism__ building success. Eg CSR responsibilities"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "\" APJ Abdul Kalam said, \"one must ask what they can do for the society & not __what society can do for them__\""
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 20040,
+   "inTok": 1744,
+   "outTok": 407,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1. b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Nelson Mandela, a globally recognised individual was a __freedom fighter__ fighting against Apartheid in Africa who despite facing 27 years of jails remained __resilient__."
+       },
+       {
+        "k": "para",
+        "text": "In the above quote, he describes development of __adversity quotient__ exemplifying need to show the ability to __bounce back__ even in difficult times."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       616,
+       73,
+       917,
+       814
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing reasons why glory lies in rising after failure",
+      "labels": [
+       "Glory does not lie in never failing",
+       "1) Necessary to fail to learn from one's mistakes Thomas Alva Edison's invention of light bulb",
+       "2) Teaches one patience and perseverance Rebuilding of Japan"
+      ],
+      "mermaid": "graph TD\n    A[\"Glory does not lie in never failing\"] --> B[\"1) Necessary to fail to learn from one's mistakes\\nThomas Alva Edison's invention of light bulb\"]\n    A --> C[\"2) Teaches one patience and perseverance\\nRebuilding of Japan\"]",
+      "file": {
+       "key": "f/244de9cbeb206d7b9a30.png",
+       "w": 692,
+       "h": 406,
+       "bytes": 18653
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 17459,
+   "inTok": 1717,
+   "outTok": 367,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "after __Nagasaki & Hiroshima__ bombing."
+       },
+       {
+        "k": "para",
+        "text": "3 Helps one to __achieve mastery__ rather than mere __ego satisfaction__."
+       },
+       {
+        "k": "para",
+        "text": "Eg Neeraj Chopra → Olympic gold medalliest after suffering from __depression & dyslexia__."
+       },
+       {
+        "k": "para",
+        "text": "4 Helps us to __learn & evolve__ from own mistakes through __retrospection__ and __introspection__."
+       },
+       {
+        "k": "para",
+        "text": "1. Only when we do not stop continuous pursuit, only then we achieve our goals"
+       },
+       {
+        "k": "para",
+        "text": "Eg Chandrayaan-3 __success__ after failure / 2nd"
+       },
+       {
+        "k": "para",
+        "text": "2. __Easy to give up__ but __difficult to stand & face adversity__."
+       },
+       {
+        "k": "para",
+        "text": "Eg __Arunima Sinha__ - Climbed __Mt Everest__ after losing leg."
+       },
+       {
+        "k": "para",
+        "text": "3 __Set an example__ for __others to__ __follow__"
+       },
+       {
+        "k": "para",
+        "text": "\"__Judge my success but not what I achieved but my how many times I fell and got back up again__\" — Nelson Mandela."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 18809,
+   "inTok": 1734,
+   "outTok": 243,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Sardar Patel__ was a freedom fighter known as the __\"Iron man of India\"__ for his __unwavering patriotic spirit__ and efforts to __unite India__ by fighting __colonial injustice__ & ensuing independence of India in __1947__."
+       },
+       {
+        "k": "para",
+        "text": "The quote above also emphasizes on standing up against __injustice__ & not turning a __blind eye__ due to fear of __being judged__ or conformity to social image or pressure."
+       },
+       {
+        "k": "heading",
+        "text": "Why goodness is an impediment"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "causes us to __comply__ & __become__ __obedient__ rather than raising voice against injustice → learned helplessness"
+        ]
+       }
+      ],
+      "role_last": null,
+      "role_first": "intro"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 20318,
+   "inTok": 1727,
+   "outTok": 597,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "by women facing domestic violence."
+       },
+       {
+        "k": "para",
+        "text": "② Unables us to do differentiate __between__ __right__ __&_wrong__ leading ethical fading. __Eg__ non-alignment of countries against terrorism through \"your terrorism\" approach."
+       },
+       {
+        "k": "para",
+        "text": "③ Perception of __being__ __inferior__ __&__weak prevents one from __raising__ __voice__."
+       },
+       {
+        "k": "para",
+        "text": "Eg Stereotype of discrimination against lower caste."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Zero tolerance policy against injustice Eg surgical strike by __India__ against __Pakistan__",
+         "② Following strategy of __offensive_defence__ Eg Realpoliks.",
+         "③ Setting an example to __not__ __let__ __injustice__ prevail."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "④ Justice should'nt be done but be seen to be done Eg Reservation for SC & STs."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       526,
+       91,
+       915,
+       816
+      ],
+      "kind": "flowchart",
+      "caption": "Fighting injustice with firm hand and its approaches",
+      "labels": [
+       "Fighting injustice with firm hand",
+       "① Zero tolerance policy against injustice Eg surgical strike by India against Pakistan",
+       "② Following strategy of offensive defence Eg Realpoliks.",
+       "③ Setting an example to not let injustice prevail."
+      ],
+      "mermaid": "graph TD\n    A[Fighting injustice with firm hand] --> B[\"① Zero tolerance policy <br/>against injustice Eg <br/>surgical strike by <br/>India against Pakistan\"]\n    A --> C[\"② Following strategy <br/>of offensive defence <br/>Eg Realpoliks.\"]\n    A --> D[\"③ Setting an example <br/>to not let <br/>injustice prevail.\"]",
+      "file": {
+       "key": "f/6d4e1e6fa32c5c3f42f4.png",
+       "w": 677,
+       "h": 518,
+       "bytes": 30179
+      }
+     }
+    ]
+   }
+  },
+  "17": {
+   "ms": 13717,
+   "inTok": 1747,
+   "outTok": 220,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4) a",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Conflict of interest__ refers to having to choose between two options presented to us presenting with favorable outcomes. However, one is for __personal gain__ and one is for __professional duty__."
+       },
+       {
+        "k": "heading",
+        "text": "Manifestation of conflict of interest in decision making"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Appointment of employees__ → Insider information on criterials [?criteria] → guide a friend to enable for the same or maintain __transparency__ in selection process",
+         "__Allocation of contracts__ → Based on merit or favouring a relative who helped you out too."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 13479,
+   "inTok": 1730,
+   "outTok": 329,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(3) __Insider trading__ for personal gains and profit motive rather than upholding business ethics"
+       },
+       {
+        "k": "para",
+        "text": "(4) Project completion & clearance $\\rightarrow$ clearance to give please senior officials for promotion or uphold morals to prevent cons ciente / conscienc"
+       },
+       {
+        "k": "para",
+        "text": "(3) __Taking a bribe__ or refusing a bribe."
+       },
+       {
+        "k": "heading",
+        "text": "__Minimizing conflict of Interest__ $\\rightarrow$"
+       },
+       {
+        "k": "para",
+        "text": "(1) Increasing __objectivity__ & __impartiality__ in decision making process $\\rightarrow$ increase role of e-governance"
+       },
+       {
+        "k": "para",
+        "text": "(2) __value education__ & __training__ in ethics during __induction process__"
+       },
+       {
+        "k": "para",
+        "text": "(3) performance based evaluation &"
+       },
+       {
+        "k": "para",
+        "text": "(4) __Sevottam model__ appraisals."
+       },
+       {
+        "k": "para",
+        "text": "Therefore public servants are the soul of a country & __ethics is its heartbeat__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 16611,
+   "inTok": 1745,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The recent case of __Sambal riots of 2024__ showcase the challenge presented due to __communalism__ & ethnic violence necessitating an approach of __Madhya Marg or Middle path (Buddhism)__."
+       },
+       {
+        "k": "heading",
+        "text": "Balancing pursuit of justice & reconciliation"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Objective__ & __impartial overview__ of the situation at hand understanding the __grass root level cause__.",
+         "Incorporateing __restorative__ & __rehabilitative justice__ over __retributive justice__ eg community service time.",
+         "__Increase sensitivity__ through __diversity training__ since childhood to __increase tolerance__ & patience."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 16048,
+   "inTok": 1725,
+   "outTok": 229,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Setting an example through __zero tolerance policy__ to ensure redressal of grievances through __cooperation, communication & collaboration__ in the future.",
+         "Promoting & educating regarding constitution principles of secularism & fundamental duties to imbibe spirit of \"Anekta mein ekta\".",
+         "__Emotional intelligence__ to increase contact between group to create __nationalist identity__ over regional & ethnic identity.",
+         "__Civic society & community engagement__ to ensure participatory democracy & ensuring __inclusivity__ for mutual respect.",
+         "Therefore, \"__injustice anywhere is a threat to justice everywhere__\" hence ensure __justice through samwad for samriddhi__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 17196,
+   "inTok": 1752,
+   "outTok": 452,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5 a",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Education__ is a doorway to opportunities, development & success necessitating a __student centric__ approach for __holistic__ __development__ $\\&$. NEP, 2020 bringing synthesis of \"3H's\" $\\rightarrow$ __head, heart & hand__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       472,
+       273,
+       892,
+       845
+      ],
+      "kind": "flowchart",
+      "caption": "Administrators managing academic issues and emotional & interpersonal dynamics",
+      "labels": [
+       "Administrators managing",
+       "Academic issues",
+       "Tailored curriculum",
+       "Teaching training",
+       "Role models",
+       "Building aptitude & attitude towards knowledge",
+       "Emotional & Interpersonal dynamics",
+       "Interpersonal relation & conflicts",
+       "Relation with peers",
+       "Psychological well being"
+      ],
+      "mermaid": "graph TD\n    Admin[\"Administrators managing\"] --> Acad[\"Academic issues\"]\n    Acad --> A1[\"Tailored curriculum\"]\n    Acad --> A2[\"Teaching training\"]\n    Acad --> A3[\"Role models\"]\n    Acad --> A4[\"Building aptitude & attitude towards knowledge\"]\n    Admin --> Emo[\"Emotional & Interpersonal dynamics\"]\n    Emo --> E1[\"Interpersonal relation & conflicts\"]\n    E1 --> E2[\"Relation with peers\"]\n    Emo --> E3[\"Psychological well being\"]",
+      "file": {
+       "key": "f/a1188e80deec7d8e6d10.png",
+       "w": 538,
+       "h": 559,
+       "bytes": 22079
+      }
+     }
+    ]
+   }
+  },
+  "22": {
+   "ms": 16303,
+   "inTok": 1730,
+   "outTok": 279,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Exam stress & anxiety.",
+         "__Building self worth & confidence__ through __unconditional positive regard__",
+         "__Curb practices of bullying & ragging__ which stamp on dignity of an individual"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Need for Emotionally Intelligent administrator in higher education"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Empathetic__ towards current needs and grievances of students. Dealing with cyber trolling & bullying.",
+         "__Intrinsically motivated__ to provide safe, healthy & conducive environment",
+         "Ensuring inclusion & __integration__ of psychologists for mental health & wellbeing",
+         "__Social awareness__ for adequate grievance redressal. Bharosa cell initiatives."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Harnessing demographic dividend through higher education is needed for transition to skill based economy by 2047"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 15581,
+   "inTok": 1762,
+   "outTok": 226,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1. b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __recent nuclear threats__ posed by Pakistan towards India, __Russia-Ukraine conflict__ pose a challenge of __moral disengagement__ & __ethical fading__. This leads to need to move towards __disarmament__."
+       },
+       {
+        "k": "heading",
+        "text": "__Ethical Consideration to pursue global disarmament__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Right to life__ to all individuals across the world & hence follows the principle of __Summum Bonum__ (kant)",
+         "Principle of __Matsyanyaya__, i.e. tyranny of majority should not [?subdue] the minority & __non__-"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 14471,
+   "inTok": 1725,
+   "outTok": 350,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"nuclear states demorged by Nuclear states.\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"learning through example of __transformational leadership__\",\n        \"__India's__ __No-first__ __use__ __policy__\",\n        \"__Means__ __should__ __justify__ __ends__ (__Mahatma__ __Gandhi__) not vice versa & hence destructive consequences are unethical. ends\",\n        \"__Treating__ humans as ____themselves__ and __not__ as __means__.\"\n      ]},\n      {\"k\": \"heading\", \"text\": \"Balancing by international community\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"following principles of __Jus__ __in__ __Bello__ and __Jus__ __in__ __Bellum__ i.e. war for __right__ __reasons__ & __right__ __methods__.\",\n        \"__Upholding__ __international__ agreements ____Geneva__ __convention__ & __NPT__\"\n      ]},\n      {\"k\": \"para\", \"text\": \"This is a __world__ __of__ __guided__ __missiles__ & __misguided__ __men__\" \" & new principles of Just war must be followed.\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": []}\n```"
+  },
+  "25": {
+   "ms": 19058,
+   "inTok": 1745,
+   "outTok": 391,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Probity__ refers to __upholding professional integrity and procedural uprightness__ across time & space :"
+       },
+       {
+        "k": "heading",
+        "text": "Probity needed for effective system of governance"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Ensures integrity__ in __thoughts and actions__\n__ex__ IAS Rajni Sekhri refusal to take bribe to change results of civil exams.",
+         "Ensures __impartial & objective__\n__decision__ of Allotment of contracts based\non merit.",
+         "Increases __people-centricity__ and\n__evidence based policy making__ for\nethical altruism. __ex__ Dr. Jitendra Soni"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       334,
+       581,
+       556,
+       842
+      ],
+      "kind": "diagram",
+      "caption": "Concentric circles showing relationship between Probity, Integrity and Honesty",
+      "labels": [
+       "Probity",
+       "Integrity",
+       "Honesty"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/193e287cb23121f5c8c3.png",
+       "w": 255,
+       "h": 304,
+       "bytes": 7382
+      }
+     }
+    ]
+   }
+  },
+  "26": {
+   "ms": 21965,
+   "inTok": 1730,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "provided electricity to 3600 schools in Rajasthan."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Helps uphold NOLAN COMMITTEE__ principles for __Good governance.__\nEg IAS Armstrong Pame built 100 km road from Tuensang to Tamenglong __crowdfunding exhibiting selflessness__",
+         "__Probity in socio-economic development__",
+         "__Helps in empathetic & compassionate decision making__ to promote __inclusivity__\nEg IAS Ram Kumar ate food cooked by widow to prove she is __not a witch__",
+         "__Builds social economic growth through__ __education, health & equal opportunity__\nEg IPS Shanthala A/a sent kids to __Anganwadi__ to check __quality of food__.",
+         "__Helps in infrastructure development__ to __facilitate growth.__ Eg IAS P Narahari installed __disabled friendly infrastructure.__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 19812,
+   "inTok": 1736,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1. b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"Whoeve controls the media, controls the mind :- Churchill. With 694 million __daily social media users__ it is necessary to ensure its responsible use to ensure __healthy development of children__ & prevent __moral fading__."
+       },
+       {
+        "k": "heading",
+        "text": "Nurturing responsible & informed social media use for children →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Imparting __value education__ & __sensitivity__ training to __ensure tolerance__ for different __sections__ of society on media e.g. LGBTQ+ community etc.",
+         "Increase __sense of self worth__ & build __confidence__ through __self esteem__ to reduce projection of __insecurity__ on others.",
+         "Prevention from __cyber trolling__ & __bullying__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 17295,
+   "inTok": 1716,
+   "outTok": 237,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Negative reinforcement__ through punishments showing unruly & unethical __social media__ behaviour\nEg: Time out & taking game privileges.",
+         "__Unconditional positive regard__ by parents, teachers & peers lead to __positive social learning__ & hence display ethical behaviour.",
+         "__Awareness generation__ regarding legal, moral & ethical __repercussion__ of kid's __actions__ through media, movies etc.",
+         "__Psychological interventions__ in schools to build trust & safe space in the community.",
+         "__Strict rules & regulation for safe__ social media use & parental controls, age limit\nAustralia's example / restricting social media ban by children below 16 can be incorporated."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 16972,
+   "inTok": 1756,
+   "outTok": 105,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "b) How can responsible and informed social media use be nurtured among children to make the internet a safer space for them?"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 15838,
+   "inTok": 1731,
+   "outTok": 289,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above case presents with the issue of __mafia-politician nexus__ & mining areas prevalent in regions of __Jharkhand__, Chhattisgarh, Odisha disturbing the __sovereignty & integrity__ of the state as well as the __nation__."
+       },
+       {
+        "k": "heading",
+        "text": "__Ethical issues involved__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) Threat to __Right to life__ (article 21) of the family as well as __Aarushi__.",
+         "(ii) Invasion of __Privacy__ and reduced __autonomy__ of the family & Aarushi.",
+         "(iii) Dissen [?Desecration] of __tribal rights__ & __social contract__ between _[illegible]_ [?goverment] and tribals.",
+         "(iv) Breach of __rule of law__ ie __MMDR Act__ → mandates mining through auctions of [?leases] by __government__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 15183,
+   "inTok": 1731,
+   "outTok": 288,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "against __professional ethics__ of the subordinate of Pallavi to indulge in collusion $\\rightarrow$ against __integrity__ & probity",
+         "__Moral disengagement__ by members of mafia and officials",
+         "__Crony capitalism__ use of unethical means to achieve __favourable ends__ (Machiavellensin)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "(b) options available to Aanish"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Options",
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "(1) use strong fist policy of immediate curb the mafia through media exposure & arrests.",
+          "(1) performing __ministerial__ duty\n(2) upholding __rule of__ law\n(3) __professional__ __ethics__",
+          "(1) Retaliation by __members of__ __mafia__\n(2) threat to __life of herself__ and family"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 18443,
+   "inTok": 1731,
+   "outTok": 308,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       94,
+       76,
+       921,
+       848
+      ],
+      "kind": "table",
+      "caption": "Options, ethical analysis and consequences for the IPS officer",
+      "labels": [
+       "Allow the illegal mining to continue",
+       "Save life, heresy of family → psychological relief",
+       "Acceptance of fellow employers",
+       "Crisis of conscience",
+       "Against Kantian duty & welfare approach",
+       "Inform the seniors regarding mafia, local community involvement & handling the nexus through collabor-, ation, communication & value education",
+       "no crisis of conscience",
+       "Utilitarianism ethical logic Kshema",
+       "Setting an example",
+       "Threat to life & privacy of family",
+       "Quit from the position",
+       "Ethical egoism",
+       "crisis of conscience",
+       "Against welfare approach",
+       "violating rule of law"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/275adb2172532367455c.png",
+       "w": 720,
+       "h": 1082,
+       "bytes": 62449
+      }
+     }
+    ]
+   }
+  },
+  "33": {
+   "ms": 14255,
+   "inTok": 1731,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(c) Aarushi would __adopt option 3__ because →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__would ensure__ following __professional ethics__ & duty by informing seniors & __gaining expert advice__ & suggestion (Kantian Duty).",
+         "__Ensure Rule of law__ is upheld by taking the __Justice Approach__ (John Rawls) & resume ruling under state control.",
+         "__Rehabilitation & punishment__ of the perpetrators & colluded officials.",
+         "Ensuring __faurian Bonjami__ i.e. choosing the lesser evil of punishing the mafias & personnel fr state autonomy.",
+         "__helps uphold professional integrity__ & probity & __set an example__ for __future officers__. (__Social learning__)."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 15188,
+   "inTok": 1774,
+   "outTok": 471,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(a) Ethical issues involved in SUMP:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Inter-generational Justice__: Compromising rich biodiversity and ecological wealth of future generations for present energy needs.",
+         "__Conservation vs Development__: Balancing the nation's energy security and economic growth with ecological preservation and environmental ethics.",
+         "__Rights of Indigenous Communities__: Threat of displacement, loss of cultural heritage, and disruption of subsistence-based livelihoods for local tribes.",
+         "__Distributive Justice__: Benefits (clean energy, economic growth) accrue nationally/regionally, while costs (displacement, ecological degradation) are borne locally.",
+         "__Geopolitical Ethics__: Managing trans-border water resources and regional control responsibly without causing international friction."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "(b) Priority between development and conservation:"
+       },
+       {
+        "k": "para",
+        "text": "Development and conservation are not mutually exclusive; rather, they are __co-constitutive__ for sustainable development (SDGs). However, in the context of SUMP, __conservation must take precedence__ initially due to the following reasons:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Irreversibility of Ecological Loss__: Biodiversity hotspots and endemic species once lost cannot be recreated through compensatory afforestation.",
+         "__Vulnerability of Indigenous People__: The ethical principle of __do no harm__ dictates protecting marginalized communities whose life is intertwined with nature.",
+         "__Climate Resilience__: Intact forests act as carbon sinks and natural buffers against disasters, safeguarding long-term developmental gains."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Way Forward__: Adopting __sustainable development paradigm__ through impact mitigation, transparent consultation, alternative energy sources (solar/wind), and robust rehabilitation before any irreversible action."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 14826,
+   "inTok": 1787,
+   "outTok": 204,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above case presents with the challenge of __economy v/s environment__ being faced due to development of upper siang Hydroelectric project on Brahmaputra river in state of Arunachal Pradesh."
+       },
+       {
+        "k": "heading",
+        "text": "__Ethical issues presented in the case__/"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Issue of __rights of tribal__ to lives and __livelihood__ which will be hampered due to displacement (rights based approach)",
+         "2. __Conservation challenges__ threatens rights to a __healthy environment__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 16610,
+   "inTok": 1740,
+   "outTok": 253,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3. __Social welfare__ being hampered due to __economic development__.",
+         "4. __Security, sovereignty & integrity__ of the nation is important ensured through energy security from hydroelectric project.",
+         "5. __Social contract__ __between citizens & state__ is hampered through demanding rehabilitation & relocation of rural.",
+         "6. __Rule of law__ mandates environment protection through EPA, 1972, and forest rights Act, 2006 and Biodiversity Act of 2002.",
+         "7. Violation of __Matsyanyaya__ i.e. __tyranny of majority prevailing over minority__.",
+         "8. Violation of principles of __Panchsheel for tribal rights__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 16511,
+   "inTok": 1740,
+   "outTok": 272,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(4) Development necessary for trickle down effect to benefit the last one standing (Gandhi's Talisman)."
+       },
+       {
+        "k": "heading",
+        "text": "Which showed value priority →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "If development given priority →",
+         "i) __Improve International standing__ through acheiving __Renewable energy__ targets of __Panchamrit__.",
+         "ii) __Improve autonomy__ - net energy imports to net __energy export__.",
+         "iii) __Welfare & upliftment__ of tribal community through __development__."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "If environment given priority",
+         "i) __Preservation & conservation__ principles are __uphield__.",
+         "ii) __Balance of people, profit, planet__ & __triple bottom line__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 16907,
+   "inTok": 1740,
+   "outTok": 301,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(iii) Conservation of right to life & livelihood & fauna & flora & tribals."
+       },
+       {
+        "k": "para",
+        "text": "∴ Priority should be given to finding a middle path between the two"
+       },
+       {
+        "k": "para",
+        "text": "1) __Margin of fusion__ → i.e multi-stakeholder approach including ministers, tribals and civic societies to frame best course of action."
+       },
+       {
+        "k": "para",
+        "text": "2) __Undervalue environmental & social impact assessment__ to understand consequences."
+       },
+       {
+        "k": "para",
+        "text": "3) protection of __ecosensitive zones__ & reforestation of equal number of trees which would be cut."
+       },
+       {
+        "k": "para",
+        "text": "4) Balancing national development with __margin__ of environmental development."
+       },
+       {
+        "k": "para",
+        "text": "5) Ensuring __rehabilitation & alternate livelihood__ till project completion."
+       },
+       {
+        "k": "para",
+        "text": "Principle access of benefit sharing must also be extended post project."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 85892,
+   "inTok": 1775,
+   "outTok": 127,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above case presents with dilemma of __transparency v/s secrecy__ presented deu to use of RTI applications along with cases of __misuse__ due to certain lacunals prevalent even afer 20 years"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 14334,
+   "inTok": 1742,
+   "outTok": 415,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of perception of __RTI Act, 2005__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "(a) Options available to Keerthi"
+       },
+       {
+        "k": "para",
+        "text": "__option 1__ : Disclose the contents of the application & information as asked in the application."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "(1) __uphold__ __transparency__ __&__ __accountability__.",
+          "(1) Strict scrutiny against the [illegible] of the _colleagues_"
+         ],
+         [
+          "(2) uphold the __right__ __to__ __information__ as a fundamental right. (__professional__ __duty__ - [?Vans])",
+          "(2) Use for personal gain instead of _public interest_ for extortion -> (means not justifying ends"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       190,
+       169,
+       368,
+       804
+      ],
+      "kind": "flowchart",
+      "caption": "Stakeholders in RTI case",
+      "labels": [
+       "Contractor",
+       "Keerthi",
+       "Stakeholders",
+       "Employees of the office",
+       "RTI applicant",
+       "citizens / nation"
+      ],
+      "mermaid": "graph TD\nStakeholders --> Contractor\nStakeholders --> Keerthi\nStakeholders --> Employees\nStakeholders --> RTI_Applicant\nStakeholders --> Citizens",
+      "file": {
+       "key": "f/9760f28c5ed2d616b1f5.png",
+       "w": 595,
+       "h": 247,
+       "bytes": 11471
+      }
+     }
+    ]
+   }
+  },
+  "41": {
+   "ms": 17736,
+   "inTok": 1720,
+   "outTok": 439,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Option (2)__ -> Do not disclose the information asked in the application."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Demerits",
+          "Merits"
+         ],
+         [
+          "(1) __conflict of interest__ between __professional__ __duty__ & __personal__ __morals__",
+          "(1) clears pressures and position in the institution"
+         ],
+         [
+          "(2) crisis of conscience.",
+          "(2) praise & approval __of employees__"
+         ],
+         [
+          "(3) __against integrity__ & __probity__ - erodes public trust",
+          "(3) __out of sight out__ __of mind__"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Option (3)__ -> Disclose the case to senior officials for expert opinionion & prevent misuse. Disclosure of __precise information__ which is __asked__ without disclosing all the extra details in the report."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "(1) __avoids conscience__ __crisis__",
+          "(1) __misuse of__ __disclosed informati__- __on to tarnish__ Keerthi's image."
+         ],
+         [
+          "(2) __Utilitarianism__ ."
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 15318,
+   "inTok": 1720,
+   "outTok": 336,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) upholding professional duty as a public __servant__.",
+         "(4) __Ensure citizen__ __centrility__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "4 Backlash faced from employees, contractors & public."
+       }
+      ],
+      "role_last": null,
+      "role_first": null
+     },
+     {
+      "starts": false,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The most appropriate for keerthi would be __option (3) because__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) Helps __ensure__ __transparency__ __in__ __the__ __governance structure__ as the norm of __secrecy__ as the __exception__.",
+         "(ii) __increasing__ __accountability__ __as__ __the__ servants of the public.",
+         "(iii) __Following__ __order__ __of__ __seniority__ so any nuisione can be handled by are __seniors__ & __prevent__ keerthi __being__ heckled by applicant.",
+         "(iv) Setting an example to the employees"
+        ]
+       }
+      ],
+      "role_last": null,
+      "role_first": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 33453,
+   "inTok": 1720,
+   "outTok": 272,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "to __indulge__ in __ethical behaviour__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Take__ __responsibility__ for one's actions and __decisions__ builds public trust (__trusteeship__).",
+         "In line with cardinal traits of __Plato__ __Prudence__ & __Temperance__ to ensure __justice__.",
+         "__Take__ __care__ __of__ __means__, end will take __care__ of themselves (Gandhiji) $\\rightarrow$ preparation for __consequences__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence, __ethical__ & __sound__ __decision__ __making__ is necessary to uphold __moral__ __principles__ & __good__ __governance__ & ensuring __Bentham's__ __felicific__ __calculi__ ie. __welfare__ __for__ __all__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 33908,
+   "inTok": 1755,
+   "outTok": 896,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__option 2__ To issue a formal memo seeking explanation & warning for future.",
+         "__option 3__ Disciplinary inquiry against Keerthie as per service rules for insubordination & misconduct."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Best Course of Action:"
+       },
+       {
+        "k": "para",
+        "text": "Option 2 is best because:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It upholds __organizational justice__ (audi alteram partem).",
+         "Maintains __discipline__ while giving scope for correction.",
+         "Balances accountability with empathy, avoiding overreaction."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, strict adherence to __rule of law__ and __proportionality__ is vital in resolving such administrative dilemmas."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     },
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(a)"
+       },
+       {
+        "k": "para",
+        "text": "Ethical concerns associated with littering at tourist destinations:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Tragedy of Commons:__ Public spaces treated as 'no one's property' leading to degradation.",
+         "__Inter-generational equity:__ Destroying pristine ecosystems for future generations.",
+         "__Lack of Civic Virtue:__ Ignoring basic duties (fundamental duties under Art 51A(g)).",
+         "__Commercialization vs. Conservation:__ Exploiting nature for leisure without responsibility.",
+         "__Apathy towards local livelihoods:__ Affecting tourism-dependent economies."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "(b)"
+       },
+       {
+        "k": "para",
+        "text": "Integrating ethical tourism into policies:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Behavioral Nudges (Nudge Theory):__ Using signages, art, and dustbins at accessible distances.",
+         "__Carrot and Stick Approach:__ Heavy penalties for littering (__deterrence__) coupled with incentives for eco-friendly behavior.",
+         "__Community-Based Tourism:__ Involving locals as custodians of environment (e.g. Eco-Task Force).",
+         "__Carrying Capacity Assessment:__ Regulating tourist influx in fragile ecosystems (e.g. Himalayas, Western Ghats).",
+         "__Educational Curriculum:__ Instilling environmental ethics from school level."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "(c)"
+       },
+       {
+        "k": "para",
+        "text": "Balancing environmental responsibility and individual rights requires a harmonious construction of both:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Right to Clean Environment vs. Individual Liberty:__ Article 21 includes right to clean environment. Thus, individual freedom ends where public harm begins.",
+         "__Proportionality in Enforcement:__",
+         "Civil society intervention should be polite, not aggressive (avoiding moral policing).",
+         "Public shaming/viral videos violate privacy; instead, report to legal authorities.",
+         "__State's Role:__ Infrastructure creation (dustbins, waste mgmt) must precede strict penalization.",
+         "__Collective Conscience:__ Transitioning from 'enforced compliance' to 'voluntary responsibility' through campaigns like __Swachh Bharat__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, balance lies in respecting privacy while ensuring that the __greater good__ of environmental preservation is not compromised by libertarian excess."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 27240,
+   "inTok": 1726,
+   "outTok": 282,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above case presents with the resin __[?crisis]__ of ____civic consciousness__ & __environment__ __conservation____ being challenged through unsustainable __tourist activity__ & the rights of tourists to travel to any part of the country freely (Artic[l]e 19)."
+       },
+       {
+        "k": "heading",
+        "text": "(a) __Ethical concerns__ with tourists litering"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __Against welfarist approach__ of __environmental conservation__ in __DPSPs__ for protection.",
+         "2. __Infringes__ on __rights of locals__ to a __healthy and clean environment__ (against __inter-justice & Rights base__)",
+         "3. __Reduced moral consciousness__ of __the tourists__ towards __civic conscious behaviour__.",
+         "4. __Arousal / ego clash__, anger & conflict"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 1994,
+   "inTok": 1726,
+   "outTok": 272,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "between locals & tourists lead to __social__ __harmony__ & breeds intolerance."
+       },
+       {
+        "k": "para",
+        "text": "⑤ Anger & violence by locals violates principles of __Ahinsa__ (Jainism)"
+       },
+       {
+        "k": "para",
+        "text": "__⑥ persistence of conservation v/s__ __independum conflict__"
+       },
+       {
+        "k": "heading",
+        "text": "(b) Integrating ethical tourist practices in policies"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Pines & __negative news for arrest__ in displaying __civic unconscious behaviour__",
+         "② awareness & __information about__ __the tourist__ place made pre-available to tourists to undust and culture of values & integrate the same.",
+         "③ imposition of a __tourism cess__ in eco-fragile areas on entering.",
+         "④ adequate infrastructure development"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 6685,
+   "inTok": 1726,
+   "outTok": 297,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "promoting __ethical practices__ $\\mapsto$ Dustbins and disposal bins."
+       },
+       {
+        "k": "para",
+        "text": "② local people awareness generation among __tourists__ $\\mapsto$ ex NMSHE mission"
+       },
+       {
+        "k": "para",
+        "text": "(ii) sublicinal perception through placands- posters & banners to create cognitive dissonance in __changing behavoiur__."
+       },
+       {
+        "k": "para",
+        "text": "(iii) __positive reinforcement__ for adequate behavoir $\\mapsto$ cash for trash initiative in __Andhra Pradesh__."
+       },
+       {
+        "k": "para",
+        "text": "(iiii) __Observation learning__ across the tourist __places__ $\\rightarrow$ sensitising individerals to rights / others (__Sheelam Param Bhushram_, understanding character is virtue)."
+       },
+       {
+        "k": "heading",
+        "text": "(c) __Course of Action balancing environmental responsibility & rights__."
+       },
+       {
+        "k": "para",
+        "text": "① __linking environment responsibility__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 8595,
+   "inTok": 1726,
+   "outTok": 310,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "to achievement of __rights__ of an __individual__ $\\rightarrow$ Right to healthy & clean environment is a fundamental right (__Article 21__)."
+       },
+       {
+        "k": "para",
+        "text": "2. __Socialisation__ from childhood $\\rightarrow$ leads to inculcation of __habits__ in adulthood \n $\\rightarrow$ Eco-clubs etc."
+       },
+       {
+        "k": "para",
+        "text": "3. Training of __tourists__ before entering tourist sights & __responsible__ __behaviour__ \n $\\rightarrow$ No littering, low noise etc."
+       },
+       {
+        "k": "para",
+        "text": "4. Develop __respect__ to __different__ __environmental__ __practices__ through social learning $\\rightarrow$ Local shadows ie local people guiding tourists."
+       },
+       {
+        "k": "para",
+        "text": "5. Use of __media__ & __music__ to integrate & understand the need to maintain balance (__golden mean of Aristotle__)."
+       },
+       {
+        "k": "para",
+        "text": "Therefore, exercise of one's rights should not impinge on another's."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 8456,
+   "inTok": 1767,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 12294,
+   "inTok": 1736,
+   "outTok": 264,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(a) __Ethical issues__ presented with the case"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Lack of __gender sensitivity__ in __work place__ lead to __stereotyping__ & __discriminatary remarks__.",
+         "2. __Professonal duty__ to __complete the task given on time__.",
+         "3. __Moral disengagement__ by Karan for __smale remarks__ presenting with __intolerance__.",
+         "4. __Maintaining cooperation__ & __coordination__ in the team __while ensuring conducive work cultime__.",
+         "5. __Dominance of gender roles__ __seen__ as __being act as a incident__.",
+         "6. __Absence of patience__, __tolerance__ & __compassion towards employees__ & __fellow colleagues__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 14486,
+   "inTok": 1736,
+   "outTok": 272,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "a) __Inadequate frustration & anger management__"
+       },
+       {
+        "k": "heading",
+        "text": "b) __How to deal with the given situation?__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Individually__ talk to __members of the team to understand the__ __grievances__",
+         "__Suspending__ Karan __for a time period__ with __assigning work from home__ along with __compulsory value & gender__ __sensitivity training__ along side.",
+         "__Advocating__ for __contractual__ & __temporary__ employment to hasten __the completion of project on time__.",
+         "__Introducing__ __stress management__ and __relaxation periods__ throughout __the day to manage__ __work load__.",
+         "__Redistribution__ of the __workload__ to __ensure equity & equality__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 13944,
+   "inTok": 1736,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__(i)__ Introduce a __sensitivity training__ __project__ programme to be initiated post project completion for healthy work environment.",
+         "__(ii)__ Build female friendly infrastructure in work space\n→ Breastfeeding rooms & creche facilities.",
+         "__(c)__ __Challenges faced by women at work space__",
+         "1. __Gender discrimination__ & smile [?] & __subtle stereotyping__",
+         "2. __Dual burden__ of work & homecare and housework",
+         "3. lack of __sensitivity__ among men regarding gender __differences__",
+         "4. Presents with reasons for lower female employment ratio among India (only __38%__)\n"
+        ]
+       },
+       {
+        "k": "para",
+        "text": ""
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 15063,
+   "inTok": 1736,
+   "outTok": 261,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Inadequate female friendly infrastructure __&__ creche facilities.",
+         "__poor work culture & lack of__ __P[?u]chsimity__ [illegible] increased harassment"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Dealing with challenges"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Value education__ & training of employees and employers",
+         "__Inclusive__ infrastructure __&__ female washrooms, creche etc.",
+         "Establish __women complaints__ __committee__ & grievance redressal arena",
+         "practicing & preaching equality by seniors by setting an example through the same __&__ remove glass ceiling."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Proactive approach towards women in work place is necessary for SDG⑤ __& gender equality__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 13029,
+   "inTok": 1776,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "55": {
+   "ms": 16391,
+   "inTok": 1733,
+   "outTok": 262,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The following case provides with the __realities of corporate-politics & bureaucracy nexus in ensuring corruption__ & overlooking__ infrastructural deficits for personal gain__."
+       },
+       {
+        "k": "heading",
+        "text": "(a) __Ethical issues__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) __Against the public welfare__ as __structural deficits can cause loss of life (social contract - Hobbes)__.",
+         "(ii) __Adherence to orders__ given in __hierarchy based order__ would __show dissent__ & lead to __professional gain & benefit__ → __but lead to __crisis of conscience__.",
+         "(iii) focus on __materialistic gain__ i.e. __unethical means__ to justify the end.",
+         "(iv) __Politics__ without __ethics & responsibility__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "56": {
+   "ms": 17316,
+   "inTok": 1733,
+   "outTok": 288,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "is one of the aim of gandhi."
+       },
+       {
+        "k": "para",
+        "text": "(v) Against Justice & morals → leading to __destruction of morals & ethics__."
+       },
+       {
+        "k": "heading",
+        "text": "__(b) Options available to Prateek__"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Options",
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "1. Continue with the project.",
+          "1. timely completion\n2. Please politician, seniors & contractors",
+          "1. crisis of __conscience__\n2. Against __Kantian Duty__"
+         ],
+         [
+          "2. Repose the issues in the media & __expos the nexus__.",
+          "1. prevent crisis of conscience\n2. Ensure __Transparency & Accountab-ility__",
+          "1. reduce public trust in government administration\n2. Sets a wrong __precedue__ → increase backlash"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "57": {
+   "ms": 19167,
+   "inTok": 1733,
+   "outTok": 390,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "(3) Stop the __clearance__ for __inauguration__ __citing__ defects __in__ the project.\n& __communicate__ __with__ __all__ __stakeholders__ __about__ __reper-__ __cussion__",
+          "(1) __uphold__ __rights__ __of__ __public__.\n(2) __prevent__ __crisis__ __of__ __conoscience__.\n(3) __Rights__ __based__ __approach__",
+          "(1) __delay__ __in__ __project__\n(2) __repurcusions__ __faced__ __through__ __backlash__ __by__ __political__ __[?party]__."
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "(c) Prateek should adopt option (3) →\n__BECAUSE__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. 3C approach __of__ __communication__, __cooperation__ __&__ __coordination__ __is__ __necessary__ __to__ __ensure__ __public__ __welfare__.",
+         "2. __Ensure__ __maximum__ __benefit__ __for__ __maximum__ __people__",
+         "3. __uphold__ __probity__ __through__ __integrity__ __and__ __procedural__ __righteousness__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "58": {
+   "ms": 19534,
+   "inTok": 1733,
+   "outTok": 206,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Veil of Ignorance__ → ensuring __objectivity__ in decision __making__ process",
+         "__citizen centric administration__ to increase public trust & set prudent for good governance",
+         "__clearance for project given only__ when __all safeguards__ & __prerequisite met__ → Ensure __sevatam model__ of effective __service delivery__",
+         "__facing repercussions__ show __resilience__ & __determination__ to do __the right thing__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, governance requires synthesis & __ethicality__ & __egalitry__ of __integrity__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "59": {
+   "ms": 17870,
+   "inTok": 1733,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "60": {
+   "ms": 16777,
+   "inTok": 1733,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "61": {
+   "ms": 13467,
+   "inTok": 1733,
+   "outTok": 15,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "62": {
+   "ms": 18278,
+   "inTok": 1733,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

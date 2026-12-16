@@ -1,0 +1,2309 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "2b8gt8xc1o",
+ "pages": {
+  "5": {
+   "ms": 3784,
+   "inTok": 1696,
+   "outTok": 255,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recently WEF Risks Report has mentioned inter-state disputes as one of top 10 risks for India. Recent border disputes related to __Belgaum__ (Maharashtra v/s Karnataka) or demand for inclusion of __Chandigarh__ to Punjab or perennial issue of __Cauvery dispute__ are examples of persistent issues."
+       },
+       {
+        "k": "para",
+        "text": "__Deaths across Assam - Mizoram border__ last year show extreme cases."
+       },
+       {
+        "k": "heading",
+        "text": "Constitutional framework"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Article 3__ provides the Union Government to readjust boundaries",
+         "__Independent supreme Court__ has original jurisdiction for state-state disputes (except water disputes)",
+         "Parliament to create law for inter state river disputes"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 7317,
+   "inTok": 1713,
+   "outTok": 337,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Article 263 provides for Inter-state Council",
+         "Article 355 mandates Center to protect states (role of MHA)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Legal framework__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1956 __legislation__ for linguistic creation of states",
+         "set up of committees like __Mahajan__ Committee (for Belgaum issue)",
+         "River Board Authority Act and Dispute Act for creation of tribunals",
+         "Zonal Councils Act"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Challenges__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __Political__ → misuse for vote bank politics",
+         "↳ fanning regionalism & son of soil policy",
+         "2. __Historical__ → artificial boundaries created by Britishers",
+         "↳ divide & rule British policy",
+         "3. Limitations of __Supreme Court__ to deal with technical matter",
+         "4. Lack of __cooperative federalism__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus disputes should be amicably resolved. Home Affairs can play a proactive role."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 10442,
+   "inTok": 1772,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recently, Government announced __revival of Article 263__ to create Inter-state Council (also recommended by several Commissions like Sarkarial Commission)."
+       },
+       {
+        "k": "heading",
+        "text": "Promote vertical coordination"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Inter-state council will be led by Prime Minister with presence of Home Minister and another Union Ministers and chief Ministers of each state. This creates platform for raising federal concerns",
+         "It can be used for suggestions on laws of concurrent list subjects (list III)",
+         "Contentious issues like __CBI jurisdiction__, BSF enforcement (beyond 50kms), IAS cadre rules can be discussed here"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 16648,
+   "inTok": 1719,
+   "outTok": 263,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Challenges of fiscal federalism__ and demand of grants be raised here",
+         "__Governor appointment__ can be done with __bi-partisan consensus__",
+         "Pending state laws/bills be approved (Eg: NEET bill in TN)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Horizontal coordination"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Inter-state disputes including boundary & river disputes be addressed with mediation of others",
+         "__Asymmetric federalism__ concerns be addressed",
+         "Regionalism can be prevented with __common mobility regime__ (facilitate migrant movement Eg: Bihar migrants in Tamil Nadu)."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "263 should be thus made a __permanent body with Permanent Secretariat (independent)__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 16211,
+   "inTok": 1736,
+   "outTok": 211,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recently, we celebrated __100 years__ of Public Accounts Committee - which is an __important financial Parliamentary Committee__. It's responsible to Lok Sabha but has members from both houses."
+       },
+       {
+        "k": "heading",
+        "text": "Key functions"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It studies the __CAG__ reports",
+         "It analyses the __expenditure__ of both Union Government and Public sector units (PSUs)",
+         "It checks for __receipts__ of government",
+         "It highlights any __mismatch__ of expenses as mandated by the Parliament under budget session"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 16231,
+   "inTok": 1718,
+   "outTok": 248,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Further reforms required"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "There should be dedicated __Parliament__ session to discuss report of PAC",
+         "__Recommendations__ of PAC could be made binding with a resolution is passed to that effect.",
+         "__CAG__ should be appointed by PAC and made answerable to it only to avoid delays in publishing reports",
+         "Provide more legal, __technical experts__ to PAC to assit MPs in studying financial accounts (eg: support of ICAI)",
+         "CAG should ensure that all reports are ready in timebound manner and available in easy-luid manner."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "These changes will ensure further effectiveness of PAC and make important reform towards making __accountability__ paramount role of Parliament"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 18158,
+   "inTok": 1763,
+   "outTok": 206,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "15th Finance Commission under __Article 280__ in guidance of __Mr N.K. Singh__ gave several recommendations including for grants to ULBS."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Tied Grants__ → these grants to be provided only if ULBS take recommendations of 15th finance commission and states make more devolution",
+         "__Untied Grants__ → these grants to be provide irrespectively to ULBS. However, their __quantum__ is reduced.",
+         "General recommendations that state finance commissions should be set up in time"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 15838,
+   "inTok": 1724,
+   "outTok": 279,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Revitalize ULBs"
+       },
+       {
+        "k": "heading",
+        "text": "Positives"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It will nudge the state governments towards reforming the ULBs which play important role in localization of SDGs",
+         "It will bring more devolution of funds, functions & functionaries (3Fs noted by Aiyyar Committee)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Negatives"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It will make ULBs __more dependent__ on state government",
+         "Their own source of revenue is alleady low (RBI report) and thus add fiscal pressure"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "overall measure is positive but it's __not sufficient__ as there is need for __holistic reforms__ as noted by 2nd ARC."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 15660,
+   "inTok": 1754,
+   "outTok": 330,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recent incidents of expulsion of remarks and inclusion of words as __unparliamentary__ has led to debate between __Article 19(1)(a)__ and __Article 105__."
+       },
+       {
+        "k": "heading",
+        "text": "Key Differences"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Freedom of Speech & Expression",
+          "Parliamentary Previleges"
+         ],
+         [
+          "19(1)(a) and restrictions under 19(2)",
+          "Article 105 (and subject to conventions)"
+         ],
+         [
+          "Available to __all citizens__",
+          "Available only to MPs (and Attorney General) inside floor of house"
+         ],
+         [
+          "Restricted by Article 19(2)",
+          "Restricted by Rules & Conduct of House & Conventions"
+         ],
+         [
+          "May approach Supreme Court (Article 32)",
+          "NO remedy available"
+         ]
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       435,
+       100,
+       985,
+       935
+      ],
+      "kind": "table",
+      "caption": "Comparison between Freedom of Speech and Parliamentary Privileges",
+      "labels": [
+       "Freedom of Speech & Expression",
+       "Parliamentary Previleges"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d5ffe8e971d9a4c69623.png",
+       "w": 638,
+       "h": 683,
+       "bytes": 54269
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 16034,
+   "inTok": 1714,
+   "outTok": 235,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "multiple and varied interpretation of \"reasonable\" restrictions and vastness due to __defamation__, __security__, friendly relations clause",
+         "clear guidelines of unparliamentary words",
+         "Previleges Committee can enquire into breach"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Balance"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "MPs are representative of people, they should both raise issues of common people but also maintain decorum",
+         "MPs act as __role model__ for people, breach of privileges and unparliamentary language create wrong message",
+         "overall __constitutional morality__ be upheld"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "This will help in smooth functioning of parliament which saw less than 40% productivity in Monsoon session"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 17690,
+   "inTok": 1747,
+   "outTok": 203,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Civil society organizations are __non-state__, non-market arm of governance facilitating service delivery."
+       },
+       {
+        "k": "heading",
+        "text": "Challenges in resource mobilization"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Lack of awareness and sense of duty among local citizens",
+         "Apathy towards common issues",
+         "Trust deficit with CSOs",
+         "Lack of actionable agenda and outcome of CSO prevent common participation",
+         "People would want to donate to a particular cause (Eg: nearby temple or mosque) and hence don't have enough resources left"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 16097,
+   "inTok": 1711,
+   "outTok": 266,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Challenges in CSR mobilization"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Poor __accounts management__",
+         "__Lack of personnel__ to reach out for CSR funds",
+         "Lack transparency & accountability",
+         "local NGOs may not be proficient with __English__ or technology to connect with big corporate houses",
+         "Placement effect of CSR (limited to few regions)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Measures"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Adopt __Injeti Srinivas committee report__ recommendations",
+         "Have __social stock Exchange__",
+         "Provide training & __accountability__ practies",
+         "Use online portals (like __DARPAN__)",
+         "More awareness amay citizens about their constructive work (Eg: social media, local news)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 17199,
+   "inTok": 1761,
+   "outTok": 389,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "NITI Aayog which has replaced Planning Commission publishes MPI index though there has not been any study based on consumption pattean (eg: Rangarajan, Tendulkar Committee)"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "It is designed based on __MPI index by UNDP and OPHI__. Honener 2 more indicaters are added which"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       100,
+       815,
+       945
+      ],
+      "kind": "flowchart",
+      "caption": "Methodology of MPI",
+      "labels": [
+       "MPI",
+       "Health",
+       "Education",
+       "Services Access",
+       "1/3",
+       "1/3",
+       "1/3",
+       "1/6",
+       "1/6",
+       "Nutrition & child mortality",
+       "Maternal Mortality",
+       "literacy rate & years of schooling",
+       "access to services (like sanitation, cooking fuel, bank account)"
+      ],
+      "mermaid": "graph TD; MPI --> Health; MPI --> Education; MPI --> ServicesAccess; Health --> 1/3; Education --> 1/3; ServicesAccess --> 1/3; 1/3 --> Nutrition&childmortality; 1/3 --> MaternalMortality; 1/3 --> literacyrate&yearsofschooling; 1/3 --> accesstoservices(likesanitation,cookingfuel,bankaccount);",
+      "file": {
+       "key": "f/935b7c4b6ec0a5fd4a5c.png",
+       "w": 661,
+       "h": 429,
+       "bytes": 34896
+      }
+     }
+    ]
+   }
+  },
+  "18": {
+   "ms": 17525,
+   "inTok": 1730,
+   "outTok": 298,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "are __access to bank accounts and__\n__maternal mortality__."
+       },
+       {
+        "k": "heading",
+        "text": "Significance"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Positive role \\u2192 analyse poverty beyond\naccess to food, clothing,\nshelter",
+         "compare states performances\n(competitive federalism)",
+         "use NFHS data which is\nperiodically available"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Challenge\n\\u2192 it is not substitute for holistic\nassessment based on consumption\nexpenditure (poverty line calculation)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "As per recent report, __415mn__ exited\npoverty between 2004-05 to 2019-21.\nHowever, given __COVID__ challenge government\nshould constitute a __committee__ for\nholistic study"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 15076,
+   "inTok": 1748,
+   "outTok": 257,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recent Rajasthan Government legislation on right to health that put the issue on national fora for debate."
+       },
+       {
+        "k": "heading",
+        "text": "Provisions for Right to Health"
+       },
+       {
+        "k": "heading",
+        "text": "Constitutional"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Article 21: Right to life includes right to health",
+         "Article 38: justice including social & economic",
+         "Article 46: states to ensure welfare of weaker sections",
+         "Article 47: Promote health & ban intoxicating substances"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Legal → Rajasthan Government legislation",
+         "Intl. Commitment → SDG 3",
+         "→ Universal Declaration of Human Rights",
+         "→ part of WHO"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 16416,
+   "inTok": 1726,
+   "outTok": 309,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Lack of explicit recognition__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__fiscal constraint__ to provide universal healthcare",
+         "challenge of __including all diseases__ like non-communicable diseases like diabetes, cancer etc",
+         "Lack of __infrastructure development__ (especially in rural & tier 3- tier 4 areas)",
+         "Counter movement by private sector (lobbying & vested interests)",
+         "Ever __increasing burden__ with new diseases (eg: zoonotic diseases)",
+         "Lack of __commensurate medical seats__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Way Ahead__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Develop insurance policies (Bima Trinity) especially for Missing Middle",
+         "Overcome challenges of PM-JAY (as noted by CAG)",
+         "Use __PPP model__ for attracting private investment"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "This will help to inch a step closer to right to health."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 79051,
+   "inTok": 1739,
+   "outTok": 259,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recently held BRICS Summit in Johannesburg has been hailed as revolutionary with consensus on several issues, as noted in declaration."
+       },
+       {
+        "k": "heading",
+        "text": "Meaningful cooperation"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Reform multilateral institutions like MDBs (Eg: New Development Bank has equity principle)",
+         "CRA (reserve assets) is call for IMF quota reforms",
+         "Cooperation on __startups__, __MSMEs__ and key economic challenges",
+         "Leverage __cultural diplomacy__",
+         "Move to __de-dollarization__ with bilateral currency trade"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Counter Argument"
+       },
+       {
+        "k": "para",
+        "text": "overall success is slow except for NDB & CRA. Many view it as Anti-west coalition."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 16038,
+   "inTok": 1716,
+   "outTok": 244,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Bilateral relationship"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Recent example of different statements by Indian & Chinese governments on talks at highest level show limitation of BRICS",
+         "India-China faces __complex regional challenges with active border dispute__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__However__, it still provides a platform for dialogue and diplomacy. And something is better than nothing. Convergence on common interests like voice of global south is a step in right direction and can be used to solve bilateral issues, which is anyways a __long complex process involving many stakeholders__ (Eg: Army)"
+       },
+       {
+        "k": "para",
+        "text": "__BRICS+6__ is step in right direction to further have more voices for multilateral cooperation."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 16874,
+   "inTok": 1765,
+   "outTok": 347,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Government of India has given notice under provision for mutual consideration of IWT 1962."
+       },
+       {
+        "k": "heading",
+        "text": "Current Mechanism"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "3 western rivers : Indus, Jhelum, Chenab (used by Pakistan)",
+         "3 eastern rivers : Ravi, Beas, Sutlej (used by India)",
+         "But India can use western rivers for non-consumption purpose and bulding run of river project",
+         "Dispute resolution (stepped)"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "However, Pakistan has __violated__ the mechanism & __simultaneously__ appointed 2 resolution mechanisms."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       775,
+       250,
+       825,
+       875
+      ],
+      "kind": "flowchart",
+      "caption": "Dispute resolution mechanism steps",
+      "labels": [
+       "IWT mutual resolution",
+       "Neutral Expert",
+       "Arbitrator (PLA)"
+      ],
+      "mermaid": "graph LR\nA[IWT mutual resolution] --> B[Neutral Expert] --> C[Arbitrator (PLA)]",
+      "file": {
+       "key": "f/435f7bea84901b334b78.png",
+       "w": 511,
+       "h": 78,
+       "bytes": 3841
+      }
+     }
+    ]
+   }
+  },
+  "24": {
+   "ms": 45576,
+   "inTok": 1732,
+   "outTok": 252,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Implications"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Renegotiate treaty and clarify dispute resolution process",
+         "Clarify __conditions__ of non-consumptive use",
+         "Ensure that Pak doesn't misuse treaty to stall __projects__ (like Ratle, Baglihar hydroelectric run of river)",
+         "on a worse case, it could lead to potential deadlock & politicization by vested interest",
+         "may be __misused__ by china as a precedent (to disallow Brahmaputra river flow)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "India, nonetheless, should take legal course & send notice as per IWT. It should be opportunity to incorporate international best practices like __Helsinki Rules__ for water sharing of transboundary rivers."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 14518,
+   "inTok": 1761,
+   "outTok": 223,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Parliamentary __sovereignty__ means will of people is supreme and judiciary cannot struck down a law (__procedure established by law__) while judicial supremacy gives primacy to due process of law and Parliament's Constitutional amendment can be struck down"
+       },
+       {
+        "k": "heading",
+        "text": "Judiciary influencing in India"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Golaknath case__ led to 24th constitutional amendment",
+         "__Kesavanda Bharti case__ giving __doctrine of basic structure thus limiting powers__ under Article 368",
+         "__I.R. Coelho case__ led to __schedule 9__ under judicial review"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 12644,
+   "inTok": 1737,
+   "outTok": 287,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Indra Sawhney case made 50% threshold for reservation under Article 16",
+         "Rameshwar Prasad case providing guidelines for Governor as well as giving constitutional morality doctrine and Constitutionalism (limited government)",
+         "Supreme court Struck down parts of 97th Constitutional Amendment emphasizing federalism spirit",
+         "Independence of judiciary (in 4th judges cases) and evolution of collegium (against Article 124A)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Judiciary influence in USA"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Removal of affirmative action for minority students",
+         "overturning of __Roe vs wade__ making it states responsiblity to legislate on abortion issue"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 7131,
+   "inTok": 1722,
+   "outTok": 215,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Scope of judicial review"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "In India __Parliament's constitutional amendment__ can also be struck down",
+         "__Basic structure doctrine__ and its __interpretation__ by judiciary (evolved in many cases) put primacy on judiciary",
+         "Supreme court and __high courts__ both can strike down legislation ultravires to constitution (of both states & center)",
+         "In US, __federal supreme court__ can strike down only federal laws"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, Indian review can be said to be more comprehensive."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 8941,
+   "inTok": 1748,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "As per Constitution, __Parliament__ should pass a __Delimitation Act__ after every census. It is to be composed by retired judge, CEC and state election officer and its report cannot be enquired by courts."
+       },
+       {
+        "k": "para",
+        "text": "Recently, Delimitation Commission gave report for __Jammu & Kashmir__ and __Assam__ creating uproar among communities."
+       },
+       {
+        "k": "heading",
+        "text": "__Challenges__ of __misrepresentation__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It effects formation of legislature and ultimately the government",
+         "It creates challenges of minority communities to raise their voice",
+         "It ignores on-ground physical __realities__ like difficult terrain"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 11656,
+   "inTok": 1727,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "in __kashmir region__ to access both state machinery & election process (Eg: hilly regions)"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It would devoid __consultative process__ in legislature",
+         "Put more emphasis on fewer regions (like North)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Population based delimitation"
+       },
+       {
+        "k": "para",
+        "text": "Currently __delimitation of Parliament is postponed to 2026__ but after Census 2022 data it could lead to challenges"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) Southern states would __foul cry__ of reforms based measures for population (& not getting benefits)",
+         "(ii) more voice to __Hindi Heartland__ favouring a particular party",
+         "(iii) create __asymmetrical federalism__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 7011,
+   "inTok": 1715,
+   "outTok": 230,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "with more voice to states with more population but lack of resources and poor contribution",
+         "(iv) __Accentuate regionalism__ with north-south divide"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, a __balanced approach__ should be followed and look at other principles as done in recent J&K and Assam delimitation."
+       },
+       {
+        "k": "para",
+        "text": "Further, there should be more dialogue with states who are doing population reforms so that tax devolution (horizontal) can be reaped by them also."
+       },
+       {
+        "k": "para",
+        "text": "Finally, as President remarked we need to look beyond caste, communal & regional lines for development of nation first."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 9455,
+   "inTok": 1752,
+   "outTok": 221,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Article 324 establishes fair and independent Election commission but it also makes Supreme court as arbiter of justie and enforcing constitutional spirit."
+       },
+       {
+        "k": "heading",
+        "text": "Role of Supreme court"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "In Jayalalitha case, Supreme court upheld the role of __EVMS__ in elections and called for __paper verified trail__",
+         "In __subramanium swany case 2013__, it asked Election commission to modify __model code of conduct (MCC)__ to include __section-8__ on manifestos and responsiblity of parties"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 83881,
+   "inTok": 1725,
+   "outTok": 288,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3. In __Lily Thomas case__, it struck down __section 8(4) of RPA 1951__ as calling it ultravires to constitution",
+         "4. In Association of Democratic Reforms (ADR) case, it asked political parties to declare ancedents of criminals on website",
+         "5. In __Sadiq Ali Case__, it upheld ECI power to decide on party disputes",
+         "6. In recent __Baranwal case__, Supreme court using __Article 142__ made a collegium for appointment of ECI (PM, LoP, CJI). It also called for other reforms like service conditions."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Positive role"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "upholding free & fair elections",
+         "ensuring independence of ECI",
+         "raising concerns of voters & parties"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 18574,
+   "inTok": 1699,
+   "outTok": 263,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Criticism of recent judgement"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Many legal experts have called it an __encroachment__ on Parliament powers as explicitly mentioned in __324(3)__.",
+         "further, it could create __conflict of interest__ if case of EC appointment reaches the court"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Ahead"
+       },
+       {
+        "k": "para",
+        "text": "Supreme court __activism__ is appreciable but it should not be an over reach."
+       },
+       {
+        "k": "para",
+        "text": "Thus recent bill to create another collegium and providing service conditions and charged expenditures are welcome step."
+       },
+       {
+        "k": "para",
+        "text": "In __Constitutional democracy__, both __legislature & judiciary__ should work simultaneously for upholding powers of ECI."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 16563,
+   "inTok": 1746,
+   "outTok": 241,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recently, during session of Commonwealth Parliamentary Association speaker lamented upon rising disruptions in Parliament."
+       },
+       {
+        "k": "heading",
+        "text": "Declining role"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Productivity of monsoon session was less than 40% for lok sabha and Rajya Sabha",
+         "In 2021 monsoon session, 18 bills were passed with average 34 min discussion Some bills like IBC amendment passed within 5 minutes. It leads to __hasty legislation__ & more bills go to __Courts__",
+         "__Declining trend of bills recommended to select committees__ (Eg: recent demand to refer Forest Conservation Amendment Bill to committee for review was ignored). As per __PRS__, in 16th"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 7654,
+   "inTok": 1711,
+   "outTok": 300,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "lok sabha only 25% bills were referred"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "4. In recent book on 'Popular House', author argues that parliament disruption has __become entrenched__ used by all parties for political purpose",
+         "5. 10th schedule prevent MPs to raise their independent view point"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Bills are __passed in haste__",
+         "No serious __budget discussion__",
+         "Executive is not being made answerable if question hour is disrupted",
+         "Prevent __lack of discussion__ on national issues due to politization (Eg: manipur case)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       495,
+       100,
+       545,
+       695
+      ],
+      "kind": "other",
+      "caption": "Boxed heading indicating inability to check executive",
+      "labels": [
+       "Not able to check executive"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f158cfba8e4198438aee.png",
+       "w": 438,
+       "h": 78,
+       "bytes": 3538
+      }
+     }
+    ]
+   }
+  },
+  "36": {
+   "ms": 8479,
+   "inTok": 1728,
+   "outTok": 269,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Not able to exercise balanced power"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It leads to frequent intervention by judiciary",
+         "MPs are suspended for political reasons",
+         "Concerns of citizens not voiced accurately",
+         "Committee recommendations not discussed"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Ahead"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Shri Om Birla has asked for citizen's duty to bring accountability of their MPs",
+         "Create online portal of MP's performance",
+         "Provide dedicated opposition days",
+         "Make separate committee hours",
+         "Fix Parliament calender (beyond 100 days)",
+         "MPs should follow 3Ds - Debate, Discuss & Decide else disruption be there which is against justice of __Sengol__ - which should not bend"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 15730,
+   "inTok": 1777,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "National Commission of women is a __statutory body__ established to look into concerns of women. Recent incidents of violence against women in __Manipur__, __Rajasthan__, has raised debate on their efficacy."
+       },
+       {
+        "k": "heading",
+        "text": "Role played"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It has power of civil court to look into cases of violation of women rights",
+         "It admits cases from women and can also take __suo-motu__ cognisance",
+         "It advices the government into matters of welfare of women",
+         "It recommends policies for enhancement condition of women"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 12319,
+   "inTok": 1703,
+   "outTok": 291,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "5. It publishes an annual report and presents it to the government"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Challenges faced"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Role is limited to that of __recommendation__",
+         "2 Cannot enquire into cases of abuse of power by __army or defence forces__",
+         "3. It faces several __vacancies__ and infrastructural & manpower challenges (India Justice Report 2022)",
+         "4. Often recruitment is __based on political leaning__",
+         "5. Expenditure is __not charged__",
+         "6. Lack of __field visits__ and work done on merely papers & documentation"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Need for constitutional status"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. To __prevent politicization__ of post of chairperson"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 50461,
+   "inTok": 1701,
+   "outTok": 223,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "2. It have __parliamentary accountability__ instead of executive accountability",
+         "3. It will lead to more independence in service conditions & expenses"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "[However], constitutional status alone will not be a panacea. force: Commission on Scheduled Tribes has not published report in 4 years."
+       },
+       {
+        "k": "para",
+        "text": "Therefore, it becomes important that chairperson & members of NCW makes it their __legal and ethical responsiblity__ to discharge duties."
+       },
+       {
+        "k": "para",
+        "text": "Active __civil society__ should also play a proactive role."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 42787,
+   "inTok": 1775,
+   "outTok": 198,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Minimum government, maximum governance is the doctrine to provide __ease of living__, __ease of doing business__ and ensure ethical governance framework."
+       },
+       {
+        "k": "para",
+        "text": "Grievance addressal is __bulwark__ of effective governance as it reinforces __accountability and responsiveness__ and creates positive feedback loop for __transparency__ and citizen participation through __answerability__."
+       },
+       {
+        "k": "heading",
+        "text": "Challenges associated"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Legal:",
+         "There is no statutory backing to social accountability tools like Citizen charter"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 42424,
+   "inTok": 1724,
+   "outTok": 260,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Departmental interference in complaint procedure (eg: CVC recommendations are not binding)",
+         "__Article 311__ and __Article 312__ through pleasure of President creates huge power structures in bureaucracy (noted by 2nd ARC)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "2. __Institutional challenges__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "lack of __training__",
+         "lack of __sensitization__",
+         "no __codified grievance redressal mechanism__",
+         "lack of __transparency__ in complaint process"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "3. __Social challenges__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__colonial mindset__ of officers",
+         "lack of active civil society to bring arent officers to just trial"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 4528,
+   "inTok": 1707,
+   "outTok": 234,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Measures__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Legislate __Public service Bill__",
+         "2. Shift to __Sevottam model__",
+         "3. Use __technology__ for grievance redressal (Eg: __CPGRAM__)",
+         "4. Promote __social accountability__ tools like (citizens report card)",
+         "5. Proper __training of officers__",
+         "6. Streamline __complaint process__",
+         "7. Make __awareness__ among citizens about __their rights__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "These will truly help in realizing __maximum governance__ which puts __people at center.__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 11338,
+   "inTok": 1776,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Worldbank defines corruption as misuse of public office for monetary or non-monetary gains It is a __weed__ in system."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "RTI Act → for transparency & accountability",
+         "WBPA (Whistleblower) → for protecting complainant",
+         "Lokpal & Lokayukta → for redressal of complaint & action under fair investigation"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, in effect it's a __series of actions__ taken by citizens to first, get data; secondly, file complaint freely; and finally, ensure action is taken with fair & independent trial"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 12852,
+   "inTok": 1732,
+   "outTok": 241,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Potential to harmonize"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It will create a __chain reaction__ from noticing irregularities of RTI data",
+         "It could thus __protect RTI activists__",
+         "It would ensure people also file complaints if they know graft cases",
+         "It would address challenges of whistleblower act by __bringing in Lokpal & Lokayukta__",
+         "Provide end-to-end process"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Limitations"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It could __complex__ the process for a regulatory process involving high authorities of Lokpal",
+         "People could be hesitant to file __RTI complaint__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 21028,
+   "inTok": 1715,
+   "outTok": 407,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3. Already awareness of RTI is low",
+         "4. It's better to address individual lamunae in each legislation"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Ahead"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, we should rather work at addressing individual challenges first."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       265,
+       95,
+       785,
+       955
+      ],
+      "kind": "flowchart",
+      "caption": "Way ahead for RTI, WBPA and Lokpal",
+      "labels": [
+       "RTI",
+       "WBPA",
+       "Lokpal",
+       "fill vacancy in CIC",
+       "more technology for gathering data",
+       "Reboot OSA (2nd ARC)",
+       "provide protection to witnesses",
+       "suspend the accused",
+       "bring law in private sector",
+       "reduce requirements of filing complaints",
+       "accept anonymous complaints"
+      ],
+      "mermaid": "graph TD\nWayAhead --> RTI\nWayAhead --> WBPA\nWayAhead --> Lokpal\nRTI --> A1[fill vacancy in CIC]\nRTI --> A2[more technology for gathering data]\nRTI --> A3[Reboot OSA (2nd ARC)]\nWBPA --> B1[provide protection to witnesses]\nWBPA --> B2[suspend the accused]\nWBPA --> B3[bring law in private sector]\nLokpal --> C1[reduce requirements of filing complaints]\nLokpal --> C2[accept anonymous complaints]",
+      "file": {
+       "key": "f/7ebdb7ad08509a9c6238.png",
+       "w": 641,
+       "h": 647,
+       "bytes": 51905
+      }
+     }
+    ]
+   }
+  },
+  "46": {
+   "ms": 16712,
+   "inTok": 1754,
+   "outTok": 209,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recently, Economic survey applauded SHGs for their role in __women empowerment__, __financial inclusion__, upward sowal mobility and social awareness. India has 1.2 crore SHGs with 88% women led."
+       },
+       {
+        "k": "heading",
+        "text": "Benefits"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Provide training to women about account management & financial governance (thrift & saving model) (Eg: Bank-linkage has led to savings of 50,000 crores - ES data)",
+         "It opens newer avenues like __Pashu sakhis__ for employment"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 14334,
+   "inTok": 1721,
+   "outTok": 264,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3. SHGs can work in addressing local concerns like __floating markets__ in kerala for providing day-to-day services",
+         "4. It helps members to move beyond __agriculture activities__ (Eg: __looms in Ladakh__, __Kudumbshree__, Lijjat Papad)",
+         "5. It addresses __concerns__ eg: role of SHG during COVID in preparing masks appreciated by world bank",
+         "6. Provide upward mobility opportunity (Eg: 2 crore __lakhpati didis__ vision of PM)",
+         "7. It helps to raise interaction with __Gram sabha__ (Gram Swaraj Yojana)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Challenges__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. SHGs overall __lack training and skilled manpower__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 16145,
+   "inTok": 1709,
+   "outTok": 276,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "2. There is hesitation to __mobilize__ beyond __caste lines__",
+         "3. Many SHGs are still limited to __agri and allied sectors__",
+         "4. Women lack access to property (only 14% women own land)",
+         "5. It would need sustained handholding of the government"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Ahead"
+       },
+       {
+        "k": "para",
+        "text": "Efforts like __NRLM__, __eSHAKTI__ (for digitization), SHG Development fund, Priyadarshini scheme, Sonchirayi are steps in right direction."
+       },
+       {
+        "k": "para",
+        "text": "Government vision of __leaving no women behind__ & creating __lakhpati didis__ will help leverage principle 'Sanghan se shakti' and usher into women led growth"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 12125,
+   "inTok": 1773,
+   "outTok": 226,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to MEA, India has 31mn strong diaspora, including NRIs & PIOs. They act on-ground ambassadors of India"
+       },
+       {
+        "k": "heading",
+        "text": "Role of diaspora"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Showcase the talent of docters, engineers, scientists to the world",
+         "Promote Indian values abroad",
+         "Act as living testament of ancient values like vasudev kutumbakam",
+         "Leaders like Rishi Sunak, Kamala Harris bring Indian perspective to negotiation table"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Role of culture"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Promotion of Yoga, millets, Ayurveda as glebal goods"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 16658,
+   "inTok": 1733,
+   "outTok": 244,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "value of tolerance, __harmony__ are promoted",
+         "Emphasis on __balance of science & spirituality__",
+         "Attract more tourists to explore"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Role of democracy"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Create __credentials__ for freedom of speech at global stage",
+         "Makes our statements by leaders more __persuasive__ as voice of 1.4 crore people",
+         "Make governments trust in our engagement( as opposed to debt trap diplomacy)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "India as smart power"
+       },
+       {
+        "k": "para",
+        "text": "Smart power is balanced mix of hard and soft power."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 16260,
+   "inTok": 1733,
+   "outTok": 319,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "",
+          "Success",
+          "More needs to be done"
+         ],
+         [
+          "Hard power",
+          "↳ Nuclear power\n↳ Emerging as defence exporter",
+          "↳ historic reliance on imports"
+         ],
+         [
+          "Soft power",
+          "↳ people recognize India as voice of global south & voice of global good\n↳ UN declared 21st June as Intl Day of Yoga\n↳ 2023 as year of millets",
+          "↳ a lot can be done as we become more Atmanirbhar\n↳ internal conflicts needs to be tackled"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "In this context we can leverage __Parliamentary Committee report__ that calls for making dedicated policy for __diaspora__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       65,
+       185,
+       675,
+       950
+      ],
+      "kind": "table",
+      "caption": "A table comparing successes and areas for improvement in India's hard and soft power.",
+      "labels": [
+       "Success",
+       "More needs to be done",
+       "Hard power",
+       "Soft power"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/dbce030b2bce30dbd42a.png",
+       "w": 582,
+       "h": 756,
+       "bytes": 51701
+      }
+     }
+    ]
+   }
+  },
+  "52": {
+   "ms": 74598,
+   "inTok": 1763,
+   "outTok": 181,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "During the __state visit__ to Australia, PM recognized the strength of our ties beyond 3Cs (cricket, curry and Commonwealth), 3Ds (democracy, demographics, diaspora) and 3Es (energy, education and employees)"
+       },
+       {
+        "k": "heading",
+        "text": "__Shared values__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Both are democracies",
+         "Both favour __rules based international order__",
+         "Both want __free, open and inclusive Indo-Pacific__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 17597,
+   "inTok": 1714,
+   "outTok": 181,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Both share history of British rule__ and have __shared systems__ (Parliamentary form of governance)",
+         "Both __recognize ASEAN centrality__",
+         "Both are members of __Quad__ for strengthening relations in __Indo-Pacific__",
+         "We have __supply chains resilient infrastructure initiative__ (along with Japan)",
+         "Both favour __equitable access to critical minerals__",
+         "Business contacts have shared values of __ESG__ and corporate governance"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 15366,
+   "inTok": 1736,
+   "outTok": 183,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Vibrant People-to-People Ties__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Australia hosts a __strong Indian diaspora__",
+         "__Australian cricketers__ are well known in India",
+         "Our __cuisines__ can be __shared__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, there is huge convergence in our ties and it can be further strengthened by __increasing trade potential__ and attracting more __Australian businesses__ into India."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

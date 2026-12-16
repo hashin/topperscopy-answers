@@ -1,0 +1,2352 @@
+{
+ "cid": "1uopzqr9nm",
+ "url": "https://cdnstatic.nextias.com/newuploads/Nextias/2026/3/MT25FLTRA046_FLT2512.pdf",
+ "topper": "Pakshal Secretry",
+ "air": 8,
+ "year": 2025,
+ "paper": "GS4",
+ "source": "NextIAS",
+ "model": "gemini-3.5-flash-lite",
+ "pages": 68,
+ "unreadPages": [
+  55,
+  57,
+  58
+ ],
+ "answers": [
+  {
+   "i": 0,
+   "q": "\"Duty forms the cornerstone of administrative ethics, yet without integration of other ethical perspectives, it risks becoming mechanical compliance.\\\" Discuss how the interplay of duty, virtue, principle, and consequences can enrich ethical decision-making in public administration. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 8,
+   "pages": [
+    8,
+    9
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "To much focus on duty has lead to problems like __Red Tappism__, Non Regard to ends and __short-sightedness__ in public administration.",
+     "p": 8
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 8
+    },
+    {
+     "k": "heading",
+     "text": "Interplay for Ethical Decision",
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Ensure__ right balance __eg__ - __Balancing Duty with consequence__ → Red carpet instead of Tappism"
+     ],
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Virtue__ $\\rightarrow$ Leads to automatic following of duty\\neg - __Virtue__ of Discipline",
+      "__Heuristic__ processing of thoughts",
+      "__Principle__ $\\rightarrow$ Make __duty__ more value oriented\\neg - Ration to old women\nLeads to __greater good of__ __people__",
+      "__Consequence__ $\\rightarrow$ Ensure long term __vision of duty__"
+     ],
+     "p": 9
+    },
+    {
+     "k": "para",
+     "text": "Helps in __resolving dilemmas__ __in duty__ eg __Heinz__ Dilemma",
+     "p": 9
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 9
+    },
+    {
+     "k": "para",
+     "text": "Thus, as Aristotle says, \"Focus not only on means or ends, but a __reasoned__ __balance of the two__\".",
+     "p": 9
+    }
+   ],
+   "figs": [
+    {
+     "page": 8,
+     "kind": "flowchart",
+     "caption": "Problem of mechanical duty focus",
+     "labels": [
+      "problem of mechanical duty focus",
+      "means becoming ends in itself",
+      "lacks emotions and compassion",
+      "leads to short sightedness"
+     ],
+     "mermaid": "graph TD\n    A[problem of mechanical duty focus] --> B[means becoming ends in itself]\n    A --> C[lacks emotions and compassion]\n    A --> D[leads to short sightedness]",
+     "file": "f/b5dcb0e7f4cf491e5d5f.png",
+     "box": [
+      538,
+      93,
+      715,
+      810
+     ]
+    },
+    {
+     "page": 9,
+     "kind": "flowchart",
+     "caption": "Flowchart showing Heinz dilemma and its resolution",
+     "labels": [
+      "Duty to feed child",
+      "Duty to be Honest",
+      "Resolve by consequence approach"
+     ],
+     "mermaid": "graph TD\nA[Heinz Dilemma] --> B[Duty to feed child]\nA --> C[Duty to be Honest]\nB & C --> D[Resolve by consequence approach]",
+     "file": "f/b098ef13d359791f64b3.png",
+     "box": [
+      645,
+      335,
+      796,
+      831
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 108,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Red Tappism",
+    "short-sightedness",
+    "Ensure",
+    "eg",
+    "Balancing Duty with consequence",
+    "Virtue",
+    "Virtue",
+    "Heuristic",
+    "Principle",
+    "duty",
+    "greater good of",
+    "people",
+    "Consequence",
+    "vision of duty",
+    "resolving dilemmas",
+    "in duty",
+    "Heinz",
+    "reasoned",
+    "balance of the two"
+   ]
+  },
+  {
+   "i": 1,
+   "q": "\"The strength of a professional public service lies in its ability to remain non-partisan, even in a deeply political environment.\\\" Do you agree that partisanship undermines the ethical foundation of public administration? Discuss the risks posed by political bias among civil servants and the safeguards that help uphold neutrality. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 10,
+   "pages": [
+    10,
+    11
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "\"__Partisanship would lead to fossilisation__ __of public administration__\" \n __— JL Nehru__",
+     "p": 10
+    },
+    {
+     "k": "heading",
+     "text": "__Partisanship undermining foundation__",
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Leads to trust deficit__ with people",
+      "Promotes corruption eg Pooja Singhal — __Coal Scam__",
+      "Politicians don't get __neutral advice__ from __administration__ $\\rightarrow$ lead __to trust deficit__.",
+      "Against __weberian principle__ of administration\\neg OP Chaudhary $\\rightarrow$ Joined\n (IAS) __political party__"
+     ],
+     "p": 10
+    },
+    {
+     "k": "heading",
+     "text": "Risk by political bias",
+     "p": 11
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 11
+    },
+    {
+     "k": "heading",
+     "text": "Safeguards",
+     "p": 11
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 11
+    },
+    {
+     "k": "heading",
+     "text": "More Safeguards",
+     "p": 11
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__cooling off period__ for administrator",
+      "__Training__ to be neutral",
+      "Internal Mechanism $\\rightarrow$ __for Dissent__"
+     ],
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "Neutrality is thus __core pillar__ of __Weberian system__",
+     "p": 11
+    }
+   ],
+   "figs": [
+    {
+     "page": 11,
+     "kind": "flowchart",
+     "caption": "Risks of political bias",
+     "labels": [
+      "Might give political advice to government",
+      "Non effective service delivey due to bias",
+      "would create division among administration eg pro govt vs pro opposition"
+     ],
+     "mermaid": "graph TD\nA[Risk by political bias] --> B[Might give political advice to government]\nA --> C[Non effective service delivery due to bias]\nA --> D[would create division among administration eg pro govt vs pro opposition]",
+     "file": "f/d7f96441c6664bb3fc9a.png",
+     "box": [
+      116,
+      147,
+      431,
+      846
+     ]
+    },
+    {
+     "page": 11,
+     "kind": "flowchart",
+     "caption": "Safeguards against political bias",
+     "labels": [
+      "already present",
+      "Civil service conduct rules, 1968 - principle of neutrality",
+      "Restriction of civil servant -> joining party"
+     ],
+     "mermaid": "graph TD\nA[already present] --> B[Civil service conduct rules, 1968 - principle of neutrality]\nA --> C[Restriction of civil servant -> joining party]",
+     "file": "f/bc3c445a0d019142b8d3.png",
+     "box": [
+      454,
+      303,
+      638,
+      839
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1(b)",
+   "conclusion": true,
+   "words": 80,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Partisanship would lead to fossilisation",
+    "of public administration",
+    "— JL Nehru",
+    "Partisanship undermining foundation",
+    "Leads to trust deficit",
+    "Coal Scam",
+    "neutral advice",
+    "administration",
+    "to trust deficit",
+    "weberian principle",
+    "political party",
+    "cooling off period",
+    "Training",
+    "for Dissent",
+    "core pillar",
+    "Weberian system"
+   ]
+  },
+  {
+   "i": 2,
+   "q": "In situations of moral ambiguity, where formal rules fall short, emotional intelligence and conscience become crucial tools. Explain how these internal faculties help public servants navigate ethical grey zones. Support with a suitable example. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 12,
+   "pages": [
+    12,
+    13
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "\"__Voice of conscience__ is most sacred __to guide you__\" - Mahatma Gandhi",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "Conscience and Emotional Intelligence thus helps you in __grey zones__.",
+     "p": 12
+    },
+    {
+     "k": "heading",
+     "text": "Role",
+     "p": 12
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Identifying Priorities__ Eg means vs ends",
+      "__Better Handling of grey zones__\nEg Sanyukta (IPS) $\\rightarrow$ __EI to use__ Pourashar __AFSPA in Border conflict__",
+      "Helps __you to critically analyse__ all the aspects. \nEg __use of Sec 14.4__ $\\left<\\begin{matrix}\\text{Public order} \\\\ \\text{vs} \\\\ \\text{Article 19}\\end{matrix}\\right.$\n$\\downarrow$\n__Conscience__ \n__to take decision__"
+     ],
+     "p": 12
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Decision of conscience__ are mostly correct in public scrutiny\n__eg__ a government welfare scheme to poor without document on __voice of conscience__",
+      "__Brings innovative solution to__ __tackle grey zones__\n__eg__ IAS Rajat Bansal -> dealing with communal conflict $\\rightarrow$ __use of National Anthem__ __for peace__.",
+      "__Produces a clean map of__ __hierarchy of values to take__ __decision__.\n__eg__ __Ashok Khemka__ $\\rightarrow$ __listening his__ __conscience & reporting fraud__ __even when not his duty__."
+     ],
+     "p": 13
+    },
+    {
+     "k": "heading",
+     "text": "Way forward",
+     "p": 13
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Guiding your conscience__ $\\rightarrow$ More knowledge",
+      "__Emotional literacy__ to improve EQ."
+     ],
+     "p": 13
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "2(a)",
+   "conclusion": true,
+   "words": 160,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Voice of conscience",
+    "to guide you",
+    "grey zones",
+    "Identifying Priorities",
+    "Better Handling of grey zones",
+    "EI to use",
+    "AFSPA in Border conflict",
+    "you to critically analyse",
+    "use of Sec 14.4",
+    "Conscience",
+    "to take decision",
+    "Decision of conscience",
+    "eg",
+    "voice of conscience",
+    "Brings innovative solution to",
+    "tackle grey zones",
+    "eg",
+    "use of National Anthem",
+    "for peace",
+    "Produces a clean map of",
+    "hierarchy of values to take",
+    "decision",
+    "eg",
+    "Ashok Khemka",
+    "listening his",
+    "conscience & reporting fraud",
+    "even when not his duty",
+    "Guiding your conscience",
+    "Emotional literacy"
+   ]
+  },
+  {
+   "i": 3,
+   "q": "\"The heart of the ethical dilemma is not the absence of values but the presence of competing responsibilities.\" Discuss how ethical dilemmas in public administration often emerge from the clash of legitimate obligations rather than moral ambiguity. Illustrate with suitable examples. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 14,
+   "pages": [
+    14,
+    15
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Public Administration dilemma are often case of __legitimate obligation__ rather than __moral ambiguity__.",
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "Clash of Obligations",
+     "p": 14
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Obligation towards objectivity__ vs __obligation toward empathy__ \n Ex providing midday meal to unregistered child",
+      "__short term obligation__ vs __long term obligation__ \n Ex choosing investing in schools vs investing in populism",
+      "__obligation toward people__ vs __obligation towards politicians__ \n Ex partisan appooch vs value neutrality"
+     ],
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "(4) __Obligation toward__ service rules __v_s obligation towards family__ \n [illegible] conflict of __interest__ in awarding contract to family.",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "(5) __Obligation towards State__ v_s __obligation towards__ conscience \n [illegible] __Divya Mittal (IAS)__ -> choosing to __install pipeline__ in UP village against state advisory",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "(6) __Obligation to own conscience__ v_s __obligation to senior__ \n [illegible] flagging __misappropriation__ by __senior__ or not",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "Thus, solving this dilemmas require __4 cardinal__ values of : __Justice__, __Temperance__, __prudence__ and __fortitude__ among the civil servant",
+     "p": 15
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "2(b)",
+   "intro": true,
+   "conclusion": true,
+   "words": 133,
+   "illegible": 3,
+   "unsure": 0,
+   "underlined": [
+    "legitimate obligation",
+    "moral ambiguity",
+    "Obligation towards objectivity",
+    "obligation toward empathy",
+    "short term obligation",
+    "long term obligation",
+    "obligation toward people",
+    "obligation towards politicians",
+    "Obligation toward",
+    "[illegible] conflict of",
+    "in awarding contract to family. (5)",
+    "obligation towards",
+    "Divya Mittal (IAS)",
+    "install pipeline",
+    "Obligation to own conscience",
+    "obligation to senior",
+    "misappropriation",
+    "senior",
+    "4 cardinal",
+    "Justice",
+    "Temperance",
+    "prudence",
+    "fortitude"
+   ]
+  },
+  {
+   "i": 4,
+   "q": "Do you agree that excessive accountability pressure can sometimes hinder ethical judgment and innovation in the bureaucracy? Explain your perspective with examples.",
+   "marks": null,
+   "limit": null,
+   "startPage": 16,
+   "pages": [
+    16,
+    17
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Excessive __accountability pressure__ has been rising due to __social media scrutiny__, __whistle blowing__ risk and __access to information with the public__.",
+     "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "__Excessive Accountability__",
+     "p": 16
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Leads to __dilution of discretion__",
+      "Even __right choices__ are critised due to excessive scrutiny",
+      "__Fear of Backlash__ -> Against any innovation __Eg: Backlash against Rajat Bansal's idea of Startup promotion in Bastar__.",
+      "Leads to __status - quoist__ mindset"
+     ],
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "to prevent any scrutiny",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "eg __Rules orientation in Indian civil servant__",
+     "p": 17
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Not able to __see larger content__ and leads to __Red Tappism__",
+      "eg Non-Approval to Developmental project near border area"
+     ],
+     "p": 17
+    },
+    {
+     "k": "heading",
+     "text": "Need of Accantability",
+     "p": 17
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "To ensure __responsibility__ among __bureaucracy__ eg prosecution for crimes",
+      "To keep a check on __corruption__ eg Pooja Singhal Case",
+      "Ensure __Transparency__ eg __RTI__",
+      "Develop a __sense of responsiveness__ eg __Social audit__ process"
+     ],
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "Thus, __golden mean__ between __need__ and __excess__ should be followed",
+     "p": 17
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "3(a)",
+   "intro": true,
+   "conclusion": true,
+   "words": 135,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "accountability pressure",
+    "social media scrutiny",
+    "whistle blowing",
+    "access to information with the public",
+    "Excessive Accountability",
+    "dilution of discretion",
+    "right choices",
+    "Fear of Backlash",
+    "Eg: Backlash against Rajat Bansal's idea of Startup promotion in Bastar",
+    "status - quoist",
+    "Rules orientation in Indian civil servant",
+    "see larger content",
+    "Red Tappism",
+    "responsibility",
+    "bureaucracy",
+    "corruption",
+    "Transparency",
+    "RTI",
+    "sense of responsiveness",
+    "Social audit",
+    "golden mean",
+    "need",
+    "excess"
+   ]
+  },
+  {
+   "i": 5,
+   "q": "Discuss how these institutions influence value formation in public servants Why is the role of these institutions critical in strengthening ethical governance?",
+   "marks": null,
+   "limit": null,
+   "startPage": 18,
+   "pages": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    35,
+    36,
+    37,
+    38
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__family, society and education__ are __primary source of Socialisation__ and inculcation of __Values__ in __public servant__",
+     "p": 18
+    },
+    {
+     "k": "heading",
+     "text": "Role How these influence value",
+     "p": 18
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Primary Socialisation $\\rightarrow$ by these __institution__ $\\rightarrow$ long lasting value. __Eg__ Role of __Education__ $\\rightarrow$ Dr APJ Kalam",
+      "Helps in __identifying__ __right__ and __wrong__ __eg__ __operant__ conditioning by parents",
+      "Serve as __role model__ __eg__ Teachers in school",
+      "Displays fundamental values which should be prioritized"
+     ],
+     "p": 18
+    },
+    {
+     "k": "heading",
+     "text": "Reasons for critical role",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Easy to __change values__ in early childhood [?eg] Gandhiji Role of Mother",
+      "__Values formed by this institution__ are __long lasting__ & permanent __Eg Collectivism__, __integrity__ etc",
+      "Helps in __inter-generation__ transfer of __public servants value__",
+      "__foundation stones__ of __moral__ & __competant public servants__",
+      "__Clearly differentiates right & wrong for children__ ."
+     ],
+     "p": 19
+    },
+    {
+     "k": "heading",
+     "text": "Issues Now",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Commodification of Education__",
+      "__Value erosion__ in society",
+      "__screen__ replacing __family__."
+     ],
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "Thus, need of hour is to institutionalise role of this institution in effective value delivery",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "\"There __are no wrong means__ to achieve __right ends__\" - __Gandhyi__.",
+     "p": 20
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "→ __No Rational thinking needed__",
+     "p": 20
+    },
+    {
+     "k": "heading",
+     "text": "Issues with approach",
+     "p": 20
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__grey zone areas__ eg Sec 144 for stopping __Communal conflict__."
+     ],
+     "p": 20
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Ignores Ends__ eg AFSPA to deal __with__ [illegible]",
+      "__Leads to Red - Tapism__ and status quoism __eg__ __No To Dam__ which can be beneficial as it __violates__ right of Tribials .",
+      "__Ignores majority view many__ __times__ eg No Death penalty __even in henious__ __offenses__",
+      "__means become end in itself__ → stagnation of __Bureaucracy__"
+     ],
+     "p": 21
+    },
+    {
+     "k": "heading",
+     "text": "Way forward",
+     "p": 21
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Delicate Balancing__",
+      "__Virtue: Ethics__ in the administration",
+      "Clean __SOPs__ free grey __zone__ areas ."
+     ],
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "__Golden Mean__ is thus needed betwein means & ends",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "\"Public procurement must be ethical because there is public trust involved in procurement\" - __SC in FCI case__",
+     "p": 22
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 22
+    },
+    {
+     "k": "heading",
+     "text": "Strengthening Ethical conduct",
+     "p": 22
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Transparency__ in procurement",
+      "__Reduces corruption__",
+      "Improves public __scrutiny__ of __procurement process__"
+     ],
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "eg RTI application to FCI operation",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Improves __public trust__ in __procurement process__"
+     ],
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "__B__ __Fairness__",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Ensures __meritocracy__ and no __crony capitalism__.",
+      "Prioritises __vulnerable section__ eg public procurement from __MSME sector__"
+     ],
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "__C__ __Accountability__",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Instills __positive fear__ against wrong doing.",
+      "Ensures __responsibility__"
+     ],
+     "p": 23
+    },
+    {
+     "k": "figure",
+     "fig": 3,
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "Thus, we need to complete shift toward online __merit based procurement__",
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "\"Attitude is small thing that matters\" _ W. Churchill",
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "As per Katz & __Scotland__, attitude is __pre disposition to act in certain way__.",
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "Role of Moral & Political Attitude",
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "A Moral Attitude",
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__On Neutrality__ $\\rightarrow$ ensure focus on public __cman__ [?] welfare approach __eg E Sreedharan__",
+      "__On Integrity__ $\\rightarrow$ Moral attitude ensure honest & value based decision __eg__ TN Seshan $\\rightarrow$ Moral attitude $\\rightarrow$ integrity in"
+     ],
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "conducting election",
+     "p": 25
+    },
+    {
+     "k": "heading",
+     "text": "__Political Attitude__",
+     "p": 25
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__On Neutrality__",
+      "__positive__ → If political attitude of non-partisanship eg IES Satyendra Dubey exposed corruption",
+      "Negative → If political attitude favouring any party ex Puja Khedkar",
+      "__On Integrity__",
+      "__positive__ → If __political attitude__ of __public welfare__ eg Ashok Khemka",
+      "Negative → If get involved in cronyism due to __political attitude__"
+     ],
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "• Attitude when __blended with values & principles__ gives best result for public administration",
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "Foreign __aid has become a tool__ of neo-colonialism and debt trapping in __recent times__.",
+     "p": 26
+    },
+    {
+     "k": "heading",
+     "text": "Ethical Concerns",
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Dilution of sovereignty__ \n eg China's aid to Pakistan",
+      "Tool of __Neo-colonialism__ $\\rightarrow$ __conditionality with aid__.",
+      "__Takes advantage of vulnerability__ of __small countries__ $\\rightarrow$ Against __ethical principle__",
+      "Results into __Donor Driven__\n __Agenda in recipient country__"
+     ],
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(5) Violates __principle of good faith__ → creates dependency",
+      "(6) __Aid curse__ → perpetual dependence on aid [?eq] Sri Lanka ."
+     ],
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Upholding Recipient Autonomy",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Unconditional Aids__ [eq] India's Aid to Africa & Caribbean",
+      "(2) __Clearly highlight all condition attached__",
+      "(3) focus on __help instead of creating dependency__ [eq] Japan's aid for bullet train to __India__ .",
+      "(4) Aid through __Multilateral Organisation__ [eq] __UNDP__ led aid",
+      "(5) __Anonymity__ in aid donation ."
+     ],
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "Thus, __transparent models like Indian aid to SIDS need to be replicated across globe__",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "\"\" __Best of laws & constitution will__ fail if the __people governing__ and __people being governed__ are bad \"\n— B R Ambedkar",
+     "p": 28
+    },
+    {
+     "k": "heading",
+     "text": "Good Government on Quality of subjects",
+     "p": 28
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1  __Awakened citizens__ → choose right __government__.",
+      "2  __good humans__ → demand êtche [?etch] push for __good governance__ \n Eg __my gov__ in",
+      "3  __Participative citizens__ → improves __accountability__ of the __governmnet__ \n Eg __social audit__ by people"
+     ],
+     "p": 28
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "4 Improves __trust of leaders__ in __the masses__ $\\rightarrow$ __better__ __governance__",
+      "5 More __responsive government__ $\\rightarrow$ As people are aware & good __eg__ __Jan Soochana__ __portal (Rj)__",
+      "6 Reduce __resistance__ in implementation of __laws and policies__ __eg__ __good quality__ __of__ __people__ $\\rightarrow$ __No child marriage__ $\\downarrow$ __law is enforced__"
+     ],
+     "p": 29
+    },
+    {
+     "k": "heading",
+     "text": "Need of good people in governance",
+     "p": 29
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1 To ensure __ethical leadership__ __eg__ Lal Bahadur Shastri",
+      "2 __Government__ as __role model__ __for people__ __eg__ Ram Rajya of Gandhi",
+      "3 __Preventing__ authoritarianism by [illegible]"
+     ],
+     "p": 29
+    },
+    {
+     "k": "para",
+     "text": "Thus, __both good people & good__ __leaders__ are needed __for good governance__",
+     "p": 29
+    },
+    {
+     "k": "para",
+     "text": "The __quote of Locke__ highlight the __role of both enternal and internal control__ for moral action.",
+     "p": 30
+    },
+    {
+     "k": "heading",
+     "text": "Need of outward count",
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __Ensuring minimum morality__ in society",
+      "2. __operant conditioning__ eg punishing against rape, thievery etc",
+      "3. __Create a fear to be moral__ in action eg __fear of Jail__.",
+      "4. __Codify minimum morality__ of society eg BNS, 2024.",
+      "5. __Ensure external control__ over __action__ to be moral"
+     ],
+     "p": 30
+    },
+    {
+     "k": "heading",
+     "text": "__Need of inward court__",
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Navigating grey zones__ eg Helping a __road accident victim__",
+      "__Ethical but illegal acts__ eg __Same sex marriage__",
+      "To __serve as guide in ethical dilemma__ eg choosing between __professional duty & personal duty__",
+      "__Court of conscience__ → most sacred as per Gandhiji",
+      "Ensuring __maximum morality in the society__"
+     ],
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "Thus, both together help us to remain ethical & moral in action",
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "The above quote highlight the __central role__ of __human sentiment__ and __conscience__ in moral decision.",
+     "p": 32
+    },
+    {
+     "k": "heading",
+     "text": "__Essentiality of Reason__",
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1) __Objective__ & __moral decision__ making",
+      "2) __Ensure decision are logical__ and pass __majority test__",
+      "3) Decision __right__ in __legal__ __scrutiny__"
+     ],
+     "p": 32
+    },
+    {
+     "k": "heading",
+     "text": "__Role of Human Sentiment__",
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1) __Navigating the grey zones__ [?eg] __Abscoution__ [?], __AFSPA__ .",
+      "2) __Constantly guides__ even when __reason stops__"
+     ],
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) Faster Decision making\n__eg__ __crowd control__ during riots",
+      "(4) Ensures __moral decision__ even\nwhen no one is watching\n__eg__ __following Traffic Rules__\n__without constable on Road__",
+      "(5) Ensures __no crisis of conscience__\n__post decision__ __eg__ __whistleblowing__",
+      "(6) Decision mostly ensure __greater__\n__public good & morality__.",
+      "(7) __Individual sentiment__ guides\neven when reason fails\n__eg__ __Not drinking alcohol__\n__even when depressed__ (__reason__\n__to drink__)"
+     ],
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "Thus, human __sentiment__ needs to\nbe __refined__ & enlightened __for__\n__effective decision making__.",
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "\"While the __politicians__ prefer short term __electoral gains__, __administration__ must ensure __long term development__\"",
+     "p": 35
+    },
+    {
+     "k": "para",
+     "text": "The above case highlight a conflict of prioritising expenditure, while administration __want to invest in__ __human development__, politicians want __high visibility projects__",
+     "p": 35
+    },
+    {
+     "k": "heading",
+     "text": "Ethical consideration involved",
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Ensuring __greater good__ of people",
+      "Public Funds and planning should be done with __utmost due__ __diligence__.",
+      "__Courage of conviction__ needs to be displayed",
+      "Balancing __interest of all the__ __Stakeholders__ eg Politician, Public",
+      "Balancing __long term interest__ with __short term consideration__"
+     ],
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Transparency__ in dealing with development of plans & funds",
+      "__Right Balance__ → Public Demands and politicians interests"
+     ],
+     "p": 36
+    },
+    {
+     "k": "heading",
+     "text": "Options Available",
+     "p": 36
+    },
+    {
+     "k": "para",
+     "text": "Option 1 : Accept demand of politician",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Pros → Better coordination",
+      "→ No Delays in spending",
+      "Cons → Short term focus",
+      "→ Improper utilisation of funds"
+     ],
+     "p": 36
+    },
+    {
+     "k": "para",
+     "text": "Option 2 : Ignore politician demand & follow team proposal",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Pros → Human Capital development",
+      "→ Team is motivated to work hard",
+      "Cons → open conflict with politician",
+      "→ Might lead to delays"
+     ],
+     "p": 36
+    },
+    {
+     "k": "heading",
+     "text": "__Option 3__: __Convincing politician__ of __team project approval & providing__ him __visibility within project__",
+     "p": 37
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Pros → __Ensures Right Balance__",
+      "Pros → Long Term focus",
+      "Cons → __Politician might not be__ __convinced__"
+     ],
+     "p": 37
+    },
+    {
+     "k": "heading",
+     "text": "Final Recommendation",
+     "p": 37
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1 I would follow __option 3__",
+      "2 focus on __Health__, __Education__ of __people__ & convince politician",
+      "3 __Inauguration by politician__ → To improve his __visibility__ ."
+     ],
+     "p": 37
+    },
+    {
+     "k": "heading",
+     "text": "Reason",
+     "p": 37
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1 Plan → as per demands of __people__ → __ensures democracy__ ↳ increases __public trust__",
+      "2 Long term focus instead of"
+     ],
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "short sightedness.",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Alternate funding__ eg. crowdfunding, muncipal bonds → for urban project can be done",
+      "__Convincing politician__ → ensures proper political coordination"
+     ],
+     "p": 38
+    },
+    {
+     "k": "heading",
+     "text": "____Ways to ensure Balance____",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Effective __communication__ with the politician",
+      "Leverage __synergies__ → Both working for good of people",
+      "Non-__partisanship__ by the administrator",
+      "Provide more __visibility__ to the politician.",
+      "Clean __SOPs__ to deal & mitigate __confrontation__.",
+      "\"Summom Bonum can be achieved by taking all Stakeholders together\""
+     ],
+     "p": 38
+    }
+   ],
+   "figs": [
+    {
+     "page": 20,
+     "kind": "flowchart",
+     "caption": "Pros of approach",
+     "labels": [
+      "Pros of approach",
+      "Ensures ethical __universialism__",
+      "No scope of __slippery slope in administration__",
+      "protects human rights eg No AFSPA",
+      "__Easier to follow approach__"
+     ],
+     "mermaid": "graph TD\n    A[Pros of approach] --> B[Ensures ethical universialism]\n    A --> C[No scope of slippery slope in administration]\n    A --> D[protects human rights eg No AFSPA]\n    A --> E[Easier to follow approach]\n",
+     "file": "f/62876d794cb6c32b02ce.png",
+     "box": [
+      447,
+      120,
+      755,
+      847
+     ]
+    },
+    {
+     "page": 21,
+     "kind": "diagram",
+     "caption": "Venn diagram showing intersection of Means and Ends leading to good governance",
+     "labels": [
+      "Means",
+      "Ends",
+      "good governance"
+     ],
+     "mermaid": null,
+     "file": "f/daae0a777293b712d9d8.png",
+     "box": [
+      647,
+      508,
+      737,
+      831
+     ]
+    },
+    {
+     "page": 22,
+     "kind": "flowchart",
+     "caption": "Current issues in public procurement and its related problems",
+     "labels": [
+      "Ethical Com",
+      "Corruption",
+      "Current Issues",
+      "Leakages",
+      "2G - 40% in FCI",
+      "Secucy in procurement",
+      "procurement at above market price"
+     ],
+     "mermaid": "graph TD\n    CI[Current Issues] --> L[Leakages]\n    CI --> C[Corruption]\n    C --> S[Secucy in procurement]\n    C --> P[procurement at above market price]\n    L --> L2[2G - 40% in FCI]\n",
+     "file": "f/ba4f4728520469bdfcef.png",
+     "box": [
+      429,
+      133,
+      672,
+      835
+     ]
+    },
+    {
+     "page": 23,
+     "kind": "flowchart",
+     "caption": "Steps taken for procurement",
+     "labels": [
+      "Steps Taken",
+      "Online procurement by government",
+      "e-NAM portal",
+      "clear pricing policy"
+     ],
+     "mermaid": "graph TD\n    A[Steps Taken] --> B[Online procurement by government]\n    A --> C[e-NAM portal]\n    A --> D[clear pricing policy]",
+     "file": "f/4b7d2d68ca09b9895983.png",
+     "box": [
+      744,
+      100,
+      878,
+      804
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "3(b)",
+   "intro": true,
+   "conclusion": true,
+   "words": 1264,
+   "illegible": 2,
+   "unsure": 6,
+   "underlined": [
+    "family, society and education",
+    "primary source of Socialisation",
+    "Values",
+    "public servant",
+    "institution",
+    "Eg",
+    "Education",
+    "identifying",
+    "right",
+    "wrong",
+    "eg",
+    "operant",
+    "role model",
+    "eg",
+    "change values",
+    "Values formed by this institution",
+    "long lasting",
+    "Eg Collectivism",
+    "integrity",
+    "inter-generation",
+    "public servants value",
+    "foundation stones",
+    "moral",
+    "competant public servants",
+    "Clearly differentiates right & wrong for children",
+    "Commodification of Education",
+    "Value erosion",
+    "screen",
+    "family",
+    "are no wrong means",
+    "right ends",
+    "Gandhyi",
+    "No Rational thinking needed",
+    "grey zone areas",
+    "Communal conflict",
+    "Ignores Ends",
+    "with",
+    "Leads to Red - Tapism",
+    "eg",
+    "No To Dam",
+    "violates",
+    "Ignores majority view many",
+    "times",
+    "even in henious",
+    "offenses",
+    "means become end in itself",
+    "Bureaucracy",
+    "Delicate Balancing",
+    "Virtue: Ethics",
+    "SOPs",
+    "zone",
+    "Golden Mean",
+    "SC in FCI case",
+    "Transparency",
+    "Reduces corruption",
+    "scrutiny",
+    "procurement process",
+    "public trust",
+    "procurement process",
+    "B",
+    "Fairness",
+    "meritocracy",
+    "crony capitalism",
+    "vulnerable section",
+    "MSME sector",
+    "C",
+    "Accountability",
+    "positive fear",
+    "responsibility",
+    "merit based procurement",
+    "Scotland",
+    "pre disposition to act in certain way",
+    "On Neutrality",
+    "cman",
+    "eg E Sreedharan",
+    "On Integrity",
+    "eg",
+    "Political Attitude",
+    "On Neutrality",
+    "positive",
+    "On Integrity",
+    "positive",
+    "political attitude",
+    "public welfare",
+    "political attitude",
+    "blended with values & principles",
+    "aid has become a tool",
+    "recent times",
+    "Dilution of sovereignty",
+    "Neo-colonialism",
+    "conditionality with aid",
+    "Takes advantage of vulnerability",
+    "small countries",
+    "ethical principle",
+    "Donor Driven",
+    "Agenda in recipient country",
+    "principle of good faith",
+    "Aid curse",
+    "Unconditional Aids",
+    "Clearly highlight all condition attached",
+    "help instead of creating dependency",
+    "India",
+    "Multilateral Organisation",
+    "UNDP",
+    "Anonymity",
+    "transparent models like Indian aid to SIDS need to be replicated across globe",
+    "Best of laws & constitution will",
+    "people governing",
+    "people being governed",
+    "Awakened citizens",
+    "government",
+    "good humans",
+    "good governance",
+    "my gov",
+    "Participative citizens",
+    "accountability",
+    "governmnet",
+    "social audit",
+    "trust of leaders",
+    "the masses",
+    "better",
+    "governance",
+    "responsive government",
+    "eg",
+    "Jan Soochana",
+    "portal (Rj)",
+    "resistance",
+    "laws and policies",
+    "eg",
+    "good quality",
+    "of",
+    "people",
+    "No child marriage",
+    "law is enforced",
+    "ethical leadership",
+    "eg",
+    "Government",
+    "role model",
+    "for people",
+    "eg",
+    "Preventing",
+    "both good people & good",
+    "leaders",
+    "for good governance",
+    "quote of Locke",
+    "role of both enternal and internal control",
+    "Ensuring minimum morality",
+    "operant conditioning",
+    "Create a fear to be moral",
+    "fear of Jail",
+    "Codify minimum morality",
+    "Ensure external control",
+    "action",
+    "Need of inward court",
+    "Navigating grey zones",
+    "road accident victim",
+    "Ethical but illegal acts",
+    "Same sex marriage",
+    "serve as guide in ethical dilemma",
+    "professional duty & personal duty",
+    "Court of conscience",
+    "maximum morality in the society",
+    "central role",
+    "human sentiment",
+    "conscience",
+    "Essentiality of Reason",
+    "Objective",
+    "moral decision",
+    "Ensure decision are logical",
+    "majority test",
+    "right",
+    "legal",
+    "scrutiny",
+    "Role of Human Sentiment",
+    "Navigating the grey zones",
+    "Abscoution",
+    "AFSPA",
+    "Constantly guides",
+    "reason stops",
+    "eg",
+    "crowd control",
+    "moral decision",
+    "eg",
+    "following Traffic Rules",
+    "without constable on Road",
+    "no crisis of conscience",
+    "post decision",
+    "eg",
+    "whistleblowing",
+    "greater",
+    "public good & morality",
+    "Individual sentiment",
+    "eg",
+    "Not drinking alcohol",
+    "even when depressed",
+    "reason",
+    "to drink",
+    "sentiment",
+    "refined",
+    "for",
+    "effective decision making",
+    "politicians",
+    "electoral gains",
+    "administration",
+    "long term development",
+    "want to invest in",
+    "human development",
+    "high visibility projects",
+    "greater good",
+    "utmost due",
+    "diligence",
+    "Courage of conviction",
+    "interest of all the",
+    "Stakeholders",
+    "long term interest",
+    "short term consideration",
+    "Transparency",
+    "Right Balance",
+    "Option 3",
+    "Convincing politician",
+    "team project approval & providing",
+    "visibility within project",
+    "Ensures Right Balance",
+    "Politician might not be",
+    "convinced",
+    "option 3",
+    "Health",
+    "Education",
+    "people",
+    "Inauguration by politician",
+    "visibility",
+    "people",
+    "ensures democracy",
+    "public trust",
+    "Alternate funding",
+    "Convincing politician",
+    "Ways to ensure Balance",
+    "Effective",
+    "with the politician Leverage",
+    "→ Both working for good of people Non-",
+    "by the administrator Provide more",
+    "to the politician. Clean",
+    "to deal & mitigate"
+   ]
+  },
+  {
+   "i": 6,
+   "q": "How can civil servants balance personal expression with the demands of neutrality and public accountability? (Answer in 250 words)",
+   "marks": 20,
+   "limit": 250,
+   "startPage": 40,
+   "pages": [
+    40
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "\" When an officer joins Services, there is no separation between his personal and professional lives\".",
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "— __CCS Conduct Rules, 1964__",
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "The above case calls for a __clean balance between personal conduct and professional duties of an officer Trainee__.",
+     "p": 40
+    },
+    {
+     "k": "heading",
+     "text": "Key Concerns",
+     "p": 40
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Violation of Rules__ ie CCS Rules, 1964",
+      "__Display of Partisanship__ by the Trainee.",
+      "__The lack of Neutrality__ on part of civil servant",
+      "No place for __personal expression__ in the __Services__."
+     ],
+     "p": 40
+    }
+   ],
+   "figs": [],
+   "link": "uncertain",
+   "qno": "2",
+   "intro": true,
+   "words": 69,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "CCS Conduct Rules, 1964",
+    "clean balance between personal conduct and professional duties of an officer Trainee",
+    "Violation of Rules",
+    "Display of Partisanship",
+    "The lack of Neutrality",
+    "personal expression",
+    "Services"
+   ]
+  },
+  {
+   "i": 7,
+   "q": "What are the key ethical and professional concerns in this situation?",
+   "marks": null,
+   "limit": null,
+   "startPage": 40,
+   "pages": [
+    41,
+    42,
+    43
+   ],
+   "blocks": [
+    {
+     "k": "bullets",
+     "items": [
+      "(5) __Inefficiency__ in __Training__ $\\rightarrow$ Didn't convey __right__ & __wrong__ to Trainee",
+      "(6) __Rising__ use of __Social Media__ by the __officers__ $\\rightarrow$ against __Anonymity__"
+     ],
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "__Options Available__",
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "__Option 1__ : Convince the Trainee to not post __any future__ statement",
+     "p": 41
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "__Option 2__ : Recommend his __disqualification__ for __misconduct__",
+     "p": 41
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "__Option 3__: Allow __Trainee__ to __continue posting on Social Med__",
+     "p": 42
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 42
+    },
+    {
+     "k": "heading",
+     "text": "Course of Action",
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Talk to the officer Trainee__",
+      "Highlight him __channels__ of communication. \n• writing to officer, __internal__ dissent mechanism",
+      "Ask him to __not post__ on Social media in future"
+     ],
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "Accepts ____ Not accepts \n__all good__ Recommend his disqualification",
+     "p": 42
+    },
+    {
+     "k": "heading",
+     "text": "__Reason__",
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Administrators themselves can't be seen complaining → __reduces public trust__",
+      "__Neutrality__ is bare minimum"
+     ],
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "in Weberian bureaucracy.",
+     "p": 43
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "3 Internal Mechanism exist of dissent\n  → that should be used",
+      "4 __Public accountability__ → no only\n  through __proper channels__ & not\n  anywhere.",
+      "5 Ensures __core values__ of services\n  like __Non-Partisanship__, __Public trust__\n  etc are upheld"
+     ],
+     "p": 43
+    },
+    {
+     "k": "heading",
+     "text": "Balancing the two",
+     "p": 43
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1 Self expression through __proper channel__\n  eg speaking in __review meeting__",
+      "2 Adding a __note on files__, wherever\n  he feels wrong is being done",
+      "3 Display of __Neutrality__ → in public\n  __domain__.",
+      "4 Restricting use of __social media__ /\n  making __account private__.",
+      "5 Empowering people to speak [illegible]\n  of Civil Servant __speaking__."
+     ],
+     "p": 43
+    }
+   ],
+   "figs": [
+    {
+     "page": 41,
+     "kind": "flowchart",
+     "caption": "Pros and Cons of Option 1",
+     "labels": [
+      "pros",
+      "cons",
+      "(1) Ensures upholding of rules",
+      "(1) Leads to lack of public Accountabilt",
+      "(2) Displays Neutrality",
+      "(2) No public expression"
+     ],
+     "mermaid": "graph TD\n  Option1 --> pros\n  Option1 --> cons\n  pros --> P1[\"(1) Ensures upholding of rules\"]\n  pros --> P2[\"(2) Displays Neutrality\"]\n  cons --> C1[\"(1) Leads to lack of public Accountabilt\"]\n  cons --> C2[\"(2) No public expression\"]",
+     "file": null,
+     "box": [
+      [
+       412,
+       172,
+       608,
+       839
+      ]
+     ]
+    },
+    {
+     "page": 41,
+     "kind": "flowchart",
+     "caption": "Pros and Cons of Option 2",
+     "labels": [
+      "pros",
+      "cons",
+      "(1) Sets right precedent",
+      "(1) Curbing of Dissent",
+      "(2) will lead to non-partisan person serving",
+      "(2) Mental Agony of the Trainee"
+     ],
+     "mermaid": "graph TD\n  Option2 --> pros\n  Option2 --> cons\n  pros --> P1[\"(1) Sets right precedent\"]\n  pros --> P2[\"(2) will lead to non-partisan person serving\"]\n  cons --> C1[\"(1) Curbing of Dissent\"]\n  cons --> C2[\"(2) Mental Agony of the Trainee\"]",
+     "file": null,
+     "box": [
+      [
+       729,
+       137,
+       959,
+       836
+      ]
+     ]
+    },
+    {
+     "page": 42,
+     "kind": "flowchart",
+     "caption": "Pros and cons of Option 3",
+     "labels": [
+      "Pros",
+      "cons",
+      "① Self expression",
+      "② Public accountability",
+      "① Violation of CCS Rules",
+      "② Slippery slope → all will post"
+     ],
+     "mermaid": "graph TD;\n    A[__Option 3__: Allow __Trainee__ to __continue posting on Social Med__] --> B[Pros];\n    A --> C[cons];\n    B --> D[① Self expression];\n    B --> E[② Public accountability];\n    C --> F[① Violation of CCS Rules];\n    C --> G[② Slippery slope → all will post];",
+     "file": "f/de5774b22433978a481f.png",
+     "box": [
+      193,
+      110,
+      420,
+      829
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "words": 193,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": [
+    "Inefficiency",
+    "Training",
+    "right",
+    "wrong",
+    "Rising",
+    "Social Media",
+    "officers",
+    "Anonymity",
+    "Options Available",
+    "Option 1",
+    "any future",
+    "Option 2",
+    "disqualification",
+    "misconduct",
+    "Option 3",
+    "Trainee",
+    "continue posting on Social Med",
+    "Talk to the officer Trainee",
+    "channels",
+    "internal",
+    "not post",
+    "Not accepts",
+    "Recommend his disqualification",
+    "Administrators themselves can't be seen complaining →",
+    "",
+    "is bare minimum in Weberian bureaucracy. 3 Internal Mechanism exist of dissent\n  → that should be used 4",
+    "→ no only\n  through",
+    "& not\n  anywhere. 5 Ensures",
+    "of services\n  like",
+    ",",
+    "etc are upheld Balancing the two 1 Self expression through",
+    "eg speaking in",
+    "2 Adding a",
+    ", wherever\n  he feels wrong is being done 3 Display of",
+    "→ in public",
+    ". 4 Restricting use of",
+    "/\n  making",
+    ". 5 Empowering people to speak [illegible]\n  of Civil Servant"
+   ]
+  },
+  {
+   "i": 8,
+   "q": "How can civil servants uphold integrity when informal hierarchies and peer pressure discourage ethical action? (Answer in 250 words)",
+   "marks": 20,
+   "limit": 250,
+   "startPage": 44,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "uncertain",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 9,
+   "q": "What are the key ethical issues in this case?",
+   "marks": null,
+   "limit": null,
+   "startPage": 44,
+   "pages": [
+    45,
+    46,
+    47,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "\"Seeing injustice and not speaking is worst forms of cowardice\" - Gandhiji",
+     "p": 45
+    },
+    {
+     "k": "para",
+     "text": "The __above__ case deals with misutilisation __of public funds__ and __pressure from__ __seniors__",
+     "p": 45
+    },
+    {
+     "k": "heading",
+     "text": "Key Ethical Issue",
+     "p": 45
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Misutilisation __of public funds__",
+      "__Corruption__ in projects (suspected)",
+      "__Pressure from__ seniors",
+      "__Dereliction of Duty__ by __District__ Project Director",
+      "__Lack of Protection__ to the whistle blower __eg__ junior"
+     ],
+     "p": 45
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "6 politician - bureaucracy __nexus__\n→ __breach of public trust__.",
+      "7 __lack of courage__ among officers\nto __flag__ mistakes in audit report"
+     ],
+     "p": 46
+    },
+    {
+     "k": "heading",
+     "text": "__options available__",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "__Option 1__: __Silence & not flogging__\nany issue",
+     "p": 46
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "option 2: __flaging__ no __lapses__ in the\naudit report",
+     "p": 46
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 46
+    },
+    {
+     "k": "heading",
+     "text": "Course of Action",
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Ask __explnaination__ of lapses from the __seniour in writing__",
+      "If not __satisfied__ / feel any misappro-priation\n→ __flag clearly__ in audit report",
+      "Ensure that __audit report__ is __acted upon__ & else __whistle blow__."
+     ],
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "Reasons",
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "public funds come with __public trust__ → upholding it",
+      "If __no misappropriation__ then __explnanation__ would work",
+      "__Ensures__ that there is __no__\n__slippery slope__",
+      "Ensures __courage of conviction__\nin doing duty.",
+      "speaking up to injustice\nIn long term, can also write to\ngovernment for whistleblower protection"
+     ],
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "Ways to uphold integrity",
+     "p": 48
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Integujty pacts__ in the department",
+      "__Being honest__ to oneself",
+      "__Heierchy of values__\n__Integrity__ > __professional relations__",
+      "__Proper mechanism__ to deal with __peer pressure__ eg installing __anonymous box__ in office",
+      "__work-culture__ improvement",
+      "__Developing emotional intelligence__ __to withstand pressure__."
+     ],
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "\"__Anyone can be honest__ , but to show __integrity when faced with__ __pressure & dilemma__ , that's tough\"",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "Section 135 of __Companies Act__, 2013 calls for CSR from eligible companies. It also highlight principle of __maximum public good__, __social welfare__ and __no conflict of interest__ in CSR operation.",
+     "p": 50
+    },
+    {
+     "k": "heading",
+     "text": "__Ethical Concerns__",
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __Conflict of interest__ in __allocation of funds__",
+      "2. __Pressure from company__ to __choose its interest__",
+      "3. __Violation of CSR obligation__ in __spirit__ while followin in letter",
+      "4. __Casual approach__ and __Apathy__ __of the chairman__",
+      "5. __Lack of proper planning__ and __long term vision__ of companies __CSR operation__."
+     ],
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(6) __Commerce without morality__ by the company",
+      "(7) __Dereliction of Duty__ by state $\\rightarrow$ not monitoring proper CSR compliance",
+      "(8) __Work culture issue__ of the company",
+      "(9) __Lack of comparsion__ and __empathy__ of Board towards underdeveloped __rural areas__"
+     ],
+     "p": 51
+    },
+    {
+     "k": "heading",
+     "text": "Assering Competing pressure",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) Organisation politics",
+      "In long __term would do more harm__ to company",
+      "Would __lead to loss of reputation__",
+      "Result into __public Scrutiny__ of company",
+      "Against __Gandhian Trusteeship__ Model",
+      "will further degrade __work culture__"
+     ],
+     "p": 51
+    },
+    {
+     "k": "heading",
+     "text": "Public Welfare",
+     "p": 52
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Need to be prioritise",
+      "Would __ensure__ __long__ __term__ vision for company",
+      "Improve __ESG__ __compliance__ of company"
+     ],
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "In line with __Compassionate__ __capitalism__ __model__.",
+     "p": 52
+    },
+    {
+     "k": "heading",
+     "text": "Decision I would Take",
+     "p": 52
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "I would __ensure__ __unbiased__ __field__ __trial__ __of__ __NGO__.",
+      "Will __prioritise__ __allotment__ of funds to __rural__ __NGO__ based on merit",
+      "Would __flag__ __organisational__ __politics__ in __any__ __report__",
+      "call for __long__ __term__ __CSR__ __planning__"
+     ],
+     "p": 52
+    },
+    {
+     "k": "heading",
+     "text": "Reason",
+     "p": 52
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Ensure__ __public__ __welfare__ → greatest"
+     ],
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "good approach",
+     "p": 53
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Ensures trusteeship of the__ company - Gandhian idea",
+      "__Lead to creation of long term__ __impact of CSR__"
+     ],
+     "p": 53
+    },
+    {
+     "k": "heading",
+     "text": "Professional Justification",
+     "p": 53
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "In long __term better & positive__ __image of company__",
+      "No __legal issue__ __conflict of__ __interest__",
+      "Improve __ESG governance__ of __the company__.",
+      "focuses on __stakeholder rather__ __than shareholder__ ."
+     ],
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "\"A company is as strong as it is compassionate\" - Narayana Murthy",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "__Supreme Court in TSR Subramanium__\nCase highlighted need of fixed tenure\nand security to the [illegible]",
+     "p": 54
+    }
+   ],
+   "figs": [
+    {
+     "page": 46,
+     "kind": "table",
+     "caption": "Pros and Cons of Option 1: Silence & not flogging any issue",
+     "labels": [
+      "pros",
+      "cons",
+      "1 momentum keeps going on",
+      "1 Shows cowandice [?cowardice]",
+      "2 No senior-\njunior\nconflict",
+      "2 [?sets] negative\nrole model",
+      "3 Breach of public\ntrust"
+     ],
+     "mermaid": null,
+     "file": "f/e2ab2dc8bc619c140baa.png",
+     "box": [
+      426,
+      110,
+      683,
+      831
+     ]
+    },
+    {
+     "page": 46,
+     "kind": "table",
+     "caption": "Pros and Cons of Option 2: Flaging lapses in the audit report",
+     "labels": [
+      "pros",
+      "cons",
+      "1 Doing my duty\n(Nishkama Karma)",
+      "1 Tussle with\nSeniors",
+      "2 As per my\nconscience",
+      "2 Derail the\nprogvers [?progress]"
+     ],
+     "mermaid": null,
+     "file": "f/0ae83e91c7081acfd981.png",
+     "box": [
+      757,
+      110,
+      995,
+      833
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 518,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": [
+    "above",
+    "of public funds",
+    "pressure from",
+    "seniors",
+    "of public funds",
+    "Corruption",
+    "Pressure from",
+    "Dereliction of Duty",
+    "District",
+    "Lack of Protection",
+    "eg",
+    "nexus",
+    "breach of public trust",
+    "lack of courage",
+    "flag",
+    "options available",
+    "Option 1",
+    "Silence & not flogging",
+    "flaging",
+    "lapses",
+    "explnaination",
+    "seniour in writing",
+    "satisfied",
+    "flag clearly",
+    "audit report",
+    "acted upon",
+    "whistle blow",
+    "public trust",
+    "no misappropriation",
+    "explnanation",
+    "Ensures",
+    "no",
+    "slippery slope",
+    "courage of conviction",
+    "Integujty pacts",
+    "Being honest",
+    "Heierchy of values",
+    "Integrity",
+    "professional relations",
+    "Proper mechanism",
+    "peer pressure",
+    "anonymous box",
+    "work-culture",
+    "Developing emotional intelligence",
+    "to withstand pressure",
+    "Anyone can be honest",
+    "integrity when faced with",
+    "pressure & dilemma",
+    "Companies Act",
+    "maximum public good",
+    "social welfare",
+    "no conflict of interest",
+    "Ethical Concerns",
+    "Conflict of interest",
+    "allocation of funds",
+    "Pressure from company",
+    "choose its interest",
+    "Violation of CSR obligation",
+    "spirit",
+    "Casual approach",
+    "Apathy",
+    "of the chairman",
+    "Lack of proper planning",
+    "long term vision",
+    "CSR operation",
+    "Commerce without morality",
+    "Dereliction of Duty",
+    "Work culture issue",
+    "Lack of comparsion",
+    "empathy",
+    "rural areas",
+    "term would do more harm",
+    "lead to loss of reputation",
+    "public Scrutiny",
+    "Gandhian Trusteeship",
+    "work culture",
+    "ensure",
+    "long",
+    "term",
+    "ESG",
+    "compliance",
+    "Compassionate",
+    "capitalism",
+    "model",
+    "ensure",
+    "unbiased",
+    "field",
+    "trial",
+    "of",
+    "NGO",
+    "prioritise",
+    "allotment",
+    "rural",
+    "NGO",
+    "flag",
+    "organisational",
+    "politics",
+    "any",
+    "report",
+    "long",
+    "term",
+    "CSR",
+    "planning",
+    "Ensure",
+    "public",
+    "welfare",
+    "Ensures trusteeship of the",
+    "Lead to creation of long term",
+    "impact of CSR",
+    "term better & positive",
+    "image of company",
+    "legal issue",
+    "conflict of",
+    "interest",
+    "ESG governance",
+    "the company",
+    "stakeholder rather",
+    "than shareholder",
+    "Supreme Court in TSR Subramanium"
+   ]
+  },
+  {
+   "i": 10,
+   "q": "What are the administrative and ethical issues in this case?",
+   "marks": null,
+   "limit": null,
+   "startPage": 54,
+   "pages": [
+    56
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "in transfer process",
+     "p": 56
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Ethical agony__ of the __RDO__ __officer__.",
+      "Non regard to __greater__ __public__ __good__ in retaining & not transfering RDO."
+     ],
+     "p": 56
+    },
+    {
+     "k": "heading",
+     "text": "My Response Note",
+     "p": 56
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Would highlight __crucial__ __role__ played by __RDO__ in implementation",
+      "flag issue of __violation__ __of__ __2__ __year__ __norms__.",
+      "flag issue of __potential__ __political__ __interference__ in decision",
+      "In end would __voice__ __against__ __transfer__"
+     ],
+     "p": 56
+    },
+    {
+     "k": "heading",
+     "text": "Reasons",
+     "p": 56
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Need to __set__ __right__ __precedent__",
+      "following rules (2year) & Supreme"
+     ],
+     "p": 56
+    }
+   ],
+   "figs": [],
+   "link": "gap",
+   "words": 64,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Ethical agony",
+    "RDO",
+    "officer",
+    "greater",
+    "public",
+    "good",
+    "crucial",
+    "role",
+    "RDO",
+    "violation",
+    "of",
+    "2",
+    "year",
+    "norms",
+    "potential",
+    "political",
+    "interference",
+    "voice",
+    "against",
+    "transfer",
+    "set",
+    "right",
+    "precedent"
+   ]
+  },
+  {
+   "i": 11,
+   "q": "How should a public servant reconcile legal mandates with humanitarian obligations in contexts of informal urban settlements?",
+   "marks": null,
+   "limit": null,
+   "startPage": 60,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 12,
+   "q": "What are the core ethical challenges involved in executing the eviction in this case?",
+   "marks": null,
+   "limit": null,
+   "startPage": 60,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  }
+ ]
+}

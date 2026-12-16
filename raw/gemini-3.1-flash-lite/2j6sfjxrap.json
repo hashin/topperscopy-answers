@@ -1,0 +1,2549 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "2j6sfjxrap",
+ "pages": {
+  "3": {
+   "ms": 2944,
+   "inTok": 1687,
+   "outTok": 304,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Spanish Civil war__ was a war __against__ blw the __Fascists__ led by Franco and the __communists__ to establish their __supremacy__ in the __country__. In many ways, it was the opening act of ww2."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Enabled Hitler to test __German weapons__ and __airforce__ which were __newly recreated__ by helping __Franco__.",
+         "Lack of resistance from __communist side__ bolstered __Fascist's confidence__ and making __Hitler__ confident for Poland.",
+         "Led to formation of an __alliance__ blw Italy & Germany to help Franco laying"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       473,
+       312,
+       525,
+       776
+      ],
+      "kind": "diagram",
+      "caption": "Spanish civil war - opening act of ww2",
+      "labels": [
+       "Spanish civil war - opening act of ww2"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/65769da9540fe76a5b70.png",
+       "w": 440,
+       "h": 85,
+       "bytes": 3273
+      }
+     }
+    ]
+   }
+  },
+  "4": {
+   "ms": 7871,
+   "inTok": 1720,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "foundation of Berlin - Tokyo - Rome Axis."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "exposed the __internal contradiction__ within the __future Allied powers__ bolstering Hitler."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However __WW2 was a complex event which could not be explained solely through Spanish civil war__. Other reasons include:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Historic unjustice__ through __Treaty of Versailles__, which __Germany__ saw as __too harsh__, creating resentment.",
+         "__Great Economic Depression__ of 1930s leading to rise of __fascism__.",
+         "__Failure of League of Nations__ to act on Ethiopia, __Manchuria__, bolstering Hitler to invade Poland."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Spanish civil war was thus just one of many reasons which sparked world war 2."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 10784,
+   "inTok": 1735,
+   "outTok": 365,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Buddhism and Jainism were heterodox sects initiated around 6th century BC, challenging the __orthodox Vedic beliefs__. Inspire of similarities blw Jainism and Buddhism; both had separate fates."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Rejection of __vedic rituals__ and __authority__",
+         "Focus on __individual salvation__ without intermediaries",
+         "__Individual emancipation__ as both did not believe in __caste inequalities__ and __birth based inequalities__"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Buddhism is more __widespread__ & __successful__ than Jainism because."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       463,
+       353,
+       492,
+       803
+      ],
+      "kind": "diagram",
+      "caption": "Similarity blw Jainism & Buddhism",
+      "labels": [
+       "Similarity blw Jainism & Buddhism"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/e4722dae106e9d8499b5.png",
+       "w": 428,
+       "h": 55,
+       "bytes": 2411
+      }
+     },
+     {
+      "box": [
+       707,
+       233,
+       781,
+       790
+      ],
+      "kind": "diagram",
+      "caption": "Reason for different fates of Buddhism & Jainism",
+      "labels": [
+       "Reason for different fates of Buddhism & Jainism"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/52dc18b839ca7d874ec0.png",
+       "w": 525,
+       "h": 113,
+       "bytes": 3590
+      }
+     }
+    ]
+   }
+  },
+  "6": {
+   "ms": 16388,
+   "inTok": 1725,
+   "outTok": 285,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Buddhism focused on __middle path__ (8 fold path) while Jainism was __extreme ended__ making Buddhism __more popular and accessible__",
+         "__Greater royal patronage__ to Buddhism over Jainism enabled its spread __across the world__. Eg. Ashoka sent Sanghamitra to Sri Lanka to spread Buddhism.",
+         "__Excessive focus on Non violence__ by Jainism reduced its adoption among __agriculturalists__ as even soil ploughing considered a form of __violence__",
+         "__Greater architecture__ devoted to Buddhism like Rock edicts, pillar edicts etc popularised Buddhism __as compared to Jainism__.",
+         "__State led policies like Dhamma__ for promoting Buddhism which was absent in __case of Jainism__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Inspite of their unevenness, __Buddhism & Jainism__ provided rich __cultural heritage__ which inspired Indian renaissance in 19th century."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ]
+   }
+  },
+  "7": {
+   "ms": 16104,
+   "inTok": 1738,
+   "outTok": 304,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Non cooperation movement was launched in 1919-20 to undo the injustices of Khilafat ag Turkey dismemberment and the Jallianwala Bagh Massacre."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "first __mass based__ All India __struggle__ making the national Movement __participatory__",
+         "saw __participation__ from different sections like __women__, __students__, __teachers__, __lawyers__, __business__ making it __highly representative__",
+         "__Highest__ & __most enthusiastic__ Muslim participation ensuring __minority__ representation in movement",
+         "Impact of NCM was in __reduction of Congress__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       445,
+       285,
+       505,
+       725
+      ],
+      "kind": "diagram",
+      "caption": "NCM- democratised freedom struggle",
+      "labels": [
+       "NCM- democratised freedom struggle"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d16f9327a5cd391150f9.png",
+       "w": 419,
+       "h": 95,
+       "bytes": 3655
+      }
+     }
+    ]
+   }
+  },
+  "8": {
+   "ms": 15688,
+   "inTok": 1723,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__membership fees to 4 Annas__ ensuring accessibility to poor people",
+         "Reorganisation of congress into __linguistic basis__, making it __more grassroot & vernacular__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "NCM- inherent limitations"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "NCM took __communal colour__ in form of Mappilah Rebellion in 1921",
+         "__Indiscriminate use of violence__ by protestors in Chauri chaura leading to Gandhi calling off the movement.",
+         "__Capacity and morale of the masses__ coming down since protracted struggle was not looking feasible.",
+         "__Boycott of foreign goods__ prompted many traders & businessmen to not join."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "In spite of its limitations, the NCM prepared Gandhi & masses to lay the __groundwork for CDM__ in later phase."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 25250,
+   "inTok": 1739,
+   "outTok": 268,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __State Reorganisation Act__ 1956 saw reorganisation of Indian states __linguistically__ based on __Fazl Ali Commission__ to address the linguistic divides in post independent India."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Ensured __demands of linguistic communities__ leading to __peace__.",
+         "Helped __protection of linguistic diversity__ through __three language formula__ in each state.",
+         "__Eradicated the fear of linguistic domination__ of one language over other by granting major languages a __state__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       300,
+       530,
+       785
+      ],
+      "kind": "diagram",
+      "caption": "Boxed heading for the section",
+      "labels": [
+       "Efficacy of linguistic organisation"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/c9921b081c055d6e9c3d.png",
+       "w": 459,
+       "h": 89,
+       "bytes": 3375
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 21628,
+   "inTok": 1726,
+   "outTok": 288,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, there are __issues still remaining__ questioning the __efficacy__ of the process."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Demand for __Telangana__ from __Andhra Pradesh__ show __linguistic basis__ is not the only issue. __Development__ also forms a __concern__.",
+         "__Ethnic conflicts__ and __border disputes__ not yet resolved. Eg Manipur & North East.",
+         "Dispute over __places where similar languages__ spoken. Eg- Belgavi → KA / MH; b/w Odisha & Andhra.",
+         "__New demands__ for __dialect based reorganization__ Eg→ Maru Pradesh, Vidharbha etc.",
+         "__Fear of Hindi imposition__ over __Southern & North East states__ not yet addressed."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Linguistic divides__ must be addressed along with __development deficit__. __Democratic decentralisation__ could increase the efficacy of State reorg."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 16652,
+   "inTok": 1749,
+   "outTok": 322,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Plate tectonic theory __believes__ that there are various __oceanic__ and __continental__ __plates__ which are moving, creating a whole lot of geographical phenomena of which volcano is one of them"
+       },
+       {
+        "k": "heading",
+        "text": "Role of plate tectonics in location of volcanoes"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Volcanoes occur along __plate boundaries__.",
+         "convergent - convergent plates lead to __trench__ __formation__ & __destruction__ causing __magma__ to __erupt__",
+         "Divergent plate boundaries lead to __ridges__ from where __magma__ flows."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       555,
+       520,
+       855,
+       815
+      ],
+      "kind": "diagram",
+      "caption": "Diagram showing convergent and divergent plate boundaries",
+      "labels": [
+       "convergence",
+       "trench -> magma out",
+       "divergence",
+       "ridge -> magma out"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/bbc41dd001fc362f39e3.png",
+       "w": 287,
+       "h": 404,
+       "bytes": 5410
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 16853,
+   "inTok": 1733,
+   "outTok": 293,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Circumpacific zone of Active volcanoes is at the zone of Pacific plate, Nasca plate, Cocos plate, indicating plate boundaries Eg __Mt Fuji__, __Mt Krakatau__"
+       },
+       {
+        "k": "heading",
+        "text": "Impacts of volcanoes"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Negatives",
+          "Positives"
+         ],
+         [
+          "Lead to eruption of sulphur causing pollution",
+          "ash content __fertilises the soil__"
+         ],
+         [
+          "Clog the spores of leaves, affectig photosynthesis",
+          "causes __global cooling__ bringing down the temperature"
+         ],
+         [
+          "Reduced visibility due to clouds of ash",
+          "New life form emerges especially after forest fires"
+         ],
+         [
+          "forest fires due to lava.",
+          "New minerals & rocks formed on lava __cooling__"
+         ],
+         [
+          "Large scale destruction making place uninhabitable - Eg Vesuvius & Pompeii",
+          "Tourism attraction Eg- Mt Fuji"
+         ],
+         [
+          "Rise in breathing & respiratory disorders",
+          ""
+         ],
+         [
+          "cause earthquakes",
+          ""
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 8840,
+   "inTok": 1755,
+   "outTok": 314,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Aspirational Blocks programme"
+       },
+       {
+        "k": "para",
+        "text": "recently announced in Budget 2023 is a decentralised form of Aspirational Districts Programme where more than 500 most backward blocks of country are selected to bring them at par with National level through multiple interventions."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Focus on __education intervention__ through PM SHRI schools can ensure quality schooling.",
+         "Revamped stress on __Primary Health Centres__ through Health & Wellness centres and __PMJAY__ can improve health care indicator.",
+         "Provision and monitoring of __ICDS__, __Sarva Shiksha Abhiyan__ and __PDS__ improve nutrition."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       498,
+       305,
+       580,
+       810
+      ],
+      "kind": "diagram",
+      "caption": "Aspirational blocks - achieve balanced growth & stress migration",
+      "labels": [
+       "Aspirational blocks - achieve balanced growth & stress migration"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/552f847dec263446be94.png",
+       "w": 477,
+       "h": 123,
+       "bytes": 4604
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 11969,
+   "inTok": 1731,
+   "outTok": 280,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Security",
+         "Creation of public infrastructure like roads, highways can ensure connectivity",
+         "Special Assistance and funding from centre to the blocks can strengthen social infrastructure."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, focus on aspirational blocks can reduce the regional inequality & stress migration as people don't need to migrate for fulfilling their needs of employment, education and healthcare."
+       },
+       {
+        "k": "para",
+        "text": "However, issues persist as"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__caste system leading to discrimination__ causes stress migration.",
+         "Reduced fundig affects development objectives of govt",
+         "poor __LSG governance__ at grassroots affect the efficacy of aspirational Block."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Capacity building & funding of LSG can complement Aspirational Block programme to ensure regional growth."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 16565,
+   "inTok": 1741,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __defense industries are strategic sector__ of any country, requiring __critical conditions to be met for their location__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "location must be free from any __political disturbance and insurgency__ to protect national secrets.",
+         "well __connected by road, rail & water to ensure better mobilisations of resources__.",
+         "port connectivity to ensure __access to foreign market for raw material__ & export.",
+         "__24x7 power supply to ensure continuance of the production__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       403,
+       308,
+       435,
+       672
+      ],
+      "kind": "diagram",
+      "caption": "Critical factors for location",
+      "labels": [
+       "critical factors for location"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/31719d731dd2ef635de8.png",
+       "w": 349,
+       "h": 59,
+       "bytes": 2032
+      }
+     }
+    ]
+   }
+  },
+  "16": {
+   "ms": 16941,
+   "inTok": 1720,
+   "outTok": 291,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Challenges"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Dependence on advanced countries like USA for __technology__.",
+         "Reduced access to foreign market for exports.",
+         "Frequent __espionage__ by hostile countries reduces pace of work.",
+         "Nascent stage of production leading to lack of economies of scale.",
+         "Poorly skilled __manpower__ - only 4% of Indias labour skilled."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Ahead"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Defense corridor__ for __manufacturing ecosystem__ - like in TN & UP",
+         "Defense Startup challenges like INDUS X",
+         "DRDO __funding increase__ to increase Research & Development",
+         "Technology cooperation through __codevelopment & coproduction__ - Eg Safran engine with France",
+         "Defense __indigenisation & local content requirement__ made mandatory for defense"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 16887,
+   "inTok": 1740,
+   "outTok": 300,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Socio Economic Caste Census__ seeks to enumerate people based on their __caste identities__. It was __last done in 2011__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Show the __inequalities within castes__ as per __Sachar & Rohini Commission report__.",
+         "Show the __benefit of govt welfare programmes__ by looking at __socio-economic performance of castes__.",
+         "Lead to __discovery of illegal beneficiaries & exclusion errors__ making __resource allocation efficient__.",
+         "__Identify new beneficiaries__ who are in need of the govt policies."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       373,
+       250,
+       448,
+       755
+      ],
+      "kind": "diagram",
+      "caption": "SECC- achieve equitable resource allocation & targeted welfare",
+      "labels": [
+       "SECC- achieve equitable resource allocation & targeted welfare"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d79a415b87ef8dbfa217.png",
+       "w": 477,
+       "h": 114,
+       "bytes": 5080
+      }
+     }
+    ]
+   }
+  },
+  "18": {
+   "ms": 17447,
+   "inTok": 1730,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "SECC- challenges"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Data collection and analysis can lead to __unclusion__ and __exclusion errors__.",
+         "Ommission of certain beneficiaries from Govt welfare based on data can lead to __protests__.",
+         "New demands for __reservation__ creating internal security threats (Patel Andolan in Gujarat).",
+         "can strengthen __caste identity__ and __caste based politics__ within the __country__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "SECC must not be an end, but a means to the end of social welfare & Antyodaya welfarism of all."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 15304,
+   "inTok": 1753,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 22284,
+   "inTok": 1733,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 16866,
+   "inTok": 1760,
+   "outTok": 268,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India became the world's __most populous country__ in 2022. There are various factors contributing to it. For __quality population development__, there is a need of raising min age of marriage for women. (Jaya Jaitely committee)."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Increase in __birth rate__ due to better health care facilities",
+         "__Decreasing death rate__ due to good geriatric care",
+         "Better __economic opportunities__ -> lead to greater access to __resources__",
+         "Increasing __life expectancy rate__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       533,
+       356,
+       563,
+       483
+      ],
+      "kind": "diagram",
+      "caption": "factors",
+      "labels": [
+       "factors"
+      ],
+      "mermaid": null,
+      "file": null
+     }
+    ]
+   }
+  },
+  "22": {
+   "ms": 15979,
+   "inTok": 1727,
+   "outTok": 180,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Raising women's age of marriage"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Lead to better __population development__ as increased education & __healthcare__ due to delayed marriage.",
+         "Better __IMR & MMR indicators__ as women aware of __healthcare & safety__.",
+         "Better __nutritional status__ as women aware of nutritional security & practices.",
+         "Family planning as women understand the importance of it for population development"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 16194,
+   "inTok": 1742,
+   "outTok": 385,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The tribal unrest in British India ensured that the Indian National Movement was a __broad based__, __multipronged__ one, challenging the __British rule__ from __multiple sides__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Reasons for tribal unrest"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "British __attempts__ to forcefully __mainstream__ them into __colonial society__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       474,
+       353,
+       757,
+       755
+      ],
+      "kind": "flowchart",
+      "caption": "List of tribal uprisings in British India",
+      "labels": [
+       "Tribal unrest in British India",
+       "Santhal upresings",
+       "Paharias uprising in Rajmahal Hills",
+       "Kond Rebellion in central India",
+       "Munda Ulugulan in Jharkhand",
+       "Ramosi force led by Vasant Baldev Phadke"
+      ],
+      "mermaid": "graph TD\n    A[Tribal unrest in British India] --> B[Santhal upresings]\n    A --> C[Paharias uprising in Rajmahal Hills]\n    A --> D[Kond Rebellion in central India]\n    A --> E[Munda Ulugulan in Jharkhand]\n    A --> F[Ramosi force led by Vasant Baldev Phadke]",
+      "file": {
+       "key": "f/a91e3c0afc4e32375b27.png",
+       "w": 384,
+       "h": 382,
+       "bytes": 8935
+      }
+     }
+    ]
+   }
+  },
+  "24": {
+   "ms": 12602,
+   "inTok": 1725,
+   "outTok": 226,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Introduction of __dikus__, moneyfenders exploiting the tribals by British.",
+         "Introduction of __new forms of revenue system__ where tribals began losing __control over their lands__.",
+         "Levy of __excess tax__ and fines for collecting forest produce.",
+         "Forcing tribals to __settled cultivation__ for imposing tax. Eg- Santhals.",
+         "Intrusion of __colonial policies__, affecting tribal culture and way of life.",
+         "Reduction in dignity of tribal chiefs as tribes they were made mere __collectors of revenue__ for British.",
+         "__Reserved Forest laws__ for ensuring timber access to British, destroyed the livelihood of tribals"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 16525,
+   "inTok": 1725,
+   "outTok": 279,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Reasons for their limited success"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Lack of resources__ as tribals fought with bows and __arrows__ compared to rifles of British.",
+         "No vision for an __alternative society and order__ thus could not __challenge colonialism__.",
+         "Poor __coordination__ and __strategising__ as they were sporadic and sudden.",
+         "__Severe repression__ by the British. Eg- Santhal rebellion __mercilessly crushed__.",
+         "Poor __leadership__ and __leadership crisis__ faded the movement when their main leader was arrested.",
+         "__Difference__ and disunity among tribals reduced the effectiveness of response to British."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Irrespective of the shortcomings, tribal uprisings helped to break the myth of white man's superiority. Jan Jatiya Gaurav Divas is the tribute to the contribution of tribal movements."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 16995,
+   "inTok": 1756,
+   "outTok": 309,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Quit India Movement, through its slogan of \"__Do or die__\" forced the expulsion of Empire. However, there were __domestic and international factors__ which also contributed to Independence of India."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__large scale arrests__ and courting arrests put a strain on law & order situation of British India",
+         "Forced govt to put forward Cripps Mission, Cabinet Mission",
+         "Rise of __parallel governments__ in __Ballia__, Tamluk, Satara reduced the __legitimacy of Empire__",
+         "__Increased the difficulty__ of Empire to govern & administer India"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       474,
+       248,
+       556,
+       751
+      ],
+      "kind": "diagram",
+      "caption": "Quit India Movement - forcing the Empire to rethink",
+      "labels": [
+       "Quit India Movement - forcing the Empire to rethink"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/7920ef079d8e92eef823.png",
+       "w": 476,
+       "h": 123,
+       "bytes": 4725
+      }
+     }
+    ]
+   }
+  },
+  "27": {
+   "ms": 17158,
+   "inTok": 1729,
+   "outTok": 247,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, QIM was not the sole reason for expulsion of empire as"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "British __arrested the leaders__ and tried to suppress the movement .",
+         "QIM could not guarantee Indian Independence .",
+         "Many sections of population including Dalits, Muslims stayed away ."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "It was a host of domestic politics and __international circumstances__, which complemented QIM to lead to independence"
+       },
+       {
+        "k": "heading",
+        "text": "Domestic politics"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Charged masses__, openly disobeying British, making British administration __difficult__",
+         "__Individual satyagrahas__ raising the consciousness among masses .",
+         "Assurances from Viceroy regarding __Constituent Assembly__ through Cripps Mission ."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 17254,
+   "inTok": 1729,
+   "outTok": 266,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Strain on __domestic resources__ and British revenue due to QIM forcing empire to negotiate"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Global circumstances"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "World war II forcing the British to consider Indian demand for swaraj to enlist Indian help",
+         "Pressure from Allies like USA, France to grant Indian Independence.",
+         "Rise of labour party Govt in Britain which was India sympathetic.",
+         "Economic difficulties in Britain post WW2 made Indian administration difficult.",
+         "__De-colonisation wave__ and global support for colonies forced Britain to give up her colonies in __Asia__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The Indian Independence brought through Indian Independence Act 1947 was thus a result of domestic politics charged by QIM and global circumstances prevailing those time."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 15160,
+   "inTok": 1764,
+   "outTok": 257,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Sufism was a liberal reform movement considered as an __offshoot of Islam__. Signifying __intense devotion__ and love to God as a path to means to god. It was the contemporey of Bhakti tradition of Hinduism."
+       },
+       {
+        "k": "heading",
+        "text": "Islam - foreign religion"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "introduced by __Arab Merchants__ trading with Kerala.",
+         "Muhammad Qasim in 786 AD captured Sindh and introduced Islam.",
+         "Originated in Saudi Arabia, popularised by Turkic Delhi sultans and Mughals."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Sufism, despite being an __offshoot of Islam could be very popular__ than Islam due to a host of factors."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 23797,
+   "inTok": 1734,
+   "outTok": 283,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Sufism - why more deeply rooted than Islam"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Sufism more __liberal__ and __less orthodox__ than Islam allowed other faiths to embrace it Eg- Be-sharia sufism of Qalandariyas",
+         "Use of __Qawwali__, __Raqs__ helped spread the reach of Sufism compared to Islam.",
+         "Negation of __intermediaries__ & Maulvis to reach to God made Sufism more accessible to common people.",
+         "Use of Dakhani, Hindustani & vernacular language (Urdu) helped Sufism penetrate grass root level compared to Islam which depended on __Arabic__.",
+         "Rich __patronage__ from __kings of all faiths__ ensured its __sustenance__.",
+         "__open to new ideas__ from other religion, making it __more vibrant__ . Eg- Kabir's dohas are sung in sufi Qawwali."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 17666,
+   "inTok": 1734,
+   "outTok": 331,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Impact of Sufism on society"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Forged __greater Hindu-Muslim Unity__ leading to __harmony__ in society. Eg - Chishtis has both Muslims & Hindus as their __disciples__",
+         "Imparted the value of __Equality__ as they did not believe in any __distinctions__ by __birth__, profession",
+         "Led to creation of many __songs__, __Qawallis__, __Rags__, enriching __Indian culture__.",
+         "__Ensured__ intergenerational inheritance of __knowledge__ and ideas through __silsilas__.",
+         "Spurred new forms of __architecture__. Eg - Fatehpur Sikri by Akbar for Chishti saint, Qutb Minar for Qutbuddin.",
+         "Led to __upliftment of poor__ through community kitchen",
+         "Initiation of __Ziyarats__ as an integral part of society."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Sufism__ ensured that __cultural Syncretism__ enriched our culture. The lessons from Sufism can help create harmony in a __communally divided society__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 15775,
+   "inTok": 1764,
+   "outTok": 347,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Cyclones are fast __moving parcels__ of air created in a low pressure area which bring in __lot of destruction__. The IMD estimates there has been around 130% __increase in intensity & frequency of cyclones__ occurring in __Arabian Sea__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Reasons behind rising intensity & frequency of cyclones"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Rising __global warming__, increasing the __surface temperature of Arabian sea__ beyond 27\\u00b0C",
+         "Frequent formation of __low pressure areas__ leading to __cyclonic formation__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       500,
+       293,
+       583,
+       753
+      ],
+      "kind": "other",
+      "caption": "Boxed heading for reasons",
+      "labels": [
+       "Reasons behind rising intensity & frequency of cyclones"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/15cb687d4002d63eb941.png",
+       "w": 436,
+       "h": 125,
+       "bytes": 4714
+      }
+     },
+     {
+      "box": [
+       608,
+       576,
+       864,
+       833
+      ],
+      "kind": "map",
+      "caption": "Sketch map of India showing cyclonic activity in the Arabian Sea",
+      "labels": [
+       "Arabian Sea",
+       "Bay of Bengal"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f0e64d3bec337ecf5bd6.png",
+       "w": 252,
+       "h": 348,
+       "bytes": 3434
+      }
+     }
+    ]
+   }
+  },
+  "33": {
+   "ms": 18054,
+   "inTok": 1726,
+   "outTok": 252,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "low __vertical wind sheer__ over Arabian sea promoting stronger formation of cyclones",
+         "Westward and North East deflection of cyclones recently, leading to __Indian ocean cyclones__ coming to __Arabian sea__.",
+         "Increasing __intensity & frequency__ of phenomena like __El Nino__, __Positive IOD__ which increases the __sea surface temperature__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Measures to check adverse impact of cyclone"
+       },
+       {
+        "k": "para",
+        "text": "NDMA guidelines provide __3 tiered response__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__First phase__ - __Early warning system__ and information __dissemination__",
+         "__construction of shelters__ to house the evacuated people."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 11468,
+   "inTok": 1726,
+   "outTok": 265,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Second phase - During cyclone, effective communication and coordination b/w teams to evacuate __as much people as possible__.",
+         "Third phase (ties) \\u2192 Constructing disaster resilient infrastructure like communication lines, __power lines__, shelter house, __hospitals__ to reduce the impact.",
+         "Other measures include:",
+         "Mangrove afforestation using MISHTI to reduce storm __surge__.",
+         "Infusion of funds to NDMA, NDRF and SDRF as per __15th FC recommendations__.",
+         "Coordination with WMO to predict the __trajectory of cyclones__ to ensure timely evacuation"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Following the __Sendai framework__ and __Odisha Model__ for cyclone mitigation can help to save as many lives as possible leading to Right to Life for citizens."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 47379,
+   "inTok": 1742,
+   "outTok": 280,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The recent __IPCC 6th report__ suggests some dangerous impacts of __climate change__ on our earth, including impact on __hydrological cycle__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Lead to __increased precipitation__ in equatorial areas due to __increased convection__. This can cause __floods__ (Eg Pakistan floods)",
+         "__Erratic rainfall__ in temperate areas as the __temperature difference__ b/w __air masses__ reduce, leading to __strong reduced frontal effects__.",
+         "__Increased evaporation__ due to rise in global __temperatures__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       422,
+       303,
+       489,
+       726
+      ],
+      "kind": "diagram",
+      "caption": "Impact of climate change on hydrological cycle",
+      "labels": [
+       "Impact of climate change on hydrological cycle"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/fc62f248455eefaa1aa0.png",
+       "w": 403,
+       "h": 104,
+       "bytes": 3946
+      }
+     }
+    ]
+   }
+  },
+  "36": {
+   "ms": 89010,
+   "inTok": 1726,
+   "outTok": 324,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "change in __form of precipitation__ as many areas __receiving snow__ will receive __rain__ due to __increasing temperature__.",
+         "Increase in __time taken for condensation__ can __delay__ and __reduce precipitation__.",
+         "Change in __rainfall patterns__ (IPCC 5th Report).",
+         "__Glacial retreat__ due to climate change affects the __source of hydrological cycle__ negatively."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Mitigation and adaptation strategies to contain harmful implications"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Commitment to __NDCS__ and __carbon neutrality__ to reduce GHG emmissions",
+         "Adoption of __LiFe mission__ and __circular economy__ to ensure __sustainable practices__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       423,
+       545,
+       535,
+       795
+      ],
+      "kind": "diagram",
+      "caption": "rainfall pattern changes",
+      "labels": [
+       "South India to receive more rainfall",
+       "North to receive less rainfall"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/725fa272e303b73b87f4.png",
+       "w": 246,
+       "h": 162,
+       "bytes": 4138
+      }
+     }
+    ]
+   }
+  },
+  "37": {
+   "ms": 20133,
+   "inTok": 1726,
+   "outTok": 271,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Climate & geo engineering techniques__ like __cloud seeding__, __Mirrors__ to reduce __temperature__ rise.",
+         "__Afforestation__ to increase __carbon sequestration__ to reduce the impact on __hydrological cycle__.",
+         "__Rain water harvesting__ (__CTN model__) to reduce the impact of __water scarcity__.",
+         "__Aquifer recharging__ as per __Atal Bhujal Yojana__ & __Mihir Shah commission__ to ensure __hydro resilience__.",
+         "__Water recycling__ and __desalination plants__ (__Israel__) to ensure __water security__ __during distress__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "As climate change is __tightening its grip__, water scarcity is increasing leading to water fights. Adontig __mitigation__ & __adaptation strategies__ can reduce the __scope of such conflicts__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 17831,
+   "inTok": 1731,
+   "outTok": 321,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Continental shelf__ refers to that area in the __coast__ of the continent which is an __extension of the continent__, submerged under water. It has high resource potential & ecological significance"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Siberian Shelf - 200km long (thickest)",
+         "India → Western shelf more broad than East"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       310,
+       725,
+       750
+      ],
+      "kind": "map",
+      "caption": "Map showing Siberian shelf and Indian continental shelf",
+      "labels": [
+       "Shelf",
+       "Russia",
+       "Shelf",
+       "India"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/73923de9e33bb81bc7cc.png",
+       "w": 419,
+       "h": 340,
+       "bytes": 8485
+      }
+     },
+     {
+      "box": [
+       770,
+       85,
+       885,
+       765
+      ],
+      "kind": "diagram",
+      "caption": "Cross-section of continental shelf",
+      "labels": [
+       "Continent",
+       "Contenental shelf",
+       "sea"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/eafbc69aad2d018007dd.png",
+       "w": 637,
+       "h": 166,
+       "bytes": 3162
+      }
+     }
+    ]
+   }
+  },
+  "39": {
+   "ms": 13954,
+   "inTok": 1715,
+   "outTok": 243,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Resource potential"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "90% of all __petroleum reserves__ are found in __continental belts__. Eg- __Offshore oil field__ in __Siberia__.",
+         "Place for __placer deposits__ like gold. Eg. __North american shelf__.",
+         "__Critical metals__ and minerals like __Poly Metallic Nodules__ found along __continental shelf__.",
+         "Probable spot for __natural gas__ and __methane hydrates__ helping secure energy security.",
+         "Rich source of __biodiversity__ leading to natural resource potential in form of __wildlife wealth__",
+         "Potential sites for __tidal energy__ and __offshore wind energy sites__, having high __energy potential__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 8251,
+   "inTok": 1715,
+   "outTok": 265,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Ecological significance"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Site for formation of many __coral reefs__, leading to __biodiversity__. Eg → Fringing reefs in India.",
+         "Site for __nutrient upwelling__ and replenishment thus __critical habitat__ for marine wildlife.",
+         "The __photic zone__ majorly in __continental shelf__ promotes growth of __planktons__ and __marine plants__.",
+         "Sediments __brought by rivers__ deposit in __continental shelf__, helping in growth of marine flora.",
+         "__Temperature__ regulation in __continental shelf__ helps proliferation of __stenothermal__ marine organisms."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "It is of utmost importance to balance __development__ and __environment__ by __sustainably using__ the __continental shelf__ as per International Sea Bed Authority."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 7157,
+   "inTok": 1733,
+   "outTok": 305,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The UNDP report suggested the __rise of hidden pandemic__ - gender based violence against women during COVID-19. The gender based violence is antithetical to societal growth."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Patriarchy treats __women__ as objects to be __controlled by men__. Therefore violence is seen as __instrument of control to discipline women__.",
+         "Sees women as __second class citizens__, inferior to male and __dependent on men__, making violence __normal to dominate over them__.",
+         "Leads to __normalisation of violence against women__ as they are made to feel its in their"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       423,
+       232,
+       488,
+       772
+      ],
+      "kind": "diagram",
+      "caption": "A box containing the phrase 'Gender based violence - rooted in patriarchal values'",
+      "labels": [
+       "Gender based violence - rooted in patriarchal values"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/1397c610bbe95b0cea7b.png",
+       "w": 510,
+       "h": 102,
+       "bytes": 3973
+      }
+     }
+    ]
+   }
+  },
+  "42": {
+   "ms": 8046,
+   "inTok": 1728,
+   "outTok": 302,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "best interest."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Prevents grievance redressal of violence against women__: due to patriarchal attitude"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Rise in __dowry__ related __deaths__- Eg Vismaya case in Kerala.",
+         "Increasing __instances of marital rape__ was women seen as objects of husband.",
+         "__Domestic violence against women on rise__ was violence used to 'discipline' women.",
+         "Increasing __infanticide__ and __foeticide__ was patriarchy sees women as liability",
+         "Rise in __rapes__, __child rapes__ was women seen as means to satisfy sexual pleasure."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       268,
+       242,
+       333,
+       812
+      ],
+      "kind": "diagram",
+      "caption": "Boxed heading for manifestations of gender-based violence",
+      "labels": [
+       "Patriarchy unduced gender based violence - its manifestations"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d8b14c78d63440a53447.png",
+       "w": 537,
+       "h": 102,
+       "bytes": 4300
+      }
+     }
+    ]
+   }
+  },
+  "43": {
+   "ms": 11589,
+   "inTok": 1728,
+   "outTok": 403,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "gender based violence - antithetical to societal growth"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Leads to __reduced participation of women in public life__ making society homogeneous.",
+         "Pushes a cycle of gender based violence as future generations influenced to do the same",
+         "Creates __gender disparities and poverty vicious cycle__ as women forced to domestic sphere.",
+         "Lead to reduce __nutritional well being, poor IMR, MMR__ of women not educated.",
+         "prevents __upliftment of vulnerable section of population including women, SC, STs__ as they are forced to become passive"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "bringing __social & behavioural change__ can uproot __patriarchy__ from roots leading to reduction in domestic violence & gender based violence"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       718,
+       303,
+       812,
+       805
+      ],
+      "kind": "flowchart",
+      "caption": "Way ahead for addressing gender-based violence",
+      "labels": [
+       "strict enforcement of laws to protect women",
+       "way ahead",
+       "Beti Bachao Beti Padhao",
+       "All women police station (TN model)"
+      ],
+      "mermaid": "graph TD; A[strict enforcement of laws to protect women] --> B(way ahead); B --> C[Beti Bachao Beti Padhao]; B --> D[All women police station (TN model)];",
+      "file": {
+       "key": "f/22aa249d60cef50c666d.png",
+       "w": 474,
+       "h": 139,
+       "bytes": 3868
+      }
+     }
+    ]
+   }
+  },
+  "44": {
+   "ms": 8692,
+   "inTok": 1754,
+   "outTok": 319,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Caste is __social stratification__ unique to __India__ which is based on birth, __occupation__, purity and pollution, endogamy. It is an important institution of society, making its predominance felt."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Political"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Politicisation of caste__ as many caste based political parties rose. Eg __BSP__.",
+         "__Caste used as a means__ to get state benefits Eg → __Affirmative action__ as per Article 15, 16",
+         "Rise of many __caste based__ pressure groups to put demands for state. Eg → __Patel andolan__ to get reservation."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       473,
+       235,
+       553,
+       780
+      ],
+      "kind": "diagram",
+      "caption": "Caste calculus and its shadow on social, political and economic domains",
+      "labels": [
+       "Caste calculus - its shadow on social political and economic domains"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/e4bf826a07892e6de878.png",
+       "w": 514,
+       "h": 121,
+       "bytes": 5059
+      }
+     }
+    ]
+   }
+  },
+  "45": {
+   "ms": 11955,
+   "inTok": 1735,
+   "outTok": 271,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Caste based mobilisations__ and alliances to garner votes. Eg- AJGAR in UP."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Social"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Caste based __matrimony sites__ indicating endogamy. Eg - Nair matrimony",
+         "New caste based __discrimination__ through __Reservation system__ as Reserved people discriminated Eg- Dalit boy suicide in IIT Mumbai.",
+         "__Caste consciousness__ still alive through __nameplates__ and stickers on __vehicles__.",
+         "__Caste based social groupings__ and __organisation__ proliferated in society. Eg- Kayastha Sabha."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Economic"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Dalit entrepreneurship__ and __capitalism__ promoted. Eg - Stand Up India, Telangana scheme."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 13903,
+   "inTok": 1735,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Caste based economic groups and organisation Eg. __Dalit chamber of commerce__.",
+         "Caste based economic ghettoisation prevalent in Indian __met cities__.",
+         "__Manual scavenging__ & other __low occupations__ still reset done by Mahars & Dalits.",
+         "Caste based __products__ and marketing like __Masalas__ (MDH by Rajputs)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, the forces of __globalisation__, LPG reforms and __constitutional values__ have reduced the salience of caste within the country."
+       },
+       {
+        "k": "para",
+        "text": "Nonetheless, caste remains a __unique mosaic__ of Indian society. The state & civil society must ensure it does not lead to __dehumanising practices__ in society."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 13913,
+   "inTok": 1753,
+   "outTok": 277,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "As per the __composite water Index of NITI Aayog__, Nearly 1/3rd of Indian districts face __acute water stress__. There are __various factors__ contributing to water woes faced by Indian cities."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Concretisation preventing percolation of ground water to recharge aquifers.",
+         "Poor __water management__ strategy as sewage directly dumped into water __without treating__ it",
+         "Lack of proper __water pipeline maintenance__ leading to large scale wastage through leaks."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       333,
+       533,
+       773
+      ],
+      "kind": "diagram",
+      "caption": "Factors contributing to water woes in cities",
+      "labels": [
+       "Factors contributing to water woes in cities"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/50526f77f57741c0cf97.png",
+       "w": 419,
+       "h": 92,
+       "bytes": 3630
+      }
+     }
+    ]
+   }
+  },
+  "48": {
+   "ms": 16587,
+   "inTok": 1728,
+   "outTok": 351,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Land reclamation__ from water bodies reduce the availability of fresh water for cities",
+         "Lack of water management and water efficient use by __citizens__ leading to high pressure on resources.",
+         "Excessive groundwater extraction without clearance and __feasibility study__ leading to depletion of ground water."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Legal complexity__ as water is in __Union list__ and __State list__ leading to __legal ambiguities__",
+         "Difficult to __control__ the __demand__ for __water__ as it requires __behavioural change__.",
+         "Difficult to ensure equal access to quality"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       553,
+       223,
+       617,
+       805
+      ],
+      "kind": "other",
+      "caption": "Boxed heading for the second part of the question",
+      "labels": [
+       "Complexities in executing comprehensive water management plan"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/9d8d03ff0585aa34b8be.png",
+       "w": 548,
+       "h": 100,
+       "bytes": 4915
+      }
+     }
+    ]
+   }
+  },
+  "49": {
+   "ms": 8478,
+   "inTok": 1728,
+   "outTok": 262,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "water for all."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__High costs__ associated with new technologies can hamper the adoption of water saving tech.",
+         "__Rising population__ causes burden on existing resources, making water __management difficult__.",
+         "Different needs of __agriculture sector__, __industrial sector__ creates __technical difficulties__ in managing water comprehensively."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Ahead"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Ground water recharge as per Mihir Shah & Atal Bhujal Yojana.",
+         "TN model rainwater harvesting",
+         "Integrated watershed management or Blue infrastructure bonds to finance projects for sustainable water use."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Cities must solve their water woes to ensure __Right to water__ as per Subhash Kumar vs State of Bihar."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 14449,
+   "inTok": 1744,
+   "outTok": 271,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Religion forms an important marker of Indian identity. Given the vast geographical diversities, region also marks an important marker of Indian identity & group identity. However, religion and region also have the risk of deepening communal cleavage."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Religion based groupings consider religion as a __fundamental criteria__ for membership.",
+         "__Regional affinity__ leads to formation of new groups. Eg. Kerala based groups in Gulf (UAE, Saudi Arabia)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       498,
+       247,
+       578,
+       775
+      ],
+      "kind": "diagram",
+      "caption": "A box containing the text 'Religion & Region - important elements of group identity'",
+      "labels": [
+       "Religion & Region - important elements of group identity"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/3a258dff00be4b73908a.png",
+       "w": 499,
+       "h": 121,
+       "bytes": 5072
+      }
+     }
+    ]
+   }
+  },
+  "51": {
+   "ms": 12526,
+   "inTok": 1726,
+   "outTok": 228,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Religion & Region - risk of deepening communal cleavage."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__underdevelopment__ in a region causes resentment causing communal cleavages to emerge",
+         "__religion based mobilisation__ of people through __vote bank politics__ can create new divisions in country.",
+         "__loyalty to religion & region__ over national identity leads to __communalism__.",
+         "Rising __inequality__ and __material resources__ blw different religion & region can pit society against each other. Eg __Khalistan movement__.",
+         "Lead to __ghettoisation__ due to discrimination, create new forms of divide in urban areas. Eg- Mumbra in Mumbai for Muslims"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 16222,
+   "inTok": 1726,
+   "outTok": 307,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, region and religion can also prevent __communal cleavage__ as:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Regionalism ensures demands of region are put in __mainstream__ society. Eg- North East.",
+         "Religious identity along with national identity help people to practice age old __customs & beliefs__ reducing resentment..",
+         "Ensure their __voices__ and demands are heard leading to __grievance redressal__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way ahead"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Vadodara Model__ all party meeting to sort differences among various __identities__",
+         "strong __anti lynching__ laws as per Tehzib Poonawala judgement to prevent __misuse of religion__",
+         "__Education__ and awareness __building__ to reduce negative impacts."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Religion & Region must be used to preserve Unity in Diversity to ensure Ek Bharat Shreshta Bharat."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 12689,
+   "inTok": 1726,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

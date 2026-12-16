@@ -1,0 +1,2817 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "1fd5o0vkbs",
+ "pages": {
+  "4": {
+   "ms": 2348,
+   "inTok": 1699,
+   "outTok": 268,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Representation of People Act, 1951 provides for __disqualification of candidates__ for __parliamentary and state legislature__ elections."
+       },
+       {
+        "k": "heading",
+        "text": "Ambiguities"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Debate around conviction by courts → what grounds?",
+         "Declaration of tax returns while Model code of conduct not enforceable.",
+         "Definition of preventive detention.",
+         "What constitutes amounting to incite violence and hatred (hate speech not defined yet)."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Why need?"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Upholding free and fair elections",
+         "curbing the criminalisation of politics",
+         "Eg 233 MPs in Lok Sabha have declared criminal cases (ADR)."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 10459,
+   "inTok": 1732,
+   "outTok": 279,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "curbs __right criticisms__ in pretext of hate speech\n# 500% rise in hate speech cases (NCRB)",
+         "__Defamation__ as exception to __right to speech__ (A19(1)a))",
+         "Reducing __money power__ in elections\n# Lok Sabha 2019 → ₹720 spent per vote."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Challenges__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__tool__ in hands to curb effective voice",
+         "__Absolute majority of executive__ in parliament.",
+         "__Ignorant attitude of voters__\n# caste voting"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Thus__, amendments in RPA have been recommended by commissions headed by __Indrajit Gupta and Dinesh Goswami__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 10114,
+   "inTok": 1739,
+   "outTok": 249,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Constitution is the North star guiding what to do and how. whereas, __constitutionalism is the effective implementation of constitutional principles__."
+       },
+       {
+        "k": "heading",
+        "text": "constitution as skeleton"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "provides for federal character (7th schedule)",
+         "separation of power and __checks and balances__.",
+         "DPSPs to guide policy making eg equal pay for equal work.",
+         "provides for emergency provision in states (A 356)."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "constitutionalism as a soul"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "securing right to __free speech and expression__ \\u2192 arrest on __sedition charges__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 22988,
+   "inTok": 1717,
+   "outTok": 295,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "respecting federal units by __not using emergency units arbitrarily__",
+         "parliamentary oversight on executive eg committees, no confidence motions.",
+         "enforcing __gender equality__ eg crimes against women on rise (NCRB)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, __enforcing the principles__ is the key. There has been __challenges__ in enforcement."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Partisan role of governors.",
+         "Border and water __disputes__",
+         "ethnic tensions - Manipur",
+         "rising inequality (oxfam report top 1% = 40% wealth)",
+         "effective say to __states in tax matters__ → __greater majority greater__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Constitutionalism__ is the key to make India the __mother of democracy__ in real sense and realise the vision of our constituent fathers."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 17607,
+   "inTok": 1747,
+   "outTok": 404,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recently, SBI highlighted that ₹10000cr has been donated to various political parties once the __Electoral Bonds__ scheme was introduced."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "heading",
+        "text": "__Electoral bonds and opacity__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Free will of political inclination",
+         "All funds at one place thus better tracking.",
+         "no risk of party workers harasing the donors"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       175,
+       475,
+       835
+      ],
+      "kind": "flowchart",
+      "caption": "Anonymity to donors",
+      "labels": [
+       "anonymity to donors",
+       "no name mentioned",
+       "save from political victimisation"
+      ],
+      "mermaid": "graph TD\nA[anonymity to donors] --> B[no name mentioned]\nA --> C[save from political victimisation]",
+      "file": {
+       "key": "f/3ac38e9a7203eaf3dcd4.png",
+       "w": 619,
+       "h": 153,
+       "bytes": 13670
+      }
+     },
+     {
+      "box": [
+       475,
+       175,
+       635,
+       765
+      ],
+      "kind": "flowchart",
+      "caption": "Transparency in funding",
+      "labels": [
+       "Transparency in funding",
+       "curb use of black money",
+       "digitisation of records",
+       "curb criminalisation of politics"
+      ],
+      "mermaid": "graph TD\nA[Transparency in funding] --> B[curb use of black money]\nA --> C[digitisation of records]\nA --> D[curb criminalisation of politics]",
+      "file": {
+       "key": "f/3fb4329e046ce9bdd55b.png",
+       "w": 555,
+       "h": 224,
+       "bytes": 14437
+      }
+     }
+    ]
+   }
+  },
+  "9": {
+   "ms": 18965,
+   "inTok": 1729,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, while Electoral bonds envisaged transparency, it has __further__ brought in opacity :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "All __data can be accessed by party in power__ → thus __unequal playing field__",
+         "Big mafias helping by money laundering → way to make black money into white.",
+         "__Terrorism__ as a route of funding & giving information to safe haven groups.",
+         "__No limit__ on funds by a single entity eg one thousand to crores.",
+         "Has in a way __legitimised lobbying__ by corporates."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Thus__, Electoral bonds have just changed the method to pour in money. there is a __need__ to"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__limit by cap__.",
+         "__annual filing of details__",
+         "__source tracking of malicious funds__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 18621,
+   "inTok": 1754,
+   "outTok": 382,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Article 44__ of the constitution provides for __uniform civil code__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "It deals with uniform laws across religions pertaining to [illegible] marriage, divorce, inheritence [sic] deals with personal laws."
+       },
+       {
+        "k": "heading",
+        "text": "__UCC and gender equality__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "will provide uniform age for __marriage of girls__",
+         "eg muslim personal law allows 15 years as puberty age.",
+         "uphold __women dignity__ in marriage"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       275,
+       215,
+       450,
+       775
+      ],
+      "kind": "diagram",
+      "caption": "A bracketed diagram showing the scope of personal laws",
+      "labels": [
+       "marriage",
+       "divorce",
+       "inheritence",
+       "dealth with personal laws"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/acdfa031d28ab6dac894.png",
+       "w": 527,
+       "h": 243,
+       "bytes": 14095
+      }
+     },
+     {
+      "box": [
+       750,
+       220,
+       890,
+       775
+      ],
+      "kind": "diagram",
+      "caption": "A comparison of marriage structures",
+      "labels": [
+       "1 man = 1 woman",
+       "1 man = 4 woman (polygamy)"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ed04ad5437f8ba3b0709.png",
+       "w": 523,
+       "h": 198,
+       "bytes": 12827
+      }
+     }
+    ]
+   }
+  },
+  "11": {
+   "ms": 12340,
+   "inTok": 1729,
+   "outTok": 291,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "* __Equality in divorce procedures__.\\neg talaq in muslims through husbands → (3 months, 3 times)",
+         "* __Inheritance and maintenance laws after divorce__.\\neg mehr in muslims inadequate."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "challenges"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "* freedom to religion is a __fundamental right__ (A 25-28) and India is a __secular state__.",
+         "* __urge for uniformity can curb cultural diversities__ (21st Law Commission)",
+         "* [illegible] what will be the __standard law__? (Md Ismail).",
+         "* lack of political consensus\\neg VNDA → anti minority."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Thus__, while desirable but it should come from minorities. People have to be __awakened__ as highlighted by Dr. BR Ambedkar."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 12502,
+   "inTok": 1768,
+   "outTok": 311,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Supreme court recently highlighted that governor's office is not an employment under central government but a separate constitutional office."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Role in governance and federalism"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "office ensures that the national unity is maintained of A 1 -> union of states",
+         "__similar politico - administrative structure at both centre and state.__",
+         "uphold state's autonomy in the __legislative field (7th schedule)__ by giving assent to bills."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       372,
+       184,
+       445,
+       735
+      ],
+      "kind": "diagram",
+      "caption": "Governor's dual role",
+      "labels": [
+       "governor",
+       "head of state",
+       "agent of central govt."
+      ],
+      "mermaid": "graph TD\n    A[governor] --> B[head of state]\n    A --> C[agent of central govt.]",
+      "file": {
+       "key": "f/8f5f0129da98d79eb322.png",
+       "w": 519,
+       "h": 112,
+       "bytes": 8026
+      }
+     }
+    ]
+   }
+  },
+  "13": {
+   "ms": 11084,
+   "inTok": 1729,
+   "outTok": 358,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Appoints the chief minister and his __council of ministry__ (A 164).",
+         "checks for __secessionist tendencies__ fuelled by state governments.",
+         "Provides __effective communication__ between union and states. eg centre's directives.",
+         "Maintains __integration among states__ eg reserving inter-state trade bills for president's assent."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Partisan role__",
+         "__Unilateral decisions__ eg TN governor dismissing state minister.",
+         "__Halting state development bills__ eg delhi LG.",
+         "Undermines state legislature eg TN governor omitting section from motion of thanks"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Thus__, to uphold the importance of the office of governor, it is important to follow '__Doctrine of neutrality__' to work in an impartial manner."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       525,
+       85,
+       715,
+       355
+      ],
+      "kind": "other",
+      "caption": "A diagram showing challenges related to the Governor's office",
+      "labels": [
+       "challenges"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/175705b480c9b887d1ee.png",
+       "w": 264,
+       "h": 263,
+       "bytes": 9036
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 15802,
+   "inTok": 1760,
+   "outTok": 281,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __demarcation of state boundaries__ has been done taking multiple factors → language, administration efficiency, geographical continuity."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "These have been persistent disputes because of factors like → language composition, ethnic composition."
+       },
+       {
+        "k": "heading",
+        "text": "Constitutional and Legal framework"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Supreme court as the apex body with exclusive original jurisdiction to hear disputes between federal units.",
+         "under A 262, parliament can provide for inter sate water disputes"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       425,
+       525,
+       625,
+       875
+      ],
+      "kind": "map",
+      "caption": "inter state border disputes",
+      "labels": [
+       "Assam Vs Meghalaya",
+       "Belgaum (Mah-Karnataka)"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/0b92b7c0bfbebc806492.png",
+       "w": 337,
+       "h": 275,
+       "bytes": 13187
+      }
+     }
+    ]
+   }
+  },
+  "15": {
+   "ms": 23761,
+   "inTok": 1725,
+   "outTok": 295,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__A 263__ provides for __inter-state council__ to discuss disputes",
+         "__Zonal councils__ under state reorganisation Act, 1956"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Why failed?__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Historical community concentrations and __migration__ encouraged by British.",
+         "Party politics which hampers discussions and fuels the issue further. eg Karnataka holding assembly meeting in Belgaum",
+         "Lack of __proper guidelines__ for courts",
+         "__Ineffectiveness of the inter-state council__ → last meet in 2017."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Thus__, federal units have to come to __consensus__ and __consultations__ to ensure speedy resolutions of disputes. eg Assam Meghalaya border agreement to realise the goal of __Akhand Bharat__ for Independent India."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 16998,
+   "inTok": 1746,
+   "outTok": 353,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Inter state Council was formed on the recommendations of __Sarkaria__ Commission in 1990."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "ISC was envisaged to be a game changer in upholding values of federalism, but there have been __challenges__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "only recommending and not binding.",
+         "Not given importance of last meet in 2017 while"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       305,
+       165,
+       585,
+       885
+      ],
+      "kind": "flowchart",
+      "caption": "Role of Inter-state Council",
+      "labels": [
+       "inquire into disputes between federal units",
+       "Centre-State (vertical)",
+       "State-State (horizontal)",
+       "recommendations on issues of common interest",
+       "outline areas of cooperation and coordination"
+      ],
+      "mermaid": "graph TD\n    A[Role] --> B[inquire into disputes between federal units]\n    B --> C[Centre-State (vertical)]\n    B --> D[State-State (horizontal)]\n    A --> E[recommendations on issues of common interest]\n    A --> F[outline areas of cooperation and coordination]",
+      "file": {
+       "key": "f/da43d24c999809bee13c.png",
+       "w": 673,
+       "h": 378,
+       "bytes": 34898
+      }
+     }
+    ]
+   }
+  },
+  "17": {
+   "ms": 18606,
+   "inTok": 1731,
+   "outTok": 398,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "was mandated to meet thrice."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "cannot discuss __most important__ issues creating disputes \nif water disputes.",
+         "called on __president's discretion__ \nthus a tool in the hands of \ncentre.",
+         "Turned into another platform for \n__party politics__ → takes away much \nneeded voice of __regional parties__"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Continuous __consensus__, __debates__, \n__discussions__ and __deliberations__ are \nhallmarks of federalism. __Inter \nstate council__ has these __potentials__ \nand therefore, it has to be \nreformed on the lines of __Punchhi \nCommission recommendations__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       465,
+       55,
+       635,
+       745
+      ],
+      "kind": "flowchart",
+      "caption": "Need for reforms in Inter-state Council",
+      "labels": [
+       "Need",
+       "amending framework",
+       "bring in urgency issues",
+       "mandate meeting",
+       "connect with courts to better decide upon issues"
+      ],
+      "mermaid": "graph TD\nNeed --> amending_framework\nNeed --> bring_in_urgency_issues\nNeed --> mandate_meeting\nNeed --> connect_with_courts_to_better_decide_upon_issues",
+      "file": {
+       "key": "f/ba5c324ca2b05a7475e3.png",
+       "w": 646,
+       "h": 237,
+       "bytes": 18961
+      }
+     }
+    ]
+   }
+  },
+  "18": {
+   "ms": 16068,
+   "inTok": 1762,
+   "outTok": 303,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Public Accounts Committee is one of the standing committees in parliament."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "__However, PAC does a post mortem work which reduces its efficacy in guiding public funds.__"
+       },
+       {
+        "k": "heading",
+        "text": "Revamp"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Allow a say in debit of funds.",
+         "mandatory discussion of its report in parliament as in UK."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       315,
+       160,
+       555,
+       845
+      ],
+      "kind": "flowchart",
+      "caption": "Functions of PAC",
+      "labels": [
+       "Functions",
+       "analyses the annual reports of CAG",
+       "ensures effective scrutiny by legislature over executive",
+       "checks for irresponsible expenses"
+      ],
+      "mermaid": "graph TD\nFunctions --> A[analyses the annual reports of CAG]\nFunctions --> B[ensures effective scrutiny by legislature over executive]\nFunctions --> C[checks for irresponsible expenses]",
+      "file": {
+       "key": "f/6b3da3b556f6003ed1d4.png",
+       "w": 642,
+       "h": 326,
+       "bytes": 28999
+      }
+     }
+    ]
+   }
+  },
+  "19": {
+   "ms": 13298,
+   "inTok": 1730,
+   "outTok": 219,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Increasing the __tenure__ to ensure more detailed scrutiny by constituting for 2 year period at a time.",
+         "provision enough funds as recommended by NCRWC.",
+         "Mandatory __invitations of expert and technicians opinions__ to get better insight."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Funds__ with the government are a public __money__ and need to be utilised with caution. These funds entail __opportunity cost__ and therefore, __effective scrutiny__ is a must."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Need__ → mentioning and discussing report",
+         "→ power of resource generation."
+        ]
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 13725,
+   "inTok": 1763,
+   "outTok": 359,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "It is estimated that by 2030, 40% of India's population will live in urban areas, thus highlights"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Urban local body reforms by 15th FC__"
+       },
+       {
+        "k": "para",
+        "text": "ULBs are __pivotal__ in the urbanisation process as they are at the implementation and __service delivery__ end."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Rationalisation of centrally sponsored schemes__ \\u2192 based on 'one size fits all' approach to untie funds and give flexibility to ULBs."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       325,
+       195,
+       515,
+       765
+      ],
+      "kind": "flowchart",
+      "caption": "Urbanisation as a driver of economic growth",
+      "labels": [
+       "create demand",
+       "domino effects in rural areas",
+       "generate employment",
+       "higher standard of living"
+      ],
+      "mermaid": "graph TD\n  A[Urbanisation as a driver of economic growth] --> B[create demand]\n  A --> C[domino effects in rural areas]\n  A --> D[generate employment]\n  A --> E[higher standard of living]",
+      "file": {
+       "key": "f/c26c872f15c7a5cf1dab.png",
+       "w": 537,
+       "h": 263,
+       "bytes": 19462
+      }
+     }
+    ]
+   }
+  },
+  "21": {
+   "ms": 15350,
+   "inTok": 1724,
+   "outTok": 282,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "policy planning with ULBs as implementation partners",
+         "drainage planning → recent plans by central government.",
+         "devolution of more funds as are highly short of funds",
+         "creating a robust __bond market__ for ULBs → self resource generation at a meagre 0.72% of gdp (RBI) (Brazil- 6%)."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Challenge in implementation"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "decision lies with __state governments__",
+         "status undermined by creating __parallel bodies__",
+         "low land revenue due to redundant land titles"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, ULBs are an effective governance bodies and will be at the forefront to the urbanisation process. FC and RBI's recommendat-ions pave the way with more sensitisation of state governments."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 16404,
+   "inTok": 1754,
+   "outTok": 246,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Article 19 1(a) provides for freedom of speech and expression to all citizens of India."
+       },
+       {
+        "k": "heading",
+        "text": "Scope of the right"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Parliamentary privilege",
+          "Fundamental rights"
+         ],
+         [
+          "→ privilege of exception",
+          "→ not absolute"
+         ],
+         [
+          "→ courts cannot enquire into any thing said or any vote given by the legislators",
+          "→ restrictions like public order, moral, defamation."
+         ],
+         [
+          "→ no arrest provision",
+          "→ can be arrested anytime if found violating the restrictions"
+         ],
+         [
+          "→ have privilege of not appearing before court",
+          "→ have to appear before court"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The privilege of speech and expression to parliamentarians"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 62213,
+   "inTok": 1726,
+   "outTok": 311,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "were envisaged to give:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__ample scope__ to stand for just cause.",
+         "criticise the government policies",
+         "uphold __trust of the voters__ as responsible representatives."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Necessary to maintain a balance"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Misused__ by legislators",
+         "eg throwing papers on speaker and disrespecting the office.",
+         "bring into personal moral judgements into parliament",
+         "eg comment such as 'supanakha's smile'.",
+         "Against __right to equality__ (A14)",
+         "(no reasonable classification)",
+         "__Courts bound__ by the provisions and cannot take up dignity violating issues."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The __privileges__ are aimed at upholding democracy in letter and spirit."
+       },
+       {
+        "k": "para",
+        "text": "There has to be"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "rules in house to curb personal judgements",
+         "ample scope to judiciary to take up human dignity issues."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 58211,
+   "inTok": 1759,
+   "outTok": 343,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "52nd Amendment act enacted the anti-defection law to curb horse trading (Aaya ram gaya raam)."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Relationship between political parties and individual legislators"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It has been successful in curbing __rampant__ horse trading. [illegible] between 1966-71 → 32 governments collapsed.",
+         "Brought in __stabilisation__ in political parties"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       150,
+       575,
+       845
+      ],
+      "kind": "mindmap",
+      "caption": "Anti-defection law provisions",
+      "labels": [
+       "Anti defection law",
+       "voluntary giving up membership",
+       "independent members joining any party",
+       "nominated members joining after 6 months",
+       "Exception to speaker"
+      ],
+      "mermaid": "graph TD; A[Anti defection law] --> B[voluntary giving up membership]; A --> C[independent members joining any party]; A --> D[nominated members joining after 6 months]; A --> E[Exception to speaker];",
+      "file": {
+       "key": "f/45e66c8214daba0138c0.png",
+       "w": 650,
+       "h": 282,
+       "bytes": 25416
+      }
+     }
+    ]
+   }
+  },
+  "25": {
+   "ms": 53916,
+   "inTok": 1726,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "ensured __loyalty__ to parties",
+         "curbed the role of money in parties to get legislators."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, the __negative impact__ have been :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It has made __legislators bound by party whips__.",
+         "curbed __independent voices__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Recent, political crises in Maharashtra brought the efficacy of anti-defection law to [illegible]."
+       },
+       {
+        "k": "heading",
+        "text": "Unintended consequences"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Party loyalty above constitutional loyalty__",
+         "It undermines the __democratic principles of freedom of speech and expression__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 54689,
+   "inTok": 1726,
+   "outTok": 355,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "made legislators follow the __'high command' culture__.",
+         "Excessive use of __whip__ hampers progressive discussions & warrants by opposition.",
+         "__No voice to innovative thoughts__ within the party.",
+         "Has led to __factionalism__ eg recent NCP crises."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Anti-defection was much needed to ensure legislator accountability to the party. But it has __cursed__ independent voices. In such case, Dinesh goswami committee recommendation can help."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       495,
+       165,
+       715,
+       765
+      ],
+      "kind": "mindmap",
+      "caption": "Issues with anti defection law",
+      "labels": [
+       "vague definition of 'voluntary'",
+       "2/3rd exception",
+       "not clear what is the procedure if speaker himself faces defection"
+      ],
+      "mermaid": "graph TD\n    A[Issues with anti defection law] --> B[vague definition of 'voluntary']\n    A --> C[2/3rd exception]\n    A --> D[not clear what is the procedure if speaker himself faces defection]",
+      "file": {
+       "key": "f/f52003c52f156cece155.png",
+       "w": 564,
+       "h": 301,
+       "bytes": 22524
+      }
+     }
+    ]
+   }
+  },
+  "27": {
+   "ms": 40331,
+   "inTok": 1752,
+   "outTok": 324,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Basic structure doctrine was a result of judicial activism propounded in the Kesavananda Bharati case, in 1973."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "→ __Limitless judicial authority__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "No __standard procedure__ to define the basic structure.",
+         "Brings in __judicial subjectivity__",
+         "Misuse of __A 142__ in pretext of judicial activism",
+         "Not in __original constitutional__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       85,
+       520,
+       795
+      ],
+      "kind": "diagram",
+      "caption": "Functions of the basic structure doctrine",
+      "labels": [
+       "upholds rule of law",
+       "protects the constitutional values",
+       "checks fundamental rights"
+      ],
+      "mermaid": "graph TD\nBS[Basic structure doctrine] --> R[upholds rule of law]\nBS --> C[protects the constitutional values]\nBS --> F[checks fundamental rights]",
+      "file": {
+       "key": "f/4e7b4662a559322795cb.png",
+       "w": 664,
+       "h": 211,
+       "bytes": 18348
+      }
+     }
+    ]
+   }
+  },
+  "28": {
+   "ms": 6194,
+   "inTok": 1723,
+   "outTok": 234,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Vagueness in definitions__\\neg what comprises federalism and what not."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, the doctrine has been __elastic__ in its interpretation."
+       },
+       {
+        "k": "heading",
+        "text": "Implications"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Judiciary more powerful than executive__",
+         "__Excessive use leads to judicial overreach__\\neg NJAC bill was struck down",
+         "__NO judicial review over judicial decisions__\\neg collegium system",
+         "against __separation of power__, highlighted by SC in __Kartar Singh case__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 12344,
+   "inTok": 1723,
+   "outTok": 234,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "overturns __executive decisions and efficiency__\\neg GST council ruling.",
+         "__Judiciary as a check and not more powerful__",
+         "Protects the __spirit of federalism__\\neg space to states in GST laws",
+         "acts as a guarantor and protector of __fundamental rights__\\neg right to free speech - IT act A66.",
+         "Defines certain principles which cannot be violated",
+         "Made citizens as partners in protecting their rights"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Thus__, Basic structure doctrine was an innovation needed much in time. __But__, SC in 2007 itself highlighted that SC power canmy be misused to __curb the power of other organs__."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 10886,
+   "inTok": 1749,
+   "outTok": 424,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Fundamental rights (Part III) are guarantted by the constitution itself and thus possessed independently of state."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "These rights are indeed needed for human society to survive and are __sine quo nun__ for collective living."
+       },
+       {
+        "k": "para",
+        "text": "However, the rights are __not absolute__ and have __reasonable restrictions__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "public order",
+         "morality",
+         "unity and integrity of state",
+         "friendly relations",
+         "defamation"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       345,
+       195,
+       535,
+       865
+      ],
+      "kind": "diagram",
+      "caption": "A diagram showing independent possession of fundamental rights",
+      "labels": [
+       "Independent possession",
+       "Right to life (A 21)",
+       "Right to equality (A 14)",
+       "Abolition of untouchability (A 17)",
+       "Right against exploitation (A 23)"
+      ],
+      "mermaid": "graph TD\n    A[Independent possession] --> B[Right to life (A 21)]\n    A --> C[Right to equality (A 14)]\n    A --> D[Abolition of untouchability (A 17)]\n    A --> E[Right against exploitation (A 23)]",
+      "file": {
+       "key": "f/ab94e08f4799ef2273d4.png",
+       "w": 628,
+       "h": 263,
+       "bytes": 22436
+      }
+     }
+    ]
+   }
+  },
+  "31": {
+   "ms": 12975,
+   "inTok": 1724,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Desirability of restrictions__"
+       },
+       {
+        "k": "heading",
+        "text": "Why needed?"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "To ensure __India remains united__ eg curbing violence",
+         "Respect for the politico-administrative setup and upholding rule of law. eg contempt of court",
+         "To curb __secessionist and radical tendencies__ eg UAPA",
+         "To protect __tribal culture and diversity__ eg restrictions on freedom of movement.",
+         "To remove __socially unjust practices__ from religion eg triple talaq",
+         "To uphold __sanctity of certain offices__ eg exception not valid in case of governor and president.",
+         "Giving ample space to __minorities still regulating their conduct__:"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 11187,
+   "inTok": 1724,
+   "outTok": 429,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "challenges in restrictions"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Vaguely defined__ - eg what is defamation?",
+         "curb __right criticisms__ in charge of public order",
+         "All Fundamental rights are not sacrosanct and hence can be taken away in name of security of India.",
+         "excessive powers to __armed forces__ in AFSPA regions.",
+         "curb __scrunity by legislature__"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, though the restrictions were put in place by our __constituent fathers__, their misuse __hampers the fundamental rights__. there has to be effective discussions with all __stakeholders__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       165,
+       725,
+       845
+      ],
+      "kind": "flowchart",
+      "caption": "Need for defining terms and legal review",
+      "labels": [
+       "Need",
+       "define the terms precisely",
+       "discussions with states during AFSPA (Punchhi commission)",
+       "defining undefined terms",
+       "hate speech",
+       "relook at __sedition law__ (SC)"
+      ],
+      "mermaid": "graph TD\nNeed --> A[define the terms precisely]\nNeed --> B[discussions with states during AFSPA (Punchhi commission)]\nNeed --> C[defining undefined terms]\nNeed --> D[hate speech]\nNeed --> E[relook at sedition law (SC)]",
+      "file": {
+       "key": "f/df65cd68fb3ab2c1430e.png",
+       "w": 637,
+       "h": 340,
+       "bytes": 29568
+      }
+     }
+    ]
+   }
+  },
+  "33": {
+   "ms": 12260,
+   "inTok": 1769,
+   "outTok": 248,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "with SR Bommai case, the concept of __Federalism__ was added to the __Basi structure doctrine__."
+       },
+       {
+        "k": "para",
+        "text": "↳ restricted __Parliament's amending power__ to uphold federalism."
+       },
+       {
+        "k": "heading",
+        "text": "significance"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "stays as a __reminder__ to the union government.",
+         "Effective tool with the __state__ governments to challenge the union law.",
+         "scope to __judiciary__ to interpret cases on a case by case basis.",
+         "Reduces to great extent __Union's discretionary powers over states__ eg recommendation of President's rule",
+         "states can assert their __rights originally granted by the constitution__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 12166,
+   "inTok": 1735,
+   "outTok": 214,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "eg taxation rights \\u2192 SC judgement of GST council decisions not being binding."
+       },
+       {
+        "k": "heading",
+        "text": "Impact"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "upholds __constitution's federal structure__",
+         "BR Ambedkar :- states are independently established by the constitution.",
+         "states as __equal partners__ in the development process.",
+         "states can __challenge the partisan role of governor__.",
+         "states as not mere appendages",
+         "gives equal space to __small and regional parties__.",
+         "upholds the __decision of voters__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 17733,
+   "inTok": 1735,
+   "outTok": 266,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Despite the important judgement, the __challenges__ persist in the federal structure."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "'Quasi federal' :- KC Wheare",
+         "redundant 7th schedule.",
+         "unequal representation in Rajya Sabha",
+         "administrative tussles over __IAS cadre rules__",
+         "political tussles over __freebies__ (Revdi culture)",
+         "Centre impinging on upon __state welfare commitments__ (eg recent ONSS restriction for Karnataka)",
+         "Domestic party politics spill over to __international issues__ (eg Teesta water issue)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Federalism__ is essential to retain national integration. Both centre and states should walk __hand-in-hand__ or atleast __side-by-side__ for greater public welfare as pointed out by supreme court."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 16895,
+   "inTok": 1761,
+   "outTok": 329,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "2nd ARC highlighted the __principle of subsidiarity__ in context of decentralisation of power."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "All this was much achieved by the 73rd and 74th amendment acts. The issue lies with __financial and functional decentralisation__."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       353,
+       203,
+       713,
+       893
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing components of effective decentralisation",
+      "labels": [
+       "Effective decentralisation",
+       "political",
+       "strong and vibrant local level government institutions",
+       "Effective constitutional protection of 73rd and 74th amendment acts",
+       "provision of elections at the grassroot level"
+      ],
+      "mermaid": "graph TD\n  A[Effective decentralisation] --> B[political]\n  B --> C[strong and vibrant local level government institutions]\n  B --> D[Effective constitutional protection of 73rd and 74th amendment acts]\n  B --> E[provision of elections at the grassroot level]",
+      "file": {
+       "key": "f/4cc5b1284feef7a4bdf3.png",
+       "w": 646,
+       "h": 481,
+       "bytes": 40960
+      }
+     }
+    ]
+   }
+  },
+  "37": {
+   "ms": 17126,
+   "inTok": 1726,
+   "outTok": 215,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "→ financial and functional"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "effective way to __raise resources__",
+         "enough funds",
+         "all this has been with the __state governments to decide__ ."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Impediments__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Lack of enough resources for capital expenditure__\\neg RBI report - 60% revenues spend in salaries and pensions",
+         "__Not enough avenues to raise funds.__\\neg land tax being the primary source.",
+         "__Tied nature of funds__ impedes region specific needs.",
+         "__Parallel organisations created by state governments__\\neg water Boards ."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 12479,
+   "inTok": 1726,
+   "outTok": 391,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(5) Overreach of voluntary provisions of Bihar municipal amendment act transferred power to employ class C and D offices.",
+         "(6) __Ineffective powers to gram sabhas__ as platforms of effective decision making."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Local governance asumes importance in"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, need arises to __remove impediments to their functioning__. Needs to follow the 3F approach as recommended by 2nd ARC"
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       415,
+       225,
+       665,
+       875
+      ],
+      "kind": "diagram",
+      "caption": "Local governance importance",
+      "labels": [
+       "ground level changes of Kollam",
+       "constitutional literate",
+       "participative democracy",
+       "respecting tribal cultures"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/3ab6f4c9c964cfab1a61.png",
+       "w": 609,
+       "h": 340,
+       "bytes": 24913
+      }
+     },
+     {
+      "box": [
+       765,
+       595,
+       895,
+       895
+      ],
+      "kind": "diagram",
+      "caption": "3F approach",
+      "labels": [
+       "3F",
+       "funds",
+       "functions",
+       "functionaries"
+      ],
+      "mermaid": "graph TD\n3F --> funds\n3F --> functions\n3F --> functionaries",
+      "file": {
+       "key": "f/e71ac79aeb4552a7ec0c.png",
+       "w": 291,
+       "h": 186,
+       "bytes": 7373
+      }
+     }
+    ]
+   }
+  },
+  "39": {
+   "ms": 15382,
+   "inTok": 1755,
+   "outTok": 271,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian constitution provides a unique __blend__ of __parliamentary sovereignty__ (from UK) and __judicial supremacy__ (from USA)."
+       },
+       {
+        "k": "heading",
+        "text": "In India"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Judiciary__ has provided enough checks and balances",
+         "Judicial review (A13, 226)",
+         "Doctrine of Basic structure.",
+         "expanded scopes of Fundamental rights → eg Right to privacy under right to life (Puttaswamy case).",
+         "__Parliament__ is __sovereign__ to enact legislations and __counter__ judicial interpretations.",
+         "eg 24th CAA and Golaknath case."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "India follows a __blend__ where none of the two is supreme."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 17172,
+   "inTok": 1722,
+   "outTok": 499,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "heading",
+        "text": "In USA"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "follows judicial supremacy",
+         "can overturn any legislation",
+         "eg recent question of abortion judgement."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "judiciary in USA has been pro-active because its __appointment is independent of the executive__.",
+         "has kept __constitution as supreme__",
+         "__State high court__ have wide powers in their own ambit-"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 2
+       },
+       {
+        "k": "para",
+        "text": "Krishnaswamy highlighted that supreme court of India is the"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       83,
+       215,
+       193,
+       855
+      ],
+      "kind": "flowchart",
+      "caption": "Parliamentary sovereignty checks",
+      "labels": [
+       "Parliamentary sovereignty",
+       "written constitution",
+       "judicial review",
+       "fundamental rights",
+       "federal structure"
+      ],
+      "mermaid": "graph TD\nA[Parliamentary sovereignty] --> B[written constitution]\nA --> C[judicial review]\nA --> D[fundamental rights]\nA --> E[federal structure]",
+      "file": {
+       "key": "f/01b9184a62a7c61dd9b7.png",
+       "w": 601,
+       "h": 159,
+       "bytes": 11394
+      }
+     },
+     {
+      "box": [
+       203,
+       215,
+       305,
+       845
+      ],
+      "kind": "flowchart",
+      "caption": "Judicial supremacy checks",
+      "labels": [
+       "judicial supremacy",
+       "removal of judges by parliament",
+       "appointment by executive"
+      ],
+      "mermaid": "graph TD\nA[judicial supremacy] --> B[removal of judges by parliament]\nA --> C[appointment by executive]",
+      "file": {
+       "key": "f/89b3f7bacee93c34f398.png",
+       "w": 591,
+       "h": 149,
+       "bytes": 10999
+      }
+     },
+     {
+      "box": [
+       783,
+       185,
+       825,
+       665
+      ],
+      "kind": "diagram",
+      "caption": "Scope of judicial review",
+      "labels": [
+       "scope of judicial review"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/4f24d522be8bb51d9658.png",
+       "w": 455,
+       "h": 72,
+       "bytes": 4474
+      }
+     }
+    ]
+   }
+  },
+  "41": {
+   "ms": 16616,
+   "inTok": 1722,
+   "outTok": 264,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "most powerful of all the supreme courts in the world\"."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "A 142 \\u2192 extensive powers to SC to take up any issue.",
+         "power of reviewing its own judgement thus not bound by earlier interpretations.",
+         "active roles by PIL.",
+         "Appoints the judges itself by collegium system. SC recently said that this system is not subject to judicial review.",
+         "powers [illegible] with __undefined__ basic structure.",
+         "__Progressive roles__ \\u2192 struck down A377."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__In line__ with the analysis of expert it can be said that __judicial review__ scope is __wider__ in India. __This is__ in line with the responsibility of supreme court as __guardian of constitution__."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 19674,
+   "inTok": 1760,
+   "outTok": 328,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Parliament has the sole responsibility to provide for __Delimitation Commissions__ for both state and parliament elections."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Recent debate arises from the delimitation exercise conducted in Jammu and Kashmir, which has allegations of delimitation based on religion and party inclination."
+       },
+       {
+        "k": "heading",
+        "text": "Challenges of misrepresentation"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "reduces the status of minorities in every constituency"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       165,
+       635,
+       885
+      ],
+      "kind": "flowchart",
+      "caption": "Importance of delimitation of seats",
+      "labels": [
+       "Delimitation of seats as essential",
+       "equal opportunity to all irrespective of caste or religion",
+       "equal opportunity to minorities",
+       "equal opportunity to regional parties"
+      ],
+      "mermaid": "graph TD\nA[Delimitation of seats as essential] --> B[equal opportunity to all irrespective of caste or religion]\nA --> C[equal opportunity to minorities]\nA --> D[equal opportunity to regional parties]",
+      "file": {
+       "key": "f/08582bec093d1bbdd453.png",
+       "w": 673,
+       "h": 359,
+       "bytes": 32063
+      }
+     }
+    ]
+   }
+  },
+  "43": {
+   "ms": 17678,
+   "inTok": 1727,
+   "outTok": 250,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "encourages __despotism__ and __one-party rule__.",
+         "__hypocrisy__ in face of elections i.e. right to vote with no right to elect.",
+         "undermines __other parameters of delimitation__ like __geographical continuation__, __ease of voting__, __proportion of population__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Ramification in federal tension"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "creates avenues for __radicalisation__ of youth and thereby poses internal security challenges.",
+         "regional disputes and thereby detract investments",
+         "__continuous protest__ affect the efficient functioning of institutions & public service delivery hampered.",
+         "No __representation__ to __minorities__ in parliament"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 17005,
+   "inTok": 1727,
+   "outTok": 332,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "hides __regional issues__ under central pressure.",
+         "gives pretext of __majority rule__ and thus fuels communal tensions."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "__Delimitation__ determines which caste or community remains in majority. In India's __societal structure__, caste and religion still determine majority decisions. __Thus__, giving a level playing field to all parties and all voters is indeed necessary to realise __one vote- one value__."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       223,
+       194,
+       475,
+       875
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the needs for the delimitation process",
+      "labels": [
+       "Need",
+       "transparency in procedures followed by delimitation commission",
+       "scope of second review (DC's decisions are final and binding)",
+       "Effective say to political parties in the region"
+      ],
+      "mermaid": "graph TD\nNeed --> A[transparency in procedures followed by delimitation commission]\nNeed --> B[scope of second review (DC's decisions are final and binding)]\nNeed --> C[Effective say to political parties in the region]",
+      "file": {
+       "key": "f/d0713701ba13c4f3952c.png",
+       "w": 638,
+       "h": 342,
+       "bytes": 29309
+      }
+     }
+    ]
+   }
+  },
+  "45": {
+   "ms": 17714,
+   "inTok": 1752,
+   "outTok": 331,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Article 324 empowers the Election Commission to conduct free and fair elections in the county.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Recent role of supreme court__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "highlighted that the power and independence of ECI has been destroyed with __no CEC serving for more than 100 days since 1996.__"
+       },
+       {
+        "k": "para",
+        "text": "Thus, __SC gave a temporary framework for appointment mechanism__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "This has been done __untill a permanent framework is in place.__"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       755,
+       115,
+       835,
+       735
+      ],
+      "kind": "flowchart",
+      "caption": "Committee for appointment of CEC",
+      "labels": [
+       "committee",
+       "CJI of India",
+       "PM",
+       "leader of opposition"
+      ],
+      "mermaid": "graph TD\ncommittee --> CJI_of_India\ncommittee --> PM\ncommittee --> leader_of_opposition",
+      "file": {
+       "key": "f/783a541e407a101b6953.png",
+       "w": 582,
+       "h": 121,
+       "bytes": 9364
+      }
+     }
+    ]
+   }
+  },
+  "46": {
+   "ms": 14471,
+   "inTok": 1725,
+   "outTok": 245,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "SC's role as a __positive step__",
+         "→ to uphold the __institutional value__ of free and fair elections",
+         "→ curb the __corruption__ in appointment",
+         "→ ensure __checks and balances__",
+         "→ curb __money and muscle power__",
+         "→ Vohra committee → criminal nexus.",
+         "→ __strengthen people's trust__ in the constitutional democracy.",
+         "SC's role as a __negative step__",
+         "→ __impinging upon legislature's power__",
+         "→ a new tussle between judiciary and executive",
+         "→ collegium system + ECI",
+         "→ __judiciary itself declines any discussion on issues like collegium system__ etc."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 15730,
+   "inTok": 1725,
+   "outTok": 234,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Thus__, judiciary's decision is a much needed step to ensure the autonomy of ECI which was also asserted by TN Sheshan."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__But for ECI to be effective__",
+         "equal protection to all ECs",
+         "amending constitution and defining terms and qualifications.",
+         "more powers \\u2192 enforcing model code of conduct. (Dinesh Goswami committee)",
+         "power to check financial repercussions of parties."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Therefore__, the essence of ECI lies in its being autonomous and independent. The future lies in enacting a permanent framework to give exit to all the confusions."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 27773,
+   "inTok": 1758,
+   "outTok": 328,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recently, CJI chandrachud highlighted that __parliamentary law making__ is in a __sad state of affairs__, thus highlighting its declining role."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "separation of power was asserted by SC in Kartar singh case"
+       },
+       {
+        "k": "heading",
+        "text": "__undermining separation of power__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Decline in effective __scrutiny__ by legislature. eg finance bill '23-24 discussed for 18 hours only.",
+         "No avenues for __desates and disussions__ eg NABARD bill -> 3 days (passed)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       375,
+       605,
+       545,
+       880
+      ],
+      "kind": "flowchart",
+      "caption": "A diagram showing the three branches of government",
+      "labels": [
+       "legislature",
+       "judiciary",
+       "executive"
+      ],
+      "mermaid": "graph TD\n  A[legislature] --> B[judiciary]\n  A --> C[executive]",
+      "file": {
+       "key": "f/32ee7092a96264d912c9.png",
+       "w": 268,
+       "h": 237,
+       "bytes": 9247
+      }
+     }
+    ]
+   }
+  },
+  "49": {
+   "ms": 20150,
+   "inTok": 1728,
+   "outTok": 215,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Misuse of speaker's power__ to undermine check\\neg __no adjournment motions in 17th lok sabha__.\\neg only 23% bills refered to __parliamentary committees (PRs)__\\neg not allowing election of __deputy speaker__",
+         "__Summoning of sessions__ on President's order / effectively on __advice of council of ministers (A74))__",
+         "__'Knock on' effect on Rajya sabha__\\neg endorsing bills as money bills - Adhaar act.",
+         "Increased bills being passed by __voice votes rather than slip voting__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 15370,
+   "inTok": 1728,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__executive law making over legislative law making__\\neg no private member act since 1970.",
+         "route of __delegated legislation__ to impose decisions\\neg demonetisation.",
+         "reduced __number of sittings__\\neg 17th lok sabha to be the shortest with 58 average days."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, the functioning of parliament __needs to be restored__ by"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__impartial role of speaker__ (eg canada)",
+         "__mandatory recommendations to committees__ (eg UK)",
+         "a __detailed calender__ (NCRWC)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "To ensure, parliament remains '__temple of democracy__', parliamentary oversight is a must."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 21033,
+   "inTok": 1762,
+   "outTok": 360,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "National commission of women is a statutory body established by the Parliament."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "NCW's elevation to a constitutional body like other constitutional bodies (NCST, NCSC, NCBC) will elevate its authority by"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       355,
+       85,
+       785,
+       785
+      ],
+      "kind": "flowchart",
+      "caption": "Role played by NCW",
+      "labels": [
+       "taking up women related issues like rape, safety etc.",
+       "ensure effective implementation of women related laws by acting as a continuous vigilance.",
+       "bring in light new age challenges of cyber crime.",
+       "lobbying for gender-inclusive laws of marital rape.",
+       "UCC for inheritance and divorce laws."
+      ],
+      "mermaid": "graph TD\n    A[Role played by NCW] --> B[taking up women related issues like rape, safety etc.]\n    A --> C[ensure effective implementation of women related laws by acting as a continuous vigilance.]\n    A --> D[bring in light new age challenges of cyber crime.]\n    A --> E[lobbying for gender-inclusive laws of marital rape.]\n    A --> F[UCC for inheritance and divorce laws.]",
+      "file": {
+       "key": "f/8c8c946832b0d24038ca.png",
+       "w": 655,
+       "h": 571,
+       "bytes": 44860
+      }
+     }
+    ]
+   }
+  },
+  "52": {
+   "ms": 10727,
+   "inTok": 1729,
+   "outTok": 210,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Appointments by President by a warrant under hand and seal → __security of tenure__\n↳ curb __politicisation of office__",
+         "security of tenure would give __independent__ and __autonomous__ voice → can take up stands.",
+         "Consultation by ministry will become mandatory\nfor gender inclusive policy making advice.",
+         "__Reports__ by the commission will directly go to the president\nthus,\n↳ effective discussions in __parliament__\n↳ scrutiny of executive.",
+         "will acquire the __status of civil court__ → can summon witness\n↳ help in evidence and inquiries."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 12752,
+   "inTok": 1729,
+   "outTok": 325,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, mere a constitutional status would not achieve much when there are __multi dimensional challanges__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "snags in legislations",
+         "differing __interpretations__ by court and government eg on marital rape",
+         "low female labor force participation rate → 23% (PLFS-2019-20)",
+         "higher poverty burden on women eg UN highlighted → women spend 60 min / day collecting water.",
+         "differing religious beliefs eg witch hunting",
+         "rising __rape cases__ eg recent Jharkhand case."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Thus__, though a constitutional status would enhance NCW's authority to better lobby for women's issues. It is needed that __women empowerment__ happens __at bottom__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Mahila samman bachat patra.",
+         "skill training → self defence in delhi training.",
+         "more provision under MGNREGA → eg Kerala - gives insurance cover"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "wxp1e9nc1",
+ "pages": {
+  "2": {
+   "ms": 1341,
+   "inTok": 1924,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "3": {
+   "ms": 6914,
+   "inTok": 1726,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 10416,
+   "inTok": 1726,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 15025,
+   "inTok": 1726,
+   "outTok": 448,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Windfall tax is a one-off tax imposed by the government on a specific sector or company that has experienced __unexpected and sudden profits__ due to external factors, rather than their own operational efficiency or investment."
+       },
+       {
+        "k": "para",
+        "text": "For instance, the recent imposition of windfall tax on domestic crude oil producers and fuel exporters in India was due to the surge in global oil prices following the Russia-Ukraine conflict."
+       },
+       {
+        "k": "heading",
+        "text": "Effectiveness in redistributing wealth and promoting economic equality:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Revenue Generation:__ It provides the government with additional fiscal space to fund welfare schemes, subsidies, and public infrastructure, thereby indirectly redistributing wealth.",
+         "__Correcting Market Distortions:__ It helps in curbing 'super-normal' profits that arise from geopolitical crises, ensuring that the benefits of such situations are not concentrated in a few hands.",
+         "__Limitations:__",
+         "1. __Investment Uncertainty:__ Frequent or unpredictable imposition of such taxes can deter long-term private investment, as companies fear their profits might be taxed away.",
+         "2. __Pass-through effect:__ Companies might pass the tax burden to consumers, leading to inflation, which hurts the poor more, thus negating the goal of equality.",
+         "3. __Temporary Nature:__ It is a short-term measure and cannot be a substitute for structural reforms needed for sustainable wealth redistribution."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, while windfall taxes are a useful tool for __fiscal consolidation__ and addressing immediate inequalities, they must be applied judiciously to avoid harming the investment climate."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

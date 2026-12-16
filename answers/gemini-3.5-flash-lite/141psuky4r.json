@@ -1,0 +1,2662 @@
+{
+ "cid": "141psuky4r",
+ "url": "https://forumias.com/blog/wp-content/uploads/2026/03/YASHVI_JAIN_UPSC_IAS_2025_Toppers_AIR_97_Sample_MGP_Copy_5.pdf",
+ "topper": "Yashvi Jain",
+ "air": 97,
+ "year": 2025,
+ "paper": "GS4",
+ "source": "ForumIAS",
+ "model": "gemini-3.5-flash-lite",
+ "pages": 62,
+ "unreadPages": [
+  8,
+  24
+ ],
+ "answers": [
+  {
+   "i": 0,
+   "q": "Q.1) a) The increasing use of digital surveillance technologies for maintaining law and order is a debatable issue. Critically examine the statement from the ethical point of view.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 3,
+   "pages": [
+    3,
+    4
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "With the rise in cybercrimes, for cybersecurity __Global ranking of India to be 7th__ has necessitated use of surveillance technologies to maintain law & order. However, it is a debatable issue.",
+     "p": 3
+    },
+    {
+     "k": "heading",
+     "text": "Reasons for being debatable & questionable",
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Against the rights based approach__ of Rawls invading right to privacy which is a __fundamental right__ (Article 21) by __K S Puttaswamy case__.",
+      "Reduces __autonomy__ of individual & puts them under constant scrutiny reducing individuality.",
+      "Misuse by government for own benefit"
+     ],
+     "p": 3
+    },
+    {
+     "k": "para",
+     "text": "is unethical, reduces public trust and accountability __by selling of data to MNCS__.",
+     "p": 4
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Security breaches into personal information data base__ → Against moral principles of __upholding rule of law & Responsibility__ (eg __Misuse of DPDP Act, 2023__)",
+      "__Giving way to crony capitalism__ → objectification of __personal data__ for profit making in garb of __surveillance__."
+     ],
+     "p": 4
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "Hence, adiquate measures ensing transparency are necessary for ensuring __utilitarianism__.",
+     "p": 4
+    }
+   ],
+   "figs": [
+    {
+     "page": 4,
+     "kind": "flowchart",
+     "caption": "Flowchart showing the need for digital surveillance alongside safeguards",
+     "labels": [
+      "Need is also present",
+      "Tackle cyber threats such as digital arrest (Ankush Bahuguna case)",
+      "ensuring security, sovereignty & integrity of nation",
+      "upholding citizen protection"
+     ],
+     "mermaid": "graph TD;\nA[\"Need is also present\"] --> B[\"Tackle cyber threats such as digital arrest (Ankush Bahuguna case)\"];\nA --> C[\"ensuring security, sovereignty & integrity of nation\"];\nA --> D[\"upholding citizen protection\"];",
+     "file": "f/ab6e1f3cc3becb8c0b3d.png",
+     "box": [
+      643,
+      85,
+      874,
+      846
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 136,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Global ranking of India to be 7th",
+    "Against the rights based approach",
+    "fundamental right",
+    "K S Puttaswamy case",
+    "autonomy",
+    "by selling of data to MNCS",
+    "Security breaches into personal information data base",
+    "upholding rule of law & Responsibility",
+    "Misuse of DPDP Act, 2023",
+    "Giving way to crony capitalism",
+    "personal data",
+    "surveillance",
+    "utilitarianism"
+   ]
+  },
+  {
+   "i": 1,
+   "q": "b) Knowledge and skills are important, but they must be grounded in ethical principles for true success. In this context, discuss the importance of ethics in education and the role of educational institutions in imparting ethical values.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 5,
+   "pages": [
+    5,
+    6
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "\"When a school door opens, a prison door closes\" - APJ Abdul Kalam. Hence, knowledge along with __intellectual ethics__ & __holistic development__ are prerequisite for true success.",
+     "p": 5
+    },
+    {
+     "k": "heading",
+     "text": "Importance of ethics in education",
+     "p": 5
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Ensuring __equity & equality of opportunity__ to all eg __mid day meals__, increasing attendance.",
+      "Ensuring upliftment of all in the society so that noone gets left behind. Eg __reservation for SC & ST in schools for education__.",
+      "Reduce prejudice & discrimination so development of fully functioning"
+     ],
+     "p": 5
+    },
+    {
+     "k": "para",
+     "text": "being can take place through positive __self concept__ & __confidence development__.",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "(4) Incorporation of __Nai Talim__ by __Mahatma Gandhi__ in education ie process of __learning by doing__.",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "(5) __value education__ as bulwark of curriculum for sensitivity & evolving __common bonum__ (welfare all)",
+     "p": 6
+    },
+    {
+     "k": "heading",
+     "text": "Role of educational institution in values ⇒",
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Role modelling by teachers__ → teaching respect to all students.",
+      "Building __emotional intelligence__ through team work and group activities.",
+      "__learning principles of Daridra Narayan__ ie service to mankind $\\boxed{\\rightarrow}$ __NSS__, Teach for India__ etc.__"
+     ],
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "Therefore, __education__ lays the foundation for human capital development achieving __SDG 4__",
+     "p": 6
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1b",
+   "intro": true,
+   "conclusion": true,
+   "words": 165,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "intellectual ethics",
+    "holistic development",
+    "equity & equality of opportunity",
+    "mid day meals",
+    "reservation for SC & ST in schools for education",
+    "self concept",
+    "confidence development",
+    "Nai Talim",
+    "Mahatma Gandhi",
+    "learning by doing",
+    "value education",
+    "common bonum",
+    "Role modelling by teachers",
+    "emotional intelligence",
+    "learning principles of Daridra Narayan",
+    "NSS",
+    "etc.",
+    "education",
+    "SDG 4"
+   ]
+  },
+  {
+   "i": 2,
+   "q": "Q.4 a) How does persuasion help achieve a desired change in attitude? What are the elements of an effective persuasive approach?\nb) While ethics in private and public relations may differ, their impact on one another is undeniable. Discuss with examples.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 7,
+   "pages": [
+    7
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Persuasion__ refers to __verbal and non-__ __verbal method__ to guide the change in behaviour & attitude of an individual to one's one __own desirability__.",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "Ex PM Modi persuading to participating in __Swacch Bharat Abhiyaan__",
+     "p": 7
+    },
+    {
+     "k": "heading",
+     "text": "Role of persuasion in changing attitude",
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Bringing change in ABC components i.e. __emotional__, __Behaviour__ and __cognitive__.",
+      "Ex one persuaded to drive a car $\\rightarrow$ one feels good driving it, gets numeus and experiences comfort $\\rightarrow$ buys it"
+     ],
+     "p": 7
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Through__ introducing __cognitive dissonance__ persuasion brings attitude change -"
+     ],
+     "p": 7
+    }
+   ],
+   "figs": [
+    {
+     "page": 7,
+     "kind": "diagram",
+     "caption": "Venn diagram showing ABC model of attitude with affect, cognition, and behaviour",
+     "labels": [
+      "affect",
+      "cognition",
+      "Dehavio",
+      "Attitude"
+     ],
+     "mermaid": null,
+     "file": "f/f7f3f163e1707814e7e4.png",
+     "box": [
+      564,
+      545,
+      693,
+      839
+     ]
+    }
+   ],
+   "link": "gap",
+   "qno": "4",
+   "intro": true,
+   "words": 79,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Persuasion",
+    "verbal and non-",
+    "verbal method",
+    "own desirability",
+    "Swacch Bharat Abhiyaan",
+    "emotional",
+    "Behaviour",
+    "cognitive",
+    "Through",
+    "cognitive dissonance"
+   ]
+  },
+  {
+   "i": 3,
+   "q": "b) While scientific research drives technological progress and societal development, its funding often raises ethical questions. What ethical concerns arise from corporate sponsorship of scientific research, and how can these be addressed?",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 9,
+   "pages": [
+    9,
+    10
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Gandhiji's 7 sins propounds __Science__ without humanity & __knowledge__ without __morality__ as a sin. With less than 1% investment in R&D in India hence advocates for __increased__ ethical __investment__.",
+     "p": 9
+    },
+    {
+     "k": "heading",
+     "text": "__Ethical concerns__ from __corporate__ __sponsorship__",
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Use as means of __crony capitalism__, to shirk away from __CSR__ responsibility and __diversion__ of profit margins.",
+      "__Corporate__ and __government__ nexus leads to __corruption__ & illegitimate money sources for sponsorship.",
+      "__Diversion__ of __tax__ __payers__ __money__ → misappropriation of funds. → erodes"
+     ],
+     "p": 9
+    },
+    {
+     "k": "para",
+     "text": "transparency & accountability",
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Used as means of __tax evasion__ $\\rightarrow$ against the __Kantian Duty of responsibility towards nation__.",
+      "Violation of __Social Contract__ with state when __black money__ used for funding. (__Thomas Hobbes__)"
+     ],
+     "p": 10
+    },
+    {
+     "k": "heading",
+     "text": "__Measures to address these__ $\\rightarrow$",
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Background info & source of origin__ of money __being used for funding__",
+      "Implementing __code of ethics & code of__ conduct in __research institution__",
+      "__Multi-stakeholder approach__",
+      "__Ethics committee__ in organisation to curb inflow of illegitimate money.",
+      "Operationalisation of Anusandhan Reseach __Fund__ should be coupled with __audits__ & __third party__ checks to ensure transparency"
+     ],
+     "p": 10
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1b",
+   "intro": true,
+   "words": 158,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Science",
+    "knowledge",
+    "morality",
+    "increased",
+    "investment",
+    "Ethical concerns",
+    "corporate",
+    "sponsorship",
+    "crony capitalism",
+    "CSR",
+    "diversion",
+    "Corporate",
+    "government",
+    "corruption",
+    "Diversion",
+    "tax",
+    "payers",
+    "money",
+    "tax evasion",
+    "Kantian Duty of responsibility towards nation",
+    "Social Contract",
+    "black money",
+    "Thomas Hobbes",
+    "Measures to address these",
+    "Background info & source of origin",
+    "being used for funding",
+    "code of ethics & code of",
+    "research institution",
+    "Multi-stakeholder approach",
+    "Ethics committee",
+    "Fund",
+    "audits",
+    "third party"
+   ]
+  },
+  {
+   "i": 4,
+   "q": "Q.3) Given below are three quotations of great thinkers. What do each of these quotations convey to you in the present context?\na) \"Where do the evils like corruption arise from? It comes from the never-ending greed. The fight for corruption-free ethical society will have to be fought against this greed and replace it with 'what can I give' spirit.\" - A.P.J. Abdul Kalam",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 11,
+   "pages": [
+    11,
+    12
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "APJ Abdul Kalam, our former president was a __visionary__ and individual of __high ethical__ & __integral values__.",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "In the above quote, Mr. Kalam emphasizes on spirit of __giving__ to the society rather than taking from __the society__. One can not be content in __little__ & __definitely not content in too much__. The path to contentment lies in __serving__ the __mankind__ and __developing altruism__ to fight corruption.",
+     "p": 11
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "① __Greed for more more__ & failure __bring content in what we have__\nEg fast paced 21st century.",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "② __Compassion__ which is the thief of joy by __Developed countries causing__ __environmental degradation for capital gain__",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "__Replacing greed with what can I give__",
+     "p": 12
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① Developing __compassion__ & intellectual __altruism__ Eg charity drives, Teach for India mission.",
+      "② __external locus__ of control leads to deriving happiness in __serving__ than receiving Eg VISHWAMITRA India",
+      "③ __Emotional intelligence__ drives success not __materialism__ building success. Eg CSR responsibilities"
+     ],
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "\" APJ Abdul Kalam said, \"one must ask what they can do for the society & not __what society can do for them__\"",
+     "p": 12
+    }
+   ],
+   "figs": [
+    {
+     "page": 11,
+     "kind": "flowchart",
+     "caption": "Reasons for corruption",
+     "labels": [
+      "Reasons for corruption",
+      "1 Materialism",
+      "2 Relative deprivation",
+      "3 Instant gratification."
+     ],
+     "mermaid": "graph TD;\n  A[\"Reasons for corruption\"] --> B[\"1 Materialism\"];\n  A --> C[\"2 Relative deprivation\"];\n  A --> D[\"3 Instant gratification.\"];",
+     "file": "f/ce3861ae4cd9244e9d44.png",
+     "box": [
+      784,
+      76,
+      903,
+      804
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "3a",
+   "intro": true,
+   "conclusion": true,
+   "words": 161,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "visionary",
+    "high ethical",
+    "integral values",
+    "giving",
+    "the society",
+    "little",
+    "definitely not content in too much",
+    "serving",
+    "mankind",
+    "developing altruism",
+    "Greed for more more",
+    "bring content in what we have",
+    "Compassion",
+    "Developed countries causing",
+    "environmental degradation for capital gain",
+    "Replacing greed with what can I give",
+    "compassion",
+    "altruism",
+    "external locus",
+    "serving",
+    "Emotional intelligence",
+    "materialism",
+    "what society can do for them"
+   ]
+  },
+  {
+   "i": 5,
+   "q": "b) \"The greatest glory in living lies not in never failing, but in rising every time we fail.\" - Nelson Mandela",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 13,
+   "pages": [
+    13,
+    14
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Nelson Mandela, a globally recognised individual was a __freedom fighter__ fighting against Apartheid in Africa who despite facing 27 years of jails remained __resilient__.",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "In the above quote, he describes development of __adversity quotient__ exemplifying need to show the ability to __bounce back__ even in difficult times.",
+     "p": 13
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "after __Nagasaki & Hiroshima__ bombing.",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "3 Helps one to __achieve mastery__ rather than mere __ego satisfaction__.",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "Eg Neeraj Chopra → Olympic gold medalliest after suffering from __depression & dyslexia__.",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "4 Helps us to __learn & evolve__ from own mistakes through __retrospection__ and __introspection__.",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "1. Only when we do not stop continuous pursuit, only then we achieve our goals",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "Eg Chandrayaan-3 __success__ after failure / 2nd",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "2. __Easy to give up__ but __difficult to stand & face adversity__.",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "Eg __Arunima Sinha__ - Climbed __Mt Everest__ after losing leg.",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "3 __Set an example__ for __others to__ __follow__",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "\"__Judge my success but not what I achieved but my how many times I fell and got back up again__\" — Nelson Mandela.",
+     "p": 14
+    }
+   ],
+   "figs": [
+    {
+     "page": 13,
+     "kind": "flowchart",
+     "caption": "Flowchart showing reasons why glory lies in rising after failure",
+     "labels": [
+      "Glory does not lie in never failing",
+      "1) Necessary to fail to learn from one's mistakes Thomas Alva Edison's invention of light bulb",
+      "2) Teaches one patience and perseverance Rebuilding of Japan"
+     ],
+     "mermaid": "graph TD\n    A[\"Glory does not lie in never failing\"] --> B[\"1) Necessary to fail to learn from one's mistakes\\nThomas Alva Edison's invention of light bulb\"]\n    A --> C[\"2) Teaches one patience and perseverance\\nRebuilding of Japan\"]",
+     "file": "f/244de9cbeb206d7b9a30.png",
+     "box": [
+      616,
+      73,
+      917,
+      814
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1. b)",
+   "words": 158,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "freedom fighter",
+    "resilient",
+    "adversity quotient",
+    "bounce back",
+    "Nagasaki & Hiroshima",
+    "achieve mastery",
+    "ego satisfaction",
+    "depression & dyslexia",
+    "learn & evolve",
+    "retrospection",
+    "introspection",
+    "success",
+    "Easy to give up",
+    "difficult to stand & face adversity",
+    "Arunima Sinha",
+    "Mt Everest",
+    "Set an example",
+    "others to",
+    "follow",
+    "Judge my success but not what I achieved but my how many times I fell and got back up again"
+   ]
+  },
+  {
+   "i": 6,
+   "q": "c) \"Your goodness is an impediment in your way, so let your eyes be red with anger, and try to fight the injustice with a firm hand.\" - Sardar Patel",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 15,
+   "pages": [
+    15,
+    16
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Sardar Patel__ was a freedom fighter known as the __\"Iron man of India\"__ for his __unwavering patriotic spirit__ and efforts to __unite India__ by fighting __colonial injustice__ & ensuing independence of India in __1947__.",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "The quote above also emphasizes on standing up against __injustice__ & not turning a __blind eye__ due to fear of __being judged__ or conformity to social image or pressure.",
+     "p": 15
+    },
+    {
+     "k": "heading",
+     "text": "Why goodness is an impediment",
+     "p": 15
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "causes us to __comply__ & __become__ __obedient__ rather than raising voice against injustice → learned helplessness"
+     ],
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "by women facing domestic violence.",
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "② Unables us to do differentiate __between__ __right__ __&_wrong__ leading ethical fading. __Eg__ non-alignment of countries against terrorism through \"your terrorism\" approach.",
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "③ Perception of __being__ __inferior__ __&__weak prevents one from __raising__ __voice__.",
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "Eg Stereotype of discrimination against lower caste.",
+     "p": 16
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 16
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① Zero tolerance policy against injustice Eg surgical strike by __India__ against __Pakistan__",
+      "② Following strategy of __offensive_defence__ Eg Realpoliks.",
+      "③ Setting an example to __not__ __let__ __injustice__ prevail."
+     ],
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "④ Justice should'nt be done but be seen to be done Eg Reservation for SC & STs.",
+     "p": 16
+    }
+   ],
+   "figs": [
+    {
+     "page": 16,
+     "kind": "flowchart",
+     "caption": "Fighting injustice with firm hand and its approaches",
+     "labels": [
+      "Fighting injustice with firm hand",
+      "① Zero tolerance policy against injustice Eg surgical strike by India against Pakistan",
+      "② Following strategy of offensive defence Eg Realpoliks.",
+      "③ Setting an example to not let injustice prevail."
+     ],
+     "mermaid": "graph TD\n    A[Fighting injustice with firm hand] --> B[\"① Zero tolerance policy <br/>against injustice Eg <br/>surgical strike by <br/>India against Pakistan\"]\n    A --> C[\"② Following strategy <br/>of offensive defence <br/>Eg Realpoliks.\"]\n    A --> D[\"③ Setting an example <br/>to not let <br/>injustice prevail.\"]",
+     "file": "f/6d4e1e6fa32c5c3f42f4.png",
+     "box": [
+      526,
+      91,
+      915,
+      816
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "words": 166,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Sardar Patel",
+    "\"Iron man of India\"",
+    "unwavering patriotic spirit",
+    "unite India",
+    "colonial injustice",
+    "1947",
+    "injustice",
+    "blind eye",
+    "being judged",
+    "comply",
+    "become",
+    "obedient",
+    "between",
+    "right",
+    "leading ethical fading.",
+    "non-alignment of countries against terrorism through \"your terrorism\" approach. ③ Perception of",
+    "",
+    "",
+    "weak prevents one from",
+    "",
+    ". Eg Stereotype of discrimination against lower caste.  ① Zero tolerance policy against injustice Eg surgical strike by",
+    "against",
+    "② Following strategy of",
+    "Eg Realpoliks. ③ Setting an example to",
+    "",
+    ""
+   ]
+  },
+  {
+   "i": 7,
+   "q": "Q.4) a) What do you understand by the term \"Conflict of Interest\"? How does it manifest in the decision making by public servants? In what ways can it be minimized?",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 17,
+   "pages": [
+    17,
+    18
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Conflict of interest__ refers to having to choose between two options presented to us presenting with favorable outcomes. However, one is for __personal gain__ and one is for __professional duty__.",
+     "p": 17
+    },
+    {
+     "k": "heading",
+     "text": "Manifestation of conflict of interest in decision making",
+     "p": 17
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Appointment of employees__ → Insider information on criterials [?criteria] → guide a friend to enable for the same or maintain __transparency__ in selection process",
+      "__Allocation of contracts__ → Based on merit or favouring a relative who helped you out too."
+     ],
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "(3) __Insider trading__ for personal gains and profit motive rather than upholding business ethics",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "(4) Project completion & clearance $\\rightarrow$ clearance to give please senior officials for promotion or uphold morals to prevent cons ciente / conscienc",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "(3) __Taking a bribe__ or refusing a bribe.",
+     "p": 18
+    },
+    {
+     "k": "heading",
+     "text": "__Minimizing conflict of Interest__ $\\rightarrow$",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "(1) Increasing __objectivity__ & __impartiality__ in decision making process $\\rightarrow$ increase role of e-governance",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "(2) __value education__ & __training__ in ethics during __induction process__",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "(3) performance based evaluation &",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "(4) __Sevottam model__ appraisals.",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "Therefore public servants are the soul of a country & __ethics is its heartbeat__.",
+     "p": 18
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "4) a",
+   "intro": true,
+   "conclusion": true,
+   "words": 167,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "Conflict of interest",
+    "personal gain",
+    "professional duty",
+    "Appointment of employees",
+    "transparency",
+    "Allocation of contracts",
+    "Insider trading",
+    "Taking a bribe",
+    "Minimizing conflict of Interest",
+    "objectivity",
+    "impartiality",
+    "value education",
+    "training",
+    "induction process",
+    "Sevottam model",
+    "ethics is its heartbeat"
+   ]
+  },
+  {
+   "i": 8,
+   "q": "b) \"In post-conflict rehabilitation, the pursuit of justice must be balanced with the need for reconciliation.\" Examine this statement in the context of addressing ethnic violence.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 19,
+   "pages": [
+    19,
+    20
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The recent case of __Sambal riots of 2024__ showcase the challenge presented due to __communalism__ & ethnic violence necessitating an approach of __Madhya Marg or Middle path (Buddhism)__.",
+     "p": 19
+    },
+    {
+     "k": "heading",
+     "text": "Balancing pursuit of justice & reconciliation",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Objective__ & __impartial overview__ of the situation at hand understanding the __grass root level cause__.",
+      "Incorporateing __restorative__ & __rehabilitative justice__ over __retributive justice__ eg community service time.",
+      "__Increase sensitivity__ through __diversity training__ since childhood to __increase tolerance__ & patience."
+     ],
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Setting an example through __zero tolerance policy__ to ensure redressal of grievances through __cooperation, communication & collaboration__ in the future.",
+      "Promoting & educating regarding constitution principles of secularism & fundamental duties to imbibe spirit of \"Anekta mein ekta\".",
+      "__Emotional intelligence__ to increase contact between group to create __nationalist identity__ over regional & ethnic identity.",
+      "__Civic society & community engagement__ to ensure participatory democracy & ensuring __inclusivity__ for mutual respect.",
+      "Therefore, \"__injustice anywhere is a threat to justice everywhere__\" hence ensure __justice through samwad for samriddhi__"
+     ],
+     "p": 20
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1(b)",
+   "conclusion": true,
+   "words": 147,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Sambal riots of 2024",
+    "communalism",
+    "Madhya Marg or Middle path (Buddhism)",
+    "Objective",
+    "impartial overview",
+    "grass root level cause",
+    "restorative",
+    "rehabilitative justice",
+    "retributive justice",
+    "Increase sensitivity",
+    "diversity training",
+    "increase tolerance",
+    "zero tolerance policy",
+    "cooperation, communication & collaboration",
+    "Emotional intelligence",
+    "nationalist identity",
+    "Civic society & community engagement",
+    "inclusivity",
+    "injustice anywhere is a threat to justice everywhere",
+    "justice through samwad for samriddhi"
+   ]
+  },
+  {
+   "i": 9,
+   "q": "Q.5) a) In the ever-evolving landscape of academic institutions, administrators must not only manage academic issues but also emotional and interpersonal dynamics. In this context, discuss the significance of emotionally intelligent administrators in higher education.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 21,
+   "pages": [
+    21,
+    22
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Education__ is a doorway to opportunities, development & success necessitating a __student centric__ approach for __holistic__ __development__ $\\&$. NEP, 2020 bringing synthesis of \"3H's\" $\\rightarrow$ __head, heart & hand__.",
+     "p": 21
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Exam stress & anxiety.",
+      "__Building self worth & confidence__ through __unconditional positive regard__",
+      "__Curb practices of bullying & ragging__ which stamp on dignity of an individual"
+     ],
+     "p": 22
+    },
+    {
+     "k": "heading",
+     "text": "Need for Emotionally Intelligent administrator in higher education",
+     "p": 22
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Empathetic__ towards current needs and grievances of students. Dealing with cyber trolling & bullying.",
+      "__Intrinsically motivated__ to provide safe, healthy & conducive environment",
+      "Ensuring inclusion & __integration__ of psychologists for mental health & wellbeing",
+      "__Social awareness__ for adequate grievance redressal. Bharosa cell initiatives."
+     ],
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "Harnessing demographic dividend through higher education is needed for transition to skill based economy by 2047",
+     "p": 22
+    }
+   ],
+   "figs": [
+    {
+     "page": 21,
+     "kind": "flowchart",
+     "caption": "Administrators managing academic issues and emotional & interpersonal dynamics",
+     "labels": [
+      "Administrators managing",
+      "Academic issues",
+      "Tailored curriculum",
+      "Teaching training",
+      "Role models",
+      "Building aptitude & attitude towards knowledge",
+      "Emotional & Interpersonal dynamics",
+      "Interpersonal relation & conflicts",
+      "Relation with peers",
+      "Psychological well being"
+     ],
+     "mermaid": "graph TD\n    Admin[\"Administrators managing\"] --> Acad[\"Academic issues\"]\n    Acad --> A1[\"Tailored curriculum\"]\n    Acad --> A2[\"Teaching training\"]\n    Acad --> A3[\"Role models\"]\n    Acad --> A4[\"Building aptitude & attitude towards knowledge\"]\n    Admin --> Emo[\"Emotional & Interpersonal dynamics\"]\n    Emo --> E1[\"Interpersonal relation & conflicts\"]\n    E1 --> E2[\"Relation with peers\"]\n    Emo --> E3[\"Psychological well being\"]",
+     "file": "f/a1188e80deec7d8e6d10.png",
+     "box": [
+      472,
+      273,
+      892,
+      845
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "5 a",
+   "intro": true,
+   "conclusion": true,
+   "words": 112,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Education",
+    "student centric",
+    "holistic",
+    "development",
+    "head, heart & hand",
+    "Building self worth & confidence",
+    "unconditional positive regard",
+    "Curb practices of bullying & ragging",
+    "Empathetic",
+    "Intrinsically motivated",
+    "integration",
+    "Social awareness"
+   ]
+  },
+  {
+   "i": 10,
+   "q": "b) \"The recognition of the horrors of nuclear weapons should compel nations to move towards meaningful disarmament. However, geopolitical interests continue to hinder genuine progress in this direction. What are the ethical considerations of nuclear states to pursue global disarmament, and how can the international community balance security concerns with the moral imperative of a nuclear-free world?\"",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 23,
+   "pages": [
+    23
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The __recent nuclear threats__ posed by Pakistan towards India, __Russia-Ukraine conflict__ pose a challenge of __moral disengagement__ & __ethical fading__. This leads to need to move towards __disarmament__.",
+     "p": 23
+    },
+    {
+     "k": "heading",
+     "text": "__Ethical Consideration to pursue global disarmament__",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Right to life__ to all individuals across the world & hence follows the principle of __Summum Bonum__ (kant)",
+      "Principle of __Matsyanyaya__, i.e. tyranny of majority should not [?subdue] the minority & __non__-"
+     ],
+     "p": 23
+    }
+   ],
+   "figs": [],
+   "link": "gap",
+   "qno": "1. b",
+   "intro": true,
+   "words": 65,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "recent nuclear threats",
+    "Russia-Ukraine conflict",
+    "moral disengagement",
+    "ethical fading",
+    "disarmament",
+    "Ethical Consideration to pursue global disarmament",
+    "Right to life",
+    "Summum Bonum",
+    "Matsyanyaya",
+    "non"
+   ]
+  },
+  {
+   "i": 11,
+   "q": "Q.6) a) \"Probity in governance is an essential and vital requirement for an efficient and effective system of governance and for socio-economic development.\" Discuss the statement with examples.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 25,
+   "pages": [
+    25,
+    26
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Probity__ refers to __upholding professional integrity and procedural uprightness__ across time & space :",
+     "p": 25
+    },
+    {
+     "k": "heading",
+     "text": "Probity needed for effective system of governance",
+     "p": 25
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 25
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Ensures integrity__ in __thoughts and actions__\n__ex__ IAS Rajni Sekhri refusal to take bribe to change results of civil exams.",
+      "Ensures __impartial & objective__\n__decision__ of Allotment of contracts based\non merit.",
+      "Increases __people-centricity__ and\n__evidence based policy making__ for\nethical altruism. __ex__ Dr. Jitendra Soni"
+     ],
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "provided electricity to 3600 schools in Rajasthan.",
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Helps uphold NOLAN COMMITTEE__ principles for __Good governance.__\nEg IAS Armstrong Pame built 100 km road from Tuensang to Tamenglong __crowdfunding exhibiting selflessness__",
+      "__Probity in socio-economic development__",
+      "__Helps in empathetic & compassionate decision making__ to promote __inclusivity__\nEg IAS Ram Kumar ate food cooked by widow to prove she is __not a witch__",
+      "__Builds social economic growth through__ __education, health & equal opportunity__\nEg IPS Shanthala A/a sent kids to __Anganwadi__ to check __quality of food__.",
+      "__Helps in infrastructure development__ to __facilitate growth.__ Eg IAS P Narahari installed __disabled friendly infrastructure.__"
+     ],
+     "p": 26
+    }
+   ],
+   "figs": [
+    {
+     "page": 25,
+     "kind": "diagram",
+     "caption": "Concentric circles showing relationship between Probity, Integrity and Honesty",
+     "labels": [
+      "Probity",
+      "Integrity",
+      "Honesty"
+     ],
+     "mermaid": null,
+     "file": "f/193e287cb23121f5c8c3.png",
+     "box": [
+      334,
+      581,
+      556,
+      842
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "6",
+   "intro": true,
+   "conclusion": true,
+   "words": 163,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Probity",
+    "upholding professional integrity and procedural uprightness",
+    "Ensures integrity",
+    "thoughts and actions",
+    "ex",
+    "impartial & objective",
+    "decision",
+    "people-centricity",
+    "evidence based policy making",
+    "ex",
+    "Helps uphold NOLAN COMMITTEE",
+    "Good governance.",
+    "crowdfunding exhibiting selflessness",
+    "Probity in socio-economic development",
+    "Helps in empathetic & compassionate decision making",
+    "inclusivity",
+    "not a witch",
+    "Builds social economic growth through",
+    "education, health & equal opportunity",
+    "Anganwadi",
+    "quality of food",
+    "Helps in infrastructure development",
+    "facilitate growth.",
+    "disabled friendly infrastructure."
+   ]
+  },
+  {
+   "i": 12,
+   "q": "b) How can responsible and informed social media use be nurtured among children to make the internet a safer space for them?",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 27,
+   "pages": [
+    27,
+    28
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "\"Whoeve controls the media, controls the mind :- Churchill. With 694 million __daily social media users__ it is necessary to ensure its responsible use to ensure __healthy development of children__ & prevent __moral fading__.",
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Nurturing responsible & informed social media use for children →",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Imparting __value education__ & __sensitivity__ training to __ensure tolerance__ for different __sections__ of society on media e.g. LGBTQ+ community etc.",
+      "Increase __sense of self worth__ & build __confidence__ through __self esteem__ to reduce projection of __insecurity__ on others.",
+      "Prevention from __cyber trolling__ & __bullying__."
+     ],
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Negative reinforcement__ through punishments showing unruly & unethical __social media__ behaviour\nEg: Time out & taking game privileges.",
+      "__Unconditional positive regard__ by parents, teachers & peers lead to __positive social learning__ & hence display ethical behaviour.",
+      "__Awareness generation__ regarding legal, moral & ethical __repercussion__ of kid's __actions__ through media, movies etc.",
+      "__Psychological interventions__ in schools to build trust & safe space in the community.",
+      "__Strict rules & regulation for safe__ social media use & parental controls, age limit\nAustralia's example / restricting social media ban by children below 16 can be incorporated."
+     ],
+     "p": 28
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1. b)",
+   "intro": true,
+   "conclusion": true,
+   "words": 165,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "daily social media users",
+    "healthy development of children",
+    "moral fading",
+    "value education",
+    "sensitivity",
+    "ensure tolerance",
+    "sections",
+    "sense of self worth",
+    "confidence",
+    "self esteem",
+    "insecurity",
+    "cyber trolling",
+    "bullying",
+    "Negative reinforcement",
+    "social media",
+    "Unconditional positive regard",
+    "positive social learning",
+    "Awareness generation",
+    "repercussion",
+    "actions",
+    "Psychological interventions",
+    "Strict rules & regulation for safe"
+   ]
+  },
+  {
+   "i": 13,
+   "q": "Q.12) Arushi is a young IPS officer known for her competence, integrity, and relentless dedication to challenging tasks. Recognizing her excellent track record, her superiors have chosen her to handle a sensitive assignment in a tribal-dominated district notorious for illegal bauxite mining. Here, the mafia mines bauxite from mineral-rich lands, transports it by truck, and sells it on the black market. This illegal operation thrives with the support of certain local officials and tribal musclemen who intimidate the local population and bribe select poor tribals to maintain control and silence.\nUpon assuming the new role, Arushi quickly grasps the ground realities and identifies the mafia's modus operandi, characterized by a series of devious tactics. Her inquiries reveal that several employees in her office are colluding with the mafia, forming an unholy nexus that enables these illegal operations. Determined to dismantle this network, she initiates strict actions, including raids on trucks transporting illegally mined bauxite. These actions significantly disrupt the mafia's operations, unsettling criminals unaccustomed to such resistance. Some office employees allegedly allied with the mafia inform the criminals of her determination to dismantle their operations, posing a serious threat to their profits. In response, the mafia adopts a counter-offensive strategy. Tribal strongmen and mafia operatives begin issuing direct threats to her, warning of severe consequences if the raids continue. Her family (husband and elderly mother) are stalked and placed under virtual surveillance, causing mental anguish and stress for them all. Matters assume serious propositions when a muscleman appears in her office and threatens that if she does not halt raids, etc., she will suffer the same fate as a predecessor officer who was killed by the mafia a decade earlier.\na. Discuss the ethical issues involved in this case.\nb. Identify and evaluate the different options available to Arushi under the given situation.\nc. Which option would she adopt and why?",
+   "marks": 20,
+   "limit": 250,
+   "startPage": 29,
+   "pages": [
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "b) How can responsible and informed social media use be nurtured among children to make the internet a safer space for them?",
+     "p": 29
+    },
+    {
+     "k": "para",
+     "text": "The above case presents with the issue of __mafia-politician nexus__ & mining areas prevalent in regions of __Jharkhand__, Chhattisgarh, Odisha disturbing the __sovereignty & integrity__ of the state as well as the __nation__.",
+     "p": 30
+    },
+    {
+     "k": "heading",
+     "text": "__Ethical issues involved__ →",
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) Threat to __Right to life__ (article 21) of the family as well as __Aarushi__.",
+      "(ii) Invasion of __Privacy__ and reduced __autonomy__ of the family & Aarushi.",
+      "(iii) Dissen [?Desecration] of __tribal rights__ & __social contract__ between _[illegible]_ [?goverment] and tribals.",
+      "(iv) Breach of __rule of law__ ie __MMDR Act__ → mandates mining through auctions of [?leases] by __government__."
+     ],
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "against __professional ethics__ of the subordinate of Pallavi to indulge in collusion $\\rightarrow$ against __integrity__ & probity",
+      "__Moral disengagement__ by members of mafia and officials",
+      "__Crony capitalism__ use of unethical means to achieve __favourable ends__ (Machiavellensin)"
+     ],
+     "p": 31
+    },
+    {
+     "k": "heading",
+     "text": "(b) options available to Aanish",
+     "p": 31
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Options",
+       "Merits",
+       "Demerits"
+      ],
+      [
+       "(1) use strong fist policy of immediate curb the mafia through media exposure & arrests.",
+       "(1) performing __ministerial__ duty\n(2) upholding __rule of__ law\n(3) __professional__ __ethics__",
+       "(1) Retaliation by __members of__ __mafia__\n(2) threat to __life of herself__ and family"
+      ]
+     ],
+     "p": 31
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 32
+    },
+    {
+     "k": "para",
+     "text": "(c) Aarushi would __adopt option 3__ because →",
+     "p": 33
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__would ensure__ following __professional ethics__ & duty by informing seniors & __gaining expert advice__ & suggestion (Kantian Duty).",
+      "__Ensure Rule of law__ is upheld by taking the __Justice Approach__ (John Rawls) & resume ruling under state control.",
+      "__Rehabilitation & punishment__ of the perpetrators & colluded officials.",
+      "Ensuring __faurian Bonjami__ i.e. choosing the lesser evil of punishing the mafias & personnel fr state autonomy.",
+      "__helps uphold professional integrity__ & probity & __set an example__ for __future officers__. (__Social learning__)."
+     ],
+     "p": 33
+    }
+   ],
+   "figs": [
+    {
+     "page": 32,
+     "kind": "table",
+     "caption": "Options, ethical analysis and consequences for the IPS officer",
+     "labels": [
+      "Allow the illegal mining to continue",
+      "Save life, heresy of family → psychological relief",
+      "Acceptance of fellow employers",
+      "Crisis of conscience",
+      "Against Kantian duty & welfare approach",
+      "Inform the seniors regarding mafia, local community involvement & handling the nexus through collabor-, ation, communication & value education",
+      "no crisis of conscience",
+      "Utilitarianism ethical logic Kshema",
+      "Setting an example",
+      "Threat to life & privacy of family",
+      "Quit from the position",
+      "Ethical egoism",
+      "crisis of conscience",
+      "Against welfare approach",
+      "violating rule of law"
+     ],
+     "mermaid": null,
+     "file": "f/275adb2172532367455c.png",
+     "box": [
+      94,
+      76,
+      921,
+      848
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "12",
+   "conclusion": true,
+   "words": 272,
+   "illegible": 1,
+   "unsure": 3,
+   "underlined": [
+    "mafia-politician nexus",
+    "Jharkhand",
+    "sovereignty & integrity",
+    "nation",
+    "Ethical issues involved",
+    "Right to life",
+    "Aarushi",
+    "Privacy",
+    "autonomy",
+    "tribal rights",
+    "social contract",
+    "rule of law",
+    "MMDR Act",
+    "government",
+    "professional ethics",
+    "integrity",
+    "Moral disengagement",
+    "Crony capitalism",
+    "favourable ends",
+    "ministerial",
+    "rule of",
+    "professional",
+    "ethics",
+    "members of",
+    "mafia",
+    "life of herself",
+    "adopt option 3",
+    "would ensure",
+    "professional ethics",
+    "gaining expert advice",
+    "Ensure Rule of law",
+    "Justice Approach",
+    "Rehabilitation & punishment",
+    "faurian Bonjami",
+    "helps uphold professional integrity",
+    "set an example",
+    "future officers",
+    "Social learning"
+   ]
+  },
+  {
+   "i": 14,
+   "q": "Q.8) The Siang Upper Multipurpose Project (SUMP) is proposed on a river in a northeastern state of India, a recognized biodiversity hotspot. Covered in dense forests, this region harbors a rich diversity of flora and fauna, including numerous endemic species. Although sparsely populated, the region's communities have livelihoods and cultural practices deeply intertwined with the natural landscape. Its ecological wealth has been preserved over the years due to its environmental significance and cultural heritage. Additionally, the Upper Siang basin holds immense strategic importance due to its proximity to international borders, offering potential leverage in regional security and resource management.\nThe SUMP aims to harness the river's energy for economic growth, proposing infrastructure that includes an 11,000 MW \"mega dam,\" power stations, and transmission lines that could transform the state into a renewable energy hub. Proponents argue that the project will boost the state's economy through power generation, employment, and enhanced infrastructure while also helping meet the country's clean energy targets.\nHowever, a local NGO has raised concerns about the ecological and social costs of SUMP. The project would require extensive forest clearance, which plays a crucial role in carbon sequestration. Additionally, experts warn that construction activities could disturb the region's delicate ecosystems. This may affect riverine biodiversity and increase the risk of soil erosion and sedimentation, with potential downstream effects on agriculture and water quality. Another major issue raised is the potential displacement and cultural impact on local communities. This could threaten their subsistence-based livelihoods and disrupt their way of life. Critics also highlight that the project may contradict India's commitments to sustainable development.\nDespite these concerns, supporters of the project argue that SUMP's strategic importance and clean energy potential cannot be ignored. Moreover, they emphasize the project's strategic location, which would strengthen energy security, reduce regional inequalities, and contribute to the country's long-term development goals. They argue that amidst rising energy demands, the country cannot afford to forgo such an opportunity, especially given the presence of hydroelectric projects across borders that could shift regional control over water resources.\n(a) What are the ethical issues involved in the above case?\n(b) In your opinion, which should take priority between development and conservation, and why?",
+   "marks": 20,
+   "limit": 250,
+   "startPage": 34,
+   "pages": [
+    34
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "(a) Ethical issues involved in SUMP:",
+     "p": 34
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Inter-generational Justice__: Compromising rich biodiversity and ecological wealth of future generations for present energy needs.",
+      "__Conservation vs Development__: Balancing the nation's energy security and economic growth with ecological preservation and environmental ethics.",
+      "__Rights of Indigenous Communities__: Threat of displacement, loss of cultural heritage, and disruption of subsistence-based livelihoods for local tribes.",
+      "__Distributive Justice__: Benefits (clean energy, economic growth) accrue nationally/regionally, while costs (displacement, ecological degradation) are borne locally.",
+      "__Geopolitical Ethics__: Managing trans-border water resources and regional control responsibly without causing international friction."
+     ],
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "(b) Priority between development and conservation:",
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "Development and conservation are not mutually exclusive; rather, they are __co-constitutive__ for sustainable development (SDGs). However, in the context of SUMP, __conservation must take precedence__ initially due to the following reasons:",
+     "p": 34
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Irreversibility of Ecological Loss__: Biodiversity hotspots and endemic species once lost cannot be recreated through compensatory afforestation.",
+      "__Vulnerability of Indigenous People__: The ethical principle of __do no harm__ dictates protecting marginalized communities whose life is intertwined with nature.",
+      "__Climate Resilience__: Intact forests act as carbon sinks and natural buffers against disasters, safeguarding long-term developmental gains."
+     ],
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "__Way Forward__: Adopting __sustainable development paradigm__ through impact mitigation, transparent consultation, alternative energy sources (solar/wind), and robust rehabilitation before any irreversible action.",
+     "p": 34
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "8",
+   "intro": true,
+   "conclusion": true,
+   "words": 209,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Inter-generational Justice",
+    "Conservation vs Development",
+    "Rights of Indigenous Communities",
+    "Distributive Justice",
+    "Geopolitical Ethics",
+    "co-constitutive",
+    "conservation must take precedence",
+    "Irreversibility of Ecological Loss",
+    "Vulnerability of Indigenous People",
+    "do no harm",
+    "Climate Resilience",
+    "Way Forward",
+    "sustainable development paradigm"
+   ]
+  },
+  {
+   "i": 15,
+   "q": "(a) उपर्युक्त परिस्थिति में शामिल नैतिक मुद्दों का वर्णन कीजिए?\n(b) आपकी राय में विकास और संरक्षण में से किसे प्राथमिकता दी जानी चाहिए और क्यों?\na) उपर्युक्त परिस्थिति में शामिल नैतिक मुद्दों का वर्णन कीजिए?\nb) आपकी राय में विकास और संरक्षण में से किसे प्राथमिकता दी जानी चाहिए और क्यों?",
+   "marks": "20 अंक",
+   "limit": null,
+   "startPage": 35,
+   "pages": [
+    35,
+    36,
+    37,
+    38
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The above case presents with the challenge of __economy v/s environment__ being faced due to development of upper siang Hydroelectric project on Brahmaputra river in state of Arunachal Pradesh.",
+     "p": 35
+    },
+    {
+     "k": "heading",
+     "text": "__Ethical issues presented in the case__/",
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Issue of __rights of tribal__ to lives and __livelihood__ which will be hampered due to displacement (rights based approach)",
+      "2. __Conservation challenges__ threatens rights to a __healthy environment__."
+     ],
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "3. __Social welfare__ being hampered due to __economic development__.",
+      "4. __Security, sovereignty & integrity__ of the nation is important ensured through energy security from hydroelectric project.",
+      "5. __Social contract__ __between citizens & state__ is hampered through demanding rehabilitation & relocation of rural.",
+      "6. __Rule of law__ mandates environment protection through EPA, 1972, and forest rights Act, 2006 and Biodiversity Act of 2002.",
+      "7. Violation of __Matsyanyaya__ i.e. __tyranny of majority prevailing over minority__.",
+      "8. Violation of principles of __Panchsheel for tribal rights__."
+     ],
+     "p": 36
+    },
+    {
+     "k": "para",
+     "text": "(4) Development necessary for trickle down effect to benefit the last one standing (Gandhi's Talisman).",
+     "p": 37
+    },
+    {
+     "k": "heading",
+     "text": "Which showed value priority →",
+     "p": 37
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "If development given priority →",
+      "i) __Improve International standing__ through acheiving __Renewable energy__ targets of __Panchamrit__.",
+      "ii) __Improve autonomy__ - net energy imports to net __energy export__.",
+      "iii) __Welfare & upliftment__ of tribal community through __development__."
+     ],
+     "p": 37
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "If environment given priority",
+      "i) __Preservation & conservation__ principles are __uphield__.",
+      "ii) __Balance of people, profit, planet__ & __triple bottom line__."
+     ],
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "(iii) Conservation of right to life & livelihood & fauna & flora & tribals.",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "∴ Priority should be given to finding a middle path between the two",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "1) __Margin of fusion__ → i.e multi-stakeholder approach including ministers, tribals and civic societies to frame best course of action.",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "2) __Undervalue environmental & social impact assessment__ to understand consequences.",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "3) protection of __ecosensitive zones__ & reforestation of equal number of trees which would be cut.",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "4) Balancing national development with __margin__ of environmental development.",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "5) Ensuring __rehabilitation & alternate livelihood__ till project completion.",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "Principle access of benefit sharing must also be extended post project.",
+     "p": 38
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 311,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "economy v/s environment",
+    "Ethical issues presented in the case",
+    "rights of tribal",
+    "livelihood",
+    "Conservation challenges",
+    "healthy environment",
+    "Social welfare",
+    "economic development",
+    "Security, sovereignty & integrity",
+    "Social contract",
+    "between citizens & state",
+    "Rule of law",
+    "Matsyanyaya",
+    "tyranny of majority prevailing over minority",
+    "Panchsheel for tribal rights",
+    "Improve International standing",
+    "Renewable energy",
+    "Panchamrit",
+    "Improve autonomy",
+    "energy export",
+    "Welfare & upliftment",
+    "development",
+    "Preservation & conservation",
+    "uphield",
+    "Balance of people, profit, planet",
+    "triple bottom line",
+    "Margin of fusion",
+    "Undervalue environmental & social impact assessment",
+    "ecosensitive zones",
+    "margin",
+    "rehabilitation & alternate livelihood"
+   ]
+  },
+  {
+   "i": 16,
+   "q": "Q.9) Inside a busy city administration office, Joint Municipal Commissioner Keerthi, who also serves as the Public Information Officer (PIO), faces a challenging situation. Recently, an RTI application has been received, demanding details about public infrastructure projects initiated during her tenure. Upon reviewing the requested information, Keerthi discovers that certain decisions made regarding these projects were not entirely sound in hindsight. These decisions, although taken in good faith and after due diligence, failed to realize promised outcomes. There were other employees also who were party to this decision. The disclosure of this information could potentially lead to scrutiny and backlash against herself, the employees, and contractors involved. Known for her integrity and commitment to public service, Keerthi finds herself at a crossroads. The RTI Act has served as a critical check against administrative arbitrariness, ensuring transparency and accountability. However, she also observes a troubling trend. RTI applications are often used by vested interests and activists seeking personal gain rather than genuine public interest. Some activists even resort to threats or extortion tactics, undermining the integrity of the RTI process. She fears the requested RTI information could be similarly exploited. Moreover, the employees involved are requesting her to withhold the information. In navigating this situation, Keerthi weighs her options carefully.\n(a) Critically examine the options available to Keerthi in the above situation.\n(b) Which of the above would be the most appropriate for Keerthi and why?",
+   "marks": 20,
+   "limit": 20,
+   "startPage": 39,
+   "pages": [
+    39,
+    40
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The above case presents with dilemma of __transparency v/s secrecy__ presented deu to use of RTI applications along with cases of __misuse__ due to certain lacunals prevalent even afer 20 years",
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "of perception of __RTI Act, 2005__.",
+     "p": 40
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 40
+    },
+    {
+     "k": "heading",
+     "text": "(a) Options available to Keerthi",
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "__option 1__ : Disclose the contents of the application & information as asked in the application.",
+     "p": 40
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Merits",
+       "Demerits"
+      ],
+      [
+       "(1) __uphold__ __transparency__ __&__ __accountability__.",
+       "(1) Strict scrutiny against the [illegible] of the _colleagues_"
+      ],
+      [
+       "(2) uphold the __right__ __to__ __information__ as a fundamental right. (__professional__ __duty__ - [?Vans])",
+       "(2) Use for personal gain instead of _public interest_ for extortion -> (means not justifying ends"
+      ]
+     ],
+     "p": 40
+    }
+   ],
+   "figs": [
+    {
+     "page": 40,
+     "kind": "flowchart",
+     "caption": "Stakeholders in RTI case",
+     "labels": [
+      "Contractor",
+      "Keerthi",
+      "Stakeholders",
+      "Employees of the office",
+      "RTI applicant",
+      "citizens / nation"
+     ],
+     "mermaid": "graph TD\nStakeholders --> Contractor\nStakeholders --> Keerthi\nStakeholders --> Employees\nStakeholders --> RTI_Applicant\nStakeholders --> Citizens",
+     "file": "f/9760f28c5ed2d616b1f5.png",
+     "box": [
+      190,
+      169,
+      368,
+      804
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "9",
+   "intro": true,
+   "words": 99,
+   "illegible": 1,
+   "unsure": 1,
+   "underlined": [
+    "transparency v/s secrecy",
+    "misuse",
+    "RTI Act, 2005",
+    "option 1",
+    "uphold",
+    "transparency",
+    "&",
+    "accountability",
+    "right",
+    "to",
+    "information",
+    "professional",
+    "duty"
+   ]
+  },
+  {
+   "i": 17,
+   "q": "(a) Options available to Keerthie\noption 1 Discuss the contents of the application & explanation as asked in the application.",
+   "marks": null,
+   "limit": null,
+   "startPage": 40,
+   "pages": [
+    41,
+    42,
+    43,
+    44
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Option (2)__ -> Do not disclose the information asked in the application.",
+     "p": 41
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Demerits",
+       "Merits"
+      ],
+      [
+       "(1) __conflict of interest__ between __professional__ __duty__ & __personal__ __morals__",
+       "(1) clears pressures and position in the institution"
+      ],
+      [
+       "(2) crisis of conscience.",
+       "(2) praise & approval __of employees__"
+      ],
+      [
+       "(3) __against integrity__ & __probity__ - erodes public trust",
+       "(3) __out of sight out__ __of mind__"
+      ]
+     ],
+     "p": 41
+    },
+    {
+     "k": "para",
+     "text": "__Option (3)__ -> Disclose the case to senior officials for expert opinionion & prevent misuse. Disclosure of __precise information__ which is __asked__ without disclosing all the extra details in the report.",
+     "p": 41
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Merits",
+       "Demerits"
+      ],
+      [
+       "(1) __avoids conscience__ __crisis__",
+       "(1) __misuse of__ __disclosed informati__- __on to tarnish__ Keerthi's image."
+      ],
+      [
+       "(2) __Utilitarianism__ ."
+      ]
+     ],
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) upholding professional duty as a public __servant__.",
+      "(4) __Ensure citizen__ __centrility__."
+     ],
+     "p": 42
+    },
+    {
+     "k": "heading",
+     "text": "4 Backlash faced from employees, contractors & public.",
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "The most appropriate for keerthi would be __option (3) because__ →",
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) Helps __ensure__ __transparency__ __in__ __the__ __governance structure__ as the norm of __secrecy__ as the __exception__.",
+      "(ii) __increasing__ __accountability__ __as__ __the__ servants of the public.",
+      "(iii) __Following__ __order__ __of__ __seniority__ so any nuisione can be handled by are __seniors__ & __prevent__ keerthi __being__ heckled by applicant.",
+      "(iv) Setting an example to the employees"
+     ],
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "to __indulge__ in __ethical behaviour__.",
+     "p": 43
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Take__ __responsibility__ for one's actions and __decisions__ builds public trust (__trusteeship__).",
+      "In line with cardinal traits of __Plato__ __Prudence__ & __Temperance__ to ensure __justice__.",
+      "__Take__ __care__ __of__ __means__, end will take __care__ of themselves (Gandhiji) $\\rightarrow$ preparation for __consequences__."
+     ],
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "Hence, __ethical__ & __sound__ __decision__ __making__ is necessary to uphold __moral__ __principles__ & __good__ __governance__ & ensuring __Bentham's__ __felicific__ __calculi__ ie. __welfare__ __for__ __all__.",
+     "p": 43
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__option 2__ To issue a formal memo seeking explanation & warning for future.",
+      "__option 3__ Disciplinary inquiry against Keerthie as per service rules for insubordination & misconduct."
+     ],
+     "p": 44
+    },
+    {
+     "k": "heading",
+     "text": "Best Course of Action:",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "Option 2 is best because:",
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "It upholds __organizational justice__ (audi alteram partem).",
+      "Maintains __discipline__ while giving scope for correction.",
+      "Balances accountability with empathy, avoiding overreaction."
+     ],
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "Thus, strict adherence to __rule of law__ and __proportionality__ is vital in resolving such administrative dilemmas.",
+     "p": 44
+    }
+   ],
+   "figs": [],
+   "link": "uncertain",
+   "qno": "b",
+   "conclusion": true,
+   "words": 315,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Option (2)",
+    "conflict of interest",
+    "professional",
+    "duty",
+    "personal",
+    "morals",
+    "of employees",
+    "against integrity",
+    "probity",
+    "out of sight out",
+    "of mind",
+    "Option (3)",
+    "precise information",
+    "asked",
+    "avoids conscience",
+    "crisis",
+    "misuse of",
+    "disclosed informati",
+    "on to tarnish",
+    "Utilitarianism",
+    "servant",
+    "Ensure citizen",
+    "centrility",
+    "option (3) because",
+    "ensure",
+    "transparency",
+    "in",
+    "the",
+    "governance structure",
+    "secrecy",
+    "exception",
+    "increasing",
+    "accountability",
+    "as",
+    "the",
+    "Following",
+    "order",
+    "of",
+    "seniority",
+    "seniors",
+    "prevent",
+    "being",
+    "indulge",
+    "ethical behaviour",
+    "Take",
+    "responsibility",
+    "decisions",
+    "trusteeship",
+    "Plato",
+    "Prudence",
+    "Temperance",
+    "justice",
+    "Take",
+    "care",
+    "of",
+    "means",
+    "care",
+    "consequences",
+    "ethical",
+    "sound",
+    "decision",
+    "making",
+    "moral",
+    "principles",
+    "good",
+    "governance",
+    "Bentham's",
+    "felicific",
+    "calculi",
+    "welfare",
+    "for",
+    "all",
+    "option 2",
+    "option 3",
+    "organizational justice",
+    "discipline",
+    "rule of law",
+    "proportionality"
+   ]
+  },
+  {
+   "i": 18,
+   "q": "Q.10) Littering at popular tourist destinations has become a significant environmental and ethical concern in India. A recent incident highlighted this issue when tourists were observed throwing tissue papers and a cake box on the road after celebrating a birthday. When a local politely requested them to use a nearby dustbin just 5 feet away, the tourists dismissed the appeal, claiming no dustbin was available. The situation escalated when their driver threw a plastic bag into the adjacent valley.\n\nPublic reactions to the incident were divided. Some individuals commended the intervention as an effort to promote civic responsibility, emphasizing the need to protect fragile ecosystems like hill stations. Many argued that tourists must adhere to basic environmental ethics and that public spaces are a shared responsibility. Critics also highlighted the broader implications of such irresponsible behavior on the environment and local livelihoods.\n\nOn the other hand, the tourists involved accused those intervening of interfering in their personal affairs, claiming their privacy was being violated. The argument that the tourists were being publicly shamed through the viral video added another layer to the ethical debate. Many questioned whether posting such incidents online, even for a social cause, was appropriate or necessary.\n\nThe debate continues, with one side emphasizing the collective responsibility to preserve public spaces and the environment, while the other raises concerns about individual privacy and autonomy.\n(a) What are the ethical concerns associated with tourists littering at public destinations?\n(b) How can ethical tourism practices be integrated into policies to address issues like littering at tourist destinations?\n(c) Suggest a course of action that balances environmental responsibility and individual rights. Justify your answer.",
+   "marks": 20,
+   "limit": 250,
+   "startPage": 44,
+   "pages": [
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "(a)",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "Ethical concerns associated with littering at tourist destinations:",
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Tragedy of Commons:__ Public spaces treated as 'no one's property' leading to degradation.",
+      "__Inter-generational equity:__ Destroying pristine ecosystems for future generations.",
+      "__Lack of Civic Virtue:__ Ignoring basic duties (fundamental duties under Art 51A(g)).",
+      "__Commercialization vs. Conservation:__ Exploiting nature for leisure without responsibility.",
+      "__Apathy towards local livelihoods:__ Affecting tourism-dependent economies."
+     ],
+     "p": 44
+    },
+    {
+     "k": "heading",
+     "text": "(b)",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "Integrating ethical tourism into policies:",
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Behavioral Nudges (Nudge Theory):__ Using signages, art, and dustbins at accessible distances.",
+      "__Carrot and Stick Approach:__ Heavy penalties for littering (__deterrence__) coupled with incentives for eco-friendly behavior.",
+      "__Community-Based Tourism:__ Involving locals as custodians of environment (e.g. Eco-Task Force).",
+      "__Carrying Capacity Assessment:__ Regulating tourist influx in fragile ecosystems (e.g. Himalayas, Western Ghats).",
+      "__Educational Curriculum:__ Instilling environmental ethics from school level."
+     ],
+     "p": 44
+    },
+    {
+     "k": "heading",
+     "text": "(c)",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "Balancing environmental responsibility and individual rights requires a harmonious construction of both:",
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Right to Clean Environment vs. Individual Liberty:__ Article 21 includes right to clean environment. Thus, individual freedom ends where public harm begins.",
+      "__Proportionality in Enforcement:__",
+      "Civil society intervention should be polite, not aggressive (avoiding moral policing).",
+      "Public shaming/viral videos violate privacy; instead, report to legal authorities.",
+      "__State's Role:__ Infrastructure creation (dustbins, waste mgmt) must precede strict penalization.",
+      "__Collective Conscience:__ Transitioning from 'enforced compliance' to 'voluntary responsibility' through campaigns like __Swachh Bharat__."
+     ],
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "Thus, balance lies in respecting privacy while ensuring that the __greater good__ of environmental preservation is not compromised by libertarian excess.",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "The above case presents with the resin __[?crisis]__ of ____civic consciousness__ & __environment__ __conservation____ being challenged through unsustainable __tourist activity__ & the rights of tourists to travel to any part of the country freely (Artic[l]e 19).",
+     "p": 45
+    },
+    {
+     "k": "heading",
+     "text": "(a) __Ethical concerns__ with tourists litering",
+     "p": 45
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __Against welfarist approach__ of __environmental conservation__ in __DPSPs__ for protection.",
+      "2. __Infringes__ on __rights of locals__ to a __healthy and clean environment__ (against __inter-justice & Rights base__)",
+      "3. __Reduced moral consciousness__ of __the tourists__ towards __civic conscious behaviour__.",
+      "4. __Arousal / ego clash__, anger & conflict"
+     ],
+     "p": 45
+    },
+    {
+     "k": "para",
+     "text": "between locals & tourists lead to __social__ __harmony__ & breeds intolerance.",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "⑤ Anger & violence by locals violates principles of __Ahinsa__ (Jainism)",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "__⑥ persistence of conservation v/s__ __independum conflict__",
+     "p": 46
+    },
+    {
+     "k": "heading",
+     "text": "(b) Integrating ethical tourist practices in policies",
+     "p": 46
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① Pines & __negative news for arrest__ in displaying __civic unconscious behaviour__",
+      "② awareness & __information about__ __the tourist__ place made pre-available to tourists to undust and culture of values & integrate the same.",
+      "③ imposition of a __tourism cess__ in eco-fragile areas on entering.",
+      "④ adequate infrastructure development"
+     ],
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "promoting __ethical practices__ $\\mapsto$ Dustbins and disposal bins.",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "② local people awareness generation among __tourists__ $\\mapsto$ ex NMSHE mission",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "(ii) sublicinal perception through placands- posters & banners to create cognitive dissonance in __changing behavoiur__.",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "(iii) __positive reinforcement__ for adequate behavoir $\\mapsto$ cash for trash initiative in __Andhra Pradesh__.",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "(iiii) __Observation learning__ across the tourist __places__ $\\rightarrow$ sensitising individerals to rights / others (__Sheelam Param Bhushram_, understanding character is virtue).",
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "(c) __Course of Action balancing environmental responsibility & rights__.",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "① __linking environment responsibility__",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "to achievement of __rights__ of an __individual__ $\\rightarrow$ Right to healthy & clean environment is a fundamental right (__Article 21__).",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "2. __Socialisation__ from childhood $\\rightarrow$ leads to inculcation of __habits__ in adulthood \n $\\rightarrow$ Eco-clubs etc.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "3. Training of __tourists__ before entering tourist sights & __responsible__ __behaviour__ \n $\\rightarrow$ No littering, low noise etc.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "4. Develop __respect__ to __different__ __environmental__ __practices__ through social learning $\\rightarrow$ Local shadows ie local people guiding tourists.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "5. Use of __media__ & __music__ to integrate & understand the need to maintain balance (__golden mean of Aristotle__).",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "Therefore, exercise of one's rights should not impinge on another's.",
+     "p": 48
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "10",
+   "intro": true,
+   "conclusion": true,
+   "words": 573,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "Tragedy of Commons:",
+    "Inter-generational equity:",
+    "Lack of Civic Virtue:",
+    "Commercialization vs. Conservation:",
+    "Apathy towards local livelihoods:",
+    "Behavioral Nudges (Nudge Theory):",
+    "Carrot and Stick Approach:",
+    "deterrence",
+    "Community-Based Tourism:",
+    "Carrying Capacity Assessment:",
+    "Educational Curriculum:",
+    "Right to Clean Environment vs. Individual Liberty:",
+    "Proportionality in Enforcement:",
+    "State's Role:",
+    "Collective Conscience:",
+    "Swachh Bharat",
+    "greater good",
+    "[?crisis]",
+    "civic consciousness",
+    "environment",
+    "conservation",
+    "being challenged through unsustainable",
+    "& the rights of tourists to travel to any part of the country freely (Artic[l]e 19). (a)",
+    "with tourists litering 1.",
+    "of",
+    "in",
+    "for protection. 2.",
+    "on",
+    "to a",
+    "(against",
+    ") 3.",
+    "of",
+    "towards",
+    ". 4.",
+    ", anger & conflict between locals & tourists lead to",
+    "",
+    "& breeds intolerance. ⑤ Anger & violence by locals violates principles of",
+    "(Jainism)",
+    "",
+    "(b) Integrating ethical tourist practices in policies ① Pines &",
+    "in displaying",
+    "② awareness &",
+    "",
+    "place made pre-available to tourists to undust and culture of values & integrate the same. ③ imposition of a",
+    "in eco-fragile areas on entering. ④ adequate infrastructure development promoting",
+    "$\\mapsto$ Dustbins and disposal bins. ② local people awareness generation among",
+    "$\\mapsto$ ex NMSHE mission (ii) sublicinal perception through placands- posters & banners to create cognitive dissonance in",
+    ". (iii)",
+    "for adequate behavoir $\\mapsto$ cash for trash initiative in",
+    ". (iiii)",
+    "across the tourist",
+    "$\\rightarrow$ sensitising individerals to rights / others (",
+    "Course of Action balancing environmental responsibility & rights",
+    "linking environment responsibility",
+    "rights",
+    "individual",
+    "Article 21",
+    "Socialisation",
+    "habits",
+    "tourists",
+    "responsible",
+    "behaviour",
+    "respect",
+    "different",
+    "environmental",
+    "practices",
+    "media",
+    "music",
+    "golden mean of Aristotle"
+   ]
+  },
+  {
+   "i": 19,
+   "q": "Q.11) You are the Operations Manager at a fast-growing technology startup, NexGen Solutions, known for its innovative projects and timely delivery. The startup's environment is fast-paced, with tight deadlines and high expectations from clients and investors. Your current project, creating a cutting-edge AI based application, is critical for securing upcoming funding and partnerships. Your small, capable team includes four software developers and two project coordinators, with an equal number of men and women.\n\nRecently, the team has encountered major challenges. Priya, one of the female developers, has requested leave to care for her ailing mother. Meanwhile, another team member, Ayesha, is struggling to manage her workload along with caring for her infant child. As a result, other team members have taken on extra tasks, impacting their work-life balance and causing heightened stress. With the project deadline looming, tensions in the team have become visible. During a crucial project meeting, Karan, a senior developer, voices his frustration, saying, “Perhaps it’s not ideal to have team members who can’t fully commit during critical stages.”\n\nKaran’s remark triggers an immediate reaction. Neha, a project coordinator, finds his comment offensive and reports it to the Human Resources (HR) Department. She also hints that she might bring the issue to social media, which could harm the startup’s image. The HR Department, located at the company’s headquarters, investigates and recommends disciplinary action against Karan, emphasizing the importance of a respectful, inclusive workplace. Their recommendation puts you in a difficult situation. The project is already delayed, and losing a senior developer like Karan could jeopardize its timely completion.\n\nYou are now faced with a complex dilemma. On one hand, it’s vital to address the inappropriate comment and ensure a respectful work culture. On the other hand, you must keep the project on track without further demotivating your team.\n(a) Discuss the ethical issues involved in this case.\n(b) As the Operations Manager, how would you deal with the given situation?\n(c) Based on the case study, discuss the challenges faced by women at workplace. How can such challenges be addressed?",
+   "marks": 20,
+   "limit": 250,
+   "startPage": 49,
+   "pages": [
+    50,
+    51,
+    52,
+    53
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "(a) __Ethical issues__ presented with the case",
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Lack of __gender sensitivity__ in __work place__ lead to __stereotyping__ & __discriminatary remarks__.",
+      "2. __Professonal duty__ to __complete the task given on time__.",
+      "3. __Moral disengagement__ by Karan for __smale remarks__ presenting with __intolerance__.",
+      "4. __Maintaining cooperation__ & __coordination__ in the team __while ensuring conducive work cultime__.",
+      "5. __Dominance of gender roles__ __seen__ as __being act as a incident__.",
+      "6. __Absence of patience__, __tolerance__ & __compassion towards employees__ & __fellow colleagues__."
+     ],
+     "p": 50
+    },
+    {
+     "k": "heading",
+     "text": "a) __Inadequate frustration & anger management__",
+     "p": 51
+    },
+    {
+     "k": "heading",
+     "text": "b) __How to deal with the given situation?__",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Individually__ talk to __members of the team to understand the__ __grievances__",
+      "__Suspending__ Karan __for a time period__ with __assigning work from home__ along with __compulsory value & gender__ __sensitivity training__ along side.",
+      "__Advocating__ for __contractual__ & __temporary__ employment to hasten __the completion of project on time__.",
+      "__Introducing__ __stress management__ and __relaxation periods__ throughout __the day to manage__ __work load__.",
+      "__Redistribution__ of the __workload__ to __ensure equity & equality__"
+     ],
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__(i)__ Introduce a __sensitivity training__ __project__ programme to be initiated post project completion for healthy work environment.",
+      "__(ii)__ Build female friendly infrastructure in work space\n→ Breastfeeding rooms & creche facilities.",
+      "__(c)__ __Challenges faced by women at work space__",
+      "1. __Gender discrimination__ & smile [?] & __subtle stereotyping__",
+      "2. __Dual burden__ of work & homecare and housework",
+      "3. lack of __sensitivity__ among men regarding gender __differences__",
+      "4. Presents with reasons for lower female employment ratio among India (only __38%__)\n"
+     ],
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "",
+     "p": 52
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Inadequate female friendly infrastructure __&__ creche facilities.",
+      "__poor work culture & lack of__ __P[?u]chsimity__ [illegible] increased harassment"
+     ],
+     "p": 53
+    },
+    {
+     "k": "heading",
+     "text": "Dealing with challenges",
+     "p": 53
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Value education__ & training of employees and employers",
+      "__Inclusive__ infrastructure __&__ female washrooms, creche etc.",
+      "Establish __women complaints__ __committee__ & grievance redressal arena",
+      "practicing & preaching equality by seniors by setting an example through the same __&__ remove glass ceiling."
+     ],
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "Proactive approach towards women in work place is necessary for SDG⑤ __& gender equality__",
+     "p": 53
+    }
+   ],
+   "figs": [],
+   "link": "uncertain",
+   "qno": "11",
+   "conclusion": true,
+   "words": 293,
+   "illegible": 1,
+   "unsure": 2,
+   "underlined": [
+    "Ethical issues",
+    "gender sensitivity",
+    "work place",
+    "stereotyping",
+    "discriminatary remarks",
+    "Professonal duty",
+    "complete the task given on time",
+    "Moral disengagement",
+    "smale remarks",
+    "intolerance",
+    "Maintaining cooperation",
+    "coordination",
+    "while ensuring conducive work cultime",
+    "Dominance of gender roles",
+    "seen",
+    "being act as a incident",
+    "Absence of patience",
+    "tolerance",
+    "compassion towards employees",
+    "fellow colleagues",
+    "Inadequate frustration & anger management",
+    "How to deal with the given situation?",
+    "Individually",
+    "members of the team to understand the",
+    "grievances",
+    "Suspending",
+    "for a time period",
+    "assigning work from home",
+    "compulsory value & gender",
+    "sensitivity training",
+    "Advocating",
+    "contractual",
+    "temporary",
+    "the completion of project on time",
+    "Introducing",
+    "stress management",
+    "relaxation periods",
+    "the day to manage",
+    "work load",
+    "Redistribution",
+    "workload",
+    "ensure equity & equality",
+    "(i)",
+    "sensitivity training",
+    "project",
+    "(ii)",
+    "(c)",
+    "Challenges faced by women at work space",
+    "Gender discrimination",
+    "subtle stereotyping",
+    "Dual burden",
+    "sensitivity",
+    "differences",
+    "38%",
+    "&",
+    "poor work culture & lack of",
+    "P[?u]chsimity",
+    "Value education",
+    "Inclusive",
+    "&",
+    "women complaints",
+    "committee",
+    "&",
+    "& gender equality"
+   ]
+  },
+  {
+   "i": 20,
+   "q": "Q.12) Prateek Kumar, the Project Manager, is in charge of the construction of a highly anticipated highway that is expected to drive regional development. The project aims to enhance connectivity, boost trade, and create substantial employment opportunities. Given its importance, it has become a focal point for the ruling party, which is actively promoting it as a symbol of progress ahead of the upcoming state elections next year. The timely completion of the highway is crucial, as the Chief Minister is scheduled to inaugurate it upon completion. This has led to added pressure on Prateek and his team to meet the approaching deadline, which is set for next month.\nDuring a routine inspection, Prateek discovers that a particular stretch of the highway has been built with substandard materials. This section fails to meet the required safety and durability standards, posing a serious threat to public safety and lives. If left unresolved, the compromised quality could lead to accidents, undermining both the project's credibility and the government's promises for safe and reliable infrastructure. Concerned, Prateek raises the issue with the contractor, but the contractor downplays the severity, claiming that minor adjustments will fix the problem without causing major delays.\nIn a subsequent team meeting, some senior members suggest that Prateek overlook the quality concerns to ensure the project remains on schedule. They argue that the majority of the highway meets standards and emphasize the severe economic and political consequences of delays. With elections approaching, they stress the importance of the Chief Minister's inauguration as a key political event. They warn that any delay could damage the ruling party's image, harm its electoral prospects, and potentially have repercussions for the team and the organization.\nLater, the contractor privately approaches Prateek with a substantial bribe, urging him to ignore the issue and allow the project to proceed. The contractor justifies his actions by citing financial pressures and the need to complete the project on time. Prateek is an honest and upright officer, but he understands that addressing the problem would delay the project, making it impossible to meet the deadline.\n(a) Discuss the ethical issues involved in the case.\n(b) Under the given conditions, what are the options available to Prateek as the Project Manager? Critically evaluate each of the options.\n(c) What option should Prateek adopt and why?",
+   "marks": 20,
+   "limit": 20,
+   "startPage": 54,
+   "pages": [
+    55,
+    56,
+    57,
+    58
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The following case provides with the __realities of corporate-politics & bureaucracy nexus in ensuring corruption__ & overlooking__ infrastructural deficits for personal gain__.",
+     "p": 55
+    },
+    {
+     "k": "heading",
+     "text": "(a) __Ethical issues__ →",
+     "p": 55
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) __Against the public welfare__ as __structural deficits can cause loss of life (social contract - Hobbes)__.",
+      "(ii) __Adherence to orders__ given in __hierarchy based order__ would __show dissent__ & lead to __professional gain & benefit__ → __but lead to __crisis of conscience__.",
+      "(iii) focus on __materialistic gain__ i.e. __unethical means__ to justify the end.",
+      "(iv) __Politics__ without __ethics & responsibility__"
+     ],
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "is one of the aim of gandhi.",
+     "p": 56
+    },
+    {
+     "k": "para",
+     "text": "(v) Against Justice & morals → leading to __destruction of morals & ethics__.",
+     "p": 56
+    },
+    {
+     "k": "heading",
+     "text": "__(b) Options available to Prateek__",
+     "p": 56
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Options",
+       "Merits",
+       "Demerits"
+      ],
+      [
+       "1. Continue with the project.",
+       "1. timely completion\n2. Please politician, seniors & contractors",
+       "1. crisis of __conscience__\n2. Against __Kantian Duty__"
+      ],
+      [
+       "2. Repose the issues in the media & __expos the nexus__.",
+       "1. prevent crisis of conscience\n2. Ensure __Transparency & Accountab-ility__",
+       "1. reduce public trust in government administration\n2. Sets a wrong __precedue__ → increase backlash"
+      ]
+     ],
+     "p": 56
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "(3) Stop the __clearance__ for __inauguration__ __citing__ defects __in__ the project.\n& __communicate__ __with__ __all__ __stakeholders__ __about__ __reper-__ __cussion__",
+       "(1) __uphold__ __rights__ __of__ __public__.\n(2) __prevent__ __crisis__ __of__ __conoscience__.\n(3) __Rights__ __based__ __approach__",
+       "(1) __delay__ __in__ __project__\n(2) __repurcusions__ __faced__ __through__ __backlash__ __by__ __political__ __[?party]__."
+      ]
+     ],
+     "p": 57
+    },
+    {
+     "k": "para",
+     "text": "(c) Prateek should adopt option (3) →\n__BECAUSE__ →",
+     "p": 57
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. 3C approach __of__ __communication__, __cooperation__ __&__ __coordination__ __is__ __necessary__ __to__ __ensure__ __public__ __welfare__.",
+      "2. __Ensure__ __maximum__ __benefit__ __for__ __maximum__ __people__",
+      "3. __uphold__ __probity__ __through__ __integrity__ __and__ __procedural__ __righteousness__"
+     ],
+     "p": 57
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Veil of Ignorance__ → ensuring __objectivity__ in decision __making__ process",
+      "__citizen centric administration__ to increase public trust & set prudent for good governance",
+      "__clearance for project given only__ when __all safeguards__ & __prerequisite met__ → Ensure __sevatam model__ of effective __service delivery__",
+      "__facing repercussions__ show __resilience__ & __determination__ to do __the right thing__"
+     ],
+     "p": 58
+    },
+    {
+     "k": "para",
+     "text": "Therefore, governance requires synthesis & __ethicality__ & __egalitry__ of __integrity__",
+     "p": 58
+    }
+   ],
+   "figs": [],
+   "link": "uncertain",
+   "qno": "12",
+   "conclusion": true,
+   "words": 296,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "realities of corporate-politics & bureaucracy nexus in ensuring corruption",
+    "infrastructural deficits for personal gain",
+    "Ethical issues",
+    "Against the public welfare",
+    "structural deficits can cause loss of life (social contract - Hobbes)",
+    "Adherence to orders",
+    "hierarchy based order",
+    "show dissent",
+    "professional gain & benefit",
+    "but lead to",
+    ". (iii) focus on",
+    "i.e.",
+    "to justify the end. (iv)",
+    "without",
+    "is one of the aim of gandhi. (v) Against Justice & morals → leading to",
+    ".",
+    "Options Merits Demerits 1. Continue with the project. 1. timely completion\n2. Please politician, seniors & contractors 1. crisis of",
+    "2. Against",
+    "2. Repose the issues in the media &",
+    ". 1. prevent crisis of conscience\n2. Ensure",
+    "1. reduce public trust in government administration\n2. Sets a wrong",
+    "→ increase backlash (3) Stop the",
+    "for",
+    "",
+    "defects",
+    "the project.\n&",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "(1)",
+    "",
+    "",
+    "",
+    ".\n(2)",
+    "",
+    "",
+    "",
+    ".\n(3)",
+    "",
+    "",
+    "(1)",
+    "",
+    "",
+    "(2)",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ". (c) Prateek should adopt option (3) →",
+    "→ 1. 3C approach",
+    "",
+    ",",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ". 2.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "3.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "→ ensuring",
+    "in decision",
+    "process",
+    "to increase public trust & set prudent for good governance",
+    "when",
+    "&",
+    "→ Ensure",
+    "of effective",
+    "",
+    "show",
+    "&",
+    "to do",
+    "Therefore, governance requires synthesis &",
+    "&",
+    "of"
+   ]
+  }
+ ]
+}

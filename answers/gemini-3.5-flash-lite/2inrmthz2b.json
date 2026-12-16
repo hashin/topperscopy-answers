@@ -8,9 +8,7 @@
  "source": "Mgp",
  "model": "gemini-3.5-flash-lite",
  "pages": 53,
- "unreadPages": [
-  21
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -349,6 +347,7 @@
     18,
     19,
     20,
+    21,
     22
    ],
    "blocks": [
@@ -451,6 +450,25 @@
      "p": 20
     },
     {
+     "k": "para",
+     "text": "Recently, Telangana police registered first case of cyber-slavery, i.e where Indian workers were trafficked and forced to commutt cybercrimes in countries like Laos, Cambodia, etc.",
+     "p": 21
+    },
+    {
+     "k": "heading",
+     "text": "Implications of cyber-slavery →",
+     "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① Threat to people due to __human__ __trafficking__ __concerns__.",
+      "② Rise in __cyber-crimes__ and __frauds__.",
+      "③ __Increased__ __vulnerability__ __due__ __to__ __low__ __digital__ __literacy__"
+     ],
+     "p": 21
+    },
+    {
      "k": "bullets",
      "items": [
       "Economic loss due to frauds, black mail, theft, etc",
@@ -519,11 +537,11 @@
      ]
     }
    ],
-   "link": "gap",
+   "link": "uncertain",
    "qno": "8",
    "intro": true,
    "conclusion": true,
-   "words": 250,
+   "words": 302,
    "illegible": 1,
    "unsure": 1,
    "underlined": [
@@ -549,6 +567,18 @@
     "infrared",
     "democratic engagement",
     "scourge",
+    "human",
+    "trafficking",
+    "concerns",
+    "cyber-crimes",
+    "frauds",
+    "Increased",
+    "vulnerability",
+    "due",
+    "to",
+    "low",
+    "digital",
+    "literacy",
     "cooperation",
     "Operation Thunderstrou",
     "precautionary"
@@ -562,7 +592,8 @@
    "startPage": 23,
    "pages": [
     23,
-    24
+    24,
+    25
    ],
    "blocks": [
     {
@@ -610,6 +641,28 @@
       "__Unable to join Global Value chains__"
      ],
      "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "__Reforms 2.0__ - for sustained growth",
+     "p": 25
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Address__ policy delays and __red tape__ eg. one window clearance; online approvals.",
+      "__Education and Health__ - improve social infrastructure and skill level (eg. S-Korea and __Japan__)",
+      "__Land and Labour__ reforms",
+      "__Labour-intensive__ manufacturing eg. textiles, etc ⇒ employment generation",
+      "Reduce logistics cost - rank 38th in Logistics Performance Index - World Bank",
+      "__Improve innovation ecosystem__"
+     ],
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "Schemes like __PLI scheme__, __PM MITRA__, __PM Sampada Yojana__ are steps in right direction to achieve target of __Viksit Bharat__ by 2047",
+     "p": 25
     }
    ],
    "figs": [],
@@ -617,7 +670,7 @@
    "qno": "11",
    "intro": true,
    "conclusion": true,
-   "words": 134,
+   "words": 214,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -639,7 +692,19 @@
     "Evolving landscapes",
     "Stagnant share of Manufacturing",
     "Vulnerability to supply chains",
-    "Unable to join Global Value chains"
+    "Unable to join Global Value chains",
+    "Reforms 2.0",
+    "Address",
+    "red tape",
+    "Education and Health",
+    "Japan",
+    "Land and Labour",
+    "Labour-intensive",
+    "Improve innovation ecosystem",
+    "PLI scheme",
+    "PM MITRA",
+    "PM Sampada Yojana",
+    "Viksit Bharat"
    ]
   },
   {
@@ -648,14 +713,119 @@
    "marks": null,
    "limit": null,
    "startPage": 26,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    26,
+    27,
+    28
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "For __Economic transformation__ -",
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__1__ Increased __infrastructure__ - eg roads, highways → reduce __logistics costs__ → enable __firms to participate in Global Value Chain__.",
+      "__2__ Improved __internet access__ → develop __digital market__ → enable growth of firms from Tier 2 and Tier 3 cities.",
+      "__3__ Improved __ease of doing__"
+     ],
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "business for firms -",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "④ __Support for growth__ of MSME and startups",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "eg. electricity - prevent voluntary dwarfism -",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "⑤ __Agriculture infrastructure__ and cold chain storage.",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "stable prices and inflation",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "better returns to farmers",
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Sustainable development -",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "① Focus on __energy transition__ eg. __adoption of EV__ by building charging infrastructure",
+      "② Achieve __Paris Agreement__ targets - by increased capacity of __renewable energy__.",
+      "③ __Improved farmer support__ - eg. PM KUSUM -"
+     ],
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Societal well-being",
+     "p": 28
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Improved internet connectivity -> Health outcomes eg. e-Sanjeevni Digital Health Mission, -> Online Education - SWAYAM platform -",
+      "2. Development of public transport - metro, buses, etc -> reduce cost of commute. -> Transit-based cities.",
+      "3. Provision of Public goods -eg. investment in vaccination, public education, etc -> improved human capital."
+     ],
+     "p": 28
+    },
+    {
+     "k": "para",
+     "text": "Thus, infrastructure has __multipler effect__ ensuring __sustainable development__ and __inclusive growth__.",
+     "p": 28
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "ok",
+   "qno": "8.12",
+   "conclusion": true,
+   "words": 162,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "Economic transformation",
+    "1",
+    "infrastructure",
+    "logistics costs",
+    "firms to participate in Global Value Chain",
+    "2",
+    "internet access",
+    "digital market",
+    "3",
+    "ease of doing",
+    "Support for growth",
+    "Agriculture infrastructure",
+    "energy transition",
+    "adoption of EV",
+    "Paris Agreement",
+    "renewable energy",
+    "Improved farmer support",
+    "multipler effect",
+    "sustainable development",
+    "inclusive growth"
+   ]
   },
   {
    "i": 5,
@@ -663,14 +833,255 @@
    "marks": null,
    "limit": null,
    "startPage": 29,
-   "pages": [],
-   "blocks": [],
-   "figs": [],
-   "link": "empty",
-   "words": 0,
+   "pages": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "India is the __second largest aquaculture nation__ after China and __third largest producer of fish in the world__.",
+     "p": 29
+    },
+    {
+     "k": "heading",
+     "text": "Significance of aquaculture -",
+     "p": 29
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Nutrition security__ -\nL __Products__ like __shrimp__, __fish__, etc contain vitamins help in addressing nutritional gaps\nL __Seaweeds__ - excellent source of nutrients",
+      "__Livelihood generation__ -\nL allow __farmers__ to __diversify__ income sources eg. rice -\nfish farming\nL __Major income-source__ for coastal fishing communities"
+     ],
+     "p": 29
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "generates employment in food processing sector."
+     ],
+     "p": 30
+    },
+    {
+     "k": "heading",
+     "text": "III Economic growth",
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Fishery sector rate of growth at 8.9% (2014-15 to 2022-23) at more than twice agriculture growth rate",
+      "Provides __employment__ __opportunities__ in coastal areas -",
+      "Development of __Blue Economy__",
+      "__fisheries sector forms__ __11% of agriculture GVA__"
+     ],
+     "p": 30
+    },
+    {
+     "k": "heading",
+     "text": "Measures taken for aquaculture",
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "PM Matsya Sampada Yojana",
+      "- as centrally sponsored scheme",
+      "for development of aquaculture"
+     ],
+     "p": 30
+    },
+    {
+     "k": "para",
+     "text": "and Blue Economy 2.0",
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "MPEDA — for export promotion",
+      "Extend KCC to fisheries and aquaculture for credit.",
+      "SAIME scheme — Sustainable aquaculture in Mangrove Ecosystem."
+     ],
+     "p": 31
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "__Aquaculture holds key__ to unlocking benefits from ocean and water resources achieving target of __SDG 1 — Zero Poverty__ and __SDG 2 — Zero Hunger__",
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "MSP - __Minimum Support Price__ is announced for 22 crops by __CCEA__ on recommendations of __CACP__ - as the __price floor__.",
+     "p": 32
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 32
+    },
+    {
+     "k": "heading",
+     "text": "Negative impact of MSP regime",
+     "p": 32
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Rice-wheat system__ pushed regardless of consumer demand",
+      "__Biased in procurement__",
+      "High wastage due to limited storage capacity.\nProduced over 300 MT and storage about 145 MT."
+     ],
+     "p": 33
+    },
+    {
+     "k": "heading",
+     "text": "II Ecological stress",
+     "p": 33
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Ground water depletion__ - as __water intensive__ rice grown in water scarce regions - Punjab",
+      "__Pollution__ due to increased use of fertilizers and pesticides",
+      "Promoting monocropping - increased farmer vulnerability"
+     ],
+     "p": 33
+    },
+    {
+     "k": "heading",
+     "text": "Reforms for MSP regime -",
+     "p": 34
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1 Improved targetting under PDS system ⇒ prevent wastage",
+      "2 Expand MSP to cover __only__ small and marginal farmers.",
+      "3 Shift focus from __rice - wheat__ to millets, oilseeds, etc.",
+      "4 Improve agriculture infrastructure and cold chain storage ⇒ to reduce farmer dependence of MSP",
+      "5 MSP provided according to cost of production in the region instead of All-India"
+     ],
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "Recommendations of __MS Swaminathan__ Committee need to be implemented to improve performance of MSP and ensure stability in returns to agriculture",
+     "p": 34
+    }
+   ],
+   "figs": [
+    {
+     "page": 31,
+     "kind": "flowchart",
+     "caption": "Way forward for aquaculture",
+     "labels": [
+      "Genetic improvement of fish and shrimp stock",
+      "Way forward",
+      "Improve food processing and certification",
+      "finance and credit access",
+      "R&D"
+     ],
+     "mermaid": "graph TD\n    A[Way forward] --> B[Genetic improvement of fish and shrimp stock]\n    A --> C[Improve food processing and certification]\n    A --> D[finance and credit access]\n    A --> E[R&D]",
+     "file": "f/c59eab0b12eee9d6418b.png",
+     "box": [
+      525,
+      221,
+      680,
+      893
+     ]
+    },
+    {
+     "page": 32,
+     "kind": "flowchart",
+     "caption": "Aim of MSP",
+     "labels": [
+      "Provide income __support__ to farmers",
+      "Prevent food inflation",
+      "Provide food __security__ to consumers by PDS"
+     ],
+     "mermaid": "graph TD;\nA[Aim of MSP] --> B[Provide income support to farmers];\nA --> C[Prevent food inflation];\nA --> D[Provide food security to consumers by PDS];",
+     "file": "f/b05d28a9d1ca1a3c9490.png",
+     "box": [
+      326,
+      206,
+      550,
+      876
+     ]
+    },
+    {
+     "page": 32,
+     "kind": "flowchart",
+     "caption": "Negative impact of MSP regime",
+     "labels": [
+      "__1__ Market Distortions",
+      "__disconnect__ between __demand__ and __supply__ as consumer preference shift to high valued food",
+      "__Government__ as emerged as __biggest procurer__ ⇒ crowding out __private players__"
+     ],
+     "mermaid": "graph TD;\nA[Negative impact of MSP regime] --> B[1 Market Distortions];\nB --> C[disconnect between demand and supply as consumer preference shift to high valued food];\nB --> D[Government as emerged as biggest procurer => crowding out private players];",
+     "file": "f/2e13810715922fe87a88.png",
+     "box": [
+      564,
+      271,
+      960,
+      894
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "13",
+   "conclusion": true,
+   "words": 335,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "second largest aquaculture nation",
+    "third largest producer of fish in the world",
+    "Nutrition security",
+    "Products",
+    "shrimp",
+    "fish",
+    "Seaweeds",
+    "Livelihood generation",
+    "farmers",
+    "diversify",
+    "Major income-source",
+    "employment",
+    "opportunities",
+    "Blue Economy",
+    "fisheries sector forms",
+    "11% of agriculture GVA",
+    "Aquaculture holds key",
+    "SDG 1 — Zero Poverty",
+    "SDG 2 — Zero Hunger",
+    "Minimum Support Price",
+    "CCEA",
+    "CACP",
+    "price floor",
+    "Rice-wheat system",
+    "Biased in procurement",
+    "Ground water depletion",
+    "water intensive",
+    "Pollution",
+    "only",
+    "rice - wheat",
+    "MS Swaminathan"
+   ]
   },
   {
    "i": 6,
@@ -678,14 +1089,694 @@
    "marks": null,
    "limit": null,
    "startPage": 35,
-   "pages": [],
-   "blocks": [],
-   "figs": [],
-   "link": "empty",
-   "words": 0,
-   "illegible": 0,
+   "pages": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Biotechnology__ means use of technology in __enhancing__ __productivity__ __or__ __efficiency__ __of__ __biological systems__",
+     "p": 35
+    },
+    {
+     "k": "heading",
+     "text": "For food production -",
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Use of genetically modified __GM crops to increase yields__ eg GM Brinjal",
+      "Develop capacity to __address diseases__ __and__ __pest__ __attack__ eg GM Cotton.",
+      "Develop resistance to __adverse__ __weather__ __patterns__ eg __droughts__",
+      "__Increase__ __nutritional__ __value__ of food eg __Golden__ __rice__ with Vitamin A.",
+      "__Increase__ __carbon__ __capture__ __capacity__ reducing agriculture emissions"
+     ],
+     "p": 35
+    },
+    {
+     "k": "heading",
+     "text": "__Waste management__ :",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Develop __bioplastics__ to replace regular non-decomposable plastics .",
+      "2. Use of __microbes__ to increase efficiency of decomposition"
+     ],
+     "p": 36
+    },
+    {
+     "k": "heading",
+     "text": "Human Health_",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Detection of diseases\\neg- AIDS detection ELISA test, or PCR for COVID-19.",
+      "2. __Genetic Therapy__ for curing diseases - cancer, sickle cell anaemia\\neg- __CRISPR Cas 9__, __NexCAR19__.",
+      "3. for __data analysis to prepare better medicines__",
+      "4. For faster manufacture of vaccine to address"
+     ],
+     "p": 36
+    },
+    {
+     "k": "para",
+     "text": "health crisis eg. Covishield for __COVID-19__, [illegible]",
+     "p": 37
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Management of pests and diseases eg. Mosquirix developed against dengue-causing mosquitos"
+     ],
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "Thus, Biotechnology has multilevel impact on human lives with immense potential .",
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "Climate change is __long term__ changes in __Earth's weather__ pattean and systems due to human-caused emissions.",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "According to __UN Report__, Earth temperature has increased by __1.1°C__ from __pre-industrial revolution__ levels leading to significant impact of climate change.",
+     "p": 38
+    },
+    {
+     "k": "heading",
+     "text": "Alteration of Ecosystems -",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__①__ Increased __ocean-warming__ and rise in sea surface temperatures. \nmpact on marine biodiversity.",
+      "__②__ __Rising temperatures__ => __borelyzation__ and __tropicalization__ \n=> Impact on food systems and"
+     ],
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "biodiversity",
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "__melting of glaciers__",
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "+",
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "__Arctic warming__ and wild fires",
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "__Increased extreme weather__\nevents - cyclones, landslides,\netc.",
+     "p": 39
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 39
+    },
+    {
+     "k": "heading",
+     "text": "__Human livelihoods__",
+     "p": 39
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "increased disasters threat",
+      "agriculture and fisheries industry",
+      "rise in cooling emission",
+      "__vulnerability to diseases__.",
+      "Reduced productivity eq:\n__heatwaves__"
+     ],
+     "p": 39
+    },
+    {
+     "k": "heading",
+     "text": "__Need for Integrated Approach__",
+     "p": 40
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__International Cooperation__ in reducing emissions __eg__. Paris Commuttments and Nationally determined contribution",
+      "__Behavioural change__ __eg__. LiFE system for creating pro - planet people",
+      "__Adaptation measures__ - __eg__. climate smart agriculture.",
+      "__Mitigation measures__ - __eg__. developing __CDR technology__, renewable energy",
+      "__Just transition__ - __eg__. loss and damage fund for SIDS"
+     ],
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "Coordinated actions can help in achieving target of __SDG 13__ - sustainable climate action",
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "According to __Census 2011__, about 35% of India's population stays in urban areas - and they contribute __over 60% to GDP__ = hence becoming cradle of civilisation and growth engines.",
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "Increase in disasters →",
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Urban flooding__ - eg. Delhi in 2023, 2024, Mumbai-2024",
+      "__Water crisis__ - Bangalore-2024",
+      "__Urban heat island effect__ and extreme heatwaves.",
+      "__Man-made disasters__ - eg. recent basement flooding in Delhi ; Bhopal gas tragedy, fire in __urban dumps__ eg. Chennai, __oil spill disasters__, __pollution__"
+     ],
+     "p": 41
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 42
+    },
+    {
+     "k": "heading",
+     "text": "Mitigation and Management Strategy",
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Empower ULB and municipalities with devolution of funds and functions."
+     ],
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "② __Land use planning__ - with regular maintenance of __pipelines__, __drains__, etc.",
+      "③ Push for __rainwater harvesting__ adopting __renewable energy__, etc.",
+      "④ Climate appropriate buildings to reduce cooling needs.",
+      "⑤ __Proper implementation of__ __Building code__ ; __zonation__ __laws__",
+      "⑥ __Develop emergency response__ __services__ - eg. fire hazard.",
+      "⑦ __Blue-green infrastructure__ and \"soak cities\"",
+      "⑧ __Use satellite data and AI__ - for creating city wise plans",
+      "⑨ __Sustainable waste management__"
+     ],
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "These measures can help in addressing __vulnerability__ - further creating awareness, early warning systems and community involvement can enhance coping capacity of urban areas.",
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "India introduced disaster Management Act in 2005 moving from a response-based to mitigation based approach for managing disasters -",
+     "p": 44
+    },
+    {
+     "k": "heading",
+     "text": "Disaster Management framework",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "1 Disaster response infrastructure",
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "National level - __NDMA__ under PM.",
+      "state level - __SDMA__ under CM.",
+      "district level - __DDMA__ under district magistrate"
+     ],
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "2 __Capabilities__ -",
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__National disaster management plan 2019__ -",
+      "Plans for particular disaster of landslides, heatwaves, etc."
+     ],
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Resources__ - National disaster and state disaster response force (NDRF SDRF), National disaster response fund and State level funds",
+      "__Research__ - National Disaster Management institute to develop management plans and R&D for better mitigation",
+      "__International Co-ordination__ - __sendai framework__, __CDRI__ - by India, __G20__ disaster risk reduction working group."
+     ],
+     "p": 45
+    },
+    {
+     "k": "heading",
+     "text": "Persistent challenges →",
+     "p": 45
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Lack of clarity in roles__ - ie. disaster management not in 7th Schedule."
+     ],
+     "p": 45
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Low devolution of power to front end functionaries $\\Rightarrow$ delays in response",
+      "Use of disaster funds for other purposes",
+      "Lack of community and Panchayats involvement",
+      "Poor early warning systems eg Wayanad 2024 landslide",
+      "Poor cooperation between centre and state eg TN at SC for release of disaster funds",
+      "Lack of awareness and preparedness measures",
+      "Lack of implementation of mitigation plans"
+     ],
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "Improving regional level cooperation with higher community level participation and can reduce vulnerability and impact of disasters.",
+     "p": 46
+    },
+    {
+     "k": "heading",
+     "text": "__FICCI report__ on __Hidden Streams__ highlights presence of __connection__ between __illicit financial flows__, organised crime, terrorism, etc",
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "Symbiotic relationship →",
+     "p": 47
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Financial Connection__ – Organised crime like blackmail, kidnapping, trafficking allows terrorists to diversify sources of finance.",
+      "__They act as couriers and clients__ for each other eg → Organised Crime __drugs__ → Terrorist Organisation __guns__ ←"
+     ],
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "They __both operate in areas of weak government control__ eg: Afganistan has highest rank on terrorism index.",
+      "__Both utilize modern technology__ and internet - eg: cybercrime, dark net, crypto currency."
+     ],
+     "p": 48
+    },
+    {
+     "k": "figure",
+     "fig": 3,
+     "p": 48
+    },
+    {
+     "k": "heading",
+     "text": "__Measures to address linkages__ →",
+     "p": 48
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Increase information sharing__ and cooperation between agencies - ED, NIA, CBI, etc",
+      "__Increase centre-state and inter - state cooperation__.",
+      "__Improve cybersecurity infrastructure__ (CERT-In)"
+     ],
+     "p": 48
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "eg. Cyber Surakshit Kendra",
+      "④ Address financial flows\n└ PMLA - for money laundry",
+      "⑤ __International Coordination__ with __Interpol__, __FATF__, etc",
+      "⑥ __Improve criminal justice__ system - for higher conviction and faster resolution"
+     ],
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "There is a need to move -from \"Need to know\" towards \"Duty to share\" to enhance capabilities to address threats emerging from organized crime and terrorism",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "India has an over 14,000 km long border with different terrains and weather - that is essential in mantaining internal security of country.",
+     "p": 50
+    },
+    {
+     "k": "heading",
+     "text": "__Strengthening security apparatus__",
+     "p": 50
+    },
+    {
+     "k": "figure",
+     "fig": 4,
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "eg. Sela Tunnel in Arunachal Pradesh.",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) Roads development - BRO"
+     ],
+     "p": 51
+    },
+    {
+     "k": "heading",
+     "text": "Forging developmental partnerships",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Vibrant Villages Program__ to develop infrastructure, internet connectivity, tourism in border villages",
+      "(2) Border Area development program for improving connectivity",
+      "(3) __Winning Hearts and Minds__ strategy eg. Operation Sadhbhavna",
+      "(4) Utilising local level intelligence network and developing defensive capacity"
+     ],
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "eg Village defence council",
+     "p": 52
+    },
+    {
+     "k": "figure",
+     "fig": 5,
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "Thus, implementing recommendation of Shetkatkar committee can __improve internal security__ -",
+     "p": 52
+    }
+   ],
+   "figs": [
+    {
+     "page": 39,
+     "kind": "flowchart",
+     "caption": "Impact of Climate Change on Ecosystem Services, Biodiversity and Human livelihoods",
+     "labels": [
+      "Ecosystem Services",
+      "ecological cycles - eq: water, carbon, disrupted.",
+      "Impact of Climate Change",
+      "Biodiversity",
+      "forest fires, coral reef extunctions, change in weather affecting plants and animals.",
+      "Human livelihoods"
+     ],
+     "mermaid": "graph TD\n  Impact_of_Climate_Change[\"Impact of Climate Change\"]\n  Ecosystem_Services[\"Ecosystem Services\"]\n  ecological_cycles[\"ecological cycles - eq: water, carbon, disrupted.\"]\n  Biodiversity[\"Biodiversity\"]\n  forest_fires[\"forest fires, coral reef extunctions, change in weather affecting plants and animals.\"]\n  Human_livelihoods[\"Human livelihoods\"]\n  \n  Ecosystem_Services --> ecological_cycles\n  Impact_of_Climate_Change --> Ecosystem_Services\n  Biodiversity --> forest_fires\n  Impact_of_Climate_Change --> Biodiversity\n  Impact_of_Climate_Change --> Human_livelihoods",
+     "file": "f/8fdeb2bfc5a0a598c02c.png",
+     "box": [
+      383,
+      212,
+      650,
+      922
+     ]
+    },
+    {
+     "page": 42,
+     "kind": "flowchart",
+     "caption": "Causes of urban issues",
+     "labels": [
+      "Causes",
+      "__Increase migration pressure__",
+      "__poor urban infrastructure__ eg Delhi water plan is 30 years old",
+      "unplanned construction",
+      "Increase in slums",
+      "__Poor waste disposal and processing system__",
+      "__Lax administrative controls__",
+      "__Poor urban governance structures__ - weak power decentralization to ULB"
+     ],
+     "mermaid": "graph TD\n    Causes --> A[\"__Increase migration pressure__\"]\n    Causes --> B[\"__poor urban infrastructure__ eg Delhi water plan is 30 years old\"]\n    Causes --> C[\"unplanned construction\"]\n    Causes --> D[\"Increase in slums\"]\n    Causes --> E[\"__Poor waste disposal and processing system__\"]\n    Causes --> F[\"__Lax administrative controls__\"]\n    Causes --> G[\"__Poor urban governance structures__ - weak power decentralization to ULB\"]",
+     "file": "f/7c9c284e4625459eba7b.png",
+     "box": [
+      152,
+      179,
+      747,
+      868
+     ]
+    },
+    {
+     "page": 47,
+     "kind": "flowchart",
+     "caption": "Symbiotic relationship between Organised crime and Terrorist Groups",
+     "labels": [
+      "Finance",
+      "Organised Crime",
+      "Terrorist Groups",
+      "Operations"
+     ],
+     "mermaid": "graph TD\n  Finance --> Organised_Crime\n  Finance --> Terrorist_Groups\n  Organised_Crime -->|Operations| Terrorist_Groups",
+     "file": "f/490fef17c76a98853d7d.png",
+     "box": [
+      373,
+      228,
+      556,
+      723
+     ]
+    },
+    {
+     "page": 48,
+     "kind": "diagram",
+     "caption": "Venn diagram showing intersection of Organised Crime and Terror groups leading to Symbiotic relation",
+     "labels": [
+      "organiséd crime",
+      "Terror groups",
+      "Symbiotic relation",
+      "eq: Narco - Terrorism"
+     ],
+     "mermaid": null,
+     "file": "f/5c7fd25d6f3f9770d7ea.png",
+     "box": [
+      412,
+      178,
+      566,
+      887
+     ]
+    },
+    {
+     "page": 50,
+     "kind": "flowchart",
+     "caption": "Flowchart showing measures to strengthen security apparatus along borders",
+     "labels": [
+      "Border specific forces",
+      "eg. BSF with Pakistan border, SSB with Nepal border",
+      "Improve border infrastructure",
+      "smart fencing",
+      "integrated border check posts",
+      "Develop infrastructure in border areas for increased efficiency in movement of resources"
+     ],
+     "mermaid": "graph TD\n    A[Strengthening security apparatus] --> B[1. Border specific forces]\n    B --> C[eg. BSF with Pakistan border, SSB with Nepal border]\n    A --> D[2. Improve border infrastructure]\n    D --> E[smart fencing]\n    D --> F[integrated border check posts]\n    A --> G[3. Develop infrastructure in border areas for increased efficiency in movement of resources]",
+     "file": "f/b9b62fcbc5e02e52dbcd.png",
+     "box": [
+      430,
+      215,
+      938,
+      818
+     ]
+    },
+    {
+     "page": 52,
+     "kind": "flowchart",
+     "caption": "Further measures for border issues and armed forces reforms",
+     "labels": [
+      "Further Measures",
+      "diplomatic solution to border issues",
+      "eg. Bangladesh Land Border Agreement 2015",
+      "Armed forces reforms",
+      "__Theatre Commands__",
+      "__Integrated Battle Groups__",
+      "etc"
+     ],
+     "mermaid": "graph TD;\nA[Further Measures] --> B[diplomatic solution to border issues<br>eg. Bangladesh Land Border Agreement 2015];\nA --> C[Armed forces reforms<br>__Theatre Commands__,<br>__Integrated Battle Groups__,<br>etc];",
+     "file": "f/ed9af11b8e5f5456f267.png",
+     "box": [
+      195,
+      202,
+      544,
+      863
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "15",
+   "conclusion": true,
+   "words": 942,
+   "illegible": 1,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "Biotechnology",
+    "enhancing",
+    "productivity",
+    "or",
+    "efficiency",
+    "of",
+    "biological systems",
+    "GM crops to increase yields",
+    "address diseases",
+    "and",
+    "pest",
+    "attack",
+    "adverse",
+    "weather",
+    "patterns",
+    "droughts",
+    "Increase",
+    "nutritional",
+    "value",
+    "Golden",
+    "rice",
+    "Increase",
+    "carbon",
+    "capture",
+    "capacity",
+    "Waste management",
+    "bioplastics",
+    "microbes",
+    "Genetic Therapy",
+    "CRISPR Cas 9",
+    "NexCAR19",
+    "data analysis to prepare better medicines",
+    "COVID-19",
+    "long term",
+    "Earth's weather",
+    "UN Report",
+    "1.1°C",
+    "pre-industrial revolution",
+    "①",
+    "ocean-warming",
+    "②",
+    "Rising temperatures",
+    "borelyzation",
+    "tropicalization",
+    "melting of glaciers",
+    "Arctic warming",
+    "Increased extreme weather",
+    "Human livelihoods",
+    "vulnerability to diseases",
+    "heatwaves",
+    "Need for Integrated Approach",
+    "International Cooperation",
+    "eg",
+    "Behavioural change",
+    "eg",
+    "Adaptation measures",
+    "eg",
+    "Mitigation measures",
+    "eg",
+    "CDR technology",
+    "Just transition",
+    "eg",
+    "SDG 13",
+    "Census 2011",
+    "over 60% to GDP",
+    "Urban flooding",
+    "Water crisis",
+    "Urban heat island effect",
+    "Man-made disasters",
+    "urban dumps",
+    "oil spill disasters",
+    "pollution",
+    "Land use planning",
+    "pipelines",
+    "drains",
+    "rainwater harvesting",
+    "renewable energy",
+    "Proper implementation of",
+    "Building code",
+    "zonation",
+    "laws",
+    "Develop emergency response",
+    "services",
+    "Blue-green infrastructure",
+    "Use satellite data and AI",
+    "Sustainable waste management",
+    "vulnerability",
+    "NDMA",
+    "SDMA",
+    "DDMA",
+    "Capabilities",
+    "National disaster management plan 2019",
+    "Resources",
+    "Research",
+    "International Co-ordination",
+    "sendai framework",
+    "CDRI",
+    "G20",
+    "Lack of clarity in roles",
+    "FICCI report",
+    "Hidden Streams",
+    "connection",
+    "illicit financial flows",
+    "Financial Connection",
+    "They act as couriers and clients",
+    "drugs",
+    "guns",
+    "both operate in areas of weak government control",
+    "Both utilize modern technology",
+    "Measures to address linkages",
+    "Increase information sharing",
+    "Increase centre-state and inter - state cooperation",
+    "Improve cybersecurity infrastructure",
+    "International Coordination",
+    "Interpol",
+    "FATF",
+    "Improve criminal justice",
+    "Strengthening security apparatus",
+    "Vibrant Villages Program",
+    "Winning Hearts and Minds",
+    "improve internal security"
+   ]
   }
  ]
 }

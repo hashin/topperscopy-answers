@@ -1,0 +1,3054 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "r3ls16uf5",
+ "pages": {
+  "3": {
+   "ms": 4211,
+   "inTok": 1680,
+   "outTok": 353,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Celebrity __brand endorsements__ are a type of __social influence__ on the people as they act a __role model__ for large population."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "eg: __Tobacco endorsements__"
+       },
+       {
+        "k": "heading",
+        "text": "Measures to tackle ethical challenges"
+       },
+       {
+        "k": "heading",
+        "text": "__Legal Measures__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Parliamentary standing committee__\n→ __recommended fine__ on the actor\n→ __liability on the brand and actor__ for the __negative effects__ of products\n→ Bringing a __law to punish the offender__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       426,
+       102,
+       609,
+       804
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing psychological dimensions of celebrity endorsement",
+      "labels": [
+       "celebrity endorsement",
+       "compliance of attitude",
+       "Internalization of Attitude",
+       "Identification with the attitude"
+      ],
+      "mermaid": "graph TD\nA[celebrity endorsement] --> B[compliance of Attitude]\nA --> C[Internalization of Attitude]\nA --> D[Identification with the attitude]",
+      "file": {
+       "key": "f/f7e4f35f5c5e6ae6a239.png",
+       "w": 564,
+       "h": 239,
+       "bytes": 9961
+      }
+     }
+    ]
+   }
+  },
+  "4": {
+   "ms": 7213,
+   "inTok": 1710,
+   "outTok": 377,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "② Best practices in countries like Singapore $\\rightarrow$ moral __responsibility of the actors__ $\\rightarrow$ more public awareness."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Individual level"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "③ Not __blindly following__ the actors: Everythng has __functions & dysfunctions [RK merton]__",
+         "④ understanding the __motive__ behind eg : __profit__ oriented"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Actors"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "⑤ lead by examples : eg : Fair and lovely to glow and lovely for all __skin__ types",
+         "⑥ Actors like Kangana Ranaut $\\rightarrow$ Refusal to do endorsement for __beauty__ products, liquor etc.",
+         "⑦ __more__ awareness generation."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore actors should act __responsibly__ and not guided by only __profit__ motive [?] rather by duty __principle__ of Kant."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 10382,
+   "inTok": 1738,
+   "outTok": 376,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Celebrity endorsements raise pertinent ethical concerns about responsibility that delve into the realm of ethical considerations of social influence that run deeper than mere surface appeal. In this [illegible]"
+       },
+       {
+        "k": "para",
+        "text": "__Scientific mindset involves objectively and rationally__. Our actions should be driven by facts rather than __stereotypes__, pre-conceived notions and traditional beliefs."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "It address contemporary challenges in following ways"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__declining the role of the traditional norms and practicis__\n__eg__: Raja Ram Mohan Roy aganst __sati__.",
+         "__Helps to develop a change oriented attitude__ cognitive component → __New Knowledge__\n__Eg__: IAS Rahul Kumar eating food cooked"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       426,
+       114,
+       558,
+       792
+      ],
+      "kind": "flowchart",
+      "caption": "Scientific mindset and its effects",
+      "labels": [
+       "Scientific Mindset",
+       "Promotes change",
+       "develops ability to accept change"
+      ],
+      "mermaid": "graph TD;\nA[Scientific Mindset] --> B[Promotes change];\nA --> C[develops ability to accept change];",
+      "file": {
+       "key": "f/0c6e40da26508b0cce1b.png",
+       "w": 566,
+       "h": 177,
+       "bytes": 7175
+      }
+     }
+    ]
+   }
+  },
+  "6": {
+   "ms": 15248,
+   "inTok": 1713,
+   "outTok": 358,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "by __dalit women__ to end discrimination"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It develops the capacity to welcome change $\\rightarrow$ make one more tolerant\\neg: weber: __protestant ethics__ $\\rightarrow$ arrival of __modernity__",
+         "Growth of the new ideas and knowledges $\\rightarrow$ cross culture exchanges.\nEx: 18th century: __Mercantalist theory__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "ways to cultivate scientific attitude"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Not driven by __stereotypes__ and Halotypes",
+         "Keep a __growth__ mindset and not __fixed__ mindset.",
+         "Through __reading__ literature and __new__ ideas",
+         "__socratic thinking__ $\\rightarrow$ critical thinking. & questioning everything"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "children should be __not__ thought what to think but how to think $\\rightarrow$ __Margaret Mead__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 14661,
+   "inTok": 1778,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Professional competence + Moral ethics__ is the __realm of professional ethics__. Therefore both of them are __important__ for the __growth of the person__."
+       },
+       {
+        "k": "para",
+        "text": "\"If success not backed by values then it is __transitory__\" - Albert Einstein."
+       },
+       {
+        "k": "heading",
+        "text": "Professional competence"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It can be __achieved through hardwork and dedication__\n__eg__: __Sachin Tendulkar__ played 55 games continuously while training",
+         "It instill the spirit of __never giving up attitude__",
+         "Make the person competetive"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 15780,
+   "inTok": 1717,
+   "outTok": 305,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Negatives: person may use unethical means: eg doping in sports"
+       },
+       {
+        "k": "para",
+        "text": "__does not develop ability to handle failure__"
+       },
+       {
+        "k": "para",
+        "text": "respect for the __end result__ only"
+       },
+       {
+        "k": "para",
+        "text": "Thus moral values also needed"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Ex: __sachin Tendulkar__ walked out of the field without waiting for umpires decision when he knew he was out",
+         "__Morality__ along with professional competence leads to universalisation of action → Kant categorical Imperative",
+         "__Instill__ __confidence and __longevity__ → no fear of __failure__ \n Ex: Colonel sanders [founder of KFC failed 1009 times]",
+         "can __distinguish__ between ethical & Non ethical conduct"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Try not to be__\n__a man of success but man of values__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 20536,
+   "inTok": 1774,
+   "outTok": 391,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Patriotism according to me is doing your duty with full delligence and hardwork__. It is not only exihubited by soldier at the border but each one of us can be fatriotic. __our duty contributes to the Nation__"
+       },
+       {
+        "k": "para",
+        "text": "\"Do your duty as a service to the nation\" - Mahatma Gandhi"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Some instances of patriotism from my life__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__while working in the corporate sector__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       565,
+       114,
+       786,
+       793
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing Patriotism and its linkages",
+      "labels": [
+       "Patriotism",
+       "ethical conduct",
+       "No malafide intentitu",
+       "No one is harmed",
+       "positive contribution to society",
+       "growth of the nation as a whole"
+      ],
+      "mermaid": "graph TD;\n    A[Patriotism] --> B[ethical conduct];\n    B --> C[No malafide intentitu];\n    C --> D[No one is harmed];\n    D --> E[positive contribution to society];\n    E --> F[growth of the nation as a whole];",
+      "file": {
+       "key": "f/9f5010fbae3206e86d28.png",
+       "w": 558,
+       "h": 285,
+       "bytes": 12818
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 17312,
+   "inTok": 1714,
+   "outTok": 255,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"for a multinational firm\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"Brought into notice of my boss some misappropriation of funds in the health insurance claims\",\n        \"worked deligently to __deliner__ the project before __deadline__ → reputation of the company saved.\"},\n        {\"k\": \"heading\", \"text\": \"School / University level\"},\n        {\"k\": \"bullets\", \"items\": [\n          \"Did not allow the group who was found cheating during the quiz as a quiz master.\",\n          \"As a member of the __student council__, listened to the grevences of all students → forwarded and adressed them through concued authouly\"]}\n      ]},\n      {\"k\": \"para\", \"text\": \"\\\"Service to the mankind is the service to the nation\\\" - Mahatma Gandhi\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": []}\n```"
+  },
+  "11": {
+   "ms": 16772,
+   "inTok": 1779,
+   "outTok": 237,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Max weber defined bureaucracy as an organisation of paid officials who are __hierachically__ arranged and driven by the legal rational rules."
+       },
+       {
+        "k": "para",
+        "text": "He considerd bureaucracy as the __epitome and functional to modern society__"
+       },
+       {
+        "k": "heading",
+        "text": "Relevance today"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__weberian bureaucracy respects merit__ and __equality of opportunity__\\neg: UPSC exam in India",
+         "__Powers vested on the position and not on the individual__\\neg. prevents cult of personality in the social media world.",
+         "__collective responsibility for any decision made__ . As hierachy makes decision"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 19436,
+   "inTok": 1721,
+   "outTok": 253,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(4) Accountability to the __legal rules__ and the __political masters__.\\neg. They work under constitution",
+         "(5) __Deliberate decision making__ through consultations →"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Weber criticized → No scope for innovation\nbureaucracy → __Iron cage of rationality__\nchanging bureaucratic ethics"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Now bureaucrats are innovating new solutions\\neg: Prashant Nair IAS: compassionate Kozikode programme",
+         "(2) __Rigidity to flexibility__\\neg. __Bending rules for poor people__",
+         "(3) __Secrecy to transparency__\\neg: RTI Social Audit"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "6 charisma has wings\nit can escape iron cage of rationality |"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 15466,
+   "inTok": 1739,
+   "outTok": 253,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Enlightened self interest__ is the philosophy of ethics which says that people or orgamisation which act to further __the interest__ of the others ultimately enhanced their __self interest__."
+       },
+       {
+        "k": "heading",
+        "text": "Ethical principles of enlightened __self interest__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__follows__ the principles of utilitarianism (greatest good to greatest number of people).",
+         "__ethical universalism__ : ethical acts serves the __interest__ of the humanity as a whole.\nEg : __Paris Deal COP15__.",
+         "__Kant categorical imperatives__\n→ Nations should act in a way that their action is __universally acceptable__.\nEg : __Refugee convention__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 15949,
+   "inTok": 1715,
+   "outTok": 272,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Efficacy of enlightened self interest__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Gorbachev's indivisibility doctrine__ : Nobody is secure if security of even one nation is threatened.",
+         "__COVID 19 crisis__: Issues of reemergence of new variants → __low vaccination in African countries__",
+         "__Balancing national interest__: India's role of __net security provider__ → initiatives like CDRI and IRIS for __small nations__",
+         "__Build harmony between the countries__ → reduces conflicts, sharing of risk. eg : __common but differentiated responsibility__",
+         "__DPSP: promoting International peace__ through better institutions. eg __UN__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus & the India concept of __one world one family one future__ align with __enlightened self interest__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 20002,
+   "inTok": 1734,
+   "outTok": 402,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Persuasion refers to the __deliberate attempt to__ influence the __behauvoin of a person__. It is a form of social influence."
+       },
+       {
+        "k": "heading",
+        "text": "__ways of Persuasion__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Civil servants and persuasion__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Help to disincentivize the __negative attitude__ among __people__. eg: fine for ODF",
+         "Civil servants can use __logical arguments__ to __influence the people or its staff__\nEg: __Benefits of digitisation__\n__increased efficiency__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       379,
+       281,
+       540,
+       871
+      ],
+      "kind": "flowchart",
+      "caption": "Ways of persuasion",
+      "labels": [
+       "ways of Persuasion",
+       "Scare Factor eg: Mukesh Add tobacco",
+       "Incentivizing / disincentivizing attitude",
+       "logical arguments",
+       "No other Alternative eg: digitisation"
+      ],
+      "mermaid": "graph TD\nA[\"ways of Persuasion\"] --> B[\"Scare Factor\\nèg: Mukesh\\nAdd tobacco\"]\nA --> C[\"Incentivizing /\\ndisincentivizing\\nattitude\"]\nA --> D[\"logical\\narguments\"]\nA --> E[\"No other\\nAlternative\\neg: digiti-\\nsation\"]",
+      "file": {
+       "key": "f/3a374add79ec7abfe4cb.png",
+       "w": 474,
+       "h": 213,
+       "bytes": 8500
+      }
+     }
+    ]
+   }
+  },
+  "16": {
+   "ms": 15688,
+   "inTok": 1715,
+   "outTok": 279,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3 civil servants can use social media and technology to bring __behavior change__.\\neg: __smita Sabarwal__ dealt with drug menace in Warangal",
+         "4 __Persuasion__ is helpful for breaking__ traditional norms__. It can be done through positive actions.\nEx: IAS Rahul Kumar ate food made by low caste cook → to increase acceptabilty",
+         "5 __Persuasion__ can be used to __over emphasise on the loss aspect__ → humans __value loss__ very much.\\neg: Prashant Nair : __Environment protection : Tere Mere Beech mein__ campaign",
+         "6 __Persuasion__ can be used to __make people follow laws__ : -\\neg: IPS Atul Kulkarni - __chuppi tod campaign for women safety__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Therefore persuasion__ is an __effective tool__ used by __civil servant for changing attitude__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 14939,
+   "inTok": 1701,
+   "outTok": 367,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In the realm of governance, a crucial aspect is the art of persuasion. The qualities that make civil servants proficient persuaders empower them to fulfill their responsibilities in an effective manner"
+       },
+       {
+        "k": "heading",
+        "text": "b) Differentiate between the following:"
+       },
+       {
+        "k": "heading",
+        "text": "i. Conscientiousness and Conscience"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       245,
+       87,
+       822,
+       814
+      ],
+      "kind": "table",
+      "caption": "Differences between Conscientiousness and Conscience",
+      "labels": [
+       "Conscientiousness",
+       "Conscience",
+       "1. Meaning : doing one's duty with full delligence and thoroughly",
+       "Inner voice which guide out attitude and behaviour",
+       "2. It is manifested in our actions",
+       "It is manifested in our thoughts & mind . .",
+       "3. good conscience could derive conscientious behavior",
+       "thus conscience is primary",
+       "4. Eg: Doing the Ashok Khemka known for upholding his principles at work",
+       "4. Inner voice eg: Lal Bahadur Shastri resigned as railway Minister after rail accident"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/0fa9938b35d05d7c2c8e.png",
+       "w": 586,
+       "h": 716,
+       "bytes": 33122
+      }
+     }
+    ]
+   }
+  },
+  "18": {
+   "ms": 17253,
+   "inTok": 1699,
+   "outTok": 289,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       94,
+       108,
+       734,
+       842
+      ],
+      "kind": "table",
+      "caption": "Comparison between Gratitude and Gratification",
+      "labels": [
+       "Gratitude",
+       "Gratification",
+       "state of being thankful.",
+       "state of being happy.",
+       "It is an internal feeling.",
+       "Linked to external objects",
+       "It is generally long lasting.",
+       "It is generally short term",
+       "Excessive gratitude can lead to feeling of servility",
+       "Excessive gratification leads to negative problem like mental issues, obesity",
+       "Example: Gratitude to soldiers for protecting us",
+       "ex: gratification of hunger after eating food."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f86471e3292bcd1e5335.png",
+       "w": 674,
+       "h": 792,
+       "bytes": 37241
+      }
+     }
+    ]
+   }
+  },
+  "19": {
+   "ms": 16549,
+   "inTok": 1781,
+   "outTok": 533,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "corruption refers to the misuse of public position and office for personal gains."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Multifaceted Implication"
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "heading",
+        "text": "__corruption in short term__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "people think that it is the oil for buuecratic delays.",
+         "low salary of the government employees",
+         "overworking & understaffed.",
+         "__lack of Accountability__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       363,
+       107,
+       442,
+       687
+      ],
+      "kind": "flowchart",
+      "caption": "Monopoly + Discretion - Accountablity = Corruption",
+      "labels": [
+       "Monopoly",
+       "Discretion",
+       "Accountablity",
+       "Corruption"
+      ],
+      "mermaid": "graph TD\n    A[Monopoly] --> C[Corruption]\n    B[Discretion] --> C\n    D[Accountability] -.-> C",
+      "file": {
+       "key": "f/543fbb76c653dbab9e02.png",
+       "w": 476,
+       "h": 114,
+       "bytes": 4032
+      }
+     },
+     {
+      "box": [
+       471,
+       107,
+       686,
+       788
+      ],
+      "kind": "flowchart",
+      "caption": "Multifaceted Implication flow",
+      "labels": [
+       "Multifaceted Implication",
+       "Getting work done faster",
+       "misuse of public money",
+       "private gain over public gain",
+       "colluded corruption",
+       "Institutional corruption",
+       "eg: fixed money."
+      ],
+      "mermaid": "graph TD\n    MI[Multifaceted Implication] --> GWD[Getting work done faster]\n    MI --> MPM[misuse of public money]\n    MI --> PGA[private gain over public gain]\n    MI --> CC[colluded corruption]\n    MI --> IC[Institutional corruption]\n    IC --> FM[eg: fixed money.]",
+      "file": {
+       "key": "f/397b3fb770e833992804.png",
+       "w": 556,
+       "h": 278,
+       "bytes": 12184
+      }
+     }
+    ]
+   }
+  },
+  "20": {
+   "ms": 18688,
+   "inTok": 1712,
+   "outTok": 299,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "But this could __not__ justify corruption as it always __hinders development__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It is against the ethical principles\nEg: Deontological ethics.",
+         "It makes government servant values\nprivate gain.\nEg: Vigilance commission flagged over\n600 delhi police employees.",
+         "It is misuse of public purse\\neg: CAG report on corruption in\nAyushman Bharat scheme.",
+         "Same money could be used for the\ndevelopment of people [Institutional corruption]\nEg: Bibek Debroy: Bureaucrats are\ncommuning as must as 1% of GDP.",
+         "Against the principle of gandhian\nservice to the nation."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "If you salute your\nduty you do not need to salute anyone but\n__it you pollute your duty you need to__\nsalute everyone - APJ Abdul Kalam."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 18922,
+   "inTok": 1762,
+   "outTok": 448,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Hacking is the phenomenon of using computer algorithms or codes to break into the security system thus gaining access to the sensitive data. state."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Ethical Hacking",
+          "Malicious Hacking"
+         ],
+         [
+          "1 follows teleological ethics $\\rightarrow$ as ends are ethical",
+          "1 Neither means nor ends ethical"
+         ],
+         [
+          "2 Protects the sorenity of the nation, security of the state against terrorism.",
+          "2 Threatens the security of the state."
+         ]
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       372,
+       102,
+       552,
+       770
+      ],
+      "kind": "flowchart",
+      "caption": "Technology advancement factors related to hacking",
+      "labels": [
+       "using tech eg: $\\text{vS: cyberdom}$",
+       "Technology Advancement",
+       "Quantum Key distribution",
+       "Hybrid warfare",
+       "5G, Internet of things"
+      ],
+      "mermaid": "graph TD;\n  A[\"using tech eg: vS: cyberdom\"] --> B[\"Technology Advancement\"];\n  B --> C[\"Quantum Key distribution\"];\n  B --> D[\"Hybrid warfare\"];\n  B --> E[\"5G, Internet of things\"];",
+      "file": {
+       "key": "f/15b0a68b9d38ef3eb9a8.png",
+       "w": 625,
+       "h": 235,
+       "bytes": 11680
+      }
+     }
+    ]
+   }
+  },
+  "22": {
+   "ms": 16376,
+   "inTok": 1694,
+   "outTok": 270,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "(3) used by state actors",
+          "Mainly used by non state actors"
+         ],
+         [
+          "(4) __Greater good__ is promoted (__utilitarian ethics__)",
+          "greater harm to the __society__"
+         ],
+         [
+          "(5) eg: __dismantling the nuclear commands__ to __prevent war__",
+          "(5) Hacking of maharashtra power grid by Redecho malware"
+         ],
+         [
+          "(6) __Protects the Digital__ __public infrastructure__ __from attacks__",
+          "Attacks the digital public infrastructure"
+         ],
+         [
+          "(7) __Justify ethics__ __in__ __International relations__ __-done for National__ __security__.",
+          "__Against ethics__ __in__ __International__ __relations__"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore the __purpose__ of the __hacking__ differentiates between __the two__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 13702,
+   "inTok": 1764,
+   "outTok": 318,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"A knowledgeable man looks to change the world but a wise man simply looks within\""
+       },
+       {
+        "k": "heading",
+        "text": "[GH Mead] → concept of I, Me and Society."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "__Therefore change in the individual required to change the society__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__concept of charity begins at home__.",
+         "& Lalbahadur Shastri advised his family to undertook fast for one day before advising the same to nation in food crisis.",
+         "Gandhiji stopped eating jaggery"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       403,
+       110,
+       477,
+       727
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing influence of Mind, Self and Society",
+      "labels": [
+       "Mind",
+       "Influences",
+       "Self",
+       "Influences",
+       "Society"
+      ],
+      "mermaid": "graph TD\nMind -->|Influences| Self\nSelf -->|Influences| Society",
+      "file": {
+       "key": "f/d7f8b1d4de85a983f650.png",
+       "w": 516,
+       "h": 108,
+       "bytes": 4602
+      }
+     }
+    ]
+   }
+  },
+  "24": {
+   "ms": 13977,
+   "inTok": 1725,
+   "outTok": 324,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "before advising the same to a child."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "4) Thus we __must__ __internize__ what we wish for the __world__.\\neg: consistency in thought & action",
+         "5) This helps to become one role models for others $\\rightarrow$ __social__ __influence__ __on__ __others__\\neg: simplicity of APJ Abdul Kalam",
+         "6) JS Mills: society is __nothing__ __but__ __collectivity__ __of__ __individuals__ $\\rightarrow$ thus __enlightened__ __self__ __interest__",
+         "7) eg: The __way__ __a__ __civil__ __servant__ __behaves__ __with__ __women__ __at__ __workplace__ __depends__ __upon__ __how__ __he__ __treats__ __women__ __at__ __home__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Following Kabir saying 6 \"Bura Na Dekhan Main chala . Bura Na Milyo koi . . . . . \""
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 14019,
+   "inTok": 1752,
+   "outTok": 222,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Gandhian concept of Talisman: That the __action of the individual__ should not cause any harm to the __fellow beings__. We often forget to take this talisman before executing a action."
+       },
+       {
+        "k": "para",
+        "text": "__what they do does__ → impact of action on others"
+       },
+       {
+        "k": "para",
+        "text": "__what they do__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Max Weber: In modern society people act __rationally__ for the gratification of theri needs",
+         "Robert K Merton: people choose the means and goals wisely today eg: doing engineering for getting going to temple Doing corruption ."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 18843,
+   "inTok": 1725,
+   "outTok": 380,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Why they do"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "for the gratification of needs :- Maslow theory of Need Heirarchy. __Self Actualizalion__ / safety / material",
+         "ex: __corruption__ → for the gratification of material needs",
+         "Pursuing Habit → __self Actualization__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "What they do does ?"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Eg: __Unaware__ about the __hidden__ consequences (R K Merton called this __latent__ entity)",
+         "Eg: __corruption__ → __crime__ against the poor",
+         "Excessive development by Nation → __Negative__ impact on environment",
+         "people going to the __temple__ → does it help or not ? It is a matter of __belief__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Thus our every action has impact__ which may be __visible or hidden__ ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       197,
+       577,
+       335,
+       856
+      ],
+      "kind": "diagram",
+      "caption": "Pyramid of Maslow's Need Hierarchy",
+      "labels": [
+       "Self Actualization",
+       "safety",
+       "material"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/40254008d6985c590d17.png",
+       "w": 252,
+       "h": 185,
+       "bytes": 4692
+      }
+     }
+    ]
+   }
+  },
+  "27": {
+   "ms": 16312,
+   "inTok": 1752,
+   "outTok": 267,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Quote can be __compared__ to the stages of the character development in an individual."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Birth phase__ : Joy, thinking about only self.",
+         "__Mature phase__ : Thinking about others, __empathy__ etc.",
+         "__Adult phase__: Not only thinking but acting __compassion__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Purpose of life is service to the mankind !"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It helps to __instill__ ethics in our day to day life.",
+         "__There__ should be __constency__ in __our words and our actions__\\ne.g: __Gandhi_ji_ lived with Harijans to understand their plight_",
+         "service should be upheld as the"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 15805,
+   "inTok": 1737,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__highest form of virtue__:"
+       },
+       {
+        "k": "para",
+        "text": "eg: __APJ Abdul Kalam__ :- contribution to the scinece."
+       },
+       {
+        "k": "para",
+        "text": "4 civil servants should apply the same __principle__ in their life"
+       },
+       {
+        "k": "para",
+        "text": "eg: __Tamboli Ayyaj__ $\\rightarrow$ health services __in tribal areas__"
+       },
+       {
+        "k": "para",
+        "text": "5 __Even small actions can make big__ changes\nEg: __Popat Rao pawar of Maharashtra__ planted trees and __transformed the region__"
+       },
+       {
+        "k": "para",
+        "text": "6 __service to mankind is service to God__\n$\\rightarrow$ Every Religion teaches the value __of compassion__ : __Swami Vivekananda__"
+       },
+       {
+        "k": "para",
+        "text": "Thus __we must__ transform the __good values and thoughts into action__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 19300,
+   "inTok": 1752,
+   "outTok": 187,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "This quote highlights the idea that true transformation begins within oneself. Mahatma Gandhi believed that external change is a byproduct of inner change."
+       },
+       {
+        "k": "para",
+        "text": "When we try to change the world without changing ourselves, we often meet resistance and fail. But when we change ourselves, our actions inspire others and create a ripple effect."
+       },
+       {
+        "k": "para",
+        "text": "Thus, personal integrity and self-reflection are the keys to a better world."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 15895,
+   "inTok": 1725,
+   "outTok": 192,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Laxmi Menon__ says that __women are the worst victims of any types of violences and this has both latent and manyest effects__!"
+       },
+       {
+        "k": "para",
+        "text": "__Latent violence__: Marginalisation, Malnutrition, slavery, bondage etc"
+       },
+       {
+        "k": "para",
+        "text": "__Manifest violence__: Rape, sexual assault, treated as commodities"
+       },
+       {
+        "k": "para",
+        "text": "Above case study deals with the use of women as a means to"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 20889,
+   "inTok": 1752,
+   "outTok": 323,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "take revenge from the other __community__ and issue of __ethnic conflicts__ arising from __relative deprivation__ and __state policy__."
+       },
+       {
+        "k": "heading",
+        "text": "(A) Recommendations that Dharmendra should make for safe environment for women:"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "constitute a __committee__ for enquiring into the __inactiveness__ and alleged role of the __police__ against violence in the women",
+         "Engage with the women NGOs and the __civil society__ to __maintain peace__ in the region. eg: NGO: like Naz foundation Amnesty etc.",
+         "Appeal to both the communities to __abjure violence__ and concillation between leaders to not use women as a means to __justify ends__ [against the deontological"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       363,
+       292,
+       396,
+       608
+      ],
+      "kind": "table",
+      "caption": "Short Term Measures",
+      "labels": [
+       "short Term Measures"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d6cedf7e2f9c5140e987.png",
+       "w": 269,
+       "h": 58,
+       "bytes": 1326
+      }
+     }
+    ]
+   }
+  },
+  "32": {
+   "ms": 17360,
+   "inTok": 1725,
+   "outTok": 379,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__ethics__ [women treated as means]"
+       },
+       {
+        "k": "para",
+        "text": "4) Impose __sec 144__ in the region to control further __such incidents__"
+       },
+       {
+        "k": "para",
+        "text": "5) Ensure that __FIR__ is filed against the people who were seen on the video"
+       },
+       {
+        "k": "para",
+        "text": "[Kant's duty principle]"
+       },
+       {
+        "k": "para",
+        "text": "6) Order an __investigation__ into all other such cases of __violence against women__ in coordination with SSP of the area"
+       },
+       {
+        "k": "heading",
+        "text": "Long Term"
+       },
+       {
+        "k": "para",
+        "text": "7) send a __detailed__ report to the government after __investigation__ about condition of women regularly fixes accountability"
+       },
+       {
+        "k": "para",
+        "text": "Eg: __National Commission of women can be involved here__"
+       },
+       {
+        "k": "para",
+        "text": "8) New forms of __complaint register__ mechanism by __women__"
+       },
+       {
+        "k": "para",
+        "text": "Eg: __chuppi tod campaign__ by IPS Atul Kulkarni"
+       },
+       {
+        "k": "para",
+        "text": "9) creation of the mohalla committees like the __Bhiwandi model__ to protect"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 16481,
+   "inTok": 1752,
+   "outTok": 237,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "dignity of women."
+       },
+       {
+        "k": "heading",
+        "text": "[B] factors for the __victimization__ of the women."
+       },
+       {
+        "k": "heading",
+        "text": "Social"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The __presence__ of __patriarchichal attitude__ in the society → women considered powerless and property of the society",
+         "__Lack of development__ among women → __marginalisation__, dependency on men, __glass ceiling__ etc",
+         "__Prevelence__ of already __sexual violence__ against women → conflicts accelerates this process.",
+         "__Highest form__ of __dependency__ by women __female labour force participation__ rate: 20%."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 16905,
+   "inTok": 1737,
+   "outTok": 273,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "women are used as the commodities for carrying __out slavery__, human trafficking __etc__.",
+         "__Lack of__ effective political representation of the __women in politics__",
+         "Even at local bodies they are overshadowed by men despite __holding the position__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Fundamentalism"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "extremist and fundamentalist belief on the __orthodoxy__ and religious dogmas used thus as ideological basis of women subjugation."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "6 BR-Ambedkar : The mark of an empowered society depends upon the safety and the empowerment of its women."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 13580,
+   "inTok": 1752,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 17463,
+   "inTok": 1825,
+   "outTok": 106,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above case studies deals with the twin problem of societal expectations forcing the children to work in lot of pressure and the"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 16071,
+   "inTok": 1765,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__glorifications of some profession__ as the standard in the __Indian society__."
+       },
+       {
+        "k": "para",
+        "text": "This has led to increasing __alienation in the students__. According to MFHS-5 1/7 Indian suffers from mental health problem."
+       },
+       {
+        "k": "heading",
+        "text": "(A) __Qualities lacked by__ Manoj parents"
+       },
+       {
+        "k": "para",
+        "text": "are:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1 __empathy__: To help their child follow his __profession__ and not impose their will.",
+         "2 far sightedness → They had narrow vision of Arts as a profession",
+         "3 Dealing with failures: They were disapointed when manoy could not clear enamination",
+         "4 __Awareness__ about the __Mental health__",
+         "5 __critical thinking__ and not imitating the society: eg: __cousin praveen__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 17692,
+   "inTok": 1738,
+   "outTok": 284,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(6) Money is not everything : profession may be highly paid but individual may be disatisfied ."
+       },
+       {
+        "k": "heading",
+        "text": "[B] __Qualities__ which can prevent a __person__ from committing suicide"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Emile Durkheim says that a person who has __low attachment__ to __society__ commit suicide [thus lack of __altruism__]",
+         "② Lack of __emotional__ Intelligence to deal with __negative__ emotions\na) __self__ Amareness: eg: ed Shreen became aware of his negative\nb) lack of __self__ __regulation__",
+         "③ __cooperation__ from the family and friends.",
+         "④ Never giving up __attitude__ in life"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 59805,
+   "inTok": 1765,
+   "outTok": 318,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "5) __Embracing_failures_as_stepping_stones__\\neg: founder of KFC colonall Sanders failed 1009 times before succedur",
+         "6) __stress_Management__\\neg: Blue dolphin rule → staking Negative emotion with __positive_ones__",
+         "7) __choosing_goals_and_means_wisely__ which prevents __Alienation__ or __psychic_dislocation__"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "[c] __ethical_Issues_depicted_in_the_education_system__",
+         "1) __Herd_mentality_of_going_for_a_particular_profession__",
+         "2) __less_emphasis_on_the_Arts__ : engineering and medicial has been guien more __importance__",
+         "3) __Excessive_burden_on_the_students__ __affecting_mental_health__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 59757,
+   "inTok": 1765,
+   "outTok": 362,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__4__ __Lack of counselling services__ in the educational institutions",
+         "__5__ __Extreme competetition__ : proliferation of the profit making coaching industry",
+         "__6__ __Lack of parental training__ by schools",
+         "__7__ __over Mechanistic approach__ → less emphasis on needs of individual students"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Therefore education at school should be a __liberating__ experience rather than __constraining__ the freedom of students."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       471,
+       107,
+       693,
+       794
+      ],
+      "kind": "flowchart",
+      "caption": "way forward steps",
+      "labels": [
+       "way forward",
+       "National Mental Health Policy 2017 to be implemented",
+       "Best practices: Singapore schools: counseling services",
+       "Incorporation of __find Arts__ in __New education__ policy"
+      ],
+      "mermaid": "graph TD\nA[way forward] --> B[National Mental Health Policy 2017 to be implemented]\nA --> C[Best practices: Singapore schools: counseling services]\nA --> D[Incorporation of find Arts in New education policy]",
+      "file": {
+       "key": "f/746919569fd2db75819e.png",
+       "w": 562,
+       "h": 287,
+       "bytes": 13750
+      }
+     }
+    ]
+   }
+  },
+  "41": {
+   "ms": 54311,
+   "inTok": 1724,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 49140,
+   "inTok": 1765,
+   "outTok": 170,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"The world suffers if not from the [illegible] violence of the bad but from the __silence of the good__\""
+       },
+       {
+        "k": "para",
+        "text": "Thus when we choose to remain silent against the injustice that is the biggest crime of humanity!"
+       },
+       {
+        "k": "para",
+        "text": "The above case study deals with the same ethical dilemma with which Rajendra faces as"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 3084,
+   "inTok": 1765,
+   "outTok": 253,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "different rewards and punishment associated with it."
+       },
+       {
+        "k": "heading",
+        "text": "(A) __Ethical__ concern associated with the case study:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) superior directive v/s the __duty__",
+         "(2) Personal gain v/s truth",
+         "(3) Accussing the __Anand__ of the accident",
+         "(4) Understaffing in the Railways → over working [16 hours instead of 8]",
+         "(5) Justice to the people who have died in train accident.",
+         "[6] preventing future loss [__utilitarian__ principle]",
+         "[7] conscience v/s the benefit from the minister [Teleological __ethics__] ↓ should means be discorded)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 5224,
+   "inTok": 1765,
+   "outTok": 434,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "[2] options available with __Rajendra__."
+       },
+       {
+        "k": "heading",
+        "text": "① Reject the offer of the Minister"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demeṇit"
+         ],
+         [
+          "① Duty is upheld\n(duty principle of\nKant)",
+          "① professional\nHazard"
+         ],
+         [
+          "② greatest good to\ngreatest people\n[utilitarian]",
+          "② Transfer → some\nother officer may\nchange the report"
+         ],
+         [
+          "③ Justice to the\npeople who died",
+          "③ No change in\n__attitude of the__\n__minister__"
+         ],
+         [
+          "④ protection of the\ninnocent: -Anand",
+          ""
+         ]
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "② Turn in Anand"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demeṇit"
+         ],
+         [
+          "① Benefits in promotions",
+          "① Against\n__utilitarianism__"
+         ],
+         [
+          "② __good will__ of\n__minister__",
+          "② Against duty\n__principle of Kant__"
+         ],
+         [
+          "③ Could go for study\nleave.",
+          "③ Against the\n__voice of conscience__"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 13120,
+   "inTok": 1765,
+   "outTok": 320,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "3 Persuade the minister to act bonafied and address the issue"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "__Merit__\n(1) Minister may agree to fix the problem of understaff\n(2) Justice to the people\n(3) proffessional security for Anand.",
+          "__Demerit__\nMinister may not agree → __Rajendra__ may got transfered"
+         ]
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "4 Leak the report in the media / Go to court"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "__Merit__\n(1) Justice is served through the media/awarness\n(2) Government would act against the defencies in railway\n(3) future accidents would be avoided",
+          "__Demerit__\n(1) Professional Hazard ↓\nJob may be lost.\n(2) __Against the code__ __of conduct of__ __government__\n(3) __Against official__ __secret's Act (OSA)__"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 13318,
+   "inTok": 1750,
+   "outTok": 317,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "c",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(c) My priority list for action"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Reasons"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "No amount of professional hazard should prevent a civil servant from doing right thing",
+         "__Utilitarianism__: Greatest good to the greatest people is served",
+         "Both __duty__ and __conscience__ mandated this",
+         "This would prevent future accidents of train",
+         "fixes the accountability of goverment",
+         "Action is according to __Kant categorical__ imperative",
+         "Action mandated by __virtue ethics__.",
+         "__Injustice anywhere is a threat to justice everywhere__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       168,
+       172,
+       275,
+       439
+      ],
+      "kind": "graph",
+      "caption": "Priority list for action showing more preference order",
+      "labels": [
+       "← more prefrence",
+       "persuade the minister",
+       "Act as a whistleblower"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/e632ed42c58be27be7c8.png",
+       "w": 250,
+       "h": 147,
+       "bytes": 2264
+      }
+     }
+    ]
+   }
+  },
+  "47": {
+   "ms": 14136,
+   "inTok": 1765,
+   "outTok": 105,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Manoj ke mata-pita mein __gunon ki kami__[illegible]"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 16062,
+   "inTok": 1766,
+   "outTok": 136,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above case study deals with the environmental issues intertwined with the issue of strategic importance for the country."
+       },
+       {
+        "k": "para",
+        "text": "“We have not inherited the planet from our ancestors we have borrowed it from our children” - Mahatma Gandhi."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 11925,
+   "inTok": 1705,
+   "outTok": 382,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "(A) ethical concerns in above case study"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Development vs environmental protection__ : It is a biodiversity hotspot.",
+         "2) __Development vs livelihood of PVTG__ : They can't be rehabilitated as they are suspectable to infectious diseases.",
+         "3) __Role of the country as a net security provider__ : to the other nations",
+         "4) __Threat perception from the other dominant country__ : They have already built bases in the region."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       118,
+       203,
+       335,
+       810
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing stakeholders in the case study",
+      "labels": [
+       "stakeholders",
+       "National security",
+       "Biodiversity",
+       "flora",
+       "coral reefs",
+       "fauna",
+       "PVTG",
+       "economic importance",
+       "NGOs"
+      ],
+      "mermaid": "graph TD\n  stakeholders --> National_security\n  stakeholders --> Biodiversity\n  Biodiversity --> flora\n  Biodiversity --> coral_reefs\n  Biodiversity --> fauna\n  stakeholders --> PVTG\n  stakeholders --> economic_importance\n  stakeholders --> NGOs",
+      "file": {
+       "key": "f/0ede8c69b3dd72d1c276.png",
+       "w": 496,
+       "h": 281,
+       "bytes": 7804
+      }
+     }
+    ]
+   }
+  },
+  "50": {
+   "ms": 17770,
+   "inTok": 1731,
+   "outTok": 283,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "5 strategic importance of the region v/s __tribal rights__ : development of airport, container shipment in the region.",
+         "6 Development v/s committment of the country for __sustainability__ : damage to coral reefs and ocean siltation.",
+         "7 Integration of the region which has till now been __secluded__ v/s protest from indigenous communities."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "[B] Following are the advantages and disadvantages of giving priority to each."
+       },
+       {
+        "k": "heading",
+        "text": "1 Development"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demerit"
+         ],
+         [
+          "a) Net security provider",
+          "a) environmental loss"
+         ],
+         [
+          "b) geostratic advantage",
+          "b) PVTGs __may be wiped out__"
+         ],
+         [
+          "c) competition from the other Nations",
+          ""
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 19533,
+   "inTok": 1719,
+   "outTok": 361,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "d) controlling the choke point.",
+         "e) connectivity of the region."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "c) Against the committment of country.",
+         "d) Against environmental ethics"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Environment"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Therefore looking at the both the importance of the projects and the tribal groups and environment following should be done ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       353,
+       89,
+       694,
+       786
+      ],
+      "kind": "table",
+      "caption": "Merit and demerit comparison table for Environment",
+      "labels": [
+       "Merit",
+       "Demerit",
+       "a) sustainability maintained",
+       "a) loss of strategic opportunity",
+       "b) committment to the climate change",
+       "b) threat from other emerging nation",
+       "c) Respecting intrinsic value of environment",
+       "c) loss of trade opportunities",
+       "d) following environmental ethics",
+       "d) lack of connectivity of the region"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/14ded5f0cbd942f2eb9c.png",
+       "w": 587,
+       "h": 430,
+       "bytes": 22118
+      }
+     }
+    ]
+   }
+  },
+  "52": {
+   "ms": 19119,
+   "inTok": 1719,
+   "outTok": 210,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "1 Golden mean between __tribal rights__, __development__ → __environmental conservation__",
+         "2 Follow the __utilitarian principles__ [__greatest good to all the three groups__]",
+         "3 Involvement of NGO and civil society for __social Impact__ & __environmental Impact assessment__",
+         "4 Following the recommendations of __Gadgill committee__: construction in __ecosensitive areas__.",
+         "5 Use new technology for construction eg: __green concrete__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore Human freedom & well being is protected as long as nature is protected."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 19171,
+   "inTok": 1746,
+   "outTok": 265,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Development__ is a continuous process that involves utilizing the natural resources to upgrade the living standard of people. On the other hand, conservation involves protection and sustainable use of nature."
+       },
+       {
+        "k": "heading",
+        "text": "Why Conservation should be given more priority?"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Ecological Equilibrium__: Conservation ensures maintenance of ecological balance and biodiversity.",
+         "__Intra-generational & Inter-generational equity__: Conservation ensures that resources are conserved for present and future generations.",
+         "__Planetary Limits__: Unlimited development without conservation violates the carrying capacity of earth (e.g. Climate change).",
+         "__Rights of Nature__: Nature has its own intrinsic value, it's not just a resource for human consumption.",
+         "__Existential threat__: Over-exploitation of resources poses a threat to human survival itself."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 12771,
+   "inTok": 1746,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "cover",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "55": {
+   "ms": 16770,
+   "inTok": 1719,
+   "outTok": 352,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "case study deal with bending rules for CM of the state and discriminating against the already aggrevied person"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "[A] following ethical issues are involved in the case study"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "duty of Renuka v/s the superior directive of the case star secretary [?state]",
+         "Bending the rules and providing special treatment to CM. :- sunil is already in line for transplant.",
+         "following medical ethics v/s preventing chaos in the state :- death of CM would raise question on medical fratermly."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       245,
+       203,
+       388,
+       649
+      ],
+      "kind": "flowchart",
+      "caption": "Medical ethics pillars",
+      "labels": [
+       "Autonomy to patient",
+       "Medical Ethics",
+       "Justice",
+       "Non malefecience",
+       "Benefecience"
+      ],
+      "mermaid": "graph TD\nME[Medical Ethics] --> A[Autonomy to patient]\nME --> J[Justice]\nME --> B[Benefecience]\nME --> NM[Non malefecience]",
+      "file": {
+       "key": "f/5edfd67913ba3b045f81.png",
+       "w": 381,
+       "h": 191,
+       "bytes": 3793
+      }
+     }
+    ]
+   }
+  },
+  "56": {
+   "ms": 15453,
+   "inTok": 1719,
+   "outTok": 286,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(4) Issue of the expenses for the fresh elections if CM dies → loss to __state exchequer__",
+         "(5) Personal growth → __Renuka would be awarded__ if the CM recovers",
+         "(6) Her secretary has ensured that sunil family would be taken care of [whether utilitarian ethics apply here]",
+         "(7) __Hippocratic outh__ v/s dishonesty towards profession"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "[B] options Available to Renuka"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Administer liner to CM"
+        ]
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demerit"
+         ],
+         [
+          "(1) __No fresh elections__ need to be held.",
+          "(1) Against the __duty principle__"
+         ],
+         [
+          "(2) __choas in the state__ prevented.",
+          "(2) Against Kantian ethics"
+         ],
+         [
+          "(3) __financial help to__ sunil family",
+          "(3) Against deontological ethics"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "57": {
+   "ms": 17921,
+   "inTok": 1719,
+   "outTok": 458,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(4) professional growth in the career",
+         "(4) Against the medical ethics."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "[2] Administer liver to Sunil"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demen't"
+         ],
+         [
+          "(1) Medical ethics upheld.",
+          "(1) chaos in the state"
+         ],
+         [
+          "(2) correct action according to Act $\\rightarrow$ __utilitarianism__",
+          "(2) loss to state exchequer $\\rightarrow$ fresh elections"
+         ],
+         [
+          "",
+          "(3) professional hazard"
+         ]
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(3) upholding Kantian ethics"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "[3] Persuade the secetary to do right thing."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demen't"
+         ],
+         [
+          "(1) He may agree",
+          "(1) He may not agree"
+         ],
+         [
+          "(2) upholding of ethical principles",
+          "(2) Renuka may get transfer."
+         ],
+         [
+          "(3) conscience & duty mandated tho",
+          "(3) professional Hazard."
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "58": {
+   "ms": 16726,
+   "inTok": 1731,
+   "outTok": 418,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "[c] priority chart"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Reasons"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__persuasion__ has power to make the conscience of the person",
+         "Medical ethics is based on the nature of justice $\\rightarrow$ otherwise people would __loose faith in doctors__",
+         "Kantian categorical Imperative $\\rightarrow$ duty principle and action can be turned into universal action",
+         "Laws and regulations are same for everyone, be it CM or common people.",
+         "Act utilitarianism $\\rightarrow$ This promotes __greatest good in long run__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus \"values in our actions are important they are like our fingerprints we leave them everywhere we go!\""
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       93,
+       424,
+       223,
+       756
+      ],
+      "kind": "graph",
+      "caption": "Priority chart showing preference of persuasion over administer to [?sumal]",
+      "labels": [
+       "preference",
+       "persuasion",
+       "administer to [?sumal]"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/417648c46cb78ce486fe.png",
+       "w": 312,
+       "h": 175,
+       "bytes": 2866
+      }
+     }
+    ]
+   }
+  },
+  "59": {
+   "ms": 14198,
+   "inTok": 1766,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "60": {
+   "ms": 17838,
+   "inTok": 1723,
+   "outTok": 399,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"The common theme among all religion is the value of compassion\""
+       },
+       {
+        "k": "para",
+        "text": "- Swami Vivekananda"
+       },
+       {
+        "k": "para",
+        "text": "Above case study deals with the __negative attitude__ towards a __particular religion__ by grandfather"
+       },
+       {
+        "k": "heading",
+        "text": "Reason for __Negative attitude__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "[A] __Various ethical issues__ involved in the situation"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__choosing between family and friend__.\nfamily : Grandfather is adamant.\nfriend : Has been __always__ helpful",
+         "__Modernity v/s tradition__\ntradition : pollution & purity\nModernity : Nothing is pure or __impure__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       426,
+       105,
+       520,
+       831
+      ],
+      "kind": "flowchart",
+      "caption": "Reason for negative attitude",
+      "labels": [
+       "stereotypes",
+       "past experiences",
+       "competing values",
+       "food habits",
+       "political hatred"
+      ],
+      "mermaid": "graph TD;\nA[stereotypes] --> B[past experiences];\nB --> C[competing values];\nC --> D[food habits];\nD --> E[political hatred];",
+      "file": {
+       "key": "f/f3d4034813b96bfcf373.png",
+       "w": 617,
+       "h": 132,
+       "bytes": 6383
+      }
+     }
+    ]
+   }
+  },
+  "61": {
+   "ms": 12426,
+   "inTok": 1750,
+   "outTok": 279,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "③ __Religious morality v/s constitutional__\n__morality__\nArticle 15, 16, 26, 27: No discriminaton\nand freedom of religion.\nReligion: separate identity for botu\ndifferent religion."
+       },
+       {
+        "k": "para",
+        "text": "④ __conscience v/s respect for elder__\nelders may not always be right they\nsometimes __act out of biases and__\n__stereotypes__"
+       },
+       {
+        "k": "para",
+        "text": "⑤ __stereotypes about a particular religion__\n→ leads to segmental division\nof the society\n→ give rise to __communal hatred__."
+       },
+       {
+        "k": "para",
+        "text": "⑥ __family would be hungry for the__\n__next 100 km as nothing is there on__\n__the road__.\n→ __difficultly for the children__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "62": {
+   "ms": 21601,
+   "inTok": 1723,
+   "outTok": 305,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "[B] __different course of action available__"
+       },
+       {
+        "k": "para",
+        "text": "(1) Leave the place with grandfather"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demerit"
+         ],
+         [
+          "① Grandfather is happy",
+          "② Friends feelings are hurt."
+         ],
+         [
+          "② __Respect for elder__",
+          "② Agaust [?] the __constitutional__ morality"
+         ],
+         [
+          "",
+          "③ __violates the Kant categorical Imperitive__"
+         ],
+         [
+          "",
+          "④ __Against Virtue ethics__"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "(2) eat at the place leaving Grandfather."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demerit"
+         ],
+         [
+          "① __constitutional morality__ __upheld.__",
+          "① __disrespect for__ __elder.__"
+         ],
+         [
+          "② __conscience over__ __wrong action__",
+          "② __grandfather would__ __be hungry for the__ __journey__"
+         ],
+         [
+          "③ __utilitarian__ __action__",
+          ""
+         ],
+         [
+          "④ __right teaching__ __to children__",
+          ""
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "63": {
+   "ms": 16603,
+   "inTok": 1723,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Though both the actions has dements but I would choose the 2nd option because :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "In __modern times__ there is no place for religious hatred",
+         "Grandfather has to undustand someday that respect for all religion is important and no concept of pollution & purity exist.",
+         "We should lead by example: eg IAS Rahul Kumar made ate food made by low caste women to end stigmatisation",
+         "All ethical principles mandates the action\na) Kantian ethics c) constitutional ethics\nb) Deontological ethics d) virtue ethics"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus __we must have tolerance for others__ \"I may not agree with you but I would defend you rights till death!\" -Voltaire"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "64": {
+   "ms": 13338,
+   "inTok": 1723,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

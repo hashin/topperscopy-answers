@@ -1,0 +1,2715 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "1q2eenqf23",
+ "pages": {
+  "3": {
+   "ms": 1938,
+   "inTok": 1690,
+   "outTok": 412,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "free Trade Agreements refer to movement of goods and services between nations with minimal or no restrictions (tariff and non tariff barriers)"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       395,
+       95,
+       908,
+       842
+      ],
+      "kind": "flowchart",
+      "caption": "Reasons for India's focus on FTAs",
+      "labels": [
+       "Need on negotiating renegotiating & concluding FTA by India",
+       "To give boost to its manufacturing sector",
+       "contribute only 17% to its GDP",
+       "India contributes only 2.4% to the exports of world",
+       "Huge trade deficit",
+       "Import - 778 bn$",
+       "(2023-24)",
+       "Export - 853 bn$",
+       "(Hence deficit of 75 bn$)",
+       "Increased competition from developing"
+      ],
+      "mermaid": "graph TD\n    A[Need on negotiating renegotiating & concluding FTA by India] --> B[To give boost to its manufacturing sector]\n    B --> B1[contribute only 17% to its GDP]\n    A --> C[India contributes only 2.4% to the exports of world]\n    A --> D[Huge trade deficit]\n    D --> D1[Import - 778 bn$ (2023-24)]\n    D --> D2[Export - 853 bn$ (Hence deficit of 75 bn$)]\n    A --> E[Increased competition from developing]",
+      "file": {
+       "key": "f/2c9477a8d0cd390db173.png",
+       "w": 697,
+       "h": 678,
+       "bytes": 23268
+      }
+     }
+    ]
+   }
+  },
+  "4": {
+   "ms": 6269,
+   "inTok": 1723,
+   "outTok": 264,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "countries like Bangladesh, Vietnam"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "To make robust supply chain",
+         "↳ vulnerability during COVID highlights its importance",
+         "To emerge as an economic power",
+         "↳ Realization of 2025 target of 5 trillion $ economy."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Some of recent FTAs include -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "FTA with Norway, Switzerland, Lichtenstein",
+         "↳ Promise of 100 bn$ FDI",
+         "CEPA with Australia",
+         "Bilateral Investment treaty with UAE",
+         "↳ Give boost to pharmaceuticals"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Beside talk with EU & UK is going on."
+       },
+       {
+        "k": "para",
+        "text": "Hence, to become economic power India has to negotiate more & more FTAs."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 11151,
+   "inTok": 1741,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Fiscal policy refers to step taken by Government of the day to run economy of the nation smoothly and as per its needs."
+       },
+       {
+        "k": "heading",
+        "text": "Need of well-designed fiscal policy"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Rising inequality__\n50% of poor bottom population only has 2% of global wealth and 8% of income (World Inequality Report)",
+         "__Rising Gender Inequality__\n→ 84% of India's labour income occupied by men\n→ women earn 77 cents per dollar earned by men",
+         "__Increasing regional disparity__\n→ Saurashtra, Vidarbha."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 14922,
+   "inTok": 1728,
+   "outTok": 449,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Increasing sense of relative deprivation",
+         "→ demand of reservation by __Marathas__ & __Gujjars__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence, well designed fiscal policy is needed for equitable distribution of resource."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Hence only an equitable society in line with SDG 1 can secure long lasting peace."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       365,
+       122,
+       785,
+       835
+      ],
+      "kind": "flowchart",
+      "caption": "Steps taken by GoI for equitable distribution",
+      "labels": [
+       "steps taken by GoI",
+       "Increasing direct tax collection (distribute wealth) 19 Lakh crore in 2023 (17% year on year increase)",
+       "MGNREGA Act",
+       "Right to employment",
+       "Act for preventing gender discrimination in salary",
+       "Start up & Stand Up India to facilitate dalit entrepreneurship as well as PwDs"
+      ],
+      "mermaid": "graph TD\n  A[steps taken by GoI] --> B[Increasing direct tax collection (distribute wealth) 19 Lakh crore in 2023 (17% year on year increase)]\n  A --> C[MGNREGA Act]\n  C --> D[Right to employment]\n  A --> E[Act for preventing gender discrimination in salary]\n  A --> F[Start up & Stand Up India to facilitate dalit entrepreneurship as well as PwDs]",
+      "file": {
+       "key": "f/5fd8de6dd09eaee8111e.png",
+       "w": 667,
+       "h": 559,
+       "bytes": 19735
+      }
+     }
+    ]
+   }
+  },
+  "7": {
+   "ms": 21509,
+   "inTok": 1752,
+   "outTok": 354,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "from 1965 (Green revolution) the production of edible oils remain stagnated while its population grew exponentially leading to huge imports for demands to meet."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       445,
+       85,
+       885,
+       815
+      ],
+      "kind": "flowchart",
+      "caption": "Factors contributing to India's reliance on imported edible oil",
+      "labels": [
+       "Effective MSP for Rice and wheat only",
+       "Led to monoculture of these two",
+       "factors contributing to India's reliance on imported edible oil",
+       "Increasing population not meeti in proportion with pulse production",
+       "Lack of backward linkage in pulse production",
+       "less researched, limitation of fertilizers, pesticides."
+      ],
+      "mermaid": "graph TD\n  A[factors contributing to India's reliance on imported edible oil] --> B[Effective MSP for Rice and wheat only]\n  B --> C[Led to monoculture of these two]\n  A --> D[Increasing population not meeti in proportion with pulse production]\n  A --> E[Lack of backward linkage in pulse production]\n  E --> F[less researched, limitation of fertilizers, pesticides.]",
+      "file": {
+       "key": "f/4bf47988c31eb87102fc.png",
+       "w": 682,
+       "h": 584,
+       "bytes": 19731
+      }
+     }
+    ]
+   }
+  },
+  "8": {
+   "ms": 17384,
+   "inTok": 1731,
+   "outTok": 366,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Lack of forward linkage",
+         "cold storage for pulses lacking (mainly for wheat & rice)",
+         "lack of procuring of pulses",
+         "Lack of PPP in pulses production and processing units."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Pubes is are very much important for nutritional security, hence must be paid due attention."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       375,
+       125,
+       755,
+       830
+      ],
+      "kind": "mindmap",
+      "caption": "Way forward for pulses and edible oils",
+      "labels": [
+       "Way Forward",
+       "MSP for pulses",
+       "will reduce import of palm oil from Indonesia",
+       "proper implementation of MSP on coconut",
+       "sup Robust supply chain for collection and distribution of pulses",
+       "exports benefit too pulses."
+      ],
+      "mermaid": "graph TD\n  A[Way Forward] --> B[MSP for pulses]\n  B --> B1[will reduce import of palm oil from Indonesia]\n  A --> C[proper implementation of MSP on coconut]\n  A --> D[sup Robust supply chain for collection and distribution of pulses]\n  A --> E[exports benefit too pulses.]",
+      "file": {
+       "key": "f/14c01c9a6dc19789ce8e.png",
+       "w": 659,
+       "h": 507,
+       "bytes": 14946
+      }
+     }
+    ]
+   }
+  },
+  "9": {
+   "ms": 18256,
+   "inTok": 1748,
+   "outTok": 352,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Micro irrigation refers to administration of water to crops as per its need decreasing its wastage. (eg → drip irrigation, sprinkler)"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "currently majority of irrigation is through canal irrigation",
+         "↳ only less than 50% efficient (huge wastage)"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Micro irrigation leads to more availability of water for each plant.",
+         "Prevents growing of"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       565,
+       85,
+       857,
+       315
+      ],
+      "kind": "mindmap",
+      "caption": "Needs of micro irrigation",
+      "labels": [
+       "Needs of micro irrigation",
+       "Groundwater depletion in many states",
+       "eg Punjab - 70m in some area",
+       "Micro irrigation leads to more availability of water for each plant",
+       "Prevents growing of"
+      ],
+      "mermaid": "graph TD\n    A[Needs of micro irrigation] --> B[Groundwater depletion in many states]\n    B --> C[eg Punjab - 70m in some area]\n    A --> D[Micro irrigation leads to more availability of water for each plant]\n    A --> E[Prevents growing of]",
+      "file": {
+       "key": "f/fa732e3d832531670d66.png",
+       "w": 227,
+       "h": 394,
+       "bytes": 3970
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 18145,
+   "inTok": 1727,
+   "outTok": 446,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "weeds since less water spread on empty area",
+         "save cost of weedicide",
+         "Micro irrigation makes better nutrients management by mixing fertilizere in tank."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Per drop more crop",
+         "Har khet ko Pani"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Since India has only 4% of surface water, it needs to use it judiciously."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       320,
+       115,
+       680,
+       830
+      ],
+      "kind": "mindmap",
+      "caption": "Limitations and Initiatives for micro irrigation",
+      "labels": [
+       "Limitations",
+       "Huge upfront cost to setup micro irrigation",
+       "Fragmented land holding in India (deny economy of scale)",
+       "1.15 Ha (2011 census)",
+       "Regional imbalance",
+       "adopted in Punjab, HY",
+       "lacking in Bihar, NE states due to income inequality",
+       "Initiatives by GoI",
+       "Per drop more crop",
+       "Har khet ko Pani"
+      ],
+      "mermaid": "graph TD\nLimitations --> A[Huge upfront cost to setup micro irrigation]\nLimitations --> B[Fragmented land holding in India (deny economy of scale)]\nB --> C[1.15 Ha (2011 census)]\nLimitations --> D[Regional imbalance]\nD --> E[adopted in Punjab, HY]\nD --> F[lacking in Bihar, NE states due to income inequality]\nInitiatives_by_GoI --> G[Per drop more crop]\nInitiatives_by_GoI --> H[Har khet ko Pani]",
+      "file": {
+       "key": "f/832144ec6b5ec7da5278.png",
+       "w": 668,
+       "h": 481,
+       "bytes": 17940
+      }
+     }
+    ]
+   }
+  },
+  "11": {
+   "ms": 12842,
+   "inTok": 1742,
+   "outTok": 354,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recent __Balasore train accident__ which took up more than 250 lives highlight the inadequacies in Indian railways."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       395,
+       105,
+       885,
+       815
+      ],
+      "kind": "mindmap",
+      "caption": "Challenges to Indian Railway",
+      "labels": [
+       "Challenges to Indian Railway",
+       "Overburdened passengers",
+       "24 million Indians travel by railways daily",
+       "Overburdened freight",
+       "204 million tonnes freigh carried through railway daily",
+       "Lack of safety & undercapacity",
+       "Poor track monitoring",
+       "Poor coordination among stations",
+       "Lack of skilled staffs"
+      ],
+      "mermaid": "graph LR\n    A[Challenges to Indian Railway] --> B[Overburdened passengers]\n    B --> B1[24 million Indians travel by railways daily]\n    A --> C[Overburdened freight]\n    C --> C1[204 million tonnes freigh carried through railway daily]\n    A --> D[Lack of safety & undercapacity]\n    D --> D1[Poor track monitoring]\n    D --> D2[Poor coordination among stations]\n    D --> D3[Lack of skilled staffs]",
+      "file": {
+       "key": "f/f2d06dd9211625becd99.png",
+       "w": 664,
+       "h": 648,
+       "bytes": 20533
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 16131,
+   "inTok": 1725,
+   "outTok": 373,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Less hirings in recent times",
+         "Merging of Railway service with UPSC",
+         "Redundant technology & lack of modernization",
+         "Lack of better traffic & signalling system"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Hence, Government must work with private sector to make it gain trust of public in railway sector along with facilitating economic development"
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       145,
+       815,
+       865
+      ],
+      "kind": "flowchart",
+      "caption": "Way forward for Indian Railways",
+      "labels": [
+       "Way forward",
+       "Incorporation of advanced technology for safety",
+       "eg KAVACH SYSTEM (with Chakravyooh)",
+       "Increasing tracks & railways",
+       "separate corridors for freights",
+       "will decongest railways & increase freights to 45% from 27%",
+       "PPP in railway to liberalize"
+      ],
+      "mermaid": "graph TD; A[Way forward] --> B[Incorporation of advanced technology for safety]; B --> B1[eg KAVACH SYSTEM (with Chakravyooh)]; A --> C[Increasing tracks & railways]; A --> D[separate corridors for freights]; D --> D1[will decongest railways & increase freights to 45% from 27%]; A --> E[PPP in railway to liberalize];",
+      "file": {
+       "key": "f/174af526dbacc91b78d7.png",
+       "w": 672,
+       "h": 590,
+       "bytes": 18828
+      }
+     }
+    ]
+   }
+  },
+  "13": {
+   "ms": 14590,
+   "inTok": 1741,
+   "outTok": 303,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "NISAR mission is one of the landmark effort of ISRO along with collaboration of others for space exploration and scientific research."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       450,
+       90,
+       845,
+       815
+      ],
+      "kind": "mindmap",
+      "caption": "Mind map showing how NISAR exemplifies international cooperation",
+      "labels": [
+       "Exemplify international cooperation & scientific research",
+       "collaboration of various space agency (NASA & ISRO)",
+       "sharing best practices",
+       "carrying payloads of other from multiple countries & institutions",
+       "e.g. NASA",
+       "High definition camera for ground monitoring"
+      ],
+      "mermaid": "graph LR\nA[Exemplify international cooperation & scientific research] --> B[collaboration of various space agency (NASA & ISRO)]\nA --> C[sharing best practices]\nA --> D[carrying payloads of other from multiple countries & institutions]\nD --> E[e.g. NASA]\nA --> F[High definition camera for ground monitoring]",
+      "file": {
+       "key": "f/1bda61808946814475f4.png",
+       "w": 677,
+       "h": 527,
+       "bytes": 16824
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 14827,
+   "inTok": 1726,
+   "outTok": 390,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Hence, NISAR is very much crucial in tackling menace of climate change along with sustainable forest development."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       85,
+       115,
+       715,
+       845
+      ],
+      "kind": "mindmap",
+      "caption": "Mind map showing the role of NISAR in climate change monitoring and natural hazard management",
+      "labels": [
+       "Helpful in climate change monitoring and natural hazard management",
+       "Geospatial mapping",
+       "Helpful in heat zonation of earth",
+       "Monitoring forest coverage of earth with high definition",
+       "Help in fighting forest fire",
+       "Help in knowing extent of impact of climate change",
+       "Cover upto high latitude with quick time period",
+       "Help in climate monitoring through remote sensing"
+      ],
+      "mermaid": "graph TD\n  A[Helpful in climate change monitoring and natural hazard management] --> B[Geospatial mapping]\n  B --> B1[Helpful in heat zonation of earth]\n  A --> C[Monitoring forest coverage of earth with high definition]\n  C --> C1[Help in fighting forest fire]\n  A --> D[Help in knowing extent of impact of climate change]\n  A --> E[Cover upto high latitude with quick time period]\n  A --> F[Help in climate monitoring through remote sensing]",
+      "file": {
+       "key": "f/b99f7f20074270b2d70b.png",
+       "w": 682,
+       "h": 829,
+       "bytes": 29482
+      }
+     }
+    ]
+   }
+  },
+  "15": {
+   "ms": 15846,
+   "inTok": 1729,
+   "outTok": 197,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Nuclear technology takes into account strong nuclear force among subatomic particles as its working principle."
+       },
+       {
+        "k": "para",
+        "text": "Nuclear technology is essential in enhancing food security and agricultural sustainability -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Providing electricity needed in farms for irrigation through nuclear energy\n\\u21b3 More reliable (since not affected by weather)\n\\u21b3 less polluting",
+         "__Radiation of foods__\n\\u21b3 To increase its self life by destroying microbes"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 18714,
+   "inTok": 1713,
+   "outTok": 168,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "In packaging of processed foods to increase its authenticity.",
+         "3) In powering cold storage and godowns through nuclear power.",
+         "4) Nutritional fortification of grains through radiation for balanced diet."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence, nuclear technology can be next big thing in enhancing food security and agricultural sustainability. But the proble of accessibility and inclusivity should be given due respect."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 16658,
+   "inTok": 1744,
+   "outTok": 328,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recent forest fire in Uttarakhand and its devastating impact shows the increasing menace of forest fires in India."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       473,
+       96,
+       908,
+       836
+      ],
+      "kind": "mindmap",
+      "caption": "Causes of forest fire",
+      "labels": [
+       "causes of forest fire",
+       "climate change",
+       "increased temperature by ~1.4\\u00b0C above pre-industrial level",
+       "increased instance of prolonged dryness adding to the vulnerability",
+       "inflammable materials in leaf of some trees",
+       "Anthropogenic",
+       "Increased human activities in forest"
+      ],
+      "mermaid": "graph TD\n    A[causes of forest fire] --> B[climate change]\n    B --> B1[increased temperature by ~1.4\\u00b0C above pre-industrial level]\n    B --> B2[increased instance of prolonged dryness adding to the vulnerability]\n    A --> C[inflammable materials in leaf of some trees]\n    A --> D[Anthropogenic]\n    D --> D1[Increased human activities in forest]",
+      "file": {
+       "key": "f/5f090b44a558f415d35f.png",
+       "w": 691,
+       "h": 578,
+       "bytes": 18481
+      }
+     }
+    ]
+   }
+  },
+  "18": {
+   "ms": 18887,
+   "inTok": 1728,
+   "outTok": 476,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Jhoom cultivation"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "less anthropogenic contact",
+         "maintain its serenity",
+         "National Action on Forest Fire (NAFP)",
+         "__New Forest Policy__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, forest fire menace should be dealt with to save lung of earth."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       165,
+       115,
+       625,
+       825
+      ],
+      "kind": "mindmap",
+      "caption": "Impact of forest fire and measures to lessen forest fire",
+      "labels": [
+       "Impact of forest fire",
+       "Severe loss of biodiversity",
+       "loss of extant species in __Terrai__ due to forest fire",
+       "Increasing carbon load in environment",
+       "Decreasing carbon sink",
+       "Huge operation cost along with chance of spreading in local area",
+       "loss of life and limb",
+       "24% of India's forest area vulnerable to forest fire",
+       "Measures to lessen forest fire"
+      ],
+      "mermaid": "graph LR\n  A[Impact of forest fire] --> B[Severe loss of biodiversity]\n  B --> C[loss of extant species in Terrai due to forest fire]\n  A --> D[Increasing carbon load in environment]\n  A --> E[Decreasing carbon sink]\n  A --> F[Huge operation cost along with chance of spreading in local area]\n  F --> G[loss of life and limb]\n  A --> H[24% of India's forest area vulnerable to forest fire]\n  I[Measures to lessen forest fire] --> J[less anthropogenic contact]\n  J --> K[maintain its serenity]\n  I --> L[National Action on Forest Fire (NAFP)]\n  I --> M[New Forest Policy]",
+      "file": {
+       "key": "f/8cf6479c1ae8c1a77a51.png",
+       "w": 664,
+       "h": 610,
+       "bytes": 20214
+      }
+     }
+    ]
+   }
+  },
+  "19": {
+   "ms": 16522,
+   "inTok": 1741,
+   "outTok": 367,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Increasing violence in Jammu and Kashmir is concern to nation security alongwith its sovereignty."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       375,
+       97,
+       815,
+       835
+      ],
+      "kind": "mindmap",
+      "caption": "Reasons for increasing violence in J&K",
+      "labels": [
+       "Reasons for increasing violence",
+       "Poor development of J&K",
+       "Relative deprivation of youth (1 in every 3 unemployed people are youth (ILO Report) 15-29 years",
+       "frequent shutdown of internet raging people",
+       "India -> shutdown capital of world",
+       "Alienation from national mainstream",
+       "No election since 2019",
+       "After scrapping of A-370"
+      ],
+      "mermaid": "graph LR\nA[Reasons for increasing violence] --> B[Poor development of J&K]\nB --> B1[Relative deprivation of youth (1 in every 3 unemployed people are youth (ILO Report) 15-29 years]\nA --> C[frequent shutdown of internet raging people]\nC --> C1[India -> shutdown capital of world]\nA --> D[Alienation from national mainstream]\nA --> E[No election since 2019]\nE --> E1[After scrapping of A-370]",
+      "file": {
+       "key": "f/70b5c590a39f241e9066.png",
+       "w": 689,
+       "h": 584,
+       "bytes": 20794
+      }
+     }
+    ]
+   }
+  },
+  "20": {
+   "ms": 15999,
+   "inTok": 1723,
+   "outTok": 458,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "sponsor of terrorism by Pakistan",
+         "Infiltration from PoK",
+         "Misuse of social media to spread misinformation among Kashmiri to take up arms."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Maintain democratic channel in J&K as soon as possible",
+         "SC gives September 2024 as deadline for state election in J&K",
+         "Education of Kashmiris along with ensuring its local need.",
+         "Democratic negation with people of Ladakh & Kargil of their need.",
+         "__content moderation__ of social media.",
+         "Use of force when needed as last resort"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence, peace & prosperity of J&K must be ensured to prevents its __ripple effect__ in whole India."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       322,
+       115,
+       815,
+       775
+      ],
+      "kind": "mindmap",
+      "caption": "Strategies to counter terror in J&K",
+      "labels": [
+       "strategies to counter"
+      ],
+      "mermaid": "graph LR\n  A[strategies to counter] --> B[Maintain democratic channel in J&K as soon as possible]\n  B --> C[SC gives September 2024 as deadline for state election in J&K]\n  A --> D[Education of Kashmiris along with ensuring its local need.]\n  A --> E[Democratic negation with people of Ladakh & Kargil of their need.]\n  A --> F[content moderation of social media.]\n  A --> G[Use of force when needed as last resort]",
+      "file": {
+       "key": "f/49f4891b2114a9f07186.png",
+       "w": 618,
+       "h": 653,
+       "bytes": 21855
+      }
+     }
+    ]
+   }
+  },
+  "21": {
+   "ms": 16374,
+   "inTok": 1734,
+   "outTok": 338,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "cyber slavery refers to dependence on other entities for carrying cyber activities."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       345,
+       125,
+       775,
+       820
+      ],
+      "kind": "flowchart",
+      "caption": "Causes of cyber slavery",
+      "labels": [
+       "Cause of cyber slavery",
+       "Huge internet penetration",
+       "40% of men & 26% women has access to internet",
+       "10 million month on mont increase",
+       "Reliance offshore storing of Indian cyber data by MNCs (90% of data)",
+       "Poor cyber education",
+       "Use by terror group to fund their activities"
+      ],
+      "mermaid": "graph TD\n  A[Cause of cyber slavery] --> B[Huge internet penetration]\n  B --> B1[40% of men & 26% women has access to internet]\n  B --> B2[10 million month on mont increase]\n  A --> C[Reliance offshore storing of Indian cyber data by MNCs (90% of data)]\n  A --> D[Poor cyber education]\n  A --> E[Use by terror group to fund their activities]",
+      "file": {
+       "key": "f/49e660b223432de8ca5d.png",
+       "w": 650,
+       "h": 571,
+       "bytes": 18018
+      }
+     }
+    ]
+   }
+  },
+  "22": {
+   "ms": 15273,
+   "inTok": 1721,
+   "outTok": 456,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Increased money laundering \\u21b3 fund terror activities",
+         "Moral corruption of youth \\u21b3 Led to their exploitation by fundamentalist denting internal security Eg \\u2192 300 Kerala youth inspired by ISIS",
+         "75% of cyber fraud are financial \\u21b3 endanger critical infrastructure like banking"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Cyber education of youth",
+         "Operationalization of __NATGRID__.",
+         "Strengthening NCIPC, CERT-In etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence India should work on line of __National cyber security strategy 2020__ to overcome cyber slavery"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       105,
+       125,
+       375,
+       285
+      ],
+      "kind": "mindmap",
+      "caption": "Impacts of cyber slavery on internal security",
+      "labels": [
+       "Increased money laundering",
+       "fund terror activities",
+       "Moral corruption of youth",
+       "Led to their exploitation by fundamentalist denting internal security",
+       "300 Kerala youth inspired by ISIS",
+       "75% of cyber fraud are financial",
+       "endanger critical infrastructure like banking"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/922e7a92fdd884c6aa74.png",
+       "w": 164,
+       "h": 365,
+       "bytes": 3311
+      }
+     },
+     {
+      "box": [
+       615,
+       130,
+       765,
+       285
+      ],
+      "kind": "mindmap",
+      "caption": "Way Forward",
+      "labels": [
+       "Cyber education of youth",
+       "Operationalization of NATGRID",
+       "Strengthening NCIPC, CERT-In etc."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/80ec7e4189aae163c3aa.png",
+       "w": 159,
+       "h": 211,
+       "bytes": 2388
+      }
+     }
+    ]
+   }
+  },
+  "23": {
+   "ms": 136143,
+   "inTok": 1751,
+   "outTok": 327,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In amidst of Balance of Payment Crisis of 1991, liberalization in economy was adopted to do away with the problems of protectionism."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "More freedom to private sector",
+         "Bring competitiveness increasing efficiency (overcame Hindu Rate of Growth ~4%)",
+         "Better management techniques",
+         "Increased production hence export",
+         "Increased foreign Direct Investment",
+         "Do away with __License Permit Raj__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       420,
+       90,
+       860,
+       400
+      ],
+      "kind": "diagram",
+      "caption": "Flowchart showing the impact of 1991 liberalization policies",
+      "labels": [
+       "Liberalization policies of 1991 enhanced economic dynamism"
+      ],
+      "mermaid": "graph LR\nA[Liberalization policies of 1991 enhanced economic dynamism] --> B[More freedom to private sector]\nA --> C[Increased foreign Direct Investment]\nA --> D[Do away with License Permit Raj]",
+      "file": {
+       "key": "f/a7d6fe4a8b49a190f74e.png",
+       "w": 300,
+       "h": 584,
+       "bytes": 6998
+      }
+     }
+    ]
+   }
+  },
+  "24": {
+   "ms": 132446,
+   "inTok": 1736,
+   "outTok": 210,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "→ streamlined obtaining of license",
+         "But in the current scenario of geopolitics and domestic Reform 2.0 is needed because of -",
+         "1) Growth without employment 3.1% in 2023-24 (PLFS) (quite high)",
+         "2) stagnation of manufacturing sector ↳ contribute only __17%__ to GDP (more than 25% in china)",
+         "3) Rising protectionism in world economy ↳ China-USA trade war",
+         "4) Industrial Revolution 4.0 ↳ focus on semiconductor needed"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 130384,
+   "inTok": 1736,
+   "outTok": 390,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "5) Need of Gender inclusivity",
+         "↳ women represents only 29% in STEM jobs"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Hence need is to reform manufacturing sector with special focus on MSME while keeping progress of service sector intact."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       235,
+       95,
+       605,
+       765
+      ],
+      "kind": "mindmap",
+      "caption": "Policies adopted for Reform 2.0",
+      "labels": [
+       "Policies adopted for Reform 2.0",
+       "Make in India 2.0",
+       "↳ to make manufacturing contribute to 25-L",
+       "Production linked incentives",
+       "National logistic policy",
+       "↳ To lessen cost of logistic from 8-10% GDP",
+       "PM Gati shakti",
+       "(overarching scheme and monitoring for National Infrastructure Pipeline, NLP)"
+      ],
+      "mermaid": "graph LR\nA[Policies adopted for Reform 2.0] --> B[Make in India 2.0]\nB --> B1[↳ to make manufacturing contribute to 25-L]\nA --> C[Production linked incentives]\nA --> D[National logistic policy]\nD --> D1[↳ To lessen cost of logistic from 8-10% GDP]\nA --> E[PM Gati shakti]\nE --> E1[(overarching scheme and monitoring for National Infrastructure Pipeline, NLP)]",
+      "file": {
+       "key": "f/96c54cf680a2499f16aa.png",
+       "w": 627,
+       "h": 494,
+       "bytes": 13634
+      }
+     }
+    ]
+   }
+  },
+  "26": {
+   "ms": 162622,
+   "inTok": 1748,
+   "outTok": 294,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Infrastructure is referred to as societal, on public and private organizations, buildings, institutions etc which contribute to development in people making their life better."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       485,
+       100,
+       875,
+       835
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing infrastructure development needs for economic transformation",
+      "labels": [
+       "Infrastructure development needed for economic transformation",
+       "Need of bet more highways for logistics",
+       "currently highways consist only 20% of total road but carry 40% of traffic load",
+       "Need to increase freight through train"
+      ],
+      "mermaid": "graph TD\n    A[Infrastructure development needed for economic transformation] --> B[Need of bet more highways for logistics]\n    B --> C[currently highways consist only 20% of total road but carry 40% of traffic load]\n    A --> D[Need to increase freight through train]",
+      "file": {
+       "key": "f/523e50ff379eacfd2ccd.png",
+       "w": 686,
+       "h": 520,
+       "bytes": 14771
+      }
+     }
+    ]
+   }
+  },
+  "27": {
+   "ms": 1986,
+   "inTok": 1722,
+   "outTok": 233,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "currently only 27%. (target is 45%.)",
+         "Better and robust institution like __SEBI__ for smooth capital market functioning."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "But infrastructure is very much important for sustainable development as well as societal well-being."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Need of __hospital__ in rural area for better quality healthcare (SDG 3)\n↳ Currently urban area has 73% of the hospital",
+         "Need of __educational centre__ in rural area.\n↳ __ASER__ report shows 25% of standard VIII students cannot read std II books."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 4412,
+   "inTok": 1722,
+   "outTok": 204,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "strengthening of and institutionali-sation of ASHA to achieve holistic nutrition among people",
+         "__strong public institution like municipal corporation__ \n\\u21b3 current drowning of 3 students in Delhi coaching centre showcase the need.",
+         "Besides law & enforcing institutions need to be effective and efficient to protect vulnerables."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence, inclusive infrastructure is needed as per __SDG 9__ so that beside catering economic development of nation, it also lead to sustainable well being"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 11521,
+   "inTok": 1742,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Aquaculture refers to growing an overarding term for fisheries and other products obtained from inland water as well as sea."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "COD Liver oil __one of the best source of Vitamin D__ which is absent in most of the food",
+         "fish provides necessary protein for balanced died."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       133,
+       835,
+       645
+      ],
+      "kind": "diagram",
+      "caption": "Mind map showing significance of aquaculture",
+      "labels": [
+       "Nutrition Security",
+       "significance of aquaculture"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/dae36469b49941306464.png",
+       "w": 483,
+       "h": 481,
+       "bytes": 11272
+      }
+     }
+    ]
+   }
+  },
+  "30": {
+   "ms": 12204,
+   "inTok": 1727,
+   "outTok": 251,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3) staple diet in coastal area like West Bengal and Andhra Pradesh. (essential for SDG 1)."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Livelihood Generation"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Provides livelihood to a large number of coastal people\nEg __Sunderban__ tribal people engaged in shrimp cultivation",
+         "2) state like __Bihar__ encouraging people to take into fisheries through incentives (₹ 1 Lakh/pond) hence providing livelihood"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Economic"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) India is __3rd largest__ producer of fisheries\n↳ __2nd largest__ freshwater producer\n↳ __2nd largest__ exporter"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 12274,
+   "inTok": 1727,
+   "outTok": 319,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "2) In last 9 years production of fisheries have __doubled__ hence multiplying economy."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Hence, with its large shoreline wit and better policy India is posed to become leader in aquaculture."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       265,
+       115,
+       735,
+       835
+      ],
+      "kind": "flowchart",
+      "caption": "Measures taken by the government to promote aquaculture",
+      "labels": [
+       "Blue Economy (Chennai Declaration)",
+       "For sustainable aquaculture",
+       "Measures taken by Government to promote aquaculture",
+       "MISHTI programme for better, efficient and sustainable shrimp cultivation",
+       "Besides, inland fisheries along with fowl cultivation are being promoted"
+      ],
+      "mermaid": "graph TD\n    A[Blue Economy (Chennai Declaration)] --> B[For sustainable aquaculture]\n    C[Measures taken by Government to promote aquaculture] --> D[MISHTI programme for better, efficient and sustainable shrimp cultivation]\n    C --> E[Besides, inland fisheries along with fowl cultivation are being promoted]",
+      "file": {
+       "key": "f/a0a6b1b30d524128abd3.png",
+       "w": 672,
+       "h": 623,
+       "bytes": 25230
+      }
+     }
+    ]
+   }
+  },
+  "32": {
+   "ms": 9449,
+   "inTok": 1745,
+   "outTok": 251,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Minimum Support Price is announced for certain crops before the season to promote farmers in cultivating those crop by giving certainty of income generation."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "led to one of the reason of increasing inflation\n↳ as MSP sets lower limit for market indirectly Increasing MSP causing inflation.",
+         "skewed market availability as MSP is robust only in certain states"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       468,
+       95,
+       875,
+       703
+      ],
+      "kind": "diagram",
+      "caption": "A diagram showing challenges of MSP including market distortions",
+      "labels": [
+       "Market Distortions",
+       "challenges of MSP"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/8ea0b0da8121639b7cd9.png",
+       "w": 571,
+       "h": 542,
+       "bytes": 15720
+      }
+     }
+    ]
+   }
+  },
+  "33": {
+   "ms": 12996,
+   "inTok": 1728,
+   "outTok": 348,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "like Punjab, Haryana, Western UP etc."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "3) __Scarcity of pulses and oil__ as MSP focuses mainly on wheat and rice.",
+         "4) Labelled under __Amber box__ as market distorting by WTO.",
+         "5) Burden on Govt. (increase fiscal deficit 2-3% subsidy in agriculture)"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Monoculture",
+         "→ Hampers biodiversity",
+         "→ Increase chance of crop failure due to pest attack.",
+         "2) Loss of biodiversity",
+         "→ clearing of forests in Western UP",
+         "3) __Groundwater table__ shrinking.",
+         "→ 1 litre of rice takes 5000 litre of water",
+         "4) Overuse of pesticides & fertilizers"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       375,
+       195,
+       425,
+       405
+      ],
+      "kind": "other",
+      "caption": "Ecological stress",
+      "labels": [
+       "Ecological stress"
+      ],
+      "mermaid": null,
+      "file": null
+     }
+    ]
+   }
+  },
+  "34": {
+   "ms": 12750,
+   "inTok": 1728,
+   "outTok": 369,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Algal bloom, eutrophication etc.",
+         {
+          "k": "figure",
+          "fig": 0
+         },
+         "In long term MSP needs to scrap off by ensuring better infrastructure (eg cold storage, robust PACS)",
+         "establishing food processing units (sunrise sector)",
+         "Allowing private players",
+         "Hence an __EVERGREEN REVOLUTION__ is needed which will be a rainbow reformation of agriculture"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       195,
+       112,
+       785,
+       765
+      ],
+      "kind": "mindmap",
+      "caption": "Reforms needed in MSP to make it more inclusive and efficient",
+      "labels": [
+       "Reforms needed in MSP to make it more inclusive and efficient",
+       "In Expanding MSP to pulses and oil",
+       "MSP as per state (targeted MSP)",
+       "Eg MSP for millets in UP, Rajasthan besides lowering for rice"
+      ],
+      "mermaid": "graph LR\n    A[Reforms needed in MSP to make it more inclusive and efficient] --> B[In Expanding MSP to pulses and oil]\n    A --> C[MSP as per state (targeted MSP)]\n    C --> D[Eg MSP for millets in UP, Rajasthan besides lowering for rice]",
+      "file": {
+       "key": "f/38d8c95dde0513668197.png",
+       "w": 612,
+       "h": 777,
+       "bytes": 23492
+      }
+     }
+    ]
+   }
+  },
+  "35": {
+   "ms": 12397,
+   "inTok": 1739,
+   "outTok": 233,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Biotechnology is one of the greatest achievement of modern science which deal with at genetic level of plants, animals, etc. to satisfy current human needs."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       435,
+       93,
+       885,
+       735
+      ],
+      "kind": "diagram",
+      "caption": "Potential of Biotechnology for sustainable food production",
+      "labels": [
+       "Potential of Biotechnology",
+       "Achieving sustainable food production",
+       "1) Increasing food production",
+       "eg → DMH Mustard",
+       "2) Making crop resistant to pest",
+       "eg → Bt cotton from bollworm.",
+       "3) Nutritional fortification for balanced diet"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f13f77c0a37c388b96b1.png",
+       "w": 602,
+       "h": 597,
+       "bytes": 16417
+      }
+     }
+    ]
+   }
+  },
+  "36": {
+   "ms": 27898,
+   "inTok": 1721,
+   "outTok": 252,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Eg Golden rice",
+         "4) Better quality food",
+         "Eg Bt-Brinjal (with smaller seeds)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Efficient Waste management"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Bioremediation (remedy oil spill)",
+         "Eg Oilzapper",
+         "2) Bioplastic to limit plastic use with help of __genetically modified entities__",
+         "3) Use of __Bioalgae__ for environmental sustainability"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Advancements in Human Health"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Xenotransplantation__",
+         "Eg Genetically [?modified] transplantation of Pig's kidney"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 19307,
+   "inTok": 1721,
+   "outTok": 345,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "2) Use of UV rays etc for food packaging.",
+         "3) __Genetic engineering__ to deal with disease like __thalassemia__",
+         "4) __Genetic screening__ to identify __Turners syndrome__, __Downs syndrome__",
+         "5) __CRISPR CAS 9__ technology has currently revolutionized medicine,"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Hence, challenges of biotechnology should be addressed properly to open its possibility in all glory impacting human life for the betterment."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       88,
+       775,
+       840
+      ],
+      "kind": "mindmap",
+      "caption": "Challenges of biotechnology",
+      "labels": [
+       "challenges",
+       "Side effect on environment and human unknown",
+       "Unethical genetic engineering",
+       "Super Baby in china",
+       "Risk of privacy, accessibility & inclusivity"
+      ],
+      "mermaid": "graph TD\nchallenges --> A[Side effect on environment and human unknown]\nchallenges --> B[Unethical genetic engineering]\nB --> C[Super Baby in china]\nchallenges --> D[Risk of privacy, accessibility & inclusivity]",
+      "file": {
+       "key": "f/f4d462e37f96280d3010.png",
+       "w": 702,
+       "h": 404,
+       "bytes": 11620
+      }
+     }
+    ]
+   }
+  },
+  "38": {
+   "ms": 17685,
+   "inTok": 1743,
+   "outTok": 342,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "At current pace of climate action, atmosphere is supposed to warm by more than 2\\u00b0c above pre-industrial level surpassing its target of limitin to 1.5\\u00b0c"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       110,
+       885,
+       805
+      ],
+      "kind": "flowchart",
+      "caption": "Impact of climate change on ecosystem",
+      "labels": [
+       "Accelerate warm up the atmosphere",
+       "At current 1.4\\u00b0 above pre industrial level",
+       "Increased melting of ice",
+       "Receeding of glacial lines",
+       "Expansion of ocean water",
+       "problem to SIDS"
+      ],
+      "mermaid": "graph TD\n  A[Impact of climate change on ecosystem] --> B[Accelerate warm up the atmosphere]\n  B --> C[At current 1.4\\u00b0 above pre industrial level]\n  A --> D[Increased melting of ice]\n  A --> E[Receeding of glacial lines]\n  A --> F[Expansion of ocean water]\n  F --> G[problem to SIDS]",
+      "file": {
+       "key": "f/6fbac5fabbe148c407ae.png",
+       "w": 650,
+       "h": 546,
+       "bytes": 14323
+      }
+     }
+    ]
+   }
+  },
+  "39": {
+   "ms": 16877,
+   "inTok": 1724,
+   "outTok": 268,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "This has cascading effects on -"
+       },
+       {
+        "k": "heading",
+        "text": "Biodiversity"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Increased incident of forest fire e.g Australian forest fire",
+         "extinction of species which could not bring bear heat",
+         "Endangering of polar bears, penguin etc.",
+         "Endangering migratory birds."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Ecosystem services and human livelihoods"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Loss of forests \n\\u21b3 Tribal people facing livelihood problem in scarcity of MFP",
+         "Increased cost on infrastructure \n\\u21b3 due to its destruction by climate extremitis \n\\u21b3 for mitigation. Account for 10% of Global GDP",
+         "Extreme heat vulnerabilities"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 14297,
+   "inTok": 1724,
+   "outTok": 263,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Eg 10000 Indians died from 2000 AD due to extreme heat."
+       },
+       {
+        "k": "para",
+        "text": "Hence there is need of an integrated approach to conservation and climate adaptation -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Adhering to NDCs of each country (to prevent temp rise more than 1.5\\u00b0c)",
+         "shift from __realism__ to collaboration and mutual trust is needed",
+         "Implementation of Loss & Damage fund for adaptation & mitigation (COP 28).",
+         "Acknowledging historical responsibility & CBDR by developed nation"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence, there is need for climate action in accordance with __SDG 12__. India's __LiFE__ is a case in point."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 21198,
+   "inTok": 1755,
+   "outTok": 340,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Urban areas in India currently hold 36% of its population."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "But urban areas are increasingly experiencing nati-"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       275,
+       95,
+       785,
+       835
+      ],
+      "kind": "flowchart",
+      "caption": "Importance of urban areas",
+      "labels": [
+       "Urban area as cradle of civilization and growth enging",
+       "contribute to more than 65% of GDP despite being 36% of population",
+       "Major embassies and consulates located here",
+       "Account for 73% of healthcare facilities",
+       "Expected to grow by 53% of population by 2047"
+      ],
+      "mermaid": "graph TD\nA[Urban area as cradle of civilization and growth enging] --> B[contribute to more than 65% of GDP despite being 36% of population]\nA --> C[Major embassies and consulates located here]\nA --> D[Account for 73% of healthcare facilities]\nD --> E[Expected to grow by 53% of population by 2047]",
+      "file": {
+       "key": "f/71a8bf56deabd0336969.png",
+       "w": 691,
+       "h": 675,
+       "bytes": 20614
+      }
+     }
+    ]
+   }
+  },
+  "42": {
+   "ms": 50756,
+   "inTok": 1735,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "natural and man made disasters -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Heating up of urban areas__\nDue to __urban heat effect__ of high rise building making them __heat island__",
+         "sudden __torrential rainfall__ in urban area leading to __sewage problem__",
+         "Encroachment of wetlands causing __urban flood__\nEg Yamuna plain in Delhi,\n__Vembanad__ in Bangalore",
+         "Pressure on infrastructure\nEg → __Morbi Bridge collapse__",
+         "Increasing fire incidents due to unsustainable buildings\nEg → __Rajkot Gaming zone crisis__",
+         "__Ghettoisation__\n17% slum households increased"
+        ]
+       }
+      ],
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 19530,
+   "inTok": 1735,
+   "outTok": 320,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "health hazards"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Hence India should work on line of SDG 11 for __sustainable cities and communities__."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       135,
+       118,
+       665,
+       835
+      ],
+      "kind": "mindmap",
+      "caption": "Mitigation and Management Strategy for urban disasters",
+      "labels": [
+       "Mitigation and Management Strategy",
+       "Sustainable building practices",
+       "Rejuvenation of wetland is of utmost importance",
+       "AMRUT by government of India for rejuvenation of cities",
+       "Smart city planning eg Madurai",
+       "Rainwater harvesting to address shortage of water"
+      ],
+      "mermaid": "graph LR\n  A[Mitigation and Management Strategy] --> B[Sustainable building practices]\n  A --> C[Rejuvenation of wetland is of utmost importance]\n  A --> D[AMRUT by government of India for rejuvenation of cities]\n  A --> E[Smart city planning eg Madurai]\n  A --> F[Rainwater harvesting to address shortage of water]",
+      "file": {
+       "key": "f/fd22cf3fcb97c6cd3fab.png",
+       "w": 670,
+       "h": 700,
+       "bytes": 23333
+      }
+     }
+    ]
+   }
+  },
+  "44": {
+   "ms": 13306,
+   "inTok": 1756,
+   "outTok": 299,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India's disaster management framework gets revolutionized with its adaptation of Sendai Framework on Disaster Risk Reduction along with mitigation and adaptation."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       420,
+       115,
+       875,
+       870
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing progress of India's disaster management framework in 21st century",
+      "labels": [
+       "NDMA Act",
+       "Establishment of National Disaster Management Authority to monitor and coordinate disaster risk reduction",
+       "progress of India's disaster management framework in 21st century",
+       "NIDMS as research body to work on reducing disasters"
+      ],
+      "mermaid": "graph TD\nA[progress of India's disaster management framework in 21st century] --> B[NDMA Act]\nB --> C[Establishment of National Disaster Management Authority to monitor and coordinate disaster risk reduction]\nA --> D[NIDMS as research body to work on reducing disasters]",
+      "file": {
+       "key": "f/bbce31f4293d67d360f8.png",
+       "w": 705,
+       "h": 604,
+       "bytes": 19255
+      }
+     }
+    ]
+   }
+  },
+  "45": {
+   "ms": 8895,
+   "inTok": 1731,
+   "outTok": 195,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "various paramilitary forces to address disaster\nEg Indian Navy (played important role in Vaccine Maitri)",
+         "Geological mapping and zonation as per disaster\nEg 1) GLOF making vulnerability in Himalayan mountain area\n2) Earthquake zonation into 5 zones\n3) Landslide zonation\n→ Himalaya and Western Ghat\n4) forest fire zonation",
+         "IMD playing significant role in disaster management",
+         "Use of remote sensing satellite, drone & AI for metrology and climate predicability."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 16542,
+   "inTok": 1731,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Yet there are challenges in timely response and effective coordination"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "still most of disaster management works are post disaster rather than precautionary",
+         "Poor coordination between state and centre",
+         "Besides proper mapping of glaciers, are not done which exacerbate aftermath of GLOF eg → Chungthang Dam crisis.",
+         "Late arrival of central forces eg → __Waynad landslide__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence in recent time of climate change disaster are increasing to all time high. Therefore it is essential for centre & state to work together for better disaster management."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 15806,
+   "inTok": 1750,
+   "outTok": 260,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Organized crime refers to systematically commitment of crime by a group of more than two people while terrorism refers to attack on state or its people by non state actors causing life along with infrastructural harms."
+       },
+       {
+        "k": "heading",
+        "text": "Symbiotic relationship between organized crime and terrorism aggravating internal security concerns"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Blackhole syndrome",
+         "Underground mafia taking over leadership of a state eg -> Mexico"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       855,
+       444,
+       898,
+       556
+      ],
+      "kind": "flowchart",
+      "caption": "Example of blackhole syndrome",
+      "labels": [
+       "Mexico"
+      ],
+      "mermaid": "graph TD\n  A[Underground mafia] --> B[taking over leadership of a state] --> C[Mexico]",
+      "file": null
+     }
+    ]
+   }
+  },
+  "48": {
+   "ms": 27025,
+   "inTok": 1727,
+   "outTok": 202,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "2) __Rise of Narco state__\nfunding terrorism through\nbusiness of narcotics\nEg → Afghanistan ..",
+         "3) Fund from organized crime\nlike __trafficking__ funding\nterrorism activities",
+         "4) Organized crime by __Golden\nTriangle__ and __Golden Crescent__\nincreasing terror activities in\nborder area. &\nEg → Manipur instability.",
+         "5) Person of organized crime\n__provides__ safe route to\nterrorist.",
+         "Hence they are symbiotic\nin operation."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 14222,
+   "inTok": 1727,
+   "outTok": 424,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "The symbiotism between them act at global level, hence all countries should come together to build a peaceful world."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       105,
+       115,
+       775,
+       835
+      ],
+      "kind": "mindmap",
+      "caption": "Initiatives taken by Government to address the linkage between organized crime and terrorism",
+      "labels": [
+       "fencing of borders",
+       "eg 95% of 856 km India-Bangladesh border in Tripura fenced",
+       "Initiatives taken by Government",
+       "Modernization of army personnel & police force",
+       "eg use of drone",
+       "Strengthening institution like NATGRID, NCIIC, etc.",
+       "Breaking syndicates and rehabilitation of youth (to lessen increasing addiction)",
+       "Collaboration with other countries for better detection & enforcement",
+       "eg INTERPOL"
+      ],
+      "mermaid": "graph TD\n    A[Initiatives taken by Government] --> B[fencing of borders]\n    B --> B1[eg 95% of 856 km India-Bangladesh border in Tripura fenced]\n    A --> C[Modernization of army personnel & police force]\n    C --> C1[eg use of drone]\n    A --> D[Strengthening institution like NATGRID, NCIIC, etc.]\n    A --> E[Breaking syndicates and rehabilitation of youth (to lessen increasing addiction)]\n    A --> F[Collaboration with other countries for better detection & enforcement]\n    F --> F1[eg INTERPOL]",
+      "file": {
+       "key": "f/2b6bbb1c54453fac07ef.png",
+       "w": 672,
+       "h": 880,
+       "bytes": 28149
+      }
+     }
+    ]
+   }
+  },
+  "50": {
+   "ms": 13051,
+   "inTok": 1751,
+   "outTok": 271,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Insecurity or less security at border area has exacerbated Manipur crisis."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) More deployment of BSF, ITBP, etc. for better security",
+         "2) Employment of __state police__ as __second line of defence__",
+         "3) Modernizing security personnels e.g. Use of drone, AI",
+         "4) Increase fencing of border e.g. Initiative taken by GoI"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       100,
+       750,
+       850
+      ],
+      "kind": "diagram",
+      "caption": "A diagram showing the need for security in border areas",
+      "labels": [
+       "Need in border area",
+       "strengthening security apparatus"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/80b03c2cd40335252727.png",
+       "w": 700,
+       "h": 507,
+       "bytes": 15617
+      }
+     }
+    ]
+   }
+  },
+  "51": {
+   "ms": 7203,
+   "inTok": 1725,
+   "outTok": 243,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Fencing border\nEg) 95% of Tripura - Bangladesh border fenced",
+         "stalling FMR with Myammar to curb Manipur situation.",
+         "Amendment of FRA 2006\nNo EIA in 100 km region of border for security infrastructure"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Forging Developmental partnership"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Border Development programme\n↳ ensure robust connectivity",
+         "Economic development to lessen alienation of local for relative deprivation\nEg → focussing on MSME (bamboo products)",
+         "__Maitri Setu__\nb/w India and Bangladesh."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 8701,
+   "inTok": 1725,
+   "outTok": 209,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Bongaibeel Bridge between Arunachal and Assam foster interregional cooperation",
+         "5) UDAN 4.0 focusing on North East region to lessen alienation from mainstream",
+         "6) Besides giving autonomy to local to preserve their cultural heritage along with economic developmnt Eg Bodo Autonomus Area (curbed Bodo militancy)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence As __Robert Mcnamara__ has said \"Development is security. Security is development\", India should ensure development of NE region for a its integrity -"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 42357,
+   "inTok": 1725,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 13757,
+   "inTok": 1725,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

@@ -1,0 +1,2462 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "2ris74kk2i",
+ "pages": {
+  "3": {
+   "ms": 2059,
+   "inTok": 1708,
+   "outTok": 206,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Industrial revolution (IR) refers to the social, technological and economic changes that took place in the 18th century to present day."
+       },
+       {
+        "k": "heading",
+        "text": "Democracy and rule of law making Britain epicenter of (IR) :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Promoted free capitalism ie laissez faire thus rapid industrialization.",
+         "Rule of law ensured stability in society and certainity, thus promoted ease of doing business",
+         "Democracy works on the will of people, therefore worked as people desired → promotion of Industrialization."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 7133,
+   "inTok": 1733,
+   "outTok": 179,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Democracy helped Britain take up reforms\\neg __Enclosure acts__ → agricultural unification",
+         "5) lead to unification of markets and creation of single custome union unlike Italy → faster movement of goods.",
+         "6) Helped subordinate Foreign policy to economic goals → Merchantilism and Imperialism → Raw materials and markets."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, coal Iron reserves and technological advancements along with democracy were the responsible factors"
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 11613,
+   "inTok": 1733,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Peasant movements in 19th and 20th centuries sought to ameliorate the condition of the poor peasants oppresed by zamindars and looted by moneylenders. \\neg Indigo Revolt."
+       },
+       {
+        "k": "heading",
+        "text": "Similarities"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Focus on inmediate goals of exploitation by moneylenders and zamindars.",
+         "Sought to restore the earlier practises \\u2192 backward looking.",
+         "There was no effective coordination among various movements",
+         "Mostly leaderless with large scale peasant participation."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 20827,
+   "inTok": 1733,
+   "outTok": 273,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "5) Didn't seek to end British rule."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Differences :"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "19th century",
+          "20th century"
+         ],
+         [
+          "1) Relied more on legal means. eg Pabna league",
+          "1) Relied more on mass movement eg Kheda"
+         ],
+         [
+          "2) No link to organization or national leaders",
+          "2) Directly linked to national leaders eg Sardar Patel - Bardoli agitation"
+         ],
+         [
+          "3) Limited participation, both socially and regionally",
+          "3) Wider participation eg All India Kisan Sabha"
+         ],
+         [
+          "4) No link to national movements.",
+          "4) Sometimes linked eg Mappilla revolt"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore peasant movements were an __important tool of mass mobilization__ and social upliftment of peasants."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 20868,
+   "inTok": 1755,
+   "outTok": 206,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Civil disobedience movement was launched by Mahatma Gandhi in 1930 in response to the rejection of his eleven demands by lord Irwin."
+       },
+       {
+        "k": "para",
+        "text": "Unique place due to extent, reach and __revolutionary zeal__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Vast geographical expanse: covered most of India eg Bihar, UP, Gujarat, Maharashtra etc.",
+         "Large scale participation of women: \"truly marked their entry in public sphere\" (Bipan chandra)",
+         "Large scale support by __business groups__ and __labour organisations__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 16086,
+   "inTok": 1732,
+   "outTok": 240,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Connected with the movements of tribals also.",
+         "eg Rani Gaidinliu.",
+         "5) Took various forms :",
+         "eg No rent campaign → Bihar",
+         "Anti chowkidari tax → UP.",
+         "6) Foreigners also participated : eg Meera Behn from England.",
+         "7) Large scale arrests were courted.",
+         "8) People declared \"Purna Swaraj\" as the goal of the movement."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, Muslim participation was less and government repression was severe."
+       },
+       {
+        "k": "para",
+        "text": "However, no doubt it was a watershed in freedom struggle."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 18276,
+   "inTok": 1749,
+   "outTok": 205,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Vaishnavism and Shaivism were the Sects within the hindu religious belief system ."
+       },
+       {
+        "k": "para",
+        "text": "They represented __local traditions__ as :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The saints prefered to preach in vernacular languages.",
+         "Religious __texts__ were also written in simple language to ensure local understanding\nNalayiradivya prabandham → Tamil.",
+         "Emphasised on __devotion or Bhakti__ to god.",
+         "The __art__ architecture created was in local tradition ."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 11514,
+   "inTok": 1727,
+   "outTok": 245,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "eg Shaiva temples of Pallavas → Dravidian style.",
+         "5) The songs and hymns also didn't have much external influence. eg hymns of Chaithanya Mahaprabhu",
+         "6) Pressing sense of the saints and followers showed local traditions eg Saree, Kurta Dhoti"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Presence of universal ideals:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Preached oneness of people everywhere → cosmopolitanism & brotherhood.",
+         "2) Preached equality eg Lingayats - don't believe in caste system",
+         "3) Promoted higher social status of women"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, they were the guiding lights and torch bearers of Indian civilization."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 13501,
+   "inTok": 1743,
+   "outTok": 229,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Land subsidence refers to the sudden sinking of land due to removal of underlying mass of rock."
+       },
+       {
+        "k": "para",
+        "text": "eg Recent Joshimath crisis."
+       },
+       {
+        "k": "heading",
+        "text": "Reasons behind land subsidence (LS):"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Over extraction of ground water.",
+         "Creation of large dams. eg Tapovan",
+         "Seepage of ground water in land.",
+         "Creation of heavy infra like large cities on vulnerable and soft ground (Mishra committee).",
+         "Glacial isostacy, rise and fall of ground due to glacial melt",
+         "Excessive and incessant rainfall."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 16927,
+   "inTok": 1726,
+   "outTok": 210,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Measures to arrest the calamity :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Proper study of soil before creating large infrastructure.",
+         "Intensive afforestation → binds the soil.",
+         "Creation of small dams in place of large hydropower plants (Mishra Committee)",
+         "Creation of sink resistant infra. eg stilt houses.",
+         "Setting a limit on ground water extraction by projects."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Land subsidence as a calamity can have huge socio-economic costs. Arresting it is must for sustainable and inclusive development."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 16856,
+   "inTok": 1734,
+   "outTok": 209,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In recent years, the monsoon rainfall has been erratic as:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Rains concentrated in short spells",
+         "long dry spells and breaks.",
+         "Greater rains in traditionally dry regions. eg Rajasthan, Saurashtra."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Reasons behind erratic monsoon :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Climate change : adversely impacting global heat and wind belts.",
+         "Presence of cyclones and anti cyclones eg Biparjoy sucked moisture from East coast also.",
+         "Irregular occurence of El Nino and La Nina phenomenon.",
+         "Madden Julian oscillation has"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 16959,
+   "inTok": 1718,
+   "outTok": 260,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "become erratic."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "eg stayed for longer in Indian ocean last year",
+         "5) Urban heat island : pulling monsoon winds"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Outcomes of erratic monsoon"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Destruction of crops__ of distrubed crop cycle.",
+         "eg late sowing of rabi.",
+         "2) Causing __disasters__ → eg floods, landslides.",
+         "3) Shortage of __water__ in reservoirs → federal disputes.",
+         "4) Heavier rains → shutting of schools → loss of education to children.",
+         "5) Cause of round the year vector borne diseases. eg dengue."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, better doppler based forecast models and climate resilience under mission __LiFE__ must be the focus"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 18204,
+   "inTok": 1723,
+   "outTok": 299,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The advent of fourth industrial revolution has meant advent of new tech. which has had a multifaceted impact on indian society as:"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Technology",
+          "Positive",
+          "Negative"
+         ],
+         [
+          "Blockchain/ crypto",
+          "→ land reforms through digital records\n→ Farmers → better and faster insurane",
+          "→ Weaking govt control on monetary policy.\n→ Rising crypto scams."
+         ],
+         [
+          "Quantum computing",
+          "→ Enhanced privacy\n→ better encryption",
+          ""
+         ]
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       345,
+       80,
+       795,
+       715
+      ],
+      "kind": "table",
+      "caption": "Table showing positive and negative impacts of blockchain/crypto and quantum computing",
+      "labels": [
+       "Technology",
+       "Positive",
+       "Negative",
+       "Blockchain/ crypto",
+       "land reforms through digital records",
+       "Farmers → better and faster insurane",
+       "Weaking govt control on monetary policy.",
+       "Rising crypto scams.",
+       "Quantum computing",
+       "Enhanced privacy",
+       "better encryption"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/9b910b449629198bbb56.png",
+       "w": 596,
+       "h": 597,
+       "bytes": 41447
+      }
+     }
+    ]
+   }
+  },
+  "16": {
+   "ms": 16735,
+   "inTok": 1715,
+   "outTok": 391,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Biotechnology",
+          "→ Health\n→ CART-therapy\nfor caner\n→ Farmers →\nBetter GM\ncrops\n@ BT cotton",
+          "→ Monopoly of\nCompanies\n→ High cost → widens\ninequality"
+         ],
+         [
+          "Nanotech.",
+          "→ Nano urea\n= Better farm\nefficiency",
+          "→ Rising pollution\n→ rising heath\nissues"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Apart from this IoT and e-com has helped __bettee market of women's, tribals products__ and promoted __ease of living__."
+       },
+       {
+        "k": "para",
+        "text": "Responsible use of technologies and developing global conventions (eg Asilomae principles) would ensure 'sarve Bhavantu Sukhinah'."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       118,
+       178,
+       472,
+       898
+      ],
+      "kind": "table",
+      "caption": "Table showing impact of Biotechnology and Nanotech on society",
+      "labels": [
+       "Biotechnology",
+       "Health",
+       "CART-therapy",
+       "caner",
+       "Farmers",
+       "Better GM crops",
+       "BT cotton",
+       "Monopoly of Companies",
+       "High cost",
+       "widens inequality",
+       "Nanotech.",
+       "Nano urea",
+       "Better farm efficiency",
+       "Rising pollution",
+       "rising heath issues"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/98ca1c9018b09fcadc3b.png",
+       "w": 673,
+       "h": 473,
+       "bytes": 37287
+      }
+     }
+    ]
+   }
+  },
+  "17": {
+   "ms": 14021,
+   "inTok": 1749,
+   "outTok": 210,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Hinduism is Santan Dharma, ie continuing from time immemorial."
+       },
+       {
+        "k": "heading",
+        "text": "Reasons for non assimilation of Islamic practises :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Mode of worship is different as hinduism has polytheism, while Islam has strict monotheism.",
+         "2) Islam is a missionary religion from begining, but Hinduism doesn't have concepts like conversion.",
+         "3) Social practise like marriage is a __SANSKAR__ in hinduism that can't be broken abruptly eg Triple Talaq"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 18974,
+   "inTok": 1727,
+   "outTok": 263,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Islam is based on equality, but Hinduism had gended inequality eg Varna system.",
+         "5) Hinduism didn't acept Islamic beliefs and practises due to internal resistance and revivalist movements."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, certain elements have been acepted as:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Concept of Parda system.",
+         "2) Use of domes in hindu temples in north India.",
+         "3) Evolution of distinct language → Hindavi.",
+         "4) Islamic cuisine eg Mughalai in restaurants owned by hindus"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus acculturation has happened between both religions to create unique social fabric of India = Ganga Jamuni Tahzeeb"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ]
+   }
+  },
+  "19": {
+   "ms": 14990,
+   "inTok": 1758,
+   "outTok": 362,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Secularism as a concept seeks to promote separation between state and religion."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Indian Model",
+          "Western Model"
+         ],
+         [
+          "1) Principled distance from religions ensuring Sarva Dharma Sambhav",
+          "1) Strict and hard separation. eg French laicite"
+         ],
+         [
+          "2) Provision of inter as well as intra religious equality.",
+          "2) Only focus on inter religious equality."
+         ],
+         [
+          "3) Promotes and provides individual rights (Art 25) and also community rights (Art 26)",
+          "3) Only individual rights are granted"
+         ],
+         [
+          "4) State sponsored reforms permitted eg Triple Talaq.",
+          "4) State maintains distance."
+         ]
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       285,
+       135,
+       815,
+       775
+      ],
+      "kind": "table",
+      "caption": "Comparison between Indian and Western models of secularism",
+      "labels": [
+       "Indian Model",
+       "Western Model",
+       "Principled distance",
+       "Sarva Dharma Sambhav",
+       "Strict and hard separation",
+       "French laicite",
+       "inter as well as intra religious equality",
+       "inter religious equality",
+       "individual rights",
+       "community rights",
+       "State sponsored reforms",
+       "Triple Talaq",
+       "State maintains distance"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/672146583c9f6d3cc6cc.png",
+       "w": 601,
+       "h": 700,
+       "bytes": 51009
+      }
+     }
+    ]
+   }
+  },
+  "20": {
+   "ms": 16774,
+   "inTok": 1729,
+   "outTok": 266,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India model promotes minority appeasement?"
+       },
+       {
+        "k": "para",
+        "text": "This is considered true by some sections as:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Providing aids to minorities. e.g Haj subsidy.",
+         "Wooing minorities in vote bank politics.",
+         "Non enactment of UCC (Art 44).",
+         "Preventing reforms in minority customs e.g overturning Shah Bano judgement."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "But, on the contrary, Indian model is based on equality, equal respect to all religions and \"soft touch approach\". So, not minority appeasement"
+       },
+       {
+        "k": "para",
+        "text": "Therefore SC held it a part of __basic structure__ in SR Bommai Case (1992)."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 16603,
+   "inTok": 1762,
+   "outTok": 203,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Globalization refers to the increasing social, cultural economic and political interactions across borders. It has made connections cheaper deeper, faster farther.."
+       },
+       {
+        "k": "heading",
+        "text": "Positive socio economic outcomes :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Greater economic and educational participation of women ensured. eg PLFS → FLFR risen to 29%.",
+         "Better diffusion of technologies → better healthcare opportunities. eg Global vaccine facility during COVID → India's vaccine diplomacy.",
+         "Rising rationalism, cross cultural exchange of ideas → caste barriers breaking (PEW survey)."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ]
+   }
+  },
+  "22": {
+   "ms": 14129,
+   "inTok": 1730,
+   "outTok": 310,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Opening up of global markets, miche market created for tribal products.",
+         "eg __worli painted__ t shirts in USA.",
+         "5) Rising transnational actors working for socio-economic upliftment",
+         "eg NGOs - __CRY, Amnesty international__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Widening gaps between haves and have nots :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Based on __neoliberalism__ → rolling back of state → less welfare function.",
+         "2) Rising global inequality in income",
+         "eg Oxfam report → __Inequality__ news",
+         "3) Materialization of society + widened class divide = __SKYBOXIFICATION__ (Michael Sandel)",
+         "4) MNCs causing drain of wealth from developing to developed = __Neocolonialism__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore as PM said, __human centric__ globalization is needed."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 25261,
+   "inTok": 1755,
+   "outTok": 247,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Dravidian temple architecture developed in the southern part of India with own characteristics (eg vimana) starting from 2nd century AD."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "This architecture __came of age__ during __Pallavas__ as :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Construction of multiple temples in"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       365,
+       125,
+       655,
+       835
+      ],
+      "kind": "diagram",
+      "caption": "Fig: Dravidian architecture",
+      "labels": [
+       "Gopuram",
+       "Nandi",
+       "Mandapa",
+       "Vimana",
+       "Garbh Griha"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/eb87b3e7e9f3987a138c.png",
+       "w": 664,
+       "h": 391,
+       "bytes": 30828
+      }
+     }
+    ]
+   }
+  },
+  "24": {
+   "ms": 20408,
+   "inTok": 1735,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "multiple phases."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "2) Presence of wide range of temples.",
+         "eg from rock cut temples to mon structural dravidian temples",
+         "eg by Nandivarman.",
+         "3) Presence of Monolithic grand and magnificent Rathas.",
+         "eg Dharma Raj Ratha, Draupadi Ratha.",
+         "4) worship of multiple deities.",
+         "eg Shiva and Vishnu both."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "This could reach zenith at time of Imperial cholas as:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Cholas had a longer time to rule thus, longer time to construct magnificent temples"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 19239,
+   "inTok": 1735,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "eg Brihadeshvara temple."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "foreign trade was well developed hence inflow of capital ensured grand temples constructed. eg Airavateshvara temple."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Personal interest of rulers was greater in architectural marvels. eg Raja Raja I → Gangaikonda cholapuram temples."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Foreign expanse (eg. Malaya), better architecture and technique inflow ensured."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Brought own innovations and additions. eg water tank, boundary wall, painted walls."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus the chola temples stand as marvels of Dravidian architecture today."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 16546,
+   "inTok": 1771,
+   "outTok": 177,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Women's movements in India were guided by the principles of liberty, equality, rationalism and humanism."
+       },
+       {
+        "k": "para",
+        "text": "Why pre independence women movements were led by men :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Social sanctions on women meant they were strictly kept indoors.",
+         "low education among women led to low awareness about problems.",
+         "Men had greater access to means of communication. eg tea newspapers, journals"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ]
+   }
+  },
+  "27": {
+   "ms": 9952,
+   "inTok": 1729,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Even if women came to lead the movement, others remain reluctant to join.",
+         "5) There was no concept of large scale women participation in pre Gandhian era."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, men like Raja Ram Mohan Roy, Balshastry Jambhekar, Dhondo Keshav Karve led women's movements."
+       },
+       {
+        "k": "para",
+        "text": "However, women were also leading certain movements like __Arya Mahila Samaj__ (Ramabai Ranade), __campaign for Sarda Act__ (Sarojni Naidu)"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 12225,
+   "inTok": 1729,
+   "outTok": 414,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Contributions of women's movements in post independent India:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Prevention of __injustice__ to women eg anti dowery movement.",
+         "2) Against wrong practises of men eg Anti Arrack __movement__ → anti alcoholism",
+         "3) Protection of environment - __Ecofeminism__ eg Chipko, silent valley movement",
+         "4) Promotion of good governance and Preventing corruption eg movement in Gujarat.",
+         "5) Raising voice and raising awareness against __sexual crimes__. eg # me too, Nirbhaya movement."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, women's movements need to __reinvigorate__ themselves and pick of indigenous issues and methods to succeed."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       663,
+       145,
+       785,
+       835
+      ],
+      "kind": "flowchart",
+      "caption": "Limitations of women's movements",
+      "labels": [
+       "Limitations",
+       "NGOization of movement",
+       "lack of coherent ideology",
+       "lack of coordination",
+       "not effective pressure group",
+       "women reservation in Parliament"
+      ],
+      "mermaid": "graph TD\nLimitations --> NGOization_of_movement\nLimitations --> lack_of_coherent_ideology\nLimitations --> lack_of_coordination\nLimitations --> not_effective_pressure_group\nnot_effective_pressure_group --> women_reservation_in_Parliament",
+      "file": {
+       "key": "f/b2fd3a31a7cdc3acfe0b.png",
+       "w": 646,
+       "h": 175,
+       "bytes": 12894
+      }
+     }
+    ]
+   }
+  },
+  "29": {
+   "ms": 16001,
+   "inTok": 1737,
+   "outTok": 209,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Salinity ingress refers to the influx of saline water (>27ppt) into inland areas."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "eg Kuttanad in Kerala."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Causes of salinity ingress (SI)"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Rising of sea levels → ingress in low lying areas.",
+         "2) Rising coastal erosion → greater space for saline water to move in Chennai coast.",
+         "eg",
+         "3) Natural factors like high tides also push saline water inwards.",
+         "4) Natural disasters like cyclones and tsunamis."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 16745,
+   "inTok": 1718,
+   "outTok": 233,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "odisha coast \\u2192 __Rushikulya__.",
+         "Rising deforestation of coastal trees. eg Maharashtra __coast__.",
+         "Expanding of infrastructure __seawards__ also causes salinity ingress. eg Haldia port."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Consequences of SI :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Pollution of ground water.",
+         "Rising salinization of __soils__",
+         "Damage to standing __crops__ eg rice in Kerela.",
+         "Adversely impacts coastal and near __coastal inland freshwater fishing industry__",
+         "Rise of __invasive alien species__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 27175,
+   "inTok": 1718,
+   "outTok": 282,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "which are halophile.",
+         "eg water weeds & Red tide (Turkey coast)",
+         "6) land degradation → rendering unfit for use.",
+         "eg Katch region in Gujarat"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Potential solutions :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Treatment by Gypsum.",
+         "2) Building saline embankments.",
+         "3) Reducing climate change via adherence to Paris agreements.",
+         "eg IPCC report → could reduce sea level rise",
+         "4) Plating of bioshields eg mangrove plantations.",
+         "5) Reduced seaward expansion of infrastencture."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Salinity ingress though natural is getting accelarated due to anthropogenic reasons. Coordinated global action is needed since global problems need global solutions."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 16072,
+   "inTok": 1718,
+   "outTok": 208,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "As per the census of 2011 reports the share of mass transport has declined from 74% to 30% since independence in urban areas."
+       },
+       {
+        "k": "heading",
+        "text": "__Issues with seamless urban mass transport's actualization__:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Governance issues__: lack of funds with urban local body.",
+         "2) __Rapid and unplanned growth__ of urban centres. eg Delhi.",
+         "3) Mass transport is __capital intensive__.",
+         "4) Under development of multimodal"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 16172,
+   "inTok": 1718,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "transport networks."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "5) lack of __dedicated lanes__ in urban mass transport system.",
+         "6) People prefer to get own private vehicles over mass transport → Status symbol.",
+         "7) Issue of women and child __safety__ in mass transport system.",
+         "8) Rising __travelling cost__ in mass transport\\neg DMRC raised __fares by 30% in 10 years__.",
+         "9) lack of door to door connectivity which is provided by __private transport__.",
+         "10) low __technology infusion__ is a cause of less popularity.\\neg __Bus tracking apps in only 9 stats__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 46691,
+   "inTok": 1718,
+   "outTok": 390,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Measures to create robust paradigm of urban mass transport :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Rejection of one size fits all model and customized solutions. eg metro neo, metro lite.",
+         "Raising parking charges to prevent congestion. (singapore model).",
+         "Proper upkeep and maintainence of public transport.",
+         "Ensuring punctuality of public mass transport.",
+         "Infusion of technology eg one nation one card for seamless movement.",
+         "Use of Nirbhaya funds to create well lit bus stops, metro stations, local trains.",
+         "Adopting Bhopal model (Case study 1)."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Urban mass transport has the potential to solve issues of congestion, pollution and accidents, thus must be popularised."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       98,
+       585,
+       425,
+       835
+      ],
+      "kind": "table",
+      "caption": "Case study of Bhopal model for urban transport",
+      "labels": [
+       "Case study 1",
+       "Bhopal Model",
+       "Dedicated bus lanes.",
+       "Fine (hefty) on private vehicles entering them"
+      ],
+      "mermaid": "graph TD\n    A[Case study 1] --> B[Bhopal Model]\n    B --> C[Dedicated bus lanes.]\n    B --> D[Fine (hefty) on private vehicles entering them]",
+      "file": {
+       "key": "f/999cee1f2a2905afa917.png",
+       "w": 246,
+       "h": 439,
+       "bytes": 13871
+      }
+     }
+    ]
+   }
+  },
+  "35": {
+   "ms": 13844,
+   "inTok": 1750,
+   "outTok": 277,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recently, large deposits of lithium were discovered in Reasi district of Jammu and Kashmir and Rajasthan by GSI."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "However, it can't be seen in isolation from __social and ecological impacts__ as:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Largely polluting industry → causing ground, water pollution."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       225,
+       585,
+       845
+      ],
+      "kind": "table",
+      "caption": "Table showing economic and strategic significance of lithium",
+      "labels": [
+       "Economic significance",
+       "Export potential",
+       "Reduced current Account deficit due to reduced imports",
+       "Promote EV industry",
+       "Strategic significance",
+       "one of critical minerals",
+       "Reduced dependence on rivals eg China",
+       "Reduced oil dependence"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/37adceaa79a80cd3b2ca.png",
+       "w": 582,
+       "h": 295,
+       "bytes": 24829
+      }
+     }
+    ]
+   }
+  },
+  "36": {
+   "ms": 84172,
+   "inTok": 1726,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "2) Large amount of fresh water requirement (India already a __water stressed__ country (NITI aayog index).",
+         "3) Release of CO2 emmissions → against India's committed INDCs (Paris agmt).",
+         "4) Require large amount of __deforestation__ → loss of habitat to flora and fauna.",
+         "5) Could lead to large scale __displacement__ of people → vulnerable due to lack of proper rehabilitation.",
+         "6) Water scarcity and displacement have disproportionate impact on women.",
+         "7) Instances of __forced labour__ and __child labour__ in mining industry."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 15109,
+   "inTok": 1726,
+   "outTok": 228,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "loss of farming land to farmers → left vulnerable with meager compensation. → Advese impact on food security. (GHI ranking __102/137__).",
+         "use of lithium in EV industry → large scale e-waste generation → lack of proper disposal.",
+         "Could lead to environmental disasters with huge social costs. (e.g. Joshi math land subsidence)."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Therefore, mining must be conducted in line with __Environmental impact assesment__, __social impact assesment__ and adherence to __Constitutional principles__ (eg ensuring health and safety of workers) to ensure compliance with __SDGS__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 25955,
+   "inTok": 1750,
+   "outTok": 264,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Mechanism and occurance of earthquake"
+       },
+       {
+        "k": "para",
+        "text": "Earthquake is the sudden movement of earth's surface due to Seismic waves."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       238,
+       154,
+       545,
+       772
+      ],
+      "kind": "map",
+      "caption": "World map showing earthquake vulnerable regions",
+      "labels": [
+       "Regions vulnerable to earthquake"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/67dcc3aeff9213e8a213.png",
+       "w": 580,
+       "h": 413,
+       "bytes": 27762
+      }
+     },
+     {
+      "box": [
+       668,
+       146,
+       825,
+       775
+      ],
+      "kind": "diagram",
+      "caption": "Mechanism of earthquake showing stress on rock leading to deformation",
+      "labels": [
+       "Rock",
+       "Stress on rock",
+       "Deformed rock"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/52bd2d22e353c44bef94.png",
+       "w": 590,
+       "h": 220,
+       "bytes": 16781
+      }
+     }
+    ]
+   }
+  },
+  "39": {
+   "ms": 7076,
+   "inTok": 1729,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "When the pressure is constantly applied on the rock surface, (fig 1), it leads to its deformation (fig 2).",
+         "When the pressure gets bigger than the shear strength of the rock, rock breaks.",
+         "Energy gets released due to the rupture and travels to the surface of earth as surface and body waves, causing earthquake.",
+         "Other factors may also lead to occurance of earthquake like:",
+         "i) Metor strike.",
+         "ii) Craton → residual seismicity getting active again.",
+         "iii) Movement of tectonic plates",
+         "iv) Reservoir induced seismicity (eg Koyna)",
+         "v) Nuclear explosion."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 4104,
+   "inTok": 1729,
+   "outTok": 193,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Vulnerability of regions to earthquake and related disasters"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The highest vulnerability is at the circum pacific zone.",
+         "Here there is convergent plate boundaries which collide and cause energy release. eg Sunda earthquake.",
+         "Himalayan region has Indian plate pushing under Eurasian plate, thus causing seismicity.",
+         "Regions of transform plate boundary also see earthquakes due to brushing past of plates.",
+         "Earthquake in Medeterranean region occurs due to numerous small plates colliding eg Recent Turkey earthquake."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 9189,
+   "inTok": 1743,
+   "outTok": 267,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Tides are the periodic rise and fall of the whole mass of earth's water due to forces like __gravitational force__ of earth, sun and moon and resultant __centrifugal force__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Different types of tides :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "A] Based on frequency:",
+         "i) Semi diurnal tide: consists of two high and two low tides.",
+         "ii) Diurnal tides : consists of one"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       423,
+       187,
+       573,
+       812
+      ],
+      "kind": "diagram",
+      "caption": "FIG1: Tides on earth.",
+      "labels": [
+       "water",
+       "Earth",
+       "MOON",
+       "SUN"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/89c4766346c48d940813.png",
+       "w": 587,
+       "h": 211,
+       "bytes": 16336
+      }
+     }
+    ]
+   }
+  },
+  "42": {
+   "ms": 7652,
+   "inTok": 1724,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "high tide and one low tide"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "iii) __Mixed tides__: Variation in heights of the tides."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "B] Based on position on celestial bodies"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "i) __Spring tide__: when earth, moon and sun are in straight line",
+         "ii) __Neap tide__: when moon is at right angle to earth."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Significance of tides__:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Help the ships to move in and out from harbours. eg as seen at JNPT port.",
+         "2) Tidal energy generation. eg Durgaduani in west Bengal"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 11135,
+   "inTok": 1724,
+   "outTok": 253,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3) Remove stagnant water from inland. eg Palm Junaayea bench",
+         "4) Desilting of inland areas.",
+         "5) Fishermen venture into sea depending on nature of tides.",
+         "6) Tides were traditionally used to forecast calamities. eg Tsunamis."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Difference in tides and waves :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Origin : Tides originate from gravitational pull while waves due to gravity and motion of water.",
+         "2) Energy potential : Greater in waves than tides.",
+         "3) Navigation usage : Waves helps greater navigation.",
+         "4) Disaster potential : greater for waves (Tsunamis) than tides."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 13271,
+   "inTok": 1761,
+   "outTok": 214,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In contemporary times, family and marriage are facing evolutionary changes due to forces of modernization, urbanization and globalization."
+       },
+       {
+        "k": "heading",
+        "text": "Justification :"
+       },
+       {
+        "k": "heading",
+        "text": "Marriage :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "i) Purpose : has shifted to lifelong companionship over traditional notion of procreation.",
+         "ii) Age : __slow has risen__ (NFHS-5), child marriages have reduced.",
+         "iii) Dowry : instances of dowry coming down with rising educational levels (CPR study)."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 13193,
+   "inTok": 1730,
+   "outTok": 253,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "iv) __Role of consent__ : Rising and love marriages are rising against traditional arranged ones",
+         "v) __Newer forms__ : Rise of same sex marriage, sologamy, lavender marriages post judicial pronouncements (Navtej Johar case) and rising rationalism.",
+         "vi) __Social barriers__ : reducing, since inter caste marriages risen from 3% to 11% in NFHS-3"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Family__ :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "i) Rising __nuclearization__ due to rising individualism, against conventional joint ones",
+         "ii) Single parent families due to economic empowerment of women",
+         "iii) Role of extended family in child rearing reduced."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 13809,
+   "inTok": 1730,
+   "outTok": 521,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, factors like rising cost of living, presence of strong social sanctions (eg khap Panchayats) and traditional values (eg marriage as Sanskar), preventing major overhaul."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Thus, though there are changes but traditional/conventional aspects are also present."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       345,
+       135,
+       597,
+       815
+      ],
+      "kind": "flowchart",
+      "caption": "Role of state in marriage and family reforms",
+      "labels": [
+       "Role of state",
+       "State sponsored reforms",
+       "abolition of triple talaq",
+       "Restrictive laws",
+       "Dowry prohibition act, 2005",
+       "Promoting welfare of senior citizens",
+       "Senior citizen maintainence act"
+      ],
+      "mermaid": "graph TD; A[Role of state] --> B[State sponsored reforms]; B --> C[abolition of triple talaq]; A --> D[Restrictive laws]; D --> E[Dowry prohibition act, 2005]; A --> F[Promoting welfare of senior citizens]; F --> G[Senior citizen maintainence act];",
+      "file": {
+       "key": "f/eefa6131cf21ceed583d.png",
+       "w": 637,
+       "h": 342,
+       "bytes": 28223
+      }
+     },
+     {
+      "box": [
+       602,
+       145,
+       763,
+       815
+      ],
+      "kind": "flowchart",
+      "caption": "Role of market in marriage and family",
+      "labels": [
+       "Role of market",
+       "Greater economic opportunities to women",
+       "max autonomy",
+       "Technology market",
+       "easier to chose spouse",
+       "SHADI.COM",
+       "Based on freedom of choice"
+      ],
+      "mermaid": "graph TD; A[Role of market] --> B[Greater economic opportunities to women]; B --> C[max autonomy]; A --> D[Technology market]; D --> E[easier to chose spouse]; E --> F[SHADI.COM]; A --> G[Based on freedom of choice];",
+      "file": {
+       "key": "f/48a2c25d71fddf53d2f2.png",
+       "w": 628,
+       "h": 225,
+       "bytes": 19583
+      }
+     }
+    ]
+   }
+  },
+  "47": {
+   "ms": 10812,
+   "inTok": 1753,
+   "outTok": 215,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "As per census 2011, around 30% of the women were married before attaining majority (ie. 18 years)."
+       },
+       {
+        "k": "heading",
+        "text": "Reasons for spurt in child marriages (CM) in recent years:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Poverty: forces families to marry off girls early, as seen as economic burden. (eg NITI's MPI → 25% people multidimensionally poor)",
+         "Concerns about safety and security of girls.",
+         "Traditional notion of __exercising control on sexual autonomy of women__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 12199,
+   "inTok": 1733,
+   "outTok": 259,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4) Social customs and traditions.",
+         "Akshaya tritiya believed to be auspicious to marry off girls early in Rajasthan",
+         "5) Believing girls to be \"Paraya Dhan\"",
+         "6) Lax implementation and monitoring of laws, as well as legal loopholes",
+         "eg Child marriage act doesn't declare marriage to be automatically null and void.",
+         "7) COVID-19 : saw girls moving out of education and getting married (CSDS survey data).",
+         "8) low decision making power of women (mothees in family)."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Consequences of CM :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Early and mutiple pregnancies → rise in __IMR & MMR__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 11525,
+   "inTok": 1733,
+   "outTok": 379,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Children thus born to child brides are weak and malnourished.",
+         "Chances of marital rape higher in child marriage cases. (Pew Survey).",
+         "Longer period of widowhood due to low acceptance of widow remarriage.",
+         "Tarnishes international image of country and against conventions. Eg Against Beijing Action Plan."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Steps to be taken :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Creating a mass movement like Bachpan Bachao Andolan",
+         "Spreading awareness via innovative methods eg Anti CM caravans, Radio jingles.",
+         "Committees consisting AASHAs and ANMs to report and prevent.",
+         "Campaigns like #selfie with daughter.",
+         "Roping in NGOs, private sector to prevent CM on occasions like Akshay Tritiya"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Child marriage is a blot on the conscience of the country. Preventing it will create a healthy tomorrow."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       445,
+       585,
+       595,
+       845
+      ],
+      "kind": "table",
+      "caption": "Case study of Rajasthan model",
+      "labels": [
+       "Rajasthan model",
+       "Regular flying squads",
+       "oath taking"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/11aa4c41a78b7d7cdcbd.png",
+       "w": 254,
+       "h": 211,
+       "bytes": 7491
+      }
+     }
+    ]
+   }
+  },
+  "50": {
+   "ms": 14359,
+   "inTok": 1754,
+   "outTok": 223,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Regional sentiments or __regionalism__ is the phenomenon where the social, cultural and political loyalties of people are concentrated on a particular region."
+       },
+       {
+        "k": "para",
+        "text": "Eg Demand for __Tipraland__ by Tipra Motha"
+       },
+       {
+        "k": "heading",
+        "text": "Reasons behind generation of regional sentiments"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) Folklores and feeling of __cultural belongingness__.",
+         "Eg Dravidian movement on dravidian identity.",
+         "2) Political mobilization by parties.",
+         "Eg Son of soil politics by Shiv Sena"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 13611,
+   "inTok": 1731,
+   "outTok": 235,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3) __lack of regional development__ → 'culture of scarcity'\\neg movements in __north east__.",
+         "4) __overdevelopment and culture of affluence__\\neg __Punjabi Suba movement__.",
+         "5) Feeling of __cultural suppression__.\\neg Demand for __Jharkhand__ due to oppression by Dikus.",
+         "6) __fueling of regional sentiment by external actors__\\neg ISI behind __Khalistan movement__ (RSAW report)",
+         "7) __Mobilization on identities__ eg caste, religion, language.\\neg demand for __Tulu nadu__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Regional sentiments and cultural assertiveness causing separatism__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 17827,
+   "inTok": 1731,
+   "outTok": 344,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "1) Gives a ground for commun mobilization eg demand for Bodoland.",
+         "2) Starts seeing their interest __against__ and antagonistically to other units. eg Nagalim movement.",
+         "3) Feeling of relative deprivation iss fanned. eg demand for Uttarakhand.",
+         "4) Regional parties advocating regional demands also push for separatism. eg JMM for Jharkhand."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Regionalism should be handled keeping in mind PM's mantra of __NARA__ → National ambition + __Regional Aspirations__."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       575,
+       198,
+       675,
+       655
+      ],
+      "kind": "flowchart",
+      "caption": "Ways to handle regionalism",
+      "labels": [
+       "Ways to handle",
+       "Cooperative federalism via Inter State council (Art. 263).",
+       "Cross cultural exchange programs like Erasmust of EU"
+      ],
+      "mermaid": "graph TD\nA[Ways to handle] --> B[Cooperative federalism via Inter State council (Art. 263).]\nA --> C[Cross cultural exchange programs like Erasmust of EU]",
+      "file": {
+       "key": "f/86dfc89a31455cf0d12f.png",
+       "w": 434,
+       "h": 147,
+       "bytes": 10655
+      }
+     }
+    ]
+   }
+  }
+ }
+}

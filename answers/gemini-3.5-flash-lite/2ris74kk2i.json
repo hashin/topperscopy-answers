@@ -8,9 +8,7 @@
  "source": "ForumIAS",
  "model": "gemini-3.5-flash-lite",
  "pages": 52,
- "unreadPages": [
-  20
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -641,7 +639,8 @@
    "limit": 150,
    "startPage": 19,
    "pages": [
-    19
+    19,
+    20
    ],
    "blocks": [
     {
@@ -653,6 +652,36 @@
      "k": "figure",
      "fig": 0,
      "p": 19
+    },
+    {
+     "k": "para",
+     "text": "India model promotes minority appeasement?",
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "This is considered true by some sections as:",
+     "p": 20
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Providing __aids__ to minorities. eg Haj subsidy.",
+      "Wooing minorities in __vote bank__ politics.",
+      "Non enactment of UCC (Art 44).",
+      "Preventing reforms in minority customs eg overturning Shah Bano judgement."
+     ],
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "But, on the contrary, __Indian model__ is based on equality, equal respect to all religions and \"soft touch\" approach. So, not __minority appeasement__.",
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "Therefore __SC__ held it a part of __basic structure__ in SR Bommai Case (1992).",
+     "p": 20
     }
    ],
    "figs": [
@@ -682,13 +711,21 @@
      ]
     }
    ],
-   "link": "gap",
+   "link": "ok",
    "qno": "9",
    "intro": true,
-   "words": 12,
+   "conclusion": true,
+   "words": 91,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "aids",
+    "vote bank",
+    "Indian model",
+    "minority appeasement",
+    "SC",
+    "basic structure"
+   ]
   },
   {
    "i": 8,

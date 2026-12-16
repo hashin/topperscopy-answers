@@ -1,0 +1,2627 @@
+{
+ "cid": "xkj2ok7le",
+ "url": "https://next-ias-appsquadz.s3.ap-south-1.amazonaws.com/file_library/pdf/original/ff162fc0430025272826e0c794787a7c/29/mt23rcapa111_tc705-test-03-gs-3.pdf",
+ "topper": "Areeba Nomaan",
+ "air": 339,
+ "year": 2023,
+ "paper": "GS3",
+ "source": "NextIAS",
+ "model": "gemini-3.5-flash-lite",
+ "pages": 56,
+ "unreadPages": [
+  25,
+  26
+ ],
+ "answers": [
+  {
+   "i": 0,
+   "q": "What do you understand by Windfall tax? Do you think that windfall taxes can effectively redistribute wealth and promote greater economic equality? (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 6,
+   "pages": [
+    6,
+    7
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Windfall tax__ refers to __progressive taxation__ regime in which __income rise__ contributes to gain in taxes.",
+     "p": 6
+    },
+    {
+     "k": "heading",
+     "text": "Redistribution of wealth:",
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "tax/GDP ratio is just ~17% which can be __improved__ by windfall tax.",
+      "can increase the size of pie for redistribution, i.e. increase revenue from taxable income.",
+      "__reduces fiscal deficit__ thereby government can spend in creating"
+     ],
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "__physical and social infrastructure__.",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "Eg: current fiscal defict ~ 6.4%",
+     "p": 7
+    },
+    {
+     "k": "heading",
+     "text": "promote greater economic equality",
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "wealth redistribution in line with __Preamble__ and __DPSP (Art 38, 39)__",
+      "__socio-economic__ development of vulnerable sections",
+      "__reduce crowding out and__ __government borrowing__.\nEg: current __debt/GDP ratio__ of __central government__ is ~ 60%."
+     ],
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "However, __inheritance tax__, __wealth tax__ etc can also improve __government revenue__.",
+     "p": 7
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 114,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Windfall tax",
+    "progressive taxation",
+    "income rise",
+    "improved",
+    "reduces fiscal deficit",
+    "physical and social infrastructure",
+    "Preamble",
+    "DPSP (Art 38, 39)",
+    "socio-economic",
+    "reduce crowding out and",
+    "government borrowing",
+    "debt/GDP ratio",
+    "central government",
+    "inheritance tax",
+    "wealth tax",
+    "government revenue"
+   ]
+  },
+  {
+   "i": 1,
+   "q": "Discuss the perceived successes and challenges of implementing inflation targeting under the new Monetary Policy Committee (MPC) regime. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 8,
+   "pages": [
+    8,
+    9
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Monetary Policy Committee was constituted in 2016 __was an__ objective of keeping inflation in desired bracket. i.e __4% ± 2% [2% - 6%]__.",
+     "p": 8
+    },
+    {
+     "k": "heading",
+     "text": "Perceived success",
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__addressed high inflation__ in country which is a __hidden tax on poor__.\n__eg__: before MPC inflation > 10%.",
+      "__trickle down__ effect __on savings, investments__.\n__eg__: improved __savings and investments to ~ 30%__."
+     ],
+     "p": 8
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__stabilised__ rupees fluctuations and foreign exchange reserves.",
+      "__improved net exports__.",
+      "__improved aggregate demand__ in economy."
+     ],
+     "p": 9
+    },
+    {
+     "k": "heading",
+     "text": "__Challenges__:",
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__supply side inflation__ needs structural measures like capital expenditure, agriculture supply chain improvement. (Eg): recent food inflation, tomato → 300/kg",
+      "__imported inflation__ (Fuel, Fertilizer) cant be catered by MPC.",
+      "__logistics cost__ increases __rural inflation__ (Eg): recently 8% in rural area."
+     ],
+     "p": 9
+    },
+    {
+     "k": "para",
+     "text": "Thus __both monetary policy and fiscal policy__ needs to __work in harmony__ for __desired results__.",
+     "p": 9
+    }
+   ],
+   "figs": [
+    {
+     "page": 8,
+     "kind": "graph",
+     "caption": "Inflation trend from 2016 to 2022",
+     "labels": [
+      "Inflation in %",
+      "10%",
+      "8%",
+      "6%",
+      "4%",
+      "2%",
+      "7.4%",
+      "2016",
+      "2022",
+      "2023",
+      "Fin. Year →"
+     ],
+     "mermaid": null,
+     "file": "f/8b3cbb99b836f057d8fb.png",
+     "box": [
+      617,
+      437,
+      893,
+      836
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "Q.2",
+   "intro": true,
+   "conclusion": true,
+   "words": 125,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "was an",
+    "4% ± 2% [2% - 6%]",
+    "addressed high inflation",
+    "hidden tax on poor",
+    "eg",
+    "trickle down",
+    "on savings, investments",
+    "eg",
+    "savings and investments to ~ 30%",
+    "stabilised",
+    "improved net exports",
+    "improved aggregate demand",
+    "Challenges",
+    "supply side inflation",
+    "imported inflation",
+    "logistics cost",
+    "rural inflation",
+    "both monetary policy and fiscal policy",
+    "work in harmony",
+    "desired results"
+   ]
+  },
+  {
+   "i": 2,
+   "q": "Assess the potential of millet production in promoting sustainable agriculture and improving food security in India. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 10,
+   "pages": [
+    10,
+    11
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Millets are coarse grains __referred to as__ __NUTRI CEREALS__ and \"__SHREE__ __ANNA__\" in recent Budget.",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Eg: ragi, jowar, bajra.",
+     "p": 10
+    },
+    {
+     "k": "heading",
+     "text": "Potential in promoting sustainable agriculture",
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__climate resilient crops__ : farmers may lose 15% - 25% income due to climate change",
+      "__drought resilient__ ; hence suitable for 60% rainfed and dryland areas. Eg: Vidharbha",
+      "__improves soil health__ by enriching nutrients like zinc, magnesim",
+      "__less water , fertilizer requirement__ : other crops like __rice and sugarcane__ are __water guzzling__"
+     ],
+     "p": 10
+    },
+    {
+     "k": "heading",
+     "text": "Improving food security :",
+     "p": 11
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) __Tackles__ on __hidden hunger__ and __malnutrition__\n(eg): __37% stunting__ among children &\n__57%__ anaemia among women.",
+      "(ii) since climate resilient, therefore __stable__\n__crop__ in times of erratic monsoon etc",
+      "(iii) __85%__ farmers are __small and marginal__,\nmillets __reduces input cost__."
+     ],
+     "p": 11
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "Thus, MSP __needs to__\n__be increased for millets__ , G20 initiatives\nfor promoting millet worldwide and\n__FAO : International year for millets 2023__\n__need to be promoted__ .",
+     "p": 11
+    }
+   ],
+   "figs": [
+    {
+     "page": 11,
+     "kind": "diagram",
+     "caption": "Triangle diagram showing Economic justice, Social justice, and sustainability centered around Millets",
+     "labels": [
+      "Economic justice",
+      "Social justice",
+      "MILLETS",
+      "sustainability"
+     ],
+     "mermaid": "graph TD\n  MJ[Social justice] --> M[MILLETS]\n  EJ[Economic justice] --> M\n  S[sustainability] --> M\n  style M fill:#f9f,stroke:#333,stroke-width:2px",
+     "file": "f/ad906a242dc4b50bcab9.png",
+     "box": [
+      568,
+      417,
+      638,
+      810
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "3",
+   "intro": true,
+   "conclusion": true,
+   "words": 139,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "referred to as",
+    "NUTRI CEREALS",
+    "SHREE",
+    "ANNA",
+    "climate resilient crops",
+    "drought resilient",
+    "improves soil health",
+    "less water , fertilizer requirement",
+    "rice and sugarcane",
+    "water guzzling",
+    "Tackles",
+    "hidden hunger",
+    "malnutrition",
+    "37% stunting",
+    "57%",
+    "stable",
+    "crop",
+    "85%",
+    "small and marginal",
+    "reduces input cost",
+    "needs to",
+    "be increased for millets",
+    "FAO : International year for millets 2023",
+    "need to be promoted"
+   ]
+  },
+  {
+   "i": 3,
+   "q": "Jal Jeevan Mission has the potential to end the regional disparity in the availability and accessibility of drinking water. Highlighting the significance of the mission, discuss the underlying impediments in achieving the desired objectives. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 12,
+   "pages": [
+    12,
+    13
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Jal Jeevan Mission__ was launched to cater to growing water scarcity in country.",
+     "p": 12
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 12
+    },
+    {
+     "k": "heading",
+     "text": "Significance :",
+     "p": 12
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "important for __accessibility of__ clean drinking water. Eg; Rajasthan deserts",
+      "for __health benefits__ clean water is sin qua non. (Eg); __absorption of nutrients__",
+      "__reduces regional disparity__ in terms"
+     ],
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "of __availability of water__.",
+     "p": 13
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Eg: rural and urban divide ↓.",
+      "(iv) saves __women__ from __time poverty__ (Eg) carry water from distant wells.",
+      "(v) __industrial__ , __MSME development__ in rural areas."
+     ],
+     "p": 13
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 13
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "Thus, __timely social audits__, geotagging and monitoring on __PRAGATI portal__ can help achieve target.",
+     "p": 13
+    }
+   ],
+   "figs": [
+    {
+     "page": 12,
+     "kind": "flowchart",
+     "caption": "Objectives of Jal Jeevan Mission",
+     "labels": [
+      "Objectives",
+      "55lts water per day per person.",
+      "completion by 2024 in rural areas.",
+      "clean and drinking water"
+     ],
+     "mermaid": "graph TD\n    A[Objectives] --> B[55lts water per day per person.]\n    A --> C[completion by 2024 in rural areas.]\n    A --> D[clean and drinking water]",
+     "file": "f/c60151b4a5b103739d7a.png",
+     "box": [
+      386,
+      351,
+      624,
+      839
+     ]
+    },
+    {
+     "page": 13,
+     "kind": "map",
+     "caption": "India map showing water scarcity regions",
+     "labels": [
+      "Ladakh",
+      "Rajasthan",
+      "Vidharbha",
+      "Rayal-seema",
+      "Tamil Nadu",
+      "Fig: water scarcity"
+     ],
+     "mermaid": null,
+     "file": "f/75611c8d55de2957a36a.png",
+     "box": [
+      95,
+      529,
+      396,
+      848
+     ]
+    },
+    {
+     "page": 13,
+     "kind": "mindmap",
+     "caption": "Mind map of impediments to Jal Jeevan Mission",
+     "labels": [
+      "Impediments",
+      "1.) lack of proper infrastructure in rural areas",
+      "2) private investments are less.",
+      "3) delay in completion .",
+      "4) misutilisation of funds.",
+      "5) skilled workforce also an issue.",
+      "6) lack of awareness among citizens"
+     ],
+     "mermaid": "graph TD\n  A[Impediments] --> B[1.) lack of proper infrastructure in rural areas]\n  A --> C[2) private investments are less.]\n  A --> D[3) delay in completion .]\n  A --> E[4) misutilisation of funds.]\n  A --> F[5) skilled workforce also an issue.]\n  A --> G[6) lack of awareness among citizens]",
+     "file": "f/99bbacfa895bfc1c9986.png",
+     "box": [
+      506,
+      355,
+      807,
+      853
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "4",
+   "intro": true,
+   "conclusion": true,
+   "words": 84,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Jal Jeevan Mission",
+    "accessibility of",
+    "health benefits",
+    "absorption of nutrients",
+    "reduces regional disparity",
+    "availability of water",
+    "women",
+    "time poverty",
+    "industrial",
+    "MSME development",
+    "timely social audits",
+    "PRAGATI portal"
+   ]
+  },
+  {
+   "i": 4,
+   "q": "What do you understand by Battery Energy Storage Systems (BESS)? Discuss its applications and how it can revolutionize the energy program of India. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 14,
+   "pages": [
+    14,
+    15
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Battery Energy Storage__\n__Systems (BESS) refers to__ __storge__\nequipments for energy derived though\n__renewable and non-renewable energy__\nsources.",
+     "p": 14
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "__Revolutionise energy programme__",
+     "p": 15
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "reduces __intermittency__ in renewable energy. (eg: __sola and wind energy__)",
+      "makes India achieve target of net zero by 2070 and other __Panchamrit__ goals.",
+      "__indigenous domestic manufacturing__ of equipments.",
+      "__skilled employment__ in the sector",
+      "__investments in R&D sector__"
+     ],
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "For __decarbonisation__ of economy and __abating climate__ change BESS can be __revolutionary__, Thereby achieving __SDG-13 (climate change)__ and __SDG-9 (industries)__",
+     "p": 15
+    }
+   ],
+   "figs": [
+    {
+     "page": 14,
+     "kind": "mindmap",
+     "caption": "Applications of BESS",
+     "labels": [
+      "Applications",
+      "1) renewable energy storage. eg: Solar energy",
+      "2) industrial purposes. eg: Iron and steel industries",
+      "3) defence equipments",
+      "space missions eg: rocket launch and propulsion",
+      "communication systems"
+     ],
+     "mermaid": "graph TD\n  Applications --> A1[\"1) renewable energy storage. eg: Solar energy\"]\n  Applications --> A2[\"2) industrial purposes. eg: Iron and steel industries\"]\n  Applications --> A3[\"3) defence equipments\"]\n  Applications --> A4[\"space missions eg: rocket launch and propulsion\"]\n  Applications --> A5[\"communication systems\"]\n",
+     "file": "f/579ed56dc39a8a1e3317.png",
+     "box": [
+      549,
+      114,
+      843,
+      836
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "5",
+   "intro": true,
+   "conclusion": true,
+   "words": 82,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Battery Energy Storage",
+    "Systems (BESS) refers to",
+    "storge",
+    "renewable and non-renewable energy",
+    "Revolutionise energy programme",
+    "intermittency",
+    "sola and wind energy",
+    "Panchamrit",
+    "indigenous domestic manufacturing",
+    "skilled employment",
+    "investments in R&D sector",
+    "decarbonisation",
+    "abating climate",
+    "revolutionary",
+    "SDG-13 (climate change)",
+    "SDG-9 (industries)"
+   ]
+  },
+  {
+   "i": 5,
+   "q": "Discuss in brief developments and challenges in the Gaganyaan mission of ISRO. What are the possible benefits of the mission for the society? (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 16,
+   "pages": [
+    16,
+    17
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Gaganyaan Mission of Isro is first human space flight mission from India.",
+     "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "Developments :",
+     "p": 16
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Reusable__ __launch__ __vehicle__ __Technology__ __Demonstrator__ (RLV-TD) being __successfully__ tested.",
+      "__GSLV-MK III__ for launch being __successfully__ built.",
+      "__cryogenic__ __technology__ obtained.",
+      "__training__ __of__ __IAF__ __personnel__ __being__ __carried__ __for__ __simulating__ __space__ __conditions__"
+     ],
+     "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "__challenges__ :",
+     "p": 17
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) __Russia-Ukraine__ war and sanctions on Russia affects the training module.",
+      "(ii) __precision__ in launch of [illegible] spacecraft.",
+      "iii) stealth technology.",
+      "iv) lack of __world class infrastructure__",
+      "v) __R&D__ is just __0.67%__ in India"
+     ],
+     "p": 17
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "Recent __Indian Space Policy 2023__ will positively impart the mission's.",
+     "p": 17
+    }
+   ],
+   "figs": [
+    {
+     "page": 17,
+     "kind": "flowchart",
+     "caption": "Benefits of Gaganyaan mission",
+     "labels": [
+      "state of art technology may be used for other purpose",
+      "Benefits",
+      "Space tourism in future",
+      "investment & R&D in India",
+      "socio-economic development by trickle down"
+     ],
+     "mermaid": "graph TD\n   Benefits -->|1| A[\"state of art technology may be used for other purpose\"]\n   Benefits -->|2| B[\"Space tourism in future\"]\n   Benefits -->|3| C[\"investment & R&D in India\"]\n   Benefits --> D[\"socio-economic development by trickle down\"]",
+     "file": "f/5e21a70d35d18bfee370.png",
+     "box": [
+      629,
+      125,
+      907,
+      785
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "6",
+   "intro": true,
+   "conclusion": true,
+   "words": 91,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": [
+    "Reusable",
+    "launch",
+    "vehicle",
+    "Technology",
+    "Demonstrator",
+    "successfully",
+    "GSLV-MK III",
+    "successfully",
+    "cryogenic",
+    "technology",
+    "training",
+    "of",
+    "IAF",
+    "personnel",
+    "being",
+    "carried",
+    "for",
+    "simulating",
+    "space",
+    "conditions",
+    "challenges",
+    "Russia-Ukraine",
+    "precision",
+    "world class infrastructure",
+    "R&D",
+    "0.67%",
+    "Indian Space Policy 2023"
+   ]
+  },
+  {
+   "i": 6,
+   "q": "\"Green hydrogen can be the silver bullet in our quest to tackle climate change and pollution\". Critically analyze the statement in light of India's National Green Hydrogen mission. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 18,
+   "pages": [
+    18,
+    19
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "Recent budget launched",
+     "p": 18
+    },
+    {
+     "k": "heading",
+     "text": "__National Green Hydrogen Mission__",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "with __an ambition of__ :",
+     "p": 18
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 18
+    },
+    {
+     "k": "heading",
+     "text": "__Silver bullet to tackle__ __climate change__",
+     "p": 18
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__(i)__ __electrolysis process__ is done through __renewable energy source__.",
+      "__(e.g.)__: solar and wind energy",
+      "__(ii)__ __reduces dependance__ on __fossils fuels__ in __industries__, transport etc:",
+      "__(iii)__ reduces __ecological footprint__ by __less use of water__, $CO_2$ emission"
+     ],
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "iii) Industries amout for 28%. total emission and transport 9%. of emissions in India. Thus, green hydrogen can revolutionise it.",
+     "p": 19
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "iv) reduce global warming, achieve net zero by 2070.",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "v) __reduces__ __fossil__ __fuel__ __waste__ __etc__",
+     "p": 19
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "Production linked Incentive Scheme (PLI) can help in growth of renewable energy sector and achieve SDG-7.",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "   [ SDG-7 ]",
+     "p": 19
+    }
+   ],
+   "figs": [
+    {
+     "page": 18,
+     "kind": "flowchart",
+     "caption": "Ambitions of National Green Hydrogen Mission",
+     "labels": [
+      "with an ambition of :",
+      "5mmt of hydrogen by 2030 .",
+      "90 lakh jobs",
+      "high investment",
+      "indigenous techolgy"
+     ],
+     "mermaid": "graph TD\n    A[with an ambition of] --> B[5mmt of hydrogen by 2030]\n    A --> C[90 lakh jobs]\n    A --> D[high investment]\n    A --> E[indigenous techolgy]",
+     "file": "f/f968d4ed56ba971724e8.png",
+     "box": [
+      390,
+      161,
+      558,
+      856
+     ]
+    },
+    {
+     "page": 19,
+     "kind": "diagram",
+     "caption": "process of obtaining green hydrogen",
+     "labels": [
+      "renewable energy",
+      "electrolysis",
+      "H2O + energy",
+      "green hydrogen",
+      "fig: process of obtaining green hydrogen"
+     ],
+     "mermaid": null,
+     "file": "f/a482852da333eaa076c5.png",
+     "box": [
+      85,
+      396,
+      296,
+      856
+     ]
+    },
+    {
+     "page": 19,
+     "kind": "flowchart",
+     "caption": "reduces air pollution, tackle pollution, reduces water pollution and carbon footprint, soil pollution",
+     "labels": [
+      "reduces air pollution from fossil fuel",
+      "PM 2.5, PM 10",
+      "tackle pollution",
+      "soil pollution as water will not be dumped.",
+      "reduces water pollution and carbon footprint"
+     ],
+     "mermaid": "graph TD;\nA[tackle pollution] --> B[reduces air pollution from fossil fuel];\nB --> C[PM 2.5, PM 10];\nA --> D[soil pollution as water will not be dumped.];\nA --> E[reduces water pollution and carbon footprint];",
+     "file": "f/354ddb25e5f29f6c6437.png",
+     "box": [
+      595,
+      263,
+      831,
+      868
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "7",
+   "intro": true,
+   "conclusion": true,
+   "words": 108,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "National Green Hydrogen Mission",
+    "an ambition of",
+    "Silver bullet to tackle",
+    "climate change",
+    "(i)",
+    "electrolysis process",
+    "renewable energy source",
+    "(e.g.)",
+    "(ii)",
+    "reduces dependance",
+    "fossils fuels",
+    "industries",
+    "(iii)",
+    "ecological footprint",
+    "less use of water",
+    "reduces",
+    "fossil",
+    "fuel",
+    "waste",
+    "etc"
+   ]
+  },
+  {
+   "i": 7,
+   "q": "What are the key lessons for disaster management and environmental conservation in the Himalayan region, in light of the recent disaster in Joshimath, Uttarakhand? (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 20,
+   "pages": [
+    20,
+    21
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Recent disaster in Joshimath",
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "posed multiple challenges in terms of __landslides__, __avalanche__, floods, cloudburst etc.",
+     "p": 20
+    },
+    {
+     "k": "heading",
+     "text": "Key lessons for disaslr management :",
+     "p": 20
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Hazard zonation mapping__ is essential for prevention of disaster.",
+      "Eg: Landslide Susceptibility Map by ISRO."
+     ],
+     "p": 20
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 20
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Hazard Vulnerability Risk Assessment__ can help in reducing casualties."
+     ],
+     "p": 20
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "ii) there are around __5000 glacial lakes__, 5000 ticking bombs, thus needs to be prevented.",
+      "iv) Early warning systems, standard operation procedure (__SOP__) in place.",
+      "v) __effective recovery and rehabilitation__."
+     ],
+     "p": 21
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 21
+    },
+    {
+     "k": "heading",
+     "text": "__Environmental Conservation__:",
+     "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) __Environmental Impact Assessment__ is essential: lose moraine sand in __Joshimath is not fit for large__ hydrological projects.",
+      "(ii) __abating deforestation__ & __unsustainable__ grazing",
+      "(iii) __sustainable tourism__, keeping in mind __carrying capacity__.",
+      "(iv) __promotion of circular economy__ : __electric vehicles__, bamboo plates, __renewable energy__."
+     ],
+     "p": 21
+    }
+   ],
+   "figs": [
+    {
+     "page": 20,
+     "kind": "map",
+     "caption": "India map showing disaster-prone areas",
+     "labels": [
+      "Himalayas",
+      "western ghats",
+      "Fig: Highly disaster prone areas"
+     ],
+     "mermaid": null,
+     "file": "f/6102709f3ca9b447eec3.png",
+     "box": [
+      587,
+      477,
+      905,
+      876
+     ]
+    },
+    {
+     "page": 21,
+     "kind": "flowchart",
+     "caption": "Disaster management cycle: Prevention, Mitigation -> Preparedness -> DISASTER -> Response -> Recovery",
+     "labels": [
+      "Prevention",
+      "Mitigation",
+      "Preparedness",
+      "DISASTER",
+      "Response",
+      "Recovery"
+     ],
+     "mermaid": "graph TD;\n  A[\"Prevention & Mitigation\"] --> B[\"Preparedness\"];\n  B --> C[\"DISASTER\"];\n  C --> D[\"Response\"];\n  D --> E[\"Recovery\"];",
+     "file": "f/352f9d80ab694f0ba391.png",
+     "box": [
+      366,
+      118,
+      501,
+      804
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "8",
+   "intro": true,
+   "conclusion": true,
+   "words": 118,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "landslides",
+    "avalanche",
+    "Hazard zonation mapping",
+    "Hazard Vulnerability Risk Assessment",
+    "5000 glacial lakes",
+    "SOP",
+    "effective recovery and rehabilitation",
+    "Environmental Conservation",
+    "Environmental Impact Assessment",
+    "Joshimath is not fit for large",
+    "abating deforestation",
+    "unsustainable",
+    "sustainable tourism",
+    "carrying capacity",
+    "promotion of circular economy",
+    "electric vehicles",
+    "renewable energy"
+   ]
+  },
+  {
+   "i": 8,
+   "q": "\"The recent radical trends in Punjab show that the Khalistan issue is still simmering.\" Discuss the statement with respect to recent developments and suggest measures to handle it. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 22,
+   "pages": [
+    22,
+    23
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Recently self proclaimed __Khalistan leader got in news highlights__ over still brewing __Khalistan radical trend in Punjab__.",
+     "p": 22
+    },
+    {
+     "k": "heading",
+     "text": "Recent developments :",
+     "p": 22
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "media appearance of leader of Khalistan group.",
+      "__movement to Nepal and other_ centres.",
+      "__radical trends in Punjab__ over __secessionism__",
+      "__growing issues of unemployment, __farm failure__, drugs addiction.__"
+     ],
+     "p": 22
+    },
+    {
+     "k": "heading",
+     "text": "__Measures to handle__ :",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Policy level__ : UAPA, __NIA Acts__ needs to be implemented in letter and spirit.",
+      "__institutional__ : __NATGRID__, __Narcotics Control Bureau (NCB)__ etc needs to work in harmony.",
+      "__International__ : agreement with regional countries like Nepal, Bhutan and other like __UK__, __Canada__ where issues are rising.",
+      "__societal level__ : improving __educational outcomes__, __employment opportunities__ and __deradicalisation__.",
+      "__farm crisis__ : __needs to be looked__ to __reduce simmering distrust__."
+     ],
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "Thus, __multilayered approach needed for tackling the unrest in Punjab__.",
+     "p": 23
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "9",
+   "intro": true,
+   "conclusion": true,
+   "words": 120,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Khalistan leader got in news highlights",
+    "Khalistan radical trend in Punjab",
+    "radical trends in Punjab",
+    "secessionism",
+    "growing issues of unemployment,",
+    ", drugs addiction.",
+    "Measures to handle",
+    "Policy level",
+    "NIA Acts",
+    "institutional",
+    "NATGRID",
+    "Narcotics Control Bureau (NCB)",
+    "International",
+    "UK",
+    "Canada",
+    "societal level",
+    "educational outcomes",
+    "employment opportunities",
+    "deradicalisation",
+    "farm crisis",
+    "needs to be looked",
+    "reduce simmering distrust",
+    "multilayered approach needed for tackling the unrest in Punjab"
+   ]
+  },
+  {
+   "i": 9,
+   "q": "The anonymity and ease of drone operation contribute to the challenges of India's border security. Elaborate and give suggestions to tackle the drone problem in border areas. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 24,
+   "pages": [
+    24
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Border security and effective management remains a challenge for __India owing to 2 front war.__",
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "challenges posed by drones:",
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) __Anonymous usage:__ by __state__ and __non state__ actors -\n\n(eg): recent __drone attack in Pathankot IAF station__"
+     ],
+     "p": 24
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 24
+    }
+   ],
+   "figs": [
+    {
+     "page": 24,
+     "kind": "map",
+     "caption": "Border area threat map",
+     "labels": [
+      "Pakistan",
+      "China",
+      "(drone)",
+      "Myamar",
+      "India",
+      "Maritime security",
+      "fig: Border area threat"
+     ],
+     "mermaid": null,
+     "file": "f/2605787c12f77b20c7a9.png",
+     "box": [
+      557,
+      386,
+      892,
+      773
+     ]
+    }
+   ],
+   "link": "gap",
+   "qno": "10",
+   "intro": true,
+   "words": 36,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "India owing to 2 front war.",
+    "Anonymous usage:",
+    "state",
+    "non state",
+    "drone attack in Pathankot IAF station"
+   ]
+  },
+  {
+   "i": 10,
+   "q": "Electricity Amendment Bill, 2022 brings several advantages for consumers, DISCOMs as well as the environment. Elaborate. Also, list out its shortcomings and suggest some measures to overcome them. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 26,
+   "pages": [
+    27,
+    28
+   ],
+   "blocks": [
+    {
+     "k": "bullets",
+     "items": [
+      "(3) reduces __outstanding loans__ and losses.",
+      "(4) reduces AT&C losses (around 21% presently).",
+      "(5) better regulation, easy compliance."
+     ],
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Advantage for environment:",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) renewable purchase obligations.",
+      "(2) more reliance on __renewable__ sources.",
+      "(3) green corridor initiation.",
+      "(4) reduced reliance on __fossil fuel__."
+     ],
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Shortcomings :",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) cross subsidisation of electricity. E.g.: __freebies__ in eg Punjab, Delhi"
+     ],
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "ii) __reduce redundancy__ in compliance of rules and regulation.",
+     "p": 28
+    },
+    {
+     "k": "heading",
+     "text": "Measures :",
+     "p": 28
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __Comprehensive Model Act__ with stakeholder __approach__.",
+      "2. __regulatory body__ must be independent in working",
+      "3. __transparency__ through __e-governance__"
+     ],
+     "p": 28
+    },
+    {
+     "k": "para",
+     "text": "Thus, recent amendment helps in __economic and social growth__ for __Atma Nirbha Bharat__.",
+     "p": 28
+    }
+   ],
+   "figs": [],
+   "link": "gap",
+   "conclusion": true,
+   "words": 98,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "outstanding loans",
+    "renewable",
+    "fossil fuel",
+    "freebies",
+    "reduce redundancy",
+    "Comprehensive Model Act",
+    "approach",
+    "regulatory body",
+    "transparency",
+    "e-governance",
+    "economic and social growth",
+    "Atma Nirbha Bharat"
+   ]
+  },
+  {
+   "i": 11,
+   "q": "Securities and Exchange Board of India (SEBI) plays an important role in the regulation of the share market and safeguarding the interests of investors. In the light of given statement, highlight the challenges faced by the SEBI and suggest reforms in this regard. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 29,
+   "pages": [
+    29,
+    30,
+    31
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "SEBI is stock market",
+     "p": 29
+    },
+    {
+     "k": "para",
+     "text": "independent regulator, statutory body in India.",
+     "p": 29
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 29
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 29
+    },
+    {
+     "k": "heading",
+     "text": "__Challenges faced__ :",
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Insider trading__.\n__(ex)__ : __Ritesh Gupta__ in __Mckinsey__.",
+      "Colocation scam.\n__(ex)__: recently in __BSE__",
+      "__Algo trading__ leads to inequitable.",
+      "shortselling\n__(ex)__: __Adani case__.",
+      "__Access to data, traspaecy__, [illegible] availability."
+     ],
+     "p": 30
+    },
+    {
+     "k": "heading",
+     "text": "Measures:",
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Business Resposibility__ and Sustainability Repot.",
+      "use of __technology__ to find out __algo trading__ and co location scam.",
+      "__ESG norms__",
+      "__comprehensive intelligence gathering__"
+     ],
+     "p": 31
+    }
+   ],
+   "figs": [
+    {
+     "page": 29,
+     "kind": "mindmap",
+     "caption": "Important role of SEBI",
+     "labels": [
+      "Important Role",
+      "1. regulation of share market and online transactions",
+      "2. Regulates primary and secondary market Eg: BSE, NSE [illegible]",
+      "3. interests of investors and other stakeholders",
+      "4. Environmental, Social, governance (ESG) norms: ESG"
+     ],
+     "mermaid": "graph TD\n  A[Important Role] --> B[\"1. regulation of share market and online transactions\"]\n  A --> C[\"2. Regulates primary and secondary market Eg: BSE, NSE\"]\n  A --> D[\"3. interests of investors and other stakeholders\"]\n  A --> E[\"4. Environmental, Social, governance (ESG) norms: ESG\"]",
+     "file": "f/1d8591d6cbd739778409.png",
+     "box": [
+      421,
+      237,
+      786,
+      769
+     ]
+    },
+    {
+     "page": 29,
+     "kind": "diagram",
+     "caption": "People, Planet, Profit Venn diagram",
+     "labels": [
+      "People",
+      "Planet",
+      "Profit",
+      "ESG"
+     ],
+     "mermaid": null,
+     "file": "f/461101364631aa1eb7db.png",
+     "box": [
+      852,
+      283,
+      988,
+      667
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "12",
+   "intro": true,
+   "words": 62,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": [
+    "Challenges faced",
+    "Insider trading",
+    "(ex)",
+    "Ritesh Gupta",
+    "Mckinsey",
+    "(ex)",
+    "BSE",
+    "Algo trading",
+    "(ex)",
+    "Adani case",
+    "Access to data, traspaecy",
+    "Business Resposibility",
+    "technology",
+    "algo trading",
+    "ESG norms",
+    "comprehensive intelligence gathering"
+   ]
+  },
+  {
+   "i": 12,
+   "q": "Despite being a major contributor to the Indian economy, the agriculture sector is plagued by several constraints that impede its growth and development. Discuss the role of technology in overcoming these constraints. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 32,
+   "pages": [
+    32,
+    33,
+    34
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Agriculture sector employs __around 45% population__, contributes 16-18% GDP and is essential for food security in the country.",
+     "p": 32
+    },
+    {
+     "k": "heading",
+     "text": "Several constraints in agriculture sector:",
+     "p": 32
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1.) __lack of harvesting technology__ (eg: paddy stubble burning)",
+      "(5.) __marketing issues__: monopoly of Apmc",
+      "(4.) transport constraint: refrigred tansati [?transati]",
+      "(3.) food wastage: FAO ~ 38%",
+      "(2.) __lack of storage__: cover and plinth."
+     ],
+     "p": 33
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 33
+    },
+    {
+     "k": "heading",
+     "text": "__Role of technology in overcoming__ :",
+     "p": 33
+    },
+    {
+     "k": "heading",
+     "text": "(1) UPSTREAM LEVEL :",
+     "p": 33
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(a) __drones__ : land title and digitalisaton, helps in less fragmentation, institutional credit: (Eg: __SVAMITVA__ scheme",
+      "(b) __GM crops and transgenic anemals__ : help in __climate resilience__, better yield. (Eg) : BT cotton, __milk production__ (↑).",
+      "(c) __hybrid seeds__ : better production and yield. (Eg) Hyv seeds of rice, wheat."
+     ],
+     "p": 33
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(d) __microirrigation__, __[?Pew] tensiometer__ : optimum __irrigation__ and __fertigation__.",
+      "(e) __nanofertilizer__ : better utilisation\nEx : IFFCO Nanourea.",
+      "(f) __precision farming__ : using __AI, IoT__, __cloud computing__ . Ex : farmers zone\napp, Meghdoot app."
+     ],
+     "p": 34
+    },
+    {
+     "k": "heading",
+     "text": "__II DOWNSTREAM LEVEL__ :",
+     "p": 34
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(a) __e-NAM__ : remunerative price realisation",
+      "(b) __cold storage__, __vans__ : reduces wastage\nof perishable items.",
+      "(c) __Happy seeder__ tc for reducing stubble\nburning."
+     ],
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "__Agriculture Infrastructure__\n__Fund__ and __Sub Mission on Agriculture__\n__Mechanisation__ can help in achieving\n__SDG-12__ i.e. __sustainable consumption__\n__and production__.",
+     "p": 34
+    }
+   ],
+   "figs": [
+    {
+     "page": 32,
+     "kind": "flowchart",
+     "caption": "Flowchart showing constraints in agriculture sector",
+     "labels": [
+      "fragmented land (~1 hectare avg land holding)",
+      "distorted cropping pattern: rice wheat system",
+      "60% rainfed and lack of investment",
+      "lack of mechanisation",
+      "pulses farmers own 1% machineries only.",
+      "environmental issues:",
+      "over use of fertilizer, water guzzling eg: __sugarcane__.",
+      "climate change",
+      "upsteam"
+     ],
+     "mermaid": "graph TD\n    A[Constraints in Agriculture] --> B[1. fragmented land (~1 hectare avg land holding)]\n    A --> C[2. distorted cropping pattern: rice wheat system]\n    A --> D[3. 60% rainfed and lack of investment]\n    A --> E[4. lack of mechanisation]\n    A --> F[5. pulses farmers own 1% machineries only]\n    A --> G[environmental issues]\n    G --> H[over use of fertilizer, water guzzling eg: sugarcane]\n    A --> I[climate change]\n    style A fill:#f9f,stroke:#333,stroke-width:2px",
+     "file": "f/a7e093e15f0ea568c4b9.png",
+     "box": [
+      507,
+      169,
+      874,
+      836
+     ]
+    },
+    {
+     "page": 33,
+     "kind": "flowchart",
+     "caption": "Flowchart showing downstream constraints in agriculture",
+     "labels": [
+      "upstream",
+      "downstream",
+      "marketing issues",
+      "lack of storage",
+      "food wastage",
+      "transport constraint",
+      "lack of harvesting technology"
+     ],
+     "mermaid": "graph TD\n    A[downstream] --> B[marketing issues]\n    A --> C[lack of storage]\n    A --> D[food wastage]\n    A --> E[transport constraint]\n    A --> F[lack of harvesting technology]",
+     "file": "f/71455a59c4b97c2a3187.png",
+     "box": [
+      151,
+      237,
+      307,
+      764
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "13",
+   "intro": true,
+   "conclusion": true,
+   "words": 186,
+   "illegible": 0,
+   "unsure": 2,
+   "underlined": [
+    "around 45% population",
+    "lack of harvesting technology",
+    "marketing issues",
+    "lack of storage",
+    "Role of technology in overcoming",
+    "drones",
+    "SVAMITVA",
+    "GM crops and transgenic anemals",
+    "climate resilience",
+    "milk production",
+    "hybrid seeds",
+    "microirrigation",
+    "[?Pew] tensiometer",
+    "irrigation",
+    "fertigation",
+    "nanofertilizer",
+    "precision farming",
+    "AI, IoT",
+    "cloud computing",
+    "II DOWNSTREAM LEVEL",
+    "e-NAM",
+    "cold storage",
+    "vans",
+    "Happy seeder",
+    "Agriculture Infrastructure",
+    "Fund",
+    "Sub Mission on Agriculture",
+    "Mechanisation",
+    "SDG-12",
+    "sustainable consumption",
+    "and production"
+   ]
+  },
+  {
+   "i": 13,
+   "q": "Evaluate the impact of irrigation on the environment and natural resources, and suggest measures to ensure the sustainability and equity of irrigation practices in agriculture. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 35,
+   "pages": [
+    35,
+    36,
+    37
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Agriculture contributes to __16-18% of GDP__ and essential for food security of country. Thus, __irrigation__ becomes __sine qua non__ for success of irrigation.",
+     "p": 35
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 35
+    },
+    {
+     "k": "para",
+     "text": "Contribution of __canal__ and __tubewell__ is highest in India, while __microirrigation__ and traditional practices remains limited.",
+     "p": 35
+    },
+    {
+     "k": "heading",
+     "text": "Impact on environment and natural __resources__:",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) irrigation through __canal__ and __tubewells__ leads to __groundwater depletion__ : (Eg): 70cm/year depletion in Punjab.\n",
+      "Fig: usage of __groundwater__",
+      "__(ii)__ __soil salinisation__ and __degradation__ due to flood irrigation\n(Eg): __Haryana__, __West U.P__,\n__Andhra Pradesh__.",
+      "iii) release of __methane gas__ and other toxic gases in irrigated fields.",
+      "iv) increases __ecological footprint__, also"
+     ],
+     "p": 36
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 36
+    },
+    {
+     "k": "para",
+     "text": "impacts __soil moisture__, micro climate and thereby __offset__ monsoon patterns",
+     "p": 37
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 37
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) __Policy level__: incentivise micro-irrigation, fertigation technology. (Eg): __Karnataka__ provides __interest subvention__.",
+      "(ii) __Institutional__: custom hiring centres, __Krishi Vigyan Kendras (KVKs)__ for __sustainable agriculture extension__ services.",
+      "(iii) __agroclimatic zonation__ and __crop diversification__ (Eg: pulses, millets require less water).",
+      "(iv) nudge __traditional__ practices like __johads__, __tankas__, __rainwater__ harvesting.",
+      "(v) __MoU with Israel__ for __micro__ irrigation"
+     ],
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "It can help achieve __sustainable__ production and __consumption__ and __intergenerational equity__ .",
+     "p": 37
+    }
+   ],
+   "figs": [
+    {
+     "page": 35,
+     "kind": "flowchart",
+     "caption": "Types of irrigation",
+     "labels": [
+      "Types",
+      "canal Irrigation",
+      "tubewells",
+      "microirrigation",
+      "traditional practices: Eric (Tamil Nadu)",
+      "Ahar Pyne (Bihar)"
+     ],
+     "mermaid": "graph TD\n    A[Types] --> B[canal Irrigation]\n    A --> C[tubewells]\n    A --> D[microirrigation]\n    A --> E[traditional practices: Eric Tamil Nadu]\n    A --> F[Ahar Pyne Bihar]",
+     "file": "f/d582612b10f725f723b6.png",
+     "box": [
+      521,
+      276,
+      755,
+      843
+     ]
+    },
+    {
+     "page": 36,
+     "kind": "graph",
+     "caption": "usage of groundwater",
+     "labels": [
+      "80%",
+      "15%",
+      "5%",
+      "Agriculture",
+      "Industries",
+      "Households"
+     ],
+     "mermaid": null,
+     "file": "f/7a8ed41ad61c4f8ef872.png",
+     "box": [
+      342,
+      335,
+      502,
+      608
+     ]
+    },
+    {
+     "page": 37,
+     "kind": "diagram",
+     "caption": "Measures for sustainable and equitable irrigation",
+     "labels": [
+      "Measures for sustainable and equitable"
+     ],
+     "mermaid": null,
+     "file": "f/8ed57b8bdd1667740873.png",
+     "box": [
+      211,
+      303,
+      290,
+      698
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "14",
+   "intro": true,
+   "conclusion": true,
+   "words": 175,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "16-18% of GDP",
+    "irrigation",
+    "sine qua non",
+    "canal",
+    "tubewell",
+    "microirrigation",
+    "resources",
+    "canal",
+    "tubewells",
+    "groundwater depletion",
+    "groundwater",
+    "(ii)",
+    "soil salinisation",
+    "degradation",
+    "Haryana",
+    "West U.P",
+    "Andhra Pradesh",
+    "methane gas",
+    "ecological footprint",
+    "soil moisture",
+    "offset",
+    "Policy level",
+    "Karnataka",
+    "interest subvention",
+    "Institutional",
+    "Krishi Vigyan Kendras (KVKs)",
+    "sustainable agriculture extension",
+    "agroclimatic zonation",
+    "crop diversification",
+    "traditional",
+    "johads",
+    "tankas",
+    "rainwater",
+    "MoU with Israel",
+    "micro",
+    "sustainable",
+    "consumption",
+    "intergenerational equity"
+   ]
+  },
+  {
+   "i": 14,
+   "q": "How India benefitted strategically from the contributions of Dr. Homi Jehangir Bhabha and Dr. Vikram Ambalal Sarabhai in the fields of atomic energy and space technology respectively? (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 38,
+   "pages": [
+    38,
+    39,
+    40
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "\"Society lives on __faith__ and __progress on science__\" - Karl Sagon",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "Remarkable contributions helped in __strategic__, __socio-economic__ upliftment of India.",
+     "p": 38
+    },
+    {
+     "k": "heading",
+     "text": "Contributions of Dr. H.J. Bhabha :",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "(i) __Nuclear power programme__ of India helped :",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(a) __strategically__ - Operation Smiling Buddha (Pokhran Test)",
+      "(b) __economically__ - increased investment, R&D.",
+      "(c) __renewable energy source__ - nuclear power plants"
+     ],
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "can __power India for next 500 years__ with __clean source__ of energy.",
+     "p": 39
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__(d)__ __scientific investments__ : __radioactive__ __substancs__ studies, neutrino observatory, helped in __Astrophysics__ also.",
+      "__(e)__ __Diplomatic__ : India-USA civil __nulea deal and__ __NSG waiver__.",
+      "__(f)__ __technological__ __process__ : __Bhabha Atomic Researd__ __Centre (BARC)__ helped [illegible] __India in breakthrough__ __technology__."
+     ],
+     "p": 39
+    },
+    {
+     "k": "heading",
+     "text": "Contributions of Dr. V.A. Sarabhai",
+     "p": 39
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__(a)__ __conception of ISRO__ and __other organisation like__ __launch centers__, __telemetry centres__ etc.",
+      "__(b)__ __earliest rocket launchers__ of"
+     ],
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "India.",
+     "p": 40
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(c) __Physics Research Laboratory__ in Ahmedabad.",
+      "(d) __community Centre for scientific Advancemet__ for scientific awareness in community.",
+      "(e) inspired young scientists like Dr APJ Abdul Kalam.",
+      "(f) our sucessful missions like __Navic__, Mars Orbiter Mission, Chandrayan etc owe to him.",
+      "(g) he along with Tata founded __Tata Institute of Fundametal Research__ (TIFR)"
+     ],
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "Thus, helps India in strategic, techudogical and __socio-economic__ advancement.",
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "Programmes like __Atal Tinkering labs__, __YUVIKA__ etc will promote young scientists from India.",
+     "p": 40
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "15",
+   "intro": true,
+   "conclusion": true,
+   "words": 200,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": [
+    "faith",
+    "progress on science",
+    "strategic",
+    "socio-economic",
+    "Nuclear power programme",
+    "strategically",
+    "economically",
+    "renewable energy source",
+    "power India for next 500 years",
+    "clean source",
+    "(d)",
+    "scientific investments",
+    "radioactive",
+    "substancs",
+    "Astrophysics",
+    "(e)",
+    "Diplomatic",
+    "nulea deal and",
+    "NSG waiver",
+    "(f)",
+    "technological",
+    "process",
+    "Bhabha Atomic Researd",
+    "Centre (BARC)",
+    "India in breakthrough",
+    "technology",
+    "(a)",
+    "conception of ISRO",
+    "other organisation like",
+    "launch centers",
+    "telemetry centres",
+    "(b)",
+    "earliest rocket launchers",
+    "Physics Research Laboratory",
+    "community Centre for scientific Advancemet",
+    "Navic",
+    "Tata Institute of Fundametal Research",
+    "socio-economic",
+    "Atal Tinkering labs",
+    "YUVIKA"
+   ]
+  },
+  {
+   "i": 15,
+   "q": "Genreative AI holds the potential to push the boundaries of innovation in the near future, yet its societal impact raises substantial challenges. Elaborate. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 41,
+   "pages": [
+    41,
+    42,
+    43
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Generative AI refers to__ new breakthrough in artificial __intelligence__ which produces new text, videos, audio etc based on __machine learning__.",
+     "p": 41
+    },
+    {
+     "k": "para",
+     "text": "Eg: __conversational AI ChatGPT__ by __OpenAI__ and __Google's BARD__.",
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "__Potential to push boundaries of Innovation__",
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__(i) Industries__: helps in __new research and development__.\nEg: __e-commerce business like Amazon__.",
+      "__(ii) Healthcare__: imagine __new molecular structures__, medical devices etc. \nEg: __robotic surgeries__."
+     ],
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Education__ : customised __interactive__ and __immersive__ learning experience.\nE_g_: Virtual and Augmented reality-",
+      "__Research & development__ : generates quick facts and evidence for better quality research.",
+      "__Deep learning/ Neural Networks__ : innovations as compared to imaginations of humans.",
+      "__digital asset creation__ : like non fungible token, Metaverse, Blockchain based transaction."
+     ],
+     "p": 42
+    },
+    {
+     "k": "heading",
+     "text": "__Substantial__ __Challenges__ :",
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Technology bias__ : based on __race, gender__: “created by white men”",
+      "__Hallucinations__ : giving wrong"
+     ],
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "and biased facts and opinions.",
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "([?Eg]) : chatgpt altered the perception's of Americans towards AI.",
+     "p": 43
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__redundancy of human race__ : apprehension by __Elon Musk__ that it may make humans irrelevant.",
+      "__job losses__ : coders, painters, writers, teachers etc may lose job in future.",
+      "__ethical concerns__ : __deep fakes__, propaganda, nudging behavior of others.",
+      "__sentient AI / self aware AI__ : may reduce humans to secondary citizens."
+     ],
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "__Hiroshima AI Global__ __governance Process__ is a step in __right direction for regulation__ to __make AI for All__.",
+     "p": 43
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "16",
+   "intro": true,
+   "conclusion": true,
+   "words": 200,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "Generative AI refers to",
+    "intelligence",
+    "machine learning",
+    "conversational AI ChatGPT",
+    "OpenAI",
+    "Google's BARD",
+    "Potential to push boundaries of Innovation",
+    "(i) Industries",
+    "new research and development",
+    "e-commerce business like Amazon",
+    "(ii) Healthcare",
+    "new molecular structures",
+    "robotic surgeries",
+    "Education",
+    "interactive",
+    "immersive",
+    "Research & development",
+    "Deep learning/ Neural Networks",
+    "digital asset creation",
+    "Substantial",
+    "Challenges",
+    "Technology bias",
+    "race, gender",
+    "Hallucinations",
+    "redundancy of human race",
+    "Elon Musk",
+    "job losses",
+    "ethical concerns",
+    "deep fakes",
+    "sentient AI / self aware AI",
+    "Hiroshima AI Global",
+    "governance Process",
+    "right direction for regulation",
+    "make AI for All"
+   ]
+  },
+  {
+   "i": 16,
+   "q": "Explain the purpose of the \"Mangrove Alliance for Climate\" launched at the COP27 UN Climate Change Conference in Egypt in November 2022. Elaborate on the importance of mangroves in maintaining the coastal ecology of tropical nations. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 44,
+   "pages": [
+    44,
+    45,
+    46
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Mangrove Alliance for Climate__ (MAC) was recently launched at COP27 of UNFCCC in Egypt. India also joined the alliance.",
+     "p": 44
+    },
+    {
+     "k": "heading",
+     "text": "Purpose of MAC:",
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) reduce __degradation__ of mangrove forests across the globe.\nEg: west coast mangroves in India are degraded.",
+      "(ii) abate __deforestation__ and __unsustainable__ use of mangroves.\nEg: for minor forest produce, [illegible] wildlife trade"
+     ],
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__global awareness__ towards importance of mangroves in abating climate change.",
+      "__monitoring mechanism__ and agreement for protection, conservation and enhancement in tune with __REDD+__ principles",
+      "preserve __ecosystem services__ for __intergenerational equity__, protect indigenous knowledge and __livelihoods__"
+     ],
+     "p": 45
+    },
+    {
+     "k": "heading",
+     "text": "__Importance in mantaining coastal ecology__",
+     "p": 45
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "acts as __bioshield__ against extreme events like __tsunami, cyclone__ etc",
+      "__nutrients recycling__ services.\nEg: Sunderbans in west Bengal."
+     ],
+     "p": 45
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "iv) important for maintain hydrological cycle . __Eg: groundwaters table__ .",
+      "v) conserves __rich and endemic biodiversity__ . __Eg__: Royal Bengal Tiger, __Kharai Camel in Gujrat__",
+      "vi) protects indigenous knowledge, medicines, livelihood etc.",
+      "__vii) carbon sinks__ ↑"
+     ],
+     "p": 46
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "__Mangrooves for future__,",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "__Mangrove Cells in Mumbai, Bengal__ etc along with MAC can help in __conservation of mangroves__.",
+     "p": 46
+    }
+   ],
+   "figs": [
+    {
+     "page": 46,
+     "kind": "map",
+     "caption": "Map of India showing mangrove sites",
+     "labels": [
+      "Fig: Mangrove sites in India",
+      "Gulf of Kutch",
+      "Karnar",
+      "Mahad",
+      "Coringa",
+      "Pichavaram",
+      "Andaman Nicobar",
+      "Sunderbans"
+     ],
+     "mermaid": null,
+     "file": "f/634e9cda98ed141be569.png",
+     "box": [
+      126,
+      427,
+      408,
+      856
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "17",
+   "intro": true,
+   "conclusion": true,
+   "words": 163,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": [
+    "Mangrove Alliance for Climate",
+    "degradation",
+    "deforestation",
+    "unsustainable",
+    "global awareness",
+    "monitoring mechanism",
+    "REDD+",
+    "ecosystem services",
+    "intergenerational equity",
+    "livelihoods",
+    "Importance in mantaining coastal ecology",
+    "bioshield",
+    "tsunami, cyclone",
+    "nutrients recycling",
+    "Eg: groundwaters table",
+    "rich and endemic biodiversity",
+    "Eg",
+    "Kharai Camel in Gujrat",
+    "vii) carbon sinks",
+    "Mangrooves for future",
+    "Mangrove Cells in Mumbai, Bengal",
+    "conservation of mangroves"
+   ]
+  },
+  {
+   "i": 17,
+   "q": "The Formation of the Coalition for Disaster Resilient Infrastructure brings more robustness to the Disaster Management approach in India. Comment and justify the need for a new strategy to tackle Disasters in India. (Answer in 250 words).",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 47,
+   "pages": [
+    47,
+    48,
+    49
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__coalition for Disaster Resilient__\n__Infrastructure (CDRI)__ was __launched by__\n__India in order to proactively__\n__tackle increasing disaster menace.__",
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "objectives :",
+     "p": 47
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "Need for a new strategy :",
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "shift from __reactive-relief__ based\napproach to __proactive-resilience__\nbased approach.",
+      "themes of Sendai framework"
+     ],
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(ii) SDG 1.5 and 13.1 calls for protecting __poor from disaster vulnerability__ and increase resilience.",
+      "(iii) 60% recent disasters are anthropogenic in nature and have multiple hazard risk.\nEg.: __Joshimath disaster:__",
+      {
+       "k": "figure",
+       "fig": 0
+      },
+      "(iv) around 2 TrD loss till 2024 due to infrastute lost in disaster.\nEg.: telecommunication lines, railway tracks, roads, houses etc.",
+      "(v) __Disaster preparedness and mitigation__ helps in __zero casualty approach.__",
+      "(vi) around 60% of total geoghic area of India is prone to EQ,"
+     ],
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "floods, landslides etc, __hence__ __resilient_infrastructure__ is required.",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "(eg): __gounder__ __underground cables__ in __Odisha__, __Bogibeel__ in __Assam__ is __EQ resistant__.",
+     "p": 49
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "(vii) India is set to become most populous __country__ as said by __UNFPA__, thus disaster resilience is required.",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "(viii) prevention of __Bhuj__, __Latur__ and __Joshimath__ like disaster",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "ix) disasters are now __international__ __in_occurrence__. (eg): Nepal EQ, __China_floods__.",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "Thus, international effort are __required_else__ we will \"__globally__ __sink__ if_not_globally_swim__\"",
+     "p": 49
+    }
+   ],
+   "figs": [
+    {
+     "page": 47,
+     "kind": "flowchart",
+     "caption": "Objectives of CDRI",
+     "labels": [
+      "objectives :",
+      "① robust and resilient infrastructure",
+      "② protect livelihoods, mortality ↓.",
+      "③ Build Back Better",
+      "④ International cooperations"
+     ],
+     "mermaid": "graph TD\n    A[objectives] --> B1[\"① robust and resilient infrastructure\"]\n    A --> B2[\"② protect livelihoods, mortality ↓.\"]\n    A --> B3[\"③ Build Back Better\"]\n    A --> B4[\"④ International cooperations\"]",
+     "file": "f/952c6ee934303762ce13.png",
+     "box": [
+      471,
+      269,
+      725,
+      831
+     ]
+    },
+    {
+     "page": 49,
+     "kind": "map",
+     "caption": "disaster prone areas of India",
+     "labels": [
+      "EQ, Landslide, floods",
+      "EQ, floods",
+      "droughts",
+      "EQ, Landslide, floods",
+      "fig: disaster prone areas"
+     ],
+     "mermaid": null,
+     "file": "f/bd85562592b1eda616aa.png",
+     "box": [
+      94,
+      520,
+      444,
+      850
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "18",
+   "intro": true,
+   "conclusion": true,
+   "words": 191,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "coalition for Disaster Resilient",
+    "Infrastructure (CDRI)",
+    "launched by",
+    "India in order to proactively",
+    "tackle increasing disaster menace.",
+    "reactive-relief",
+    "proactive-resilience",
+    "poor from disaster vulnerability",
+    "Joshimath disaster:",
+    "Disaster preparedness and mitigation",
+    "zero casualty approach.",
+    "hence",
+    "is required. (eg):",
+    "",
+    "in",
+    ",",
+    "in",
+    "is",
+    ".  (vii) India is set to become most populous",
+    "as said by",
+    ", thus disaster resilience is required. (viii) prevention of",
+    ",",
+    "and",
+    "like disaster ix) disasters are now",
+    "",
+    ". (eg): Nepal EQ,",
+    ". Thus, international effort are",
+    "we will \"",
+    ""
+   ]
+  },
+  {
+   "i": 18,
+   "q": "The recent rise in ransomware attacks targeting critical infrastructure and major corporations has highlighted the urgent need for stronger cybersecurity measures and policies. Discussing the key factors contributing to this trend, analyze the impact of these attacks on various sectors. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 50,
+   "pages": [
+    50,
+    51,
+    52
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Recently Kudankulam Nuclear power plant was targetted in cyber security attacks. Also India figures in top 5 countries in __cyber__ __secuity Risk__ by WEF.",
+     "p": 50
+    },
+    {
+     "k": "heading",
+     "text": "Factors for rising trends :",
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__dependance__ on hardware for electronic use. __Eg__:- Rs 300 billion electronic import in 2021.",
+      "weak cyber secuity architecture : __Eg__ :- AIIMS __ransomware__ attack"
+     ],
+     "p": 50
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "iii) __data breach__ by companies for economic gain.",
+      "iv) __non compliance__ by private sector for cyber security infrastructure",
+      "v) lack of __comprehensive cyber security__ strategy? which includes SOPs.",
+      "vi) emerging technologies like cryptocurrencies, __VPNs__, dark net etc which are difficult to regulate.",
+      "vii) __cross jurisdiction__ issues. Eg: alleged chinese attack on Kudankulam power plant."
+     ],
+     "p": 51
+    },
+    {
+     "k": "heading",
+     "text": "__Impacts of attacks__ :",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1) __Economic__ : around __1.4 billion__ __dollar loss cumulatively__ in 2024.",
+      "2) __financial risk sentiment__ :"
+     ],
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "negatively impacts invesment, R&D.",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "3 loss critical information :",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "strategic __data__.",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "Eg: __Banking details__, __healthcare__ depository of __VIPs__, etc.",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "4. sovereignty and security of country :",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "territorial sovereignty, data sovereignty, can be compromised.",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "Eg: __Drone attacks__, nuclear mishandling.",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "5. trickle down impact on __industries__, __education__ sector etc.",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "__Cybersecurity Policy__ is needed for tackling emerging issues. CERT-in needs to be revamped and largescale digital litercay [?campaign]",
+     "p": 52
+    }
+   ],
+   "figs": [
+    {
+     "page": 50,
+     "kind": "flowchart",
+     "caption": "Flowchart showing vulnerabilities in hardware, software and data",
+     "labels": [
+      "Hardware -> import",
+      "Software -> hack",
+      "Data -> breach"
+     ],
+     "mermaid": "graph TD\n    Hardware --> import\n    Software --> hack\n    Data --> breach",
+     "file": "f/c9cece5e7df2b46f2f23.png",
+     "box": [
+      642,
+      558,
+      835,
+      846
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "19",
+   "intro": true,
+   "conclusion": true,
+   "words": 187,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "cyber",
+    "secuity Risk",
+    "dependance",
+    "Eg",
+    "Eg",
+    "ransomware",
+    "data breach",
+    "non compliance",
+    "comprehensive cyber security",
+    "VPNs",
+    "cross jurisdiction",
+    "Impacts of attacks",
+    "Economic",
+    "1.4 billion",
+    "dollar loss cumulatively",
+    "financial risk sentiment",
+    "data",
+    "Banking details",
+    "healthcare",
+    "VIPs",
+    "Drone attacks",
+    "industries",
+    "education",
+    "Cybersecurity Policy"
+   ]
+  },
+  {
+   "i": 19,
+   "q": "In the context of border security, how can cooperation and coordination between different security agencies be improved to ensure effective and efficient management of coastal and terrestrial borders? (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 53,
+   "pages": [
+    53,
+    54,
+    55
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "India shares __land boundary__ with adversarial neighbours and has __7500 km vast coastline__. Thus border management is crucial for security of country.",
+     "p": 53
+    },
+    {
+     "k": "heading",
+     "text": "__Terrestrial borders and coastal border cooperation and coordination__",
+     "p": 53
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 53
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) __ensures effective and efficient__\n__management of__: resources\n: personnel\n: finances\n: weapons etc.",
+      "(ii) __delay in decision making__\nis reduced.\n(Eg): post of CDS",
+      "(iii) __sharing information__ critical\nfor security -\n(Eg): NATGRID",
+      "(iv) __integrated effort__ in tackling\nhostile situation\n(Eg): __Kargil Review Committe__\nand __Naresh Chandra__ [?Chandra] __Committee__\nrecommds __Integrated Theater__\n__Command__."
+     ],
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "__breaking the silos__ in decision making.",
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "vi) effective use of optimum resoures.",
+     "p": 55
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "Thus, coordination and cooperation is must for security of India. Comprehensive policy can be brought out.",
+     "p": 55
+    }
+   ],
+   "figs": [
+    {
+     "page": 53,
+     "kind": "map",
+     "caption": "Map of India showing security agencies across borders",
+     "labels": [
+      "BSF",
+      "ITBP",
+      "SSB",
+      "Assam Rifle",
+      "Navy, coastal guards",
+      "Integrated Theatres Command"
+     ],
+     "mermaid": null,
+     "file": "f/6e8b0fecea2dc5d3be1b.png",
+     "box": [
+      662,
+      260,
+      982,
+      804
+     ]
+    },
+    {
+     "page": 55,
+     "kind": "flowchart",
+     "caption": "",
+     "labels": [
+      "CBIMS",
+      "Indo Pak",
+      "Indo Bangla Border"
+     ],
+     "mermaid": "graph TD;\n  A[CBIMS] --> B[Indo Pak]\n  A --> C[Indo Bangla Border]",
+     "file": "f/dc327e0c06f2baea8b58.png",
+     "box": [
+      308,
+      323,
+      452,
+      853
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "20",
+   "intro": true,
+   "conclusion": true,
+   "words": 109,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "land boundary",
+    "7500 km vast coastline",
+    "Terrestrial borders and coastal border cooperation and coordination",
+    "ensures effective and efficient",
+    "management of",
+    "delay in decision making",
+    "sharing information",
+    "integrated effort",
+    "Kargil Review Committe",
+    "Naresh Chandra",
+    "Committee",
+    "Integrated Theater",
+    "Command",
+    "breaking the silos"
+   ]
+  }
+ ]
+}

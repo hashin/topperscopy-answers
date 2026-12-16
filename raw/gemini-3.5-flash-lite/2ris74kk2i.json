@@ -784,14 +784,50 @@
    }
   },
   "20": {
-   "ms": 10575,
+   "ms": 39827,
    "inTok": 1729,
-   "outTok": 267,
+   "outTok": 274,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"India model promotes minority appeasement?\"},\n      {\"k\": \"para\", \"text\": \"This is considered true by some sections as:\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"Providing __aids__ to minorities. eg Haj subsidy.\",\n        \"Wooing minorities in __vote bank__ politics.\",\n        \"Non enactment of UCC (Art 44).\",\n        \"Preventing reforms in minority customs eg overturning Shah Bano judgement.\"\n      ]},\n      {\"k\": \"para\", \"text\": \"But, on the contrary, __Indian__ model is based on __equality__, equal respect to all religions and __\"soft touch\" approach__. So, not minority appeasement.\"},\n      {\"k\": \"para\", \"text\": \"Therefore SC held it a part of __basic structure__ in SR Bommai Case (1992).\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": []}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India model promotes minority appeasement?"
+       },
+       {
+        "k": "para",
+        "text": "This is considered true by some sections as:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Providing __aids__ to minorities. eg Haj subsidy.",
+         "Wooing minorities in __vote bank__ politics.",
+         "Non enactment of UCC (Art 44).",
+         "Preventing reforms in minority customs eg overturning Shah Bano judgement."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "But, on the contrary, __Indian model__ is based on equality, equal respect to all religions and \"soft touch\" approach. So, not __minority appeasement__."
+       },
+       {
+        "k": "para",
+        "text": "Therefore __SC__ held it a part of __basic structure__ in SR Bommai Case (1992)."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "21": {
    "ms": 10494,

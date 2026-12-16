@@ -149,14 +149,14 @@
    }
   },
   "10": {
-   "ms": 15200,
+   "ms": 4649,
    "inTok": 1721,
-   "outTok": 289,
+   "outTok": 300,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
-   "text": "{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"3\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Gandhi and Tilak were both great leaders of all times and sometimes we see many similarities between the two despite being different approach at different point of time. (Gandhi successor of Tilak)\"},\n      {\"k\": \"heading\", \"text\": \"Similarities\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"__Use of Religious symbols, tones, Bhajans__\",\n        \"→ __Tilak__ used Ganpati Festival to unite Indians, use of iconic Hindu figure Shivaji\",\n        \"→ Gandhi used the concept of 'Ram-rajya', 'Raghupati Raghav Raja-Ram etc.\"},\n        \"__Concept of Swaraj__\",\n        \"→ Tilak's concept of swaraj (self rule (AOS-Bengal agitation)) was depicted in Home-rule league (1916)\",\n        \"→ Gandhi concept depicted in Non-cooperation 1920, Civil Disobedience (1930), Quit India (1942) etc\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null}\n ],\n \"figs\": []}"
+   "runs": 2,
+   "text": "{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"3\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Gandhi and Tilak were both great leaders of all times and sometimes we see many similarities between the two despite being different approach at different point of time. (Gandhi successor of Tilak)\"},\n      {\"k\": \"heading\", \"text\": \"Similarities\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"__Use of Religious symbols, tones, Bhajans__\",\n        \"→ __Tilak__ used Ganpati Festival to unite Indians, use of iconic Hindu figure Shivaji\",\n        \"→ Gandhi used the concept of 'Ram-rajya' 'Raghupati Raghav Raja Ram etc.\"},\n        {\"k\": \"bullets\", \"items\": [\n          \"__Concept of Swaraj__\",\n          \"→ Tilak's concept of swaraj (self rule (AOS-Bengal agitation)) was depicted in Home-rule league (1916)\",\n          \"→ Gandhi concept depicted in Non-cooperation 1920, Civil Disobedience (1930), Quit India (1942) etc\"\n        ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null}\n ],\n \"figs\": []}"
   },
   "11": {
    "ms": 16752,

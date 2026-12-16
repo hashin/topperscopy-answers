@@ -949,13 +949,13 @@
    }
   },
   "22": {
-   "ms": 34038,
+   "ms": 4302,
    "inTok": 1728,
    "outTok": 243,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": "{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"heading\", \"text\": \"How Indian National Movt encompassed social regeneration & constructive programm\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"1. Pre Congress organisations\\n↳ Demand for Reforms\\n[eg] Brahmo samaj against child marriage & sati.\"},\n        \"2. Moderates ⇒ Concised of individuals of upper educated middle class.\",\n        \"3. Extremism ⇒ Swadeshi & Boycott movement.\\n↳ Social Reform\\n[eg] Revival of Festivals like Ganpati ganesh.\\n↳ Reaction to westernisation.\\n↳ Constructive Programme\\n[eg] National college on Education (Aurobindo Ghosh = President)\\nSwadeshi Steam Navigation co. (VOC Pillai).\\n[eg] Cultural ⇒ Amar Sonar Bangla.\"},\n        \"4) # Non Cooperation Movement.\"\n      ]}\n    ],\n    \"role_first\": null,\n    \"role_last\": null}\n ],\n \"figs\": []}"
   },
   "23": {
