@@ -12,7 +12,7 @@ import { pacer, ask, parseJson } from '../lib/gemini.mjs';
 import { answerPrompt } from '../lib/prompt.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i < 0 ? d : process.argv[i + 1]; };
-const MODELS = arg('models', 'gemini-3.1-flash-lite,gemini-3.5-flash-lite').split(',');
+const MODELS = arg('models', 'gemini-3.5-flash-lite,gemma-4-31b-it').split(',');
 const DEADLINE = Date.now() + 60000 * +arg('minutes', 330);
 const LIMIT = +arg('copies', 50), PAR = +arg('par', 4);
 const KEY = process.env.GEMINI_API_KEY;

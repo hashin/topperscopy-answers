@@ -10,9 +10,9 @@ import path from 'node:path';
 
 const sample = JSON.parse(fs.readFileSync('pilot/sample.json', 'utf8')).copies;
 const pagesIx = fs.existsSync('pilot/pages.json') ? JSON.parse(fs.readFileSync('pilot/pages.json', 'utf8')) : {};
-// The review page compares two models. raw/ also keeps Gemma 4 31B's and 26B's reads (dropped Dec 15: HTTP 503s,
-// timeouts, and 26B thinking 32k tokens without answering), which stay out of it.
-const REVIEW = (process.env.REVIEW_MODELS || 'gemini-3.5-flash-lite,gemini-3.1-flash-lite').split(',');
+// The review page compares two models: Flash-Lite 3.5 and Gemma 4 31B (thinking off since Dec 16). raw/ also keeps
+// Gemma 4 26B's and Gemini 3.1 Flash-Lite's reads, which stay out of it.
+const REVIEW = (process.env.REVIEW_MODELS || 'gemini-3.5-flash-lite,gemma-4-31b-it').split(',');
 const models = (fs.existsSync('raw') ? fs.readdirSync('raw') : []).filter(m => REVIEW.includes(m) || process.env.MOCK);
 const wordsOf = s => (String(s).match(/[A-Za-z0-9]+(?:['’][A-Za-z]+)?/g) || []).length;
 const blockText = b => b.k === 'bullets' ? (b.items || []).join(' ') : b.k === 'table' ? (b.rows || []).flat().join(' ') : b.text || '';
