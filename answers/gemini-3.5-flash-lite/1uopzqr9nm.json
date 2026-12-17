@@ -10,7 +10,9 @@
  "pages": 68,
  "unreadPages": [
   57,
-  58
+  58,
+  63,
+  64
  ],
  "answers": [
   {
@@ -2243,7 +2245,8 @@
    "pages": [
     55,
     56,
-    59
+    59,
+    60
    ],
    "blocks": [
     {
@@ -2362,12 +2365,22 @@
       "__Trust in Governance__: Loss of faith of marginalized in the state machinery, which earlier provided utility connections."
      ],
      "p": 59
+    },
+    {
+     "k": "para",
+     "text": "\"Right of __Slum Dweller__ to live with __dignity__ is protected under Article 21\" - SC in __Olga Tellis__ Case",
+     "p": 60
+    },
+    {
+     "k": "para",
+     "text": "The above case highlights guidelines by __HC__ to __remove__ __encroachment__ without __rehabilitation__ of affected people",
+     "p": 60
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "uncertain",
    "qno": "12",
-   "words": 282,
+   "words": 315,
    "illegible": 1,
    "unsure": 0,
    "underlined": [
@@ -2415,7 +2428,14 @@
     "Legality vs Morality",
     "Justice vs Compassion",
     "Distributive Justice",
-    "Trust in Governance"
+    "Trust in Governance",
+    "Slum Dweller",
+    "dignity",
+    "Olga Tellis",
+    "HC",
+    "remove",
+    "encroachment",
+    "rehabilitation"
    ]
   },
   {
@@ -2424,14 +2444,39 @@
    "marks": null,
    "limit": null,
    "startPage": 60,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    60
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "Ethical Challenges",
+     "p": 60
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Protecting__ life of __dignity__ of __Slum people__.",
+      "__Ensuring__ __compliance__ to __HC__ order"
+     ],
+     "p": 60
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "uncertain",
+   "qno": "2",
+   "intro": true,
+   "words": 14,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "Protecting",
+    "dignity",
+    "Slum people",
+    "Ensuring",
+    "compliance",
+    "HC"
+   ]
   },
   {
    "i": 12,
@@ -2439,14 +2484,107 @@
    "marks": null,
    "limit": null,
    "startPage": 60,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    61,
+    62
+   ],
+   "blocks": [
+    {
+     "k": "bullets",
+     "items": [
+      "-> __resistence of people & NGO__",
+      "(3) Ensuring __developmental priorities of cities, are not delayed__.",
+      "(4) Providing __Rehabilitation__ to the affected people.",
+      "(5) __Judicio papism__ -> court decision without regard to administrative challenges",
+      "(6) __Balancing political fallout__ of the __issue__.",
+      "(7) __Challenge to protect state__ __obligation & commiment__ under __urban Housing__ scheme"
+     ],
+     "p": 61
+    },
+    {
+     "k": "heading",
+     "text": "~~Course of Action~~ __Ways to Reconcite__",
+     "p": 61
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __First formulate__ a __proper rehabilitation__ __policy__ for __the slam people__ people __of informal colony__.",
+      "(2) __Ensure__ their __rehabilitation__ __as soon as possible__."
+     ],
+     "p": 61
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "File a __review__ to give time __for rehabilitation in HC__ __to avoid contempt__.",
+      "Approach __SC__ for __extension__ __of timeline__ highlighting challenges in rehabilitation.",
+      "__Ensure eviction__ and __rehab__ __process__ as __soon as possible__",
+      "__Whole of government__ approach to ensure __implementation of__ __policy__ at its fastest",
+      "__Future plans__ $\\rightarrow$ for other informal colonies also"
+     ],
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "The above course balances stakes __of all the holders__ while upholding judicial decision",
+     "p": 62
+    },
+    {
+     "k": "heading",
+     "text": "Ways to Reconcile",
+     "p": 62
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Following a __human centric__ __eviction process__."
+     ],
+     "p": 62
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "gap",
+   "words": 151,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "resistence of people & NGO",
+    "developmental priorities of cities, are not delayed",
+    "Rehabilitation",
+    "Judicio papism",
+    "Balancing political fallout",
+    "issue",
+    "Challenge to protect state",
+    "obligation & commiment",
+    "urban Housing",
+    "Ways to Reconcite",
+    "First formulate",
+    "proper rehabilitation",
+    "policy",
+    "the slam people",
+    "of informal colony",
+    "Ensure",
+    "rehabilitation",
+    "as soon as possible",
+    "review",
+    "for rehabilitation in HC",
+    "to avoid contempt",
+    "SC",
+    "extension",
+    "of timeline",
+    "Ensure eviction",
+    "rehab",
+    "process",
+    "soon as possible",
+    "Whole of government",
+    "implementation of",
+    "policy",
+    "Future plans",
+    "of all the holders",
+    "human centric",
+    "eviction process"
+   ]
   }
  ]
 }

@@ -596,12 +596,141 @@
    }
   },
   "17": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 23042,
+   "inTok": 1728,
+   "outTok": 374,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "challenges :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Russia-Ukraine war__ and sanctions on Russia affects the training module.",
+         "__precision__ in launch of spacecraft.",
+         "__stealth technology__.",
+         "lack of __world class infrastructure__",
+         "R&D is just __0.67%__ in India"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Recent __Indian Space Policy 2023__ will positively impact the mission."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       605,
+       125,
+       825,
+       775
+      ],
+      "kind": "flowchart",
+      "caption": "Benefits of Gaganyaan mission",
+      "labels": [
+       "state of art technology may be used for other purpose",
+       "Benefits",
+       "socio-economic development by trickle down",
+       "Space tourism in future",
+       "investment & R&D in India"
+      ],
+      "mermaid": "graph TD\n    B[Benefits] --> A[state of art technology may be used for other purpose]\n    B --> C[socio-economic development by trickle down]\n    B --> D[Space tourism in future]\n    B --> E[investment & R&D in India]",
+      "file": {
+       "key": "f/376df89a3f0d33fbb30e.png",
+       "w": 610,
+       "h": 301,
+       "bytes": 7868
+      }
+     }
+    ]
+   }
   },
   "18": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 7705,
+   "inTok": 1753,
+   "outTok": 363,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Recent budget lauched National Green Hydrogen Mission"
+       },
+       {
+        "k": "para",
+        "text": "with an ambition of :"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Silver bullet to tackle climate change"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(i) __electrolysis process__ is done through __renewable energy__ source. (eg: solar and wind energy)",
+         "(ii) reduces dependance on __fossils fuels__ in __industries__, transport etc:",
+         "(iii) reduces ecological footprint by less use of __water__, Co2 emission"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       365,
+       125,
+       575,
+       855
+      ],
+      "kind": "flowchart",
+      "caption": "Ambitions of the National Green Hydrogen Mission",
+      "labels": [
+       "5mmt of hydrogen by 2030",
+       "90 lakh jobs",
+       "high investment",
+       "indigenous techology"
+      ],
+      "mermaid": "graph TD; A[ambition of] --> B(5mmt of hydrogen by 2030); A --> C(90 lakh jobs); A --> D(high investment); A --> E(indigenous techology);",
+      "file": {
+       "key": "f/9aae5558d22e8eb9c8e2.png",
+       "w": 683,
+       "h": 288,
+       "bytes": 7573
+      }
+     }
+    ]
+   }
   },
   "19": {
    "ms": 2683,
@@ -691,6 +820,86 @@
      }
     ]
    }
+  },
+  "20": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "21": {
+   "ms": 22780,
+   "inTok": 1730,
+   "outTok": 403,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "iii) there are around __5000 glacial lakes__, 5000 ticking bombs, thus needs to be prevented.",
+         "iv) __Early warning systems__, __standard operation procedure (SOP)__ in place.",
+         "v) __effective recovery and rehabilitation__."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Environmental Conservation__ :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "i) __Environmental Impact Assessment__ is essential : __loose moraine sand in Joshimath is not fit for large hydrological projects__.",
+         "ii) __abating deforestation__ & __unsustainable grazing__",
+         "iii) __sustainable tourism__, keeping in mind __carrying capacity__.",
+         "iv) __promotion of circular economy__ : __electric vehicles__, __bamboo plates__, __renewable energy__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       372,
+       125,
+       505,
+       815
+      ],
+      "kind": "flowchart",
+      "caption": "Disaster management cycle",
+      "labels": [
+       "Prevention",
+       "Mitigation",
+       "Preparedness",
+       "DISASTER",
+       "Response",
+       "Recovery"
+      ],
+      "mermaid": "graph TD\n  A[Prevention/Mitigation] --> B[Preparedness]\n  B --> C[DISASTER]\n  C --> D[Response]\n  D --> E[Recovery]",
+      "file": {
+       "key": "f/d8feddda837e2b3eaa81.png",
+       "w": 646,
+       "h": 189,
+       "bytes": 5029
+      }
+     }
+    ]
+   }
+  },
+  "22": {
+   "error": "quota (per day)",
+   "runs": 1
   }
  }
 }

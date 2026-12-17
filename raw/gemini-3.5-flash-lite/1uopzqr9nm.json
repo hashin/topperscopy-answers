@@ -2447,6 +2447,174 @@
     ],
     "figs": []
    }
+  },
+  "60": {
+   "ms": 4304,
+   "inTok": 1722,
+   "outTok": 306,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"Right of __Slum Dweller__ to live with __dignity__ is protected under Article 21\" - SC in __Olga Tellis__ Case"
+       },
+       {
+        "k": "para",
+        "text": "The above case highlights guidelines by __HC__ to __remove__ __encroachment__ without __rehabilitation__ of affected people"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Ethical Challenges"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Protecting__ life of __dignity__ of __Slum people__.",
+         "__Ensuring__ __compliance__ to __HC__ order"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "61": {
+   "ms": 8749,
+   "inTok": 1707,
+   "outTok": 254,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "-> __resistence of people & NGO__",
+         "(3) Ensuring __developmental priorities of cities, are not delayed__.",
+         "(4) Providing __Rehabilitation__ to the affected people.",
+         "(5) __Judicio papism__ -> court decision without regard to administrative challenges",
+         "(6) __Balancing political fallout__ of the __issue__.",
+         "(7) __Challenge to protect state__ __obligation & commiment__ under __urban Housing__ scheme"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "~~Course of Action~~ __Ways to Reconcite__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __First formulate__ a __proper rehabilitation__ __policy__ for __the slam people__ people __of informal colony__.",
+         "(2) __Ensure__ their __rehabilitation__ __as soon as possible__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "62": {
+   "ms": 11851,
+   "inTok": 1707,
+   "outTok": 297,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "File a __review__ to give time __for rehabilitation in HC__ __to avoid contempt__.",
+         "Approach __SC__ for __extension__ __of timeline__ highlighting challenges in rehabilitation.",
+         "__Ensure eviction__ and __rehab__ __process__ as __soon as possible__",
+         "__Whole of government__ approach to ensure __implementation of__ __policy__ at its fastest",
+         "__Future plans__ $\\rightarrow$ for other informal colonies also"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The above course balances stakes __of all the holders__ while upholding judicial decision"
+       },
+       {
+        "k": "heading",
+        "text": "Ways to Reconcile"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Following a __human centric__ __eviction process__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "63": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "64": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "65": {
+   "ms": 14102,
+   "inTok": 1707,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "66": {
+   "ms": 15338,
+   "inTok": 1707,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "instructions",
+    "segments": [],
+    "figs": []
+   }
   }
  }
 }

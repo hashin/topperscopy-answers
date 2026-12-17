@@ -9,8 +9,8 @@
  "model": "gemini-3.1-flash-lite",
  "pages": 56,
  "unreadPages": [
-  17,
-  18
+  20,
+  22
  ],
  "answers": [
   {
@@ -522,7 +522,8 @@
    "limit": 150,
    "startPage": 16,
    "pages": [
-    16
+    16,
+    17
    ],
    "blocks": [
     {
@@ -544,13 +545,61 @@
       "(iv) __training of IAF personnel__ __being carried for simulating__ __space conditions__"
      ],
      "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "challenges :",
+     "p": 17
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Russia-Ukraine war__ and sanctions on Russia affects the training module.",
+      "__precision__ in launch of spacecraft.",
+      "__stealth technology__.",
+      "lack of __world class infrastructure__",
+      "R&D is just __0.67%__ in India"
+     ],
+     "p": 17
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "Recent __Indian Space Policy 2023__ will positively impact the mission.",
+     "p": 17
     }
    ],
-   "figs": [],
-   "link": "gap",
+   "figs": [
+    {
+     "page": 17,
+     "kind": "flowchart",
+     "caption": "Benefits of Gaganyaan mission",
+     "labels": [
+      "state of art technology may be used for other purpose",
+      "Benefits",
+      "socio-economic development by trickle down",
+      "Space tourism in future",
+      "investment & R&D in India"
+     ],
+     "mermaid": "graph TD\n    B[Benefits] --> A[state of art technology may be used for other purpose]\n    B --> C[socio-economic development by trickle down]\n    B --> D[Space tourism in future]\n    B --> E[investment & R&D in India]",
+     "file": "f/376df89a3f0d33fbb30e.png",
+     "box": [
+      605,
+      125,
+      825,
+      775
+     ]
+    }
+   ],
+   "link": "ok",
    "qno": "Q.6",
    "intro": true,
-   "words": 48,
+   "conclusion": true,
+   "words": 90,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -566,7 +615,13 @@
     "obtained.",
     "training of IAF personnel",
     "being carried for simulating",
-    "space conditions"
+    "space conditions",
+    "Russia-Ukraine war",
+    "precision",
+    "stealth technology",
+    "world class infrastructure",
+    "0.67%",
+    "Indian Space Policy 2023"
    ]
   },
   {
@@ -576,9 +631,39 @@
    "limit": 150,
    "startPage": 18,
    "pages": [
+    18,
     19
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Recent budget lauched National Green Hydrogen Mission",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "with an ambition of :",
+     "p": 18
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 18
+    },
+    {
+     "k": "heading",
+     "text": "Silver bullet to tackle climate change",
+     "p": 18
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) __electrolysis process__ is done through __renewable energy__ source. (eg: solar and wind energy)",
+      "(ii) reduces dependance on __fossils fuels__ in __industries__, transport etc:",
+      "(iii) reduces ecological footprint by less use of __water__, Co2 emission"
+     ],
+     "p": 18
+    },
     {
      "k": "bullets",
      "items": [
@@ -590,12 +675,12 @@
     },
     {
      "k": "figure",
-     "fig": 0,
+     "fig": 1,
      "p": 19
     },
     {
      "k": "figure",
-     "fig": 1,
+     "fig": 2,
      "p": 19
     },
     {
@@ -605,6 +690,25 @@
     }
    ],
    "figs": [
+    {
+     "page": 18,
+     "kind": "flowchart",
+     "caption": "Ambitions of the National Green Hydrogen Mission",
+     "labels": [
+      "5mmt of hydrogen by 2030",
+      "90 lakh jobs",
+      "high investment",
+      "indigenous techology"
+     ],
+     "mermaid": "graph TD; A[ambition of] --> B(5mmt of hydrogen by 2030); A --> C(90 lakh jobs); A --> D(high investment); A --> E(indigenous techology);",
+     "file": "f/9aae5558d22e8eb9c8e2.png",
+     "box": [
+      365,
+      125,
+      575,
+      855
+     ]
+    },
     {
      "page": 19,
      "kind": "diagram",
@@ -646,12 +750,20 @@
      ]
     }
    ],
-   "link": "gap",
+   "link": "ok",
+   "qno": "Q.7",
+   "intro": true,
    "conclusion": true,
-   "words": 52,
+   "words": 104,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "electrolysis process",
+    "renewable energy",
+    "fossils fuels",
+    "industries",
+    "water"
+   ]
   },
   {
    "i": 7,
@@ -659,14 +771,85 @@
    "marks": 10,
    "limit": 150,
    "startPage": 20,
-   "pages": [],
-   "blocks": [],
-   "figs": [],
-   "link": "empty",
-   "words": 0,
+   "pages": [
+    21
+   ],
+   "blocks": [
+    {
+     "k": "bullets",
+     "items": [
+      "iii) there are around __5000 glacial lakes__, 5000 ticking bombs, thus needs to be prevented.",
+      "iv) __Early warning systems__, __standard operation procedure (SOP)__ in place.",
+      "v) __effective recovery and rehabilitation__."
+     ],
+     "p": 21
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 21
+    },
+    {
+     "k": "heading",
+     "text": "__Environmental Conservation__ :",
+     "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "i) __Environmental Impact Assessment__ is essential : __loose moraine sand in Joshimath is not fit for large hydrological projects__.",
+      "ii) __abating deforestation__ & __unsustainable grazing__",
+      "iii) __sustainable tourism__, keeping in mind __carrying capacity__.",
+      "iv) __promotion of circular economy__ : __electric vehicles__, __bamboo plates__, __renewable energy__."
+     ],
+     "p": 21
+    }
+   ],
+   "figs": [
+    {
+     "page": 21,
+     "kind": "flowchart",
+     "caption": "Disaster management cycle",
+     "labels": [
+      "Prevention",
+      "Mitigation",
+      "Preparedness",
+      "DISASTER",
+      "Response",
+      "Recovery"
+     ],
+     "mermaid": "graph TD\n  A[Prevention/Mitigation] --> B[Preparedness]\n  B --> C[DISASTER]\n  C --> D[Response]\n  D --> E[Recovery]",
+     "file": "f/d8feddda837e2b3eaa81.png",
+     "box": [
+      372,
+      125,
+      505,
+      815
+     ]
+    }
+   ],
+   "link": "gap",
+   "conclusion": true,
+   "words": 74,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "5000 glacial lakes",
+    "Early warning systems",
+    "standard operation procedure (SOP)",
+    "effective recovery and rehabilitation",
+    "Environmental Conservation",
+    "Environmental Impact Assessment",
+    "loose moraine sand in Joshimath is not fit for large hydrological projects",
+    "abating deforestation",
+    "unsustainable grazing",
+    "sustainable tourism",
+    "carrying capacity",
+    "promotion of circular economy",
+    "electric vehicles",
+    "bamboo plates",
+    "renewable energy"
+   ]
   },
   {
    "i": 8,
@@ -677,7 +860,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "gap",
    "words": 0,
    "illegible": 0,
    "unsure": 0,
