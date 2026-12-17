@@ -1,0 +1,2388 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "1dg5w0z54l",
+ "pages": {
+  "3": {
+   "ms": 1671,
+   "inTok": 1719,
+   "outTok": 204,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Open Network for Digital Commerce is set to be launched by __Ministry of Commerce__. It seeks to provide a __level-playing field__ to all the traders by helping them compete with __online platforms__."
+       },
+       {
+        "k": "heading",
+        "text": "__Issues associated with platform centric e-commerce model__ :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Monopolize the market__ by their sheer __large size and economic strength__.",
+         "__Flash sale sales__ during festive seasons __brings down the market prices of commodities__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 346895,
+   "inTok": 1739,
+   "outTok": 265,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) Give __special preference__ to __few traders__ over others",
+         "(4) Engage in __price manipulation__ by showing higher prices for __cheap goods__ that are cheap in reality"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Significance of ONDC__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Give __retail traders__ a platform to sell their goods online.",
+         "(2) Ensure __level-playing field__ for all players, including small traders, hitherto losing to e-commerce companies.",
+         "(3) __Government regulation__ will ensure that __no malpractices__ in trade takes place."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, __ONDC__ is a __step towards inclusive growth__ which gives equal opportunities to all,"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 15531,
+   "inTok": 1759,
+   "outTok": 394,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Prime Minister launched $ 100 trillion National Master Plan for Multi-Modal connectivity - PM Gati Shakti to correct existing bottlenecks in infrastructure development"
+       },
+       {
+        "k": "heading",
+        "text": "Existing bottlenecks"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       45,
+       815,
+       845
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing existing bottlenecks in infrastructure development",
+      "labels": [
+       "Duplication of efforts",
+       "lack of coordination between different ministries",
+       "Existing bottlenecks",
+       "High cost incurred due to poor coordination",
+       "Poor logistics",
+       "World Bank- logistics cost in India - 13-14% of GDP",
+       "load development under National highway + Bharatmala + Sagarmala",
+       "Digging road to lay underground pipeline, then laying the road again"
+      ],
+      "mermaid": "graph TD\n    A[Existing bottlenecks] --> B[Duplication of efforts]\n    A --> C[lack of coordination between different ministries]\n    A --> D[High cost incurred due to poor coordination]\n    A --> E[Poor logistics]\n    B --> F[load development under National highway + Bharatmala + Sagarmala]\n    E --> G[World Bank- logistics cost in India - 13-14% of GDP]\n    D --> H[Digging road to lay underground pipeline, then laying the road again]",
+      "file": {
+       "key": "f/aca5f6eb6b69ce28b4a3.png",
+       "w": 746,
+       "h": 455,
+       "bytes": 21489
+      }
+     }
+    ]
+   }
+  },
+  "6": {
+   "ms": 14828,
+   "inTok": 1729,
+   "outTok": 272,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Gati shakti can overcome these challenges"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "By bringing 16 ministries engaged in infrastructure development in a single __platform__ [having coordination] Eg - Ministry of Shipping, Ports; MoRTH",
+         "Increasing __transparency__ by launching online portal- Gati shakti portal to track progress.",
+         "Subsuming existing plan such as __National Infrastructure pipeline__",
+         "Laying out a __plan of action for next 4 years__\n↳ 200 airports\n↳ extention of gas pipeline by __17,000 km__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": ".... Thus, __Gati shakti__ has a potential to revive __India's growth__ by launching __Industrial Corridors__, __defence corridor__, __road__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 18320,
+   "inTok": 1758,
+   "outTok": 202,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Minimum support price refers to the price that government offers when price of an agricultural commodity falls below a certain level."
+       },
+       {
+        "k": "heading",
+        "text": "MSP related Issues"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Promotes mono-cropping__: __rice__, __wheat__ which are procured by government have led farmers to ignore other crops and grow them.",
+         "__Accelerating climate change__",
+         "↳ paddy cultivation - a major source of methane, a greenhouse gas",
+         "↳ shift from __millets__ to __rice-wheat system__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ]
+   }
+  },
+  "8": {
+   "ms": 14349,
+   "inTok": 1731,
+   "outTok": 305,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "is making crops vulnerable to climate change led __crop failures__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(3) leading to chain of negative effect.",
+         "↳ Rice cultivation - 1 kg of rice require 3000-5000 litre of water for production → groundwater depletion."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(4) __Distort market__ for agriculture goods."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "MSP itself provides solution"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Expanding MSP coverage to other crops (Ashok Dalwai committee)",
+         "(2) Giving __MSP for millets__ will promote growing of __climate-resilient crop__.",
+         "(3) Other ways to → promote investment in agriculture\ndeal with the → organize farmers into FPOs\nissue"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Only an organized, well-thought out strategy can help in achieve vision of doubling farmers income."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 16296,
+   "inTok": 1765,
+   "outTok": 298,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__India is the 3rd largest producer of fishes and second largest aquaculture country, as per Economic Survey 2021.__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Provides __employment__ to people, especially as agriculture in coastal area is not well developed due to __saline ingression in soil__ ,",
+         "(2) __11% of agriculture exports__ from India are __marine fisheries__ , thus boosting income.",
+         "(3) Processing and packaging of fishes employs many people.",
+         "(4) Development of __fishing harbours__ (Budget 2021)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       405,
+       82,
+       507,
+       765
+      ],
+      "kind": "other",
+      "caption": "Critical role of fisheries sector for development of coastal areas",
+      "labels": [
+       "Critical role of fisheries sector for development of coastal areas"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/6bdf69d81812ea9ab978.png",
+       "w": 639,
+       "h": 149,
+       "bytes": 5244
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 16416,
+   "inTok": 1735,
+   "outTok": 370,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "in kochi, __Vishakhapatnam__ will lead to accelerate economic development."
+       },
+       {
+        "k": "para",
+        "text": "The major outcome of __12th WTO ministerial__ were to ensure __proper sanitary measures in fish exports__. India expressed its concerns as India is often charged of __use of formalin__ in __fisheries sector__. In addition, the __unorganized nature of fisheries sector__ in India makes it difficult to __adhere to the strict norms__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "India, with its recent __effort to launch a policy for Blue economy__ is set to reap advantage of its __\"Ocean potential\"__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       652,
+       217,
+       781,
+       845
+      ],
+      "kind": "flowchart",
+      "caption": "Steps taken by India to develop fisheries sector",
+      "labels": [
+       "Steps taken by India to develop fisheries sector",
+       "PM Matsya Sampada Yojana",
+       "Support of Kisan Credit Carde to fishermen"
+      ],
+      "mermaid": "graph TD\n  A[Steps taken by India to develop fisheries sector] --> B[PM Matsya Sampada Yojana]\n  A --> C[Support of Kisan Credit Carde to fishermen]",
+      "file": {
+       "key": "f/aafec8d5618954af165b.png",
+       "w": 590,
+       "h": 184,
+       "bytes": 7309
+      }
+     }
+    ]
+   }
+  },
+  "11": {
+   "ms": 6433,
+   "inTok": 1745,
+   "outTok": 296,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __Economic Survey 2022__ called for promotion of __use of nano urea__ in agriculture over conventional fertilizers to correct the existing __overuse of fertilizer (8:3:1 for N:P:K against recommended 4:2:1)__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Precise application on crops__\n↳ reduce overflow → resulting water pollution → eutrophication, groundwater contamination.",
+         "__Slow release of urea throughout crop cycle__ to ensure __uniform supply of urea__ throughout.",
+         "__Better Cost saving__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       450,
+       118,
+       547,
+       742
+      ],
+      "kind": "other",
+      "caption": "Boxed heading for advantages of liquid nano urea",
+      "labels": [
+       "Advantage of liquid nano urea over conventional fertilizer"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d591b78ef306f5a94491.png",
+       "w": 586,
+       "h": 143,
+       "bytes": 5351
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 8518,
+   "inTok": 1720,
+   "outTok": 189,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Application of nanotechnology in agriculture sector"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Nano irrigation__ : to enable __precision irrigation__ to __roots__ of plants.",
+         "(2) __Nano packaging__ : to provide __anti-microbial__ protection to perishable crops.",
+         "(3) __Nano-urea__ for precise application of fertilizers"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "thus, government under __National Nanotechnology Mission__ must promote research on nano-technology __applications in agriculture__."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 8664,
+   "inTok": 1740,
+   "outTok": 316,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Anti-microbial resistance__ refers to __decreasing potential or inability of__"
+       },
+       {
+        "k": "para",
+        "text": "Anti-microbial resistance refers to the resistance developed by certain __bacterial strains__ and other microorganism against the treatments that have been conventionally used to treat disease caused by them. [Eg]- __Drug-resistant TB__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       650,
+       275,
+       850,
+       775
+      ],
+      "kind": "flowchart",
+      "caption": "Reasons for AMR",
+      "labels": [
+       "Reasons for AMR",
+       "Increase use of antibiotics in livestock, poultry to increase productivity",
+       "taking medicines without due medical advise/prescription",
+       "Use of antibiotics in agriculture production"
+      ],
+      "mermaid": "graph TD\n  A[Reasons for AMR] --> B[Increase use of antibiotics in livestock, poultry to increase productivity]\n  A --> C[taking medicines without due medical advise/prescription]\n  A --> D[Use of antibiotics in agriculture production]",
+      "file": {
+       "key": "f/e3a37d82c28233deb459.png",
+       "w": 473,
+       "h": 275,
+       "bytes": 7730
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 14053,
+   "inTok": 1730,
+   "outTok": 473,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Traditional medicine can help in controlling AMR"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Have little __sideeffects__.",
+         "Do not cause __Other diseases__ due to carcinogenicity or other reasons.",
+         "__Targetted__ on __specific__ disease, such as __Ashvagandha__ to relieve mental stress"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Thus, a small step in controlling AMR, can save millions of lives."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       115,
+       215,
+       415,
+       775
+      ],
+      "kind": "flowchart",
+      "caption": "India's efforts to control AMR",
+      "labels": [
+       "India's efforts to control AMR",
+       "Red line campaign on medicine",
+       "Ban on use of oxytocin in livestock sector",
+       "Increasing awareness",
+       "GLASS"
+      ],
+      "mermaid": "graph TD; A[India's efforts to control AMR] --> B[Red line campaign on medicine]; A --> C[Ban on use of oxytocin in livestock sector]; A --> D[Increasing awareness]; A --> E[GLASS];",
+      "file": {
+       "key": "f/d5cfa8af2f7cb6536b25.png",
+       "w": 527,
+       "h": 404,
+       "bytes": 10546
+      }
+     },
+     {
+      "box": [
+       650,
+       235,
+       815,
+       795
+      ],
+      "kind": "flowchart",
+      "caption": "Other measures needed",
+      "labels": [
+       "Others measures needed",
+       "curbing use of antibiotics in agriculture & livestock sector",
+       "Increasing awareness on AMR"
+      ],
+      "mermaid": "graph TD; A[Others measures needed] --> B[curbing use of antibiotics in agriculture & livestock sector]; A --> C[Increasing awareness on AMR];",
+      "file": {
+       "key": "f/018610dc798f6d972bf0.png",
+       "w": 527,
+       "h": 230,
+       "bytes": 7461
+      }
+     }
+    ]
+   }
+  },
+  "15": {
+   "ms": 13189,
+   "inTok": 1757,
+   "outTok": 304,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India under its __revised Nationally Determined Contributions__ seek to achieve __50% of its total energy requirement from renewable or non-fossil sources of energy.__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Program",
+          "Positives",
+          "Negatives"
+         ],
+         [
+          "(1) National solar Mission",
+          "→Raised solar energy production.\n→ __solar parks in Kutch__",
+          "→ Yet to achieve the __upgraded target__"
+         ],
+         [
+          "(2) National wind Energy policy",
+          "→ set up wind mills in Jaisalmer (Rajasthan), Tamil Nadu",
+          "→ Yet...poor maintenance of wind mills."
+         ]
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       445,
+       107,
+       550,
+       800
+      ],
+      "kind": "table",
+      "caption": "Table showing various government initiatives to promote renewable energy",
+      "labels": [
+       "Various government initiatives to promote renewable energy"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/0970417a518d98cc94d5.png",
+       "w": 649,
+       "h": 153,
+       "bytes": 5078
+      }
+     }
+    ]
+   }
+  },
+  "16": {
+   "ms": 148242,
+   "inTok": 1733,
+   "outTok": 321,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "(3) PM Kusum",
+          "→ provided solar pumps to many",
+          "→ progress remains suboptimal"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Energy conservation (Amendment) Bill 2022 contribute towards objective of decarbonizing the economy"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Promote __carbon credit market__",
+         "(2) Promotion of __renewable energy__",
+         "(3) Increase __energy efficiency__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, energy conservation bill needs to be supplemented with increasing __semiconductor__, __solar panel domestic manufacturing__; usage of incentivising usage of renewaltes to unleash the true potential of renewable energy growth."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       165,
+       185,
+       235,
+       785
+      ],
+      "kind": "table",
+      "caption": "Table showing PM Kusum scheme progress",
+      "labels": [
+       "PM Kusum",
+       "provided solar pumps to many",
+       "progress remains suboptimal"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/bbd984ed2431e59dc342.png",
+       "w": 564,
+       "h": 108,
+       "bytes": 3383
+      }
+     }
+    ]
+   }
+  },
+  "17": {
+   "ms": 11648,
+   "inTok": 1744,
+   "outTok": 223,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Ministry of Earth Science__ recent report brought out that __coastal erosion__ is taking place at the rate of __28%__ annually. This is supplemented by frequent sea incursions"
+       },
+       {
+        "k": "heading",
+        "text": "Impact of these"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Reducing fertility of soil : due to saline water ingression.",
+         "Damage to coastal ecosystem: __beaches__, __sand dunes__, erode",
+         "__Pollution of groundwater__ due to __salinity__",
+         "Damage to __mangroves__, __corals__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Corrective measures"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 54976,
+   "inTok": 1721,
+   "outTok": 199,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Promoting blue-green infrastructure__ (Mihir shah-Committee) - __mangroves__, sea grasses",
+         "(2) __Ensuring sustainable island development__ and regular inspection of beaches.",
+         "(3) __Implementation of Coastal Regulatory zone rules__",
+         "(4) __Desalination plant waste__ should be disposed properly."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "A __collaborative approach based on participation of local communities__ can help ensure protection of the __coastal ecosystem__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 7880,
+   "inTok": 1743,
+   "outTok": 243,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The increasing internal security threats emerging from cases of mob-lynching, riots (Delhi riots), hate speeches (Haridwar Dharma sansad), overground workers (Kashmiri Pandit killings) demand a modan, efficient police force."
+       },
+       {
+        "k": "heading",
+        "text": "Need for police reforms"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Poor police to population ratio.",
+         "Outdated technology, arms, used by police",
+         "Emergence of new threats- __cybercrimes__, harassment"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Police reforms"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Malimath commission recommended modernization__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 18701,
+   "inTok": 1732,
+   "outTok": 186,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "of __police__ using new technology such as DNA, fingerprinting technologies.",
+         "(2) Increasing recruitment of __police personnel__",
+         "(3) __Digital training__ to tackle __cyberfrauds__.",
+         "(4) __Sensitivity training__ to deal with women and children related crimes."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "(5) A __strong police force__ can ensure a __strong country__ equipped to deal with challenges of __internal security__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 44317,
+   "inTok": 1767,
+   "outTok": 207,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Prevention of Money laundering Act 2002 defined money laundering as __activities involving effort to translate proceeds from illegal activities into rightful money.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It undermines the __integrity of financial system__",
+         "↳ by __defrauding the system__",
+         "↳ causing loss to banking system",
+         "↳ __Eg__ - Nirav Modi case."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Threatens national security__",
+         "↳ Money laundering is directly linked to organized crime such as __drug trafficking__",
+         "↳ human trafficking",
+         "↳ illegal arms trade."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 13957,
+   "inTok": 1737,
+   "outTok": 223,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Effectiveness of PMLA Act 2002__"
+       },
+       {
+        "k": "para",
+        "text": "Though PMLA Act has __curbed diversion of money & money laundering__, it has __not been very effective__ as:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__low conviction rate__",
+         "__Scams continued even after its implementation - eg scam, Coal gate scam__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The __recent amendment that made PMLA Act stronger__, making __bail in PMLA cases difficult__ has been upheld by supreme court. It can help in __curbing money laundering__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 7914,
+   "inTok": 1778,
+   "outTok": 222,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Goods and Services Act was enacted in 2017 under 101st Constitutional Amendment. It provided for a single tax regime for the country marked by a __value-added destination-based tax__."
+       },
+       {
+        "k": "heading",
+        "text": "Performance of GST"
+       },
+       {
+        "k": "heading",
+        "text": "Cause of celebration"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Expanded the tax net : from initial __64 lakh firms__ to __1.3 crore firms__ paying GST",
+         "Removed __multitude of taxes__ and reduced them to mere __4 tax slabs__ of 5, 12, 18, 28"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 216333,
+   "inTok": 1741,
+   "outTok": 283,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "pucent."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Increase the efficiency of logistics__ by way of __e-way bills__, doing away with border check-post.",
+         "(4) __Increased transparency in taxation__ by launching Gst portal Network",
+         "(5) __Increased government revenue mobilization__ [eg]. from 0.98 lakh crore of india GST collection in 2017 to highest ever __1.64 lakh crore in April 2022__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However Gst also sometimes becomes a __source of worry for stakeholder__ :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __High GST rates on essential items__ such as biscuits charged at 18%, increases __inflation__",
+         "(2) __Glitches in GST-Network__ __causes__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 11233,
+   "inTok": 1741,
+   "outTok": 212,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Inconvenience__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(3) Difficulty in __claiming input tax credit__",
+         "(4) __Gst related frauds__ with use of __fake bills__ have caused lose of revenue-",
+         "(5) Items like __electricity__, __petrol__, __alcohol__ remain outside the __ambit of gst__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "A tax reform as wide as GST is bound to __face certain hurdles__. However a __collaborative effort__ of all stakeholders, __cooperative federalism__ in GST council can overcome such hurdles smoothly."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 13848,
+   "inTok": 1777,
+   "outTok": 287,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The IBC completed 5 years of its launch. Additionally, in Budget 2021, the government announced setting up a National Asset Reconstruction company Ltd to deal with __stressed companies__. All these efforts are meant to release companies and banks from distress."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Unchecked lending by banks post 2008 financial crisis to boost liquidity (.Economic Survey 2021)",
+         "(2) Priority sector lendings to __MSMEs__, low-profit, low-productivity sectors such as education"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       573,
+       190,
+       613,
+       821
+      ],
+      "kind": "other",
+      "caption": "Heading for reasons for high NPAs",
+      "labels": [
+       "Reasons for high NPAs in banking sector"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/da9835a208a74d91ea8a.png",
+       "w": 593,
+       "h": 70,
+       "bytes": 3081
+      }
+     }
+    ]
+   }
+  },
+  "27": {
+   "ms": 4341,
+   "inTok": 1734,
+   "outTok": 238,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "turn into NPAs."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Farm loan waivers.",
+         "(3) Bank __frauds__. [eg]- Mehul choksi fraud.",
+         "↳ Yes Bank fraud.",
+         "(5) __Poor audit mechanism in banks__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Utility of IBC and NARCL in reducing financial stress on banks__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Increase asset recovery for distressed companies__, which help in __repaying banks__....",
+         "(2) Enable __easy exit__ for companies, thereby preventing the __phenomena of evergreening of loans for distressed companies__.",
+         "(3) __NARCL__ remove __distress loans__ from the __books of bank__, thus,"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 2282,
+   "inTok": 1734,
+   "outTok": 244,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__clearing of bank's balance sheets__."
+       },
+       {
+        "k": "para",
+        "text": "However, __IBC and NARCL__ have not been able to provide complete relief to banking sector due to:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Delays__ in the process. [Eg] - 2.5 years on average in IBC against 180 days limit",
+         "__Huge haircut__ leads to loss of value of asset.",
+         "__Structural problems__ such as lax auditing is not corrected."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, an __integrated approach__ that deals with __NPAs__, alongwith __insurance support to companies__ can help deal with banking distress."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 4533,
+   "inTok": 1757,
+   "outTok": 294,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __National Family Health Survey-5__ pointed out that __32% of children are malnourished__, __35% stunted__, __57% anaemic__."
+       },
+       {
+        "k": "para",
+        "text": "This shows that despite India being an __agriculture exporter__, nutrition security remains in __perilous state__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Green Revolution increased crop yield and productivity__ multiple times.",
+         "(2) __MSP policy__ also increased production of __rice, wheat__ making India 2nd largest"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       524,
+       98,
+       667,
+       760
+      ],
+      "kind": "other",
+      "caption": "A box containing a summary statement of the question",
+      "labels": [
+       "post-Independence policies have transformed India from 'ship to mouth' economy to net exporter of agri-products"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ac0cf44b8052f404489e.png",
+       "w": 620,
+       "h": 202,
+       "bytes": 7762
+      }
+     }
+    ]
+   }
+  },
+  "30": {
+   "ms": 9101,
+   "inTok": 1733,
+   "outTok": 320,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "producer of both rice and wheat."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __land reform__ provided land for the tiller increasing crop production.",
+         "(4) Kisan credit card scheme increased __agriculture credit supply__"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Improper identification of beneficiaries__ in PDS: Expert committee in 2009 pointed out 61% __exclusion error__, 25% inclusion error.",
+         "(2) __leakage__: __parliamentary committee__ pointed out 47% leakage in PDS.",
+         "(3) consumption of __cereal centric diet__ ignoring __vitamins, minerals__ requirement which can"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       421,
+       198,
+       487,
+       825
+      ],
+      "kind": "diagram",
+      "caption": "Boxed heading for the second part of the answer",
+      "labels": [
+       "Nutrition security - yet an unrealized objective due to:"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d913b5ac24eeda07369e.png",
+       "w": 589,
+       "h": 103,
+       "bytes": 3703
+      }
+     }
+    ]
+   }
+  },
+  "31": {
+   "ms": 168266,
+   "inTok": 1733,
+   "outTok": 306,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "be gained from __pulses__, __vegetables__, fruits"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(4) low __exclusive breastfeeding__. __MoHFW__ says 55% shortage.",
+         "(5) __Poor sanitation__ → increases vulnerability to diseases → weaken immune system"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "way forward"
+       },
+       {
+        "k": "para",
+        "text": "__NITI Aayog India @ 75__ suggest:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Resolving governance issue__ \n↳ independent audit of PDS",
+         "(2) __shift from food-centric approach to holistic approach__ \n↳ breastfeeding \n↳ birth spacing \n↳ education of mother"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Ther an __Atmanirbhar__ Bharat of Amrit kaal can emerge only on strong foundation of __nourished and healthy Bharat__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 30204,
+   "inTok": 1758,
+   "outTok": 264,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __Food Corporation of India__ operates under the __Ministry of Consumer Affairs__. It is the nodal agency for undertaking __procurement of food agriculture commodities__ under government __MSP minimum support price programme__ and __buffer stock programme__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Procures agri commodities at MSP.",
+         "Maintains __buffer stocks__. [Eg]. FCI had __470 MMT of rice in buffer stock in June 2022__",
+         "↳ release buffer stock in case of food"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       552,
+       178,
+       650,
+       825
+      ],
+      "kind": "diagram",
+      "caption": "Critical role of FCI in food management in country",
+      "labels": [
+       "Critical role of FCI in food management in country"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ee01f75227c09736aa7d.png",
+       "w": 606,
+       "h": 144,
+       "bytes": 4715
+      }
+     }
+    ]
+   }
+  },
+  "33": {
+   "ms": 4208,
+   "inTok": 1734,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "crisis."
+       },
+       {
+        "k": "heading",
+        "text": "Various challenges faced by FCI"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Procurement side__",
+         "↳ Open ended procurement policy leads to __overflowing of buffer stocks__",
+         "↳ Fewer FCI collection centres are concentrated in fewer states - Punjab, Haryana.",
+         "(2) __Storage issue__:-",
+         "↳ Traditional gunny bag storage - __CAG__ highlighted __rotting of grains__.",
+         "↳ Inadequate warehousing facilities.",
+         "(3) __Distribution issue__:-",
+         "↳ Diversion of grains to black market"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Reforms needed"
+       },
+       {
+        "k": "para",
+        "text": "Shanta Kumar Committee suggests:-"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 1936,
+   "inTok": 1734,
+   "outTok": 262,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Delegating procurement in state having sufficient experience in MSP like Punjab, Haryana to state government, and focusing on state like __Bihar UP__, where farmers resort to distress selling.",
+         "(2) Collaborating with private players in __storage__, __warehousing__.",
+         "(3) Use of __silo bag technology__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Wardha committee recommends: -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) End-to-end computerization of FCI",
+         "(2) Geotagging of trucks carrying grains as done in Chhatisgarh."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, use of __technology__, __private-public partnership__ can help FCI in delivery its role effectively."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ]
+   }
+  },
+  "35": {
+   "ms": 5185,
+   "inTok": 1752,
+   "outTok": 268,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Artificial Intelligence__ refers to the __technology__ that has __potential__ to __mimic human intelligence__. The NITI Aayog released National AI policy"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Identification of __loopholes__. [Eg] - Ola company and Hyderabad city administration collaborated to launch AI system that detect __potholes__ in roads which are then __filled__ in short duration.",
+         "__Grievance redressal__: by using AI to"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       463,
+       95,
+       552,
+       697
+      ],
+      "kind": "diagram",
+      "caption": "Boxed heading for the section on AI applications",
+      "labels": [
+       "Application of predictive and prescriptive nature of AI in governance"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/883d0353a6f29a70c3f6.png",
+       "w": 566,
+       "h": 133,
+       "bytes": 5004
+      }
+     }
+    ]
+   }
+  },
+  "36": {
+   "ms": 3215,
+   "inTok": 1728,
+   "outTok": 240,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "respond to __similar nature of grievances__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Increasing awareness about laws among citizens__: [Eg] - AI chatbots are used in Brazil to spread awareness on laws protecting women.",
+         "(4) __Undertaking repetative montonous administrative tasks__ : such as file management.",
+         "(5) __Predicting corruption cases__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Challenges inherent in AI__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Biased nature of data produces biased decision__. for [Eg] - Netherland court recenty struck down a AI tool used by police as it was __biased against black minority__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 4287,
+   "inTok": 1728,
+   "outTok": 185,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __Inadequate digital infrastructure__, __Internet penetration__.",
+         "(3) __lack of skilled workforce__ to __run AI-based system__.",
+         "(4) __AI systems are energy-intensive__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The __way forward__ lay in boosting internet connectivity using __5G technology__, __increasing digital literacy__ through __PM Digital saksharta program__, __increasing data centres__ to cater storage of __data__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 5212,
+   "inTok": 1750,
+   "outTok": 231,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India recenty conducted 5G spectrum auction. With this, India is set to join the league of countries like South korea, who have revolutionized their digital space using 5G technology."
+       },
+       {
+        "k": "heading",
+        "text": "5G vis-a-vis previous generation tele-communication technology"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __high speed data__ vis-a-vis 4G, 3G, 2G.",
+         "(2) __low latency__ which boost data speed",
+         "(3) Available in __multiple frequency bands - high, low, medium__, each with its own advantage.",
+         "(4) __Potential high data density__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 99908,
+   "inTok": 1732,
+   "outTok": 269,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Transformative applications of 5G technology"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "In promoting __AI__, __Internet of Things__, Machine learning driven __Industrial Revolution 4.0__.",
+         "In building __smart-cities__, __smart-grid__",
+         "__Telemedicine__ to expand health services.",
+         "__Teleeducation__ to give boost to __MOOCS__, e-learning.",
+         "__Automation__ in industries."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Challenges in roll out of 5G"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__low fibrisation__ density in India.",
+         "Need for __increased expenditure__ on 5G infrastructure such as increasing __tower density__.",
+         "__Dependence of India on 5G__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 2682,
+   "inTok": 1732,
+   "outTok": 169,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "equipments from China. [Eg] - __Huawei__ company."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "low digital literacy."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The __way forward__ lay in supporting the telecom sector to launch 5G in India, alongwith development of indigenous manufacturing and technological capacity to produce 5G equipments. Making Indian citizen __'digitally smart'__ can boost quick adoption of 5G technology"
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 6298,
+   "inTok": 1766,
+   "outTok": 353,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Environmental Impact Assessment (EIA) is a regulatory procedure that __analyzes__ a development project cost by __assessing__ its impact on the __environment__, flora and fauna"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "__NITI Aayog__ in its recent report revealed that NGT and Supreme court orders __upholding__ EIA has led to loss of __revenue__ to government, job losses."
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Narrow view of development__ which"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       498,
+       101,
+       572,
+       692
+      ],
+      "kind": "other",
+      "caption": "Boxed text stating EIA is a regulatory hurdle",
+      "labels": [
+       "EIA is seen as a regulatory hurdle to development"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/8e1e89e4332617fd6099.png",
+       "w": 556,
+       "h": 113,
+       "bytes": 4035
+      }
+     },
+     {
+      "box": [
+       795,
+       128,
+       836,
+       431
+      ],
+      "kind": "other",
+      "caption": "Boxed heading for reasons",
+      "labels": [
+       "Reason for such view"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ee583b59d0d40aab2d10.png",
+       "w": 294,
+       "h": 70,
+       "bytes": 1396
+      }
+     }
+    ]
+   }
+  },
+  "42": {
+   "ms": 11180,
+   "inTok": 1731,
+   "outTok": 276,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "ignores the __environment cost__ of development",
+         "(2), __Shortsightedness__ which prevents long-term impact of violation of environment on the project. [Eg] - __Avalanche__ leading to damage at __Vishnuganga project__ in __Uttarakhand__",
+         "(3), Time-taking nature of __EIA__.",
+         "(4), Use of __EIA__ to __obstruct projects__ by vested interests. [Eg] - __Kundakulam Nuclear power plant__ in __Tamil Nadu__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Proposed ranking system of state EIA authorities can help in changing this perception by:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1), __Increasing healthy competition__ among __states__ to __undertake EIA__",
+         "(2), __spread of awareness__ about the"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 15496,
+   "inTok": 1731,
+   "outTok": 160,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "importance of EIA among people."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(3) Training of __environmental experts__ in assessment of environment impact"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, __SEIAA alone cannot help__ without increasing awareness among people and industries about EIA, firm commitment of the government to __uphold EIA__, __development of scientific techniques to assess EIA and social impact of project holistically__."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 16703,
+   "inTok": 1754,
+   "outTok": 198,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __Kedarnath flash floods of 2013__ reminds us of the grave consequences of unregulated, unmindful and unscientific tourism in ecologically fragile areas."
+       },
+       {
+        "k": "para",
+        "text": "__Unscientific, unregulated tourism results in__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Increasing population pressure on fragile regions.__",
+         "__Unregulated development__",
+         "__Unsustainable waste generation__",
+         "__Deforestation, encroachment of natural habitat__ for in the name of __infrastructure development__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 21687,
+   "inTok": 1728,
+   "outTok": 240,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Unregulated tourism increases vulnerabilities of disasters in fragile regions__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Tectonic disturbances__ caused by blasting in __road construction__, infrastructure development leads to __earthquakes__, __landslides__. [eg] - Recent landslide in __Manipur__",
+         "(2) __Deforestation__ __disturbs__ the evapo-transpiration and water cycle leading to fluctuation in __rainfall pattern__ → __droughts__, water stress.",
+         "(3) __Development of artificial lakes__ in tourist places → __flooding__, flash flood",
+         "(4) __Damage to mangroves__, __coral__ in coastal tourism development increases __vulnerability__ to __cyclones__. [eg] Amphan in Bengal"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 31665,
+   "inTok": 1728,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Strategies for __sustainable tourism__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Ecotourism__: that promotes ecology health for tourist development.",
+         "(2) Promotion of __circular economy__ in tourist sites to reduce __waste crisis__.",
+         "(3) limiting __tourist entry__. [Eg] - In Nainital tourist entry is rationed during peak season.",
+         "(4) __Taking care of fauna and flora__. [Eg] - __Bamboo bridge for reptiles to cross highway in Nainital-Haldwani highway__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, __tourism__ and ecological health can go hand in hand with joint efforts of all __stakeholders__."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 15886,
+   "inTok": 1760,
+   "outTok": 235,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The spurt of killings of __Kashmiri Pandits__ and __migrants__ in Kashmir has drawn attention towards the __hybrid-militants__."
+       },
+       {
+        "k": "para",
+        "text": "__Hybrid-militants are militants__ that are causing security issues"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       430,
+       100,
+       885,
+       775
+      ],
+      "kind": "table",
+      "caption": "Comparison between hybrid-militants, militants and Over Ground Workers",
+      "labels": [
+       "Hybrid militant",
+       "Militant",
+       "Over Ground Workers"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/7cea1f5b29635cc68870.png",
+       "w": 632,
+       "h": 604,
+       "bytes": 20520
+      }
+     }
+    ]
+   }
+  },
+  "48": {
+   "ms": 17081,
+   "inTok": 1738,
+   "outTok": 226,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Hybrid militants have changed security concerns in Jammu and Kashmir"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Undertake __covert missions__ which are difficult to predict.",
+         "Difficult to __identify__ hybrid militants as they live among local population.",
+         "__Raids__ and investigation undertaken to identify hybrid militants → leads to harassment of innocent → increases discontent → add to strength and support to hybrid militants.",
+         "Supported by terrorist groups like __Jaish__, __Al-Qaeda__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Measures to counter them"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Increasing __community policing__ on models"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 61472,
+   "inTok": 1738,
+   "outTok": 214,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "on __Ifs A Amcho Bastar, Amcho Police__.",
+         "Increasing __confidence__ among local population through __Operation Sauhaid__.",
+         "Using __Operation All Out__ to use military special officers team to dedicate themselves in identification of hybrid-militants.",
+         "Curbing __cross-border infiltration__ of arms"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "thus, the new __security challenge need new approach__ to __tackle__ the challenge. A __safe Kashmir__ will __inspire confidence among all Indians__ and India as a __nation__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 18589,
+   "inTok": 1780,
+   "outTok": 185,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Human trafficking has acquired form of a grave challenge especially in the backdrop of COVID-19, which rendered many children orphan, many elderly and women absent of any social support."
+       },
+       {
+        "k": "heading",
+        "text": "Linkage of human trafficking with other illicit activities"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Drug trafficking",
+         "Both drug trafficking and human trafficking are done parallelly by __organized syndicates__ to make...money.",
+         "Drugs are used to __target the victims__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 14095,
+   "inTok": 1731,
+   "outTok": 262,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "many victims are entrapped when they are __intoxicated__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __Gun-running__",
+         "Human-trafficking is often done at __gun-point__",
+         "proceeds from gun-running are used to ~~make invest~~ in human-trafficking.",
+         "[Eg] - Human-trafficking by __Boko Haram__"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Terrorism__",
+         "Human-trafficking bring __manpower__, __finances__ to __finance terrorism__. [Eg] - kidnapping by __Islamic State__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Measures to tackle human trafficking__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Draft trafficking in Persons Bill 2021__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 259435,
+   "inTok": 1731,
+   "outTok": 226,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "call for empowering security agencies with __manpower__, __latest technology__ to tackle cases."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Increasing __social security net__ for __women__, poor children.",
+         "Using __community policing__ to __identify__ __syndicates__ engaged in trafficking. Eg - friends of __police__ in __Kerala__",
+         "Increasing use of __AI__ to __detect__ similar criminals. Eg - use of __facial recognition technology__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Upholding Human dignity__ remains of utmost importance for the democracy like India. India must make consistent efforts in this direction."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

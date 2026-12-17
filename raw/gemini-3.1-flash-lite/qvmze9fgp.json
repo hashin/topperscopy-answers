@@ -1,0 +1,2564 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "qvmze9fgp",
+ "pages": {
+  "3": {
+   "ms": 4244,
+   "inTok": 1689,
+   "outTok": 205,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Most of the actions of the public servants are codified in the form of __code of conduct rules__ eg. __Civil service conduct rule 1964__."
+       },
+       {
+        "k": "para",
+        "text": "However, the increasing complexity post 1991 reforms has thrown in new challenges which needs real time discretionary actions."
+       },
+       {
+        "k": "heading",
+        "text": "Administrative discretion can be a blessing-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Utilisation of Public funds eg. invest in 10 Volvo AC buses rather 50 low quality buses for better consumer satisfaction."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 117702,
+   "inTok": 1722,
+   "outTok": 280,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __Public service delivery__ eg giving food to a person who has lost hand in accident and cannot authenticate fingerprint in PDS.",
+         "(3) __Inclusive growth__ - ensure SC, ST, general students are equally able to get education in public schools."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Administrative discretion can be a curse -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Favouritism__ eg giving tender to a relative.",
+         "(2) __Fund utilisation__ eg. over estimate of budget & using extra money for oneself.",
+         "(3) __Quality of service delivery__ poor eg. frequent corruption in PWD wrt road construction."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Ordway Tead says \"Administration is a moral act and, administrator a moral agent\" One must act likewise."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 11814,
+   "inTok": 1740,
+   "outTok": 260,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Gunnar Myrdal has called India as a 'soft state' in Asian drama given it's unable to enforce it's own laws due to prevalent corruption."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Collusive bribery for \"greasing the wheels of economy\".",
+         "Service delivery - better if bribe is given.",
+         "Criminalisation of politics eg: 43% present MPs in Lok sabha"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       133,
+       610,
+       773
+      ],
+      "kind": "diagram",
+      "caption": "Box containing the statement that corrupt practices have been accepted in India",
+      "labels": [
+       "Corrupt Practices have been accepted in India in the following ways-"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/5525771e7d5d128f4733.png",
+       "w": 600,
+       "h": 191,
+       "bytes": 4973
+      }
+     }
+    ]
+   }
+  },
+  "6": {
+   "ms": 16674,
+   "inTok": 1728,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "have serious criminal charges"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__socialisation of criminals and hero, muscle, money worship cult.__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Aceptance can be changed to rejection in the following ways -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Elections__ - a) the role of NOTA",
+         "b) state funding of elations.",
+         "__Civil servants__ a) profiling of civil servants (2nd ARC) (b) compulserry retirement (c) __Integrity pact__",
+         "__Punishment__ - for coercive as well as __collusive bribery__.",
+         "__People's movement__ eg __India against corruption__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Those who commit corruption are part of us. If we change the whole systom will."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 14642,
+   "inTok": 1732,
+   "outTok": 266,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "It's often said, \"__Business of Business is Business__\". And to promote this interest often & to maximise profit often the companies breach legal and ethical limits. This is bad in the long-term. eg. __Satyam__ 2G scam, __Kingfisher airlines__, __Sahara__ etc."
+       },
+       {
+        "k": "para",
+        "text": "Hence, ethical business is key to long term survival of company in the following ways -"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       675,
+       295,
+       815,
+       705
+      ],
+      "kind": "diagram",
+      "caption": "Venn diagram showing the intersection of Profit, Ethics, and Law",
+      "labels": [
+       "Profit",
+       "Ethics",
+       "Law",
+       "sweet spot"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/1671b82e5160e405ae19.png",
+       "w": 391,
+       "h": 198,
+       "bytes": 3543
+      }
+     }
+    ]
+   }
+  },
+  "8": {
+   "ms": 12045,
+   "inTok": 1714,
+   "outTok": 299,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Social responsibility eg. TATA in cancer hospital, education eg IISc, TIFR will further build trust in people and incrase sales",
+         "__Sustainability__ - ethical practice will ensure people government won't act adversely."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Example of __Ratan Tata__ who eventually __acquired Jaguar & Land Rover__ from Ford speaks how ethical business is important for long term survival of company"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       105,
+       185,
+       195,
+       845
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the link between ethical practice and profit",
+      "labels": [
+       "Ethical practice",
+       "Brand Image",
+       "Trust",
+       "Profit"
+      ],
+      "mermaid": "graph TD; A[Ethical practice] --> B[Brand Image]; B --> C[Trust]; C --> D[Profit];",
+      "file": {
+       "key": "f/38feb42ae48b5b1a9d9f.png",
+       "w": 618,
+       "h": 133,
+       "bytes": 4610
+      }
+     }
+    ]
+   }
+  },
+  "9": {
+   "ms": 10972,
+   "inTok": 1724,
+   "outTok": 379,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Law as an external check__ and __conscience as an internal check__ makes society ethical in true sense."
+       },
+       {
+        "k": "para",
+        "text": "It can be discussed in the following ways -"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       385,
+       115,
+       865,
+       765
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the role and limitations of law",
+      "labels": [
+       "Role of Law",
+       "deterrent for crimes",
+       "uniformity in behaviour in the political boundaries",
+       "punishment if violated eg fine, jail etc",
+       "However, law has limitations",
+       "many laws are archaic eg Indian telegraph act 1885",
+       "Laws need to change with time and sometimes static",
+       "P.T.O"
+      ],
+      "mermaid": "graph TD\n  A[Role of Law] --> B[deterrent for crimes]\n  A --> C[uniformity in behaviour in the political boundaries]\n  A --> D[punishment if violated eg fine, jail etc]\n  A --> E[However, law has limitations]\n  E --> F[many laws are archaic eg Indian telegraph act 1885]\n  E --> G[Laws need to change with time and sometimes static]\n  E --> H[P.T.O]",
+      "file": {
+       "key": "f/2b6b3ab505b65658b8e4.png",
+       "w": 609,
+       "h": 636,
+       "bytes": 18489
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 13281,
+   "inTok": 1720,
+   "outTok": 240,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "laws are verbose → difficult to understand by people.",
+         "often Justice is delayed and hence denied thus losing __deterrence value__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Hence, Role of conscience as an internal moral compass becomes important. -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Conscience helps us deal in private relations which laws do not codify.",
+         "Many a times our ethical upbringing acts as deterrent not law eg throwing rubbish on ground",
+         "It helps civil servants act in discretionary capacity ethically."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Mahatma Gandhi has said that voice of conscience can go the distance which human voice cannot."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 16067,
+   "inTok": 1754,
+   "outTok": 215,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above quote signifies that one must not keep mum if something __unjustifiable__ and __unacceptable__ happens before our eyes."
+       },
+       {
+        "k": "para",
+        "text": "It is relvant in present context in the following ways-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Consistent with what __Lord Krishna__ says, \"tolerating the sin is a __bigger sin__\".",
+         "__Tribal rights__ eg. __Dongaria Khonds__ spoke against __Vedanta's investment__ in __Niyamgiri hills__.",
+         "__LGBTQ rights__ - the people"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 12484,
+   "inTok": 1735,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "spoke and got section 377 repealed."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "#metoo movement where women decided to stand up against men in power."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, the world is silent in many aspects which makes life insignificant - eg."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Profiling of Uighurs in Xinjiang",
+         "Climate change being taken for granted.",
+         "crimes against women & patriarchy looming over us."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The universal declaration of human rights recognizes freedom of speech & expression & so does our constitution. We must understand it's intrinsic & instrumental value and speak with courage."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 37922,
+   "inTok": 1735,
+   "outTok": 334,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above quote means that a person can be held guilty only if he breaches law. But he is considered unethical even if his thoughts are __impure__."
+       },
+       {
+        "k": "para",
+        "text": "It is relevant in present context in following ways-"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "eg. __Terrorism__, __murder__, __theft__ etc."
+       },
+       {
+        "k": "para",
+        "text": "But law cannot change __attitude__. It may control the __affective component__ but __cognitive component__ may not be changed."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       575,
+       425,
+       725,
+       738
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the role of law in ensuring deterrence",
+      "labels": [
+       "punish if guilty",
+       "consistent application",
+       "swift action",
+       "deterrence"
+      ],
+      "mermaid": "graph TD; A[punish if guilty] --> B[consistent application]; B --> C[swift action]; C --> D[deterrence];",
+      "file": {
+       "key": "f/5088f1ceee188213cde6.png",
+       "w": 303,
+       "h": 211,
+       "bytes": 4158
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 87766,
+   "inTok": 1735,
+   "outTok": 210,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Role of Ethics__ - (1) It talks about purity of thoughts also. eg. a person may not dishonour flag due to law but might not be a __Patriot__. However, it's our __fundamental duty & ethical__ on our part to act as __patriots__.",
+         "(2) Further, if thoughts aren't pure, one may __act unethically__ if the law is silent eg. litter in public space, __cyber bullying__, __deep fake & pornography__ etc.",
+         "Hence, law & ethics both are necessary to live a moral life."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 77446,
+   "inTok": 1742,
+   "outTok": 362,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Social Intelligence can be defined the aptitude of a person to understand the emotions of the people with resput to their customs, beliefs, religion etc."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Relationship of Emotional Intelligence with Social Intelligence."
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       395,
+       335,
+       655,
+       775
+      ],
+      "kind": "diagram",
+      "caption": "A Venn diagram showing Emotional Intelligence containing components of self awareness, self management, empathy, and self regulation, with Social Intelligence outside.",
+      "labels": [
+       "Emotional intelligence",
+       "Social Intelligence",
+       "self awareness",
+       "self management",
+       "Empathy",
+       "self regulation"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/e3a4f13bc4c08b4b8b7c.png",
+       "w": 418,
+       "h": 353,
+       "bytes": 8039
+      }
+     },
+     {
+      "box": [
+       755,
+       135,
+       865,
+       805
+      ],
+      "kind": "flowchart",
+      "caption": "A flowchart showing the relationship between Social Intelligence, understanding emotions, and communication.",
+      "labels": [
+       "Social Intelligence",
+       "better understand emotions of people",
+       "better communication"
+      ],
+      "mermaid": "graph TD\nA[Social Intelligence] --> B[better understand emotions of people]\nB --> C[better communication]",
+      "file": {
+       "key": "f/cf6244ea290c77c68a0d.png",
+       "w": 627,
+       "h": 160,
+       "bytes": 5613
+      }
+     }
+    ]
+   }
+  },
+  "16": {
+   "ms": 51255,
+   "inTok": 1717,
+   "outTok": 451,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "eg. the civil servant Divya Devarajan got a village named after herself in Chattisgarh since she learnt local language to persuade people."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "eg. understand people's emotions regarding __Sabarimala temple__ & let people decide __essential religious practice__ (Judge Indu Malhotra)."
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "appeal to people's emotion."
+       },
+       {
+        "k": "para",
+        "text": "Thus social Intelligence is key to success of emotional intelligence."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       295,
+       211,
+       435,
+       795
+      ],
+      "kind": "flowchart",
+      "caption": "Social Intelligence and its relation to empathy and policy making",
+      "labels": [
+       "Social Intelligence",
+       "Empathy",
+       "Better implementation",
+       "Better policy making"
+      ],
+      "mermaid": "graph TD; A[Social Intelligence] --> B[Empathy]; B --> C[Better policy making]; C --> D[Better implementation];",
+      "file": {
+       "key": "f/5693be47c9a247ccb4ad.png",
+       "w": 549,
+       "h": 198,
+       "bytes": 5386
+      }
+     },
+     {
+      "box": [
+       600,
+       211,
+       765,
+       835
+      ],
+      "kind": "flowchart",
+      "caption": "Components of social intelligence",
+      "labels": [
+       "Social Intelligence",
+       "better attitude",
+       "better communication",
+       "better social influence",
+       "better persuasion"
+      ],
+      "mermaid": "graph TD; A[Social Intelligence] --> B[better attitude]; A --> C[better communication]; A --> D[better social influence]; D --> E[better persuasion];",
+      "file": {
+       "key": "f/fe760b44d234dcbf8cd1.png",
+       "w": 585,
+       "h": 230,
+       "bytes": 6219
+      }
+     }
+    ]
+   }
+  },
+  "17": {
+   "ms": 3363,
+   "inTok": 1728,
+   "outTok": 270,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Our everyday behaviour and thinking are guided by certain rules and experiences and customs. The codes of conduct and ethics becomes the guiding light for such a behaviour."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It codifies the __do's and dont's of an organisation__.",
+         "It create __deterrence__ in the sense it has __punitive value__..",
+         "It is based on the __organisational values, work culture__ and __objectives__ eg"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       448,
+       125,
+       535,
+       735
+      ],
+      "kind": "other",
+      "caption": "Boxed heading for Code of Conduct",
+      "labels": [
+       "Code of Conduct a structure of organised values"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/2996c8efece05febbe91.png",
+       "w": 573,
+       "h": 130,
+       "bytes": 3442
+      }
+     }
+    ]
+   }
+  },
+  "18": {
+   "ms": 13818,
+   "inTok": 1721,
+   "outTok": 285,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "pre 1991 __code of conduct__ to promote __socialism in India__."
+       },
+       {
+        "k": "para",
+        "text": "However, __code of ethics__ which has it's basis in __moral precepts & religious texts__ often forms the foundation of __code of conduct__ eg."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Temprance__ - the religious texts tell us not to be __greedy__. Hence, __corruption__ is banned in prohibited in __civil service conduct rules__.",
+         "__Impartiality__ - eg. wife of Prophet Muhammed gave 1 date to a woman with 2 children. She divided it between the two. Thus, __Impartiality__ is part of __code of conduct__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Both __code of conduct and ethics__ must change with the __transformation of the society__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 7507,
+   "inTok": 1750,
+   "outTok": 223,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Buddhist philosophy forms an important part of our __conscience__ and most of our values like non-violence, __temperance__ are based on it."
+       },
+       {
+        "k": "para",
+        "text": "Among others compassion and wisdom help in making a perfect man in the following ways -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Compassion -",
+         "it will help a person __empathise__ with others.",
+         "will help in promoting __justice__",
+         "will help in __affirmative action__ & __tolerance__ towards __weaker section__.",
+         "eg. __Mother Teresa__, Baba Amte"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 14437,
+   "inTok": 1739,
+   "outTok": 252,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(2) Wisdom -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It will __help in self awareness & self regulation__.",
+         "it will help act in an __ethical way__",
+         "no __false conscience__ and __cution in order of priority__ eg. in case of __fire breakout__ save __senior citizens__ first."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__example__ - APJ Abdul Kalam took his subordinates children to amusement park because the subordinate could not. It shows __compassion and wisdom too__ because it would promote better work culture."
+       },
+       {
+        "k": "para",
+        "text": "One must be ready to share his wisdom with others like a Bodhisattva even if his own nirvana is delayd thus showing compassion."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 12801,
+   "inTok": 1759,
+   "outTok": 196,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Dr. A.P.J. Abdul Kalam was a repository of __talent, excellence and ethics__. A role model to whom everyone looks up to."
+       },
+       {
+        "k": "para",
+        "text": "The lessons which public servants can learn from his life-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Respect for subordinates - taking children of subordinate to __amusement park__ because the subordinate could not",
+         "no VIP culture - eg insisting on sitting on a __common chair__ with other dignatories."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 13416,
+   "inTok": 1730,
+   "outTok": 221,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Visionary__ - eg writing books like __Vision India 2020__ and having farsightedness.",
+         "(4) __Simple living and high thinking__.",
+         "(5) __Pursuit for excellence__ eg he's the __father of the missile program of India__.",
+         "(6) Relation with superior eg. Satish Dhawan took responsibility of failure of mission and brought Kalam forward for the __success__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Abdul Kalam will inspire the generations of not only upcoming civil servants but also the __\"We the people of India\"__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 13452,
+   "inTok": 1750,
+   "outTok": 326,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Citizen charter is the proactive declaration of the __services offered__, quality, grievance redressal etc information by the organisation to the people. eg. Indian Railways Citizen charter."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Steps for successful implementation of citizen charter as suggested"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       135,
+       755,
+       775
+      ],
+      "kind": "flowchart",
+      "caption": "Essential information in a Citizen's Charter",
+      "labels": [
+       "Expectation from clients",
+       "Essential information",
+       "vision & mission statement",
+       "details of grievance redressal",
+       "details of service",
+       "details of clients",
+       "details of business transacted"
+      ],
+      "mermaid": "graph TD\n  A[Essential information] --> B[Expectation from clients]\n  A --> C[vision & mission statement]\n  A --> D[details of grievance redressal]\n  A --> E[details of service]\n  A --> F[details of clients]\n  A --> G[details of business transacted]",
+      "file": {
+       "key": "f/2a85f5f8659a97307eb5.png",
+       "w": 600,
+       "h": 378,
+       "bytes": 10802
+      }
+     }
+    ]
+   }
+  },
+  "24": {
+   "ms": 14211,
+   "inTok": 1730,
+   "outTok": 189,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "by 2nd ARC -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Internal restructuring before framing",
+         "wide consultation → field offices, civil society, people",
+         "Periodic evaluation",
+         "__End user feedback to be the benchmark__",
+         "No one size fits all",
+         "Hold officers accountable."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The Sevottam model can become a guiding light for framing citizen charter which can __improve citizen centric public service delivery__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 13107,
+   "inTok": 1752,
+   "outTok": 153,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Human rights along with __national interest and sovereignty__ guide the __ethics in international relations__."
+       },
+       {
+        "k": "heading",
+        "text": "Role & Responsibility for protection of refugees-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Shelter",
+         "Food",
+         "Education",
+         "Sanitation.",
+         "Employment",
+         "Social capital",
+         "Not pushing back."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 18258,
+   "inTok": 1724,
+   "outTok": 81,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Global compact on safe, orderly migration is step in right direction"
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 17001,
+   "inTok": 1735,
+   "outTok": 251,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Red tapism can be defined as the obsession of the bureaucracy with procedures, rules & regulations over outcome & output."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Prevents fast implementation.",
+         "delays smooth functioning",
+         "Promotes command control model.",
+         "Feedback not paid heed to",
+         "Decentralisation of services does not happen."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       418,
+       145,
+       535,
+       765
+      ],
+      "kind": "diagram",
+      "caption": "Boxed heading for the second part of the answer",
+      "labels": [
+       "It is a hurdle in process of transitioning towards citizen centric governance"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/1551c693f3ff9b4a3f71.png",
+       "w": 582,
+       "h": 169,
+       "bytes": 4728
+      }
+     }
+    ]
+   }
+  },
+  "28": {
+   "ms": 17910,
+   "inTok": 1721,
+   "outTok": 119,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "quality of service delivery decreases.",
+         "Best practice is of E Sreedharan getting __metro station__ __prefabricated__ when __land acquisition__ was under __subjudice__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 19696,
+   "inTok": 1757,
+   "outTok": 579,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The given case presents a classic dilemma between __speed and safety__ in public health administration. As Cabinet Secretary, my primary objective is to save lives while maintaining public trust in the system."
+       },
+       {
+        "k": "heading",
+        "text": "(a) Critical issues involved:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Ethical Dilemma__: Balancing the 'utilitarian' need to vaccinate quickly to save lives versus the 'deontological' duty to ensure safety and efficacy of the vaccine.",
+         "__Public Trust__: Any compromise on safety standards could lead to vaccine hesitancy, which is detrimental in the long run.",
+         "__Resource Constraints__: Limited global supply and high costs of existing vaccines.",
+         "__Administrative Accountability__: Ensuring that the approval process is transparent, scientific, and free from political or commercial pressure.",
+         "__Equity and Access__: Ensuring that the vaccine reaches the most vulnerable sections of the population, not just the affluent."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "(b) Course of Action:"
+       },
+       {
+        "k": "para",
+        "text": "As the head of the committee, I would adopt a __multi-pronged approach__:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Scientific Rigour__: I would constitute an independent panel of eminent scientists and epidemiologists to review the data of the indigenously developed vaccine. Their recommendation would be the basis for any emergency use authorization (EUA).",
+         "__Transparency__: I would ensure that the criteria for EUA are made public. This will help in building public confidence and countering misinformation.",
+         "__Parallel Processing__: While the indigenous vaccine is being reviewed, I would simultaneously initiate negotiations with global manufacturers for procurement of approved vaccines to bridge the supply gap.",
+         "__Phased Rollout__: If the indigenous vaccine is approved, I would recommend a phased rollout, starting with high-risk groups (healthcare workers, elderly), while continuing 'Phase-4' clinical trials to monitor long-term safety.",
+         "__Public Communication__: I would lead a transparent communication strategy to explain the rationale behind the decisions, acknowledging the risks and the necessity of the action taken."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "By prioritizing __scientific evidence and transparency__, I aim to balance the urgent need for intervention with the responsibility of ensuring public safety."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 16700,
+   "inTok": 1731,
+   "outTok": 268,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __COVID-19__ is a __black swan event__ which has __crippled the economic order__ world over. Also, it has displayed the deficiencies in our health systems."
+       },
+       {
+        "k": "para",
+        "text": "The facts of the case are-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "a) __limited global supply__ of vaccine",
+         "b) __early stage of indigenous vaccine__ and doubts on efficacy."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "a) The critical issues involved are -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __large no. of patients__ and __unavailability of health infrastrut-ure__ to accommodate all the patiens eg. beds, ventilators etc",
+         "(2) __Rising number of deaths__",
+         "(3) __Behavioral change not happening__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 17375,
+   "inTok": 1731,
+   "outTok": 248,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "among people causing __tragedy of commons__ and increasing infutions."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Limited supply of global vaccine & whether it can be __manufactured soon in India__.",
+         "Efficacy of indigenous vaccine",
+         "whom to distribute the vaccine given \"__all lives are equal__\"."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The course of action that needs to be taken -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "coordinate with the __state administration__ eg. __chief secretary__ and all the __district magistrate__ to know the __exact numbers__ of vulnerables like -",
+         "a) __front line workers__ eg nurses, doctors"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 39612,
+   "inTok": 1731,
+   "outTok": 215,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(b) __public officials__ eg policemen",
+         "(c) __co-morbidity patients__",
+         "(d) __old population__.",
+         "(2) Pursuade the government to sign pacts with the countries like USA who have got the vaccine and tap on the __good will__ of sending Hydroxychloro quinone and put orders for vaccine",
+         "(3) Aggressively pursue the domestic __vaccine__ research and not give until proven.",
+         "(4) Prepare the __local industries__ for __manufacture__ of vaccines in __India__ through __compulsary licensing__ under __TRIPS__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 204715,
+   "inTok": 1731,
+   "outTok": 238,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(5) In the meantime, to aggressively pursue __behavioral change__ e.g. Amitabh Bacchan persuading people in earlier tune, radio etc; rope in NGOs"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Reason for the course of action :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Least harm principle__: do not give vaccine to the people unless tested.",
+         "(2) Order of vulnerability: utilitarian approach.",
+         "(3) If most vulnerable have been given we can move closer to herd immunity.",
+         "(4) Tap domestic and external expertise for optimum resource management",
+         "(5) Behavioral change is the cornerstone for fighting COVID-19."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 16293,
+   "inTok": 1783,
+   "outTok": 630,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Education is not merely the acquisition of information but the __process of self-actualization__ and character building. It is expected to act as a catalyst for social transformation and individual growth."
+       },
+       {
+        "k": "heading",
+        "text": "(a) Role of education in reforming human behaviour and inculcating values:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Cognitive Development__: It fosters critical thinking, enabling individuals to distinguish between right and wrong, thus reducing impulsive and irrational behaviour.",
+         "__Emotional Intelligence__: Education helps in developing empathy, compassion, and tolerance, which are essential for harmonious social coexistence.",
+         "__Ethical Foundation__: By integrating moral education, it instills values like integrity, honesty, and accountability, which guide human conduct.",
+         "__Socialization__: Schools act as a microcosm of society where individuals learn to respect diversity, follow rules, and engage in democratic discourse.",
+         "__Civic Responsibility__: It creates awareness about rights and duties, fostering a sense of belonging and commitment towards the nation and humanity."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "(b) Stakeholders responsible for the state of education system:"
+       },
+       {
+        "k": "para",
+        "text": "The current state of the education system is a collective failure, and the government alone cannot be held responsible. A __multi-stakeholder approach__ is required to bring about a systemic change:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Parents and Family__: They are the primary educators. Their focus on marks over learning and lack of emphasis on values at home contributes to the problem.",
+         "__Teachers and Educational Institutions__: Often, the focus remains on rote learning rather than holistic development. Teachers need to act as mentors and role models.",
+         "__Civil Society and NGOs__: They can play a crucial role in advocacy, monitoring, and providing alternative models of education that focus on values.",
+         "__Media__: The media has a responsibility to promote intellectual discourse and ethical values rather than sensationalism.",
+         "__Private Sector__: Corporate houses can contribute through CSR initiatives that focus on quality education and skill development with a value-based approach.",
+         "__Students themselves__: As the primary beneficiaries, students must take ownership of their learning and cultivate a sense of responsibility towards their own character development."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, a __synergistic effort__ involving all these stakeholders is essential to transform the education system from a mere degree-granting mechanism to a true instrument of human development."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 28962,
+   "inTok": 1742,
+   "outTok": 362,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Although literacy levels in India have risen but it's functional in nature, not substantive. eg lack of higher faculty, human values etc."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Human values",
+         "1) Majoritarianism.",
+         "2) Intolerance.",
+         "3) 'Othering' of people based on caste, religion etc."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Human behaviour",
+         "1) Littering in public places",
+         "2) Blowing horn unnecessarily."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, education has a great role in reforming human values and behaviour."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       305,
+       335,
+       485,
+       745
+      ],
+      "kind": "flowchart",
+      "caption": "Fallouts of Education in India",
+      "labels": [
+       "Fallouts of Education in India",
+       "Human values",
+       "Human behaviour"
+      ],
+      "mermaid": "graph TD\n  A[Fallouts of Education in India] --> B[Human values]\n  A --> C[Human behaviour]",
+      "file": {
+       "key": "f/92dcbdb29188a47ac1b1.png",
+       "w": 391,
+       "h": 249,
+       "bytes": 3624
+      }
+     }
+    ]
+   }
+  },
+  "36": {
+   "ms": 6186,
+   "inTok": 1742,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Human Values__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) __Education__ in the form of __moral studies__ can teach students __tolerance__, __altruism__, etc.",
+         "(b) The __teacher__ can act as a __role model__.",
+         "(c) __Biographies__ from lives of people like __Mahatma Gandhi__ etc can teach values like __non-violence__, __peace__.",
+         "(d) The __student peer group__ if diverse in demography can invoke __empathy__.",
+         "(e) Further, __team assignments__ can help build __social capital__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 6589,
+   "inTok": 1742,
+   "outTok": 274,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(2) __Human Behaviour__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(a) Environmental education through green eco clubs.",
+         "(b) Public awareness drives like __Swaccha Bharat Pakhwada__ & essays etc.",
+         "(c) __tailing the fundamental duties in the curriculum__ etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "(b) The government has control our the following planks in education system -"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Partly the government has been"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       655,
+       115,
+       755,
+       765
+      ],
+      "kind": "diagram",
+      "caption": "Planks of the education system",
+      "labels": [
+       "Curriculum",
+       "Infrastructure",
+       "funding",
+       "Teacher training",
+       "etc."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ccaa212cdfdfef23d2b8.png",
+       "w": 609,
+       "h": 147,
+       "bytes": 3612
+      }
+     }
+    ]
+   }
+  },
+  "38": {
+   "ms": 48937,
+   "inTok": 1742,
+   "outTok": 271,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "responsible -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "a) __Curriculum__ : the government controls what is to be read.",
+         "b) __Infrastructure__ : poor infrastructure in schools and more dropouts",
+         "c) __Pedagogy__ - skills aren't the focus."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, other stakeholders are responsible as well -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "a) __Family__ : if the parents think working on farm is more important",
+         "b) __community__ : only privileged ones receive education and low premium is attached to it."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Gandhiji's framework of education of head, heart and hand is inclusive. The government, parents, NGOs etc must strive to improve it."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 8925,
+   "inTok": 1776,
+   "outTok": 145,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "It has been estimated by WHO that about __1.2 million__ prople die every year because of __air pollution__ in India."
+       },
+       {
+        "k": "para",
+        "text": "Among other reasons like __poor effluent treatment technology__, enforcement etc, people's __behaviour__ stand out as one of"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 13191,
+   "inTok": 1727,
+   "outTok": 318,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "the most pivotal. The careless __attitude__ is __causing Tragedy of Commons__."
+       },
+       {
+        "k": "heading",
+        "text": "a) Reasons behind such behaviour of people -"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Impunity__ : poor enforcement mechanisms eg. __old vehicles__ with __BS IV still running__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       348,
+       193,
+       658,
+       806
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the tragedy of commons regarding air as a public good",
+      "labels": [
+       "Air as a public good",
+       "non-rivalrous and non excludable",
+       "Issue of Free Rider",
+       "Overexploitation of the resource",
+       "Tragedy of Commons"
+      ],
+      "mermaid": "graph TD; A[Air as a public good] --> B[non-rivalrous and non excludable]; B --> C[Issue of Free Rider]; C --> D[Overexploitation of the resource]; D --> E[Tragedy of Commons];",
+      "file": {
+       "key": "f/db9d0ebcde4a4e6c5afb.png",
+       "w": 576,
+       "h": 417,
+       "bytes": 10152
+      }
+     }
+    ]
+   }
+  },
+  "41": {
+   "ms": 51944,
+   "inTok": 1727,
+   "outTok": 220,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Lack of feeling of ownership__.",
+         "__Lack of Awareness__ - people do not know if air pollution can cause health injury eg. they burn garbage in the open.",
+         "__Poverty__ : eg agricultural labourers burn stubble because they are too poor to avail __straw management system__ etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "6) __Measures needed to nudge people towards a pro-environment behaviour.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Environmental Education__ - eg. Green eco clubs in schools, compulsory __audit based subject__ etc"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 8420,
+   "inTok": 1727,
+   "outTok": 189,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Voluntary program__ eg. __Ganga Baharis__ under __Namami Gange__ who can __go door to door__ and nudge the people.",
+         "__Social influence__ - eg __social media__, __radio__, TV through motto like \"Jal Jeevan Hai\" etc.",
+         "__Persuasion__ through __initiatives__ like __Swaccha Bharat Pakhwada__",
+         "__Compulsory waste collection__, __spot charges__, __fines on burning wastes__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 5016,
+   "inTok": 1727,
+   "outTok": 111,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Development and Environment__ arent zero sum game. True development can happen only if people become the __drivers__. We are riding the \"__spaceship earth__\" and must all be responsible for sailing it smoothly."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 1725,
+   "inTok": 1770,
+   "outTok": 107,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Social media is being used by civil servants increasingly. However, it is being felt that this action is in conflict with __Civil Services Conduct__"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 4519,
+   "inTok": 1733,
+   "outTok": 210,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Rule."
+       },
+       {
+        "k": "para",
+        "text": "(a) The issues involved in expressing views on social media by __civil servants__ are -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Political neutrality__ - Civil servants are part of the government and criticising government is against section 9, conduct rules which is a __reasonable restriction__ on __freedom of speech__.",
+         "__Anonymity__ - Civil servants are supposed to be the __foundation__ which lies beneath the ground and supports structure above. However, the __anonymity__ is breached on __social media__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 4204,
+   "inTok": 1733,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "③ __Grandstanding__ - the civil servants work to __show off__ and __outcome orientation__ is lost."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The civil servants should be allowed to criticise government policies -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Freedom of speech and expression.",
+         "② Right to information of citizens will be upheld by the criticism",
+         "③ __Accountability of the political executive__ upheld.",
+         "④ __Constructive criticism__ can act as a __feedback__ which the government can use work upon"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 4283,
+   "inTok": 1733,
+   "outTok": 205,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "because civil servants are experts in that particular department."
+       },
+       {
+        "k": "heading",
+        "text": "__Criticism must not be allowed__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Against __laws, rules and regulation__ eg. __Civil Services Conduct rules 1964__",
+         "Against __Political neutrality__.",
+         "Against __Anonymity__.",
+         "__Increase conflicts__ between political & permanent executive",
+         "__Affect efficiency__ in governance"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Civil servants must function in the following ways on social media -"
+       }
+      ],
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 62893,
+   "inTok": 1733,
+   "outTok": 206,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Abstain from criticising the government else it will create negative work culture",
+         "Popularise the __government schemes__ on the __social media__ without bias.",
+         "Use __social media__ for grievance redressal of the citizens.",
+         "__Personal accounts__ must also be handled with care.",
+         "Avoid __grandstanding__ on issues and popularising one's achievement"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The civil servants must act in the background so that India becomes the __face of the changing world__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 3176,
+   "inTok": 1772,
+   "outTok": 127,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India has been one of the fastest growing economies in the past decade and is one of the top 5 economies of the world.."
+       },
+       {
+        "k": "para",
+        "text": "The economic growth has facilitated multiple positive"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 28458,
+   "inTok": 1733,
+   "outTok": 214,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "changes like -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "millions of people were lifted out of poverty.",
+         "we are net exporters in many fields like __services__.",
+         "we have a __dominant voice__ at multilateral forums etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, several challenges were witnessed-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Non inclusive growth__ eg. jobless growth, SC, ST community, Muslims backward (__Sachar committee__).",
+         "__Environmental degradation__ due to our exploitation of resources"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 4052,
+   "inTok": 1733,
+   "outTok": 323,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Neglect of sectors__ like __agriculture__ which has lost the ability to provide for even subsistence for Indian farmers."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "(a) __Rationale behind GDP growth as part of economic policy__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __Easily quantifiable__ - and helps in comparison and policy making."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       115,
+       675,
+       735
+      ],
+      "kind": "flowchart",
+      "caption": "Rationale behind GDP growth",
+      "labels": [
+       "Limited Resources",
+       "Deliberate imbalance in choosing Regions & sectors",
+       "Sectors acting as propulsive firms",
+       "Economic growth",
+       "Trickle down effect"
+      ],
+      "mermaid": "graph TD; A[Limited Resources] --> B[Deliberate imbalance in choosing Regions & sectors]; B --> C[Sectors acting as propulsive firms]; C --> D[Economic growth]; D --> E[Trickle down effect];",
+      "file": {
+       "key": "f/5dede17983bc4b17f53f.png",
+       "w": 582,
+       "h": 411,
+       "bytes": 10127
+      }
+     }
+    ]
+   }
+  },
+  "52": {
+   "ms": 13917,
+   "inTok": 1733,
+   "outTok": 210,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Need to go beyond GDP growth-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Trickle down did not happen causing __non-inclusive growth__.",
+         "Environmental degradation",
+         "neglect of agriculture",
+         "still __unemployment__, __poverty__ etc. remain __very high__ eg unemployment is 45 year high."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Components that need to be complemented with GDP growth-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Joseph Stiglitz__ gives four pillars of development -"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 113982,
+   "inTok": 1733,
+   "outTok": 326,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Economic capital__ - focus on GDP based growth",
+         "(2) __Human Capital__ -",
+         {
+          "k": "figure",
+          "fig": 0
+         },
+         "(3) __social capital__ - which will ensure the sense of 'being', 'becoming' and 'belonging' and trust will run as a currency.",
+         "(4) __Natural capital__ - through natural capital accounting - payment for ecosystem services, pigovian tax",
+         "Only then can \"Sabka sath, Sabka Vikas\" is possible."
+        ]
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       245,
+       275,
+       485,
+       775
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the relationship between human capital, productivity, income, and inclusive growth",
+      "labels": [
+       "Invest in health & education & skill",
+       "Productivity ↑",
+       "Income ↑",
+       "Inclusive growth"
+      ],
+      "mermaid": "graph TD; A[Invest in health & education & skill] --> B[Productivity ↑]; B --> C[Income ↑]; C --> D[Inclusive growth];",
+      "file": {
+       "key": "f/d4a70e277c6665c6c0f8.png",
+       "w": 472,
+       "h": 327,
+       "bytes": 6110
+      }
+     }
+    ]
+   }
+  },
+  "54": {
+   "ms": 7699,
+   "inTok": 1771,
+   "outTok": 102,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Governments across the word have relaxed the lockdown given the ewnomies startied to oumble and it would"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "55": {
+   "ms": 4023,
+   "inTok": 1732,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__harm the people more than save them eg. those on lower rungs of society would die of starvation given they live on daily wages.__"
+       },
+       {
+        "k": "para",
+        "text": "Hence, along with __economic & medical policy__ stress on __behavioral change eg. face mask, hand hygiene__ is being done."
+       },
+       {
+        "k": "para",
+        "text": "(a) Behavioral change is desirable in India because -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Culture of collectivism__ - people have a habit of living together and sharing lives on daily basis which makes __social distancing__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "56": {
+   "ms": 73724,
+   "inTok": 1732,
+   "outTok": 201,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "difficult -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __High population density__ is another impediment hence __wearing masks__ is needed.",
+         "(3) __Poverty__ - eg. In Dharavi people live in deplorable conditions Containing COVID-19 here is a __behavioral change__ challenge needing.",
+         "(4) __Illiteracy & high number of uneducated masses__ - who won't understand logic and need __behavioral change__.",
+         "(5) __Role of stakeholders in helping communities adhere to desired behaviour__ -"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "57": {
+   "ms": 35723,
+   "inTok": 1732,
+   "outTok": 233,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Government__ - through fines, public advisories, __social influence__ etc.",
+         "(2) __Celebrities__ - eg. Rahul Roy, Sonu sood making vidios on __home made masks__.",
+         "(3) __NGOs__ - have been going for mass awareness drives.",
+         "(4) Doctors & other front line workers waring masks and __'showing doing'__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "© Challenges in bringing behavioral change -"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Poor education - putting on mask in a __wrong way__. Just for the sake of it."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "58": {
+   "ms": 32768,
+   "inTok": 1732,
+   "outTok": 180,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "② __Rigid attitude__ - thinking COVID-19 is a misinformation.",
+         "③ __Anxiety__ - __social isolation__ taking toll on __mental health__ which necessitate meeting people and flouting __social distancing__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Until the __vaccines__ are available and __herd immunity__ is developed, __behavioral change__ is our bulwark against COVID-19 pandemic."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

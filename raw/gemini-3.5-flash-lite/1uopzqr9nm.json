@@ -2585,12 +2585,51 @@
    }
   },
   "63": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 48388,
+   "inTok": 1707,
+   "outTok": 196,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Proper rehabilitation__ before any eviction",
+         "__Exploring innovative solution__\nex Jaga Mission → __for informal__\n(Odisha) __colony__",
+         "__Proposal to government__ to\n__formalise colonies__ on free\n& unused lands.",
+         "Clear and __open__ __open communication__\nwith courts",
+         "__Regular status filling__ of compliance"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus a __right 'Balance (Madhyum__\n__Marg)__ is required to balance\nthe two sides"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "64": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 5498,
+   "inTok": 1707,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
   },
   "65": {
    "ms": 14102,
@@ -2612,6 +2651,30 @@
    "finish": "STOP",
    "out": {
     "kind": "instructions",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "67": {
+   "ms": 17232,
+   "inTok": 1707,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "instructions",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "68": {
+   "ms": 36751,
+   "inTok": 1707,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
     "segments": [],
     "figs": []
    }

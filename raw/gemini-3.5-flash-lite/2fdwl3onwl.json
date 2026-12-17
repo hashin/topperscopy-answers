@@ -1,0 +1,1880 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "2fdwl3onwl",
+ "pages": {
+  "3": {
+   "ms": 2351,
+   "inTok": 1673,
+   "outTok": 361,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1.(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Emergence of __Sociology__ is not an accident, but driven by social events in European history."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Sociology considered to be daughter of industrial revolution:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "To study __new Social change__ - driven by nuclearisation of family, formation of class, as well as class consciousness.",
+         "Enlightenment ideologies started taking place ex: Hobbs, voltaire, as well as economic consciousness of Capitalist society."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       344,
+       237,
+       563,
+       606
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing historical events leading to the emergence of sociology",
+      "labels": [
+       "Renaissance.",
+       "Enlightenment",
+       "Political Revolution",
+       "Industrial Revolution",
+       "Emergence of Sociology."
+      ],
+      "mermaid": "graph TD\n    A[Renaissance.] --> B[Enlightenment]\n    B --> C[Political Revolution]\n    C --> D[Industrial Revolution]\n    D --> E[Emergence of Sociology.]",
+      "file": {
+       "key": "f/006cbca25c6dc2b755c9.png",
+       "w": 353,
+       "h": 300,
+       "bytes": 7191
+      }
+     }
+    ]
+   }
+  },
+  "4": {
+   "ms": 8898,
+   "inTok": 1706,
+   "outTok": 345,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__class Consciousness__ in European history - By principle of profit maximisation and serving class interest rather than mass interest."
+       },
+       {
+        "k": "para",
+        "text": "(4) Development of Industrial class and changing modes of production ex: shifting from handlooms to powerlooms."
+       },
+       {
+        "k": "para",
+        "text": "(5) Social streams like migration, class mobilisation, Industrialisation and market system started emerging."
+       },
+       {
+        "k": "para",
+        "text": "(6) Production relationship are started changing ex: shift from ancient mode of production and landlords-peasants relation to Capitalist-proletariat relations."
+       },
+       {
+        "k": "para",
+        "text": "(7) shift from production by masses to mass production by machines and technologies."
+       },
+       {
+        "k": "heading",
+        "text": "Conclusion :-"
+       },
+       {
+        "k": "para",
+        "text": "Thus, historical streams make Sociology capable to study emerging __social facts__ and new social stream across society."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 10645,
+   "inTok": 1699,
+   "outTok": 263,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1.(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans Historical analysis in research methodology reflects quantitative and qualitative understanding of social reality, to make Sociological theories and research. Historical analysis of Research method in Sociology:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① Quantitative study of historical objectivity It shows evolution of society from primitive to modern society. eg Auguste Comte research study - Society moved from primitive → Metaphysical → Scientific society (positive)",
+         "② Historical materialism :- Reflected Marxist research of qualitative as well as quantitative study to define level of exploitation and mode of production. ex: Marxist Historical Materialism Primitive → Feudal → Capital → Communism.",
+         "③ Field study :- To understand social interactions and cultural presence of tribal society :- Malinowski's socio study of Australian tribe."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 20139,
+   "inTok": 1703,
+   "outTok": 260,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Social fact__ research - Strengthen Social Collective Conscience as defined by functionalist scholar. e.g. Primitive Totamism.",
+         "__Social action__ research - From Doubly Compound from [?sowety] to Complex modern society ex. It helps to understand how primitive society performed feature like organic solidarity, moral density etc.",
+         "Emergence of new social agencies and __social movements__ - e.g. Weber's research of emergence of Protestant ethics and spirit of Capitalism.",
+         "__Comparative__ Competitive analysis - To understand different social current and Social facts ex. study of Suicide - by collecting statistics from different societies."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Conclusion -"
+       },
+       {
+        "k": "para",
+        "text": "Historical analysis through research methodology broaden the social horizon of Sociological research."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 16107,
+   "inTok": 1703,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 14512,
+   "inTok": 1703,
+   "outTok": 273,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Comparative methodology__ to help understanding facts, social values, social system and actions of different societies. exi __Hambambous and Haralons__ Comparative study."
+       },
+       {
+        "k": "para",
+        "text": "2) __Social Reliability & Variable__ helps to create reliable social research. e.g- study of suicide through collection of statistics from cross societies and cross-section in Europe."
+       },
+       {
+        "k": "para",
+        "text": "3. Quantitative study of social research:- Through variables research quantitativeness variables strengthens it."
+       },
+       {
+        "k": "para",
+        "text": "4) Credibility of Research Methods. e.g- The Research done by social global naem index to understand social variables about Patriarchal notion."
+       },
+       {
+        "k": "para",
+        "text": "Conclusion:- Thus, variable helps to build reliable research method as a subject matter of positivist and non-positivist body of knowledge."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 22249,
+   "inTok": 1701,
+   "outTok": 372,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1.(d)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans As per Herbert Spencer, __society__ evolves as a body, likes evolution of an __Organism__ across time and space which is called as __Social Darwinism__ aswell."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Herbert Spencer explained evolution of Society by drawing parallels with __biological evolution__ as follows:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Organismic Society__ : Society evolved through evolution of organism by individual action and interactions. \nexᵗ stages of human evolution uptoll homosapiens.",
+         "__changing social structure__ - As per __Social dynamics__ exᵗ change in __family structure__ from joint to nuclear."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       342,
+       137,
+       529,
+       693
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing Spencer's society evolution parallel to biological evolution",
+      "labels": [
+       "Society",
+       "Biological evolution",
+       "Adaptation to new change.",
+       "Social dynamism",
+       "Social Darwinism"
+      ],
+      "mermaid": "graph TD\n    A[Society] --> B[Biological evolution]\n    B --> C[Adaptation to new change.]\n    C --> D[Social dynamism]\n    D -.->|Social Darwinism| A",
+      "file": {
+       "key": "f/18c77ed53845fdfb171c.png",
+       "w": 524,
+       "h": 259,
+       "bytes": 8523
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 12822,
+   "inTok": 1708,
+   "outTok": 283,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3) Evolution of Social actions from Collective to individual based actions.\nexp J. Butler theory of Performativity.\nSociety is shaping from individual acts and social facts.",
+         "4) Maturity of Society :- Its a middle stage where every society acts emerged, matures and ultimately decay like an organism.\nexp emergence and collapsation of Roman Empire"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Critiscism :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Circular theory of social evolution__ :- evolution of society is a form of circular notion and not of Unilinear notion.",
+         "2) Functionalist thought :- every society is __sui generous__ and self capable to emerge and self develop.\\ne.g. Emibe Durkheim."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Conclusion :-"
+       },
+       {
+        "k": "para",
+        "text": "Evolution of Society by __Herbert spencer__ provide unilinear views and Social darwinism which reflected macro sociological structures."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 20797,
+   "inTok": 1702,
+   "outTok": 387,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1.(e)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Social Mobility refers to process of shifting lower strata to middle and upper strata through changes of social function and social structures."
+       },
+       {
+        "k": "para",
+        "text": "Social Mobility is often touted as a solution to inequality :-"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "strict social hierarchy present in the society boost social strata upwards. e.g. Women Social Mobility from lower Caste to Upward Caste well paid job search."
+       },
+       {
+        "k": "para",
+        "text": "Social pathologies present in source sector"
+       },
+       {
+        "k": "para",
+        "text": "e.g. Mobility of Rohingyas from Bangladesh & Myanmar to India"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       336,
+       260,
+       584,
+       781
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing existence of inequality, untouchability, upward social mobility, sanskritisation, and social continuity",
+      "labels": [
+       "Existence of inequality in caste",
+       "Untouchability",
+       "Upward social mobility through Sanskritisation",
+       "Social Continuity."
+      ],
+      "mermaid": "graph TD;\nA[\"Existence of inequality in caste\"] --> B[\"Untouchability\"];\nB --> C[\"Upward social mobility through Sanskritisation\"];\nC --> D[\"Social Continuity.\"];",
+      "file": {
+       "key": "f/2527e60acf973d87d9f5.png",
+       "w": 492,
+       "h": 337,
+       "bytes": 10890
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 21637,
+   "inTok": 1704,
+   "outTok": 298,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Search of employment and living standard."
+       },
+       {
+        "k": "para",
+        "text": "e.g., Outward migration in Urban Area for better livelihood opportunities."
+       },
+       {
+        "k": "para",
+        "text": "Ascriptive discrimination and inequalities boost individual to take path of social mobility."
+       },
+       {
+        "k": "para",
+        "text": "e.g., Convergence of Dr. B.R. Ambedkar into Buddhism."
+       },
+       {
+        "k": "heading",
+        "text": "__Mobility not touted as solution to inequality.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Emergence of new reference group__.\nexc R.K. Merton.",
+         "__Sanskritisation and Upward Social mobility__.\nexc Srinivas.",
+         "__Social Mobility is a reflection of positive and negative factors__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Conclusion:"
+       },
+       {
+        "k": "para",
+        "text": "Hence, this ensures sociological understanding of dynamic and open social stratification."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 12577,
+   "inTok": 1709,
+   "outTok": 361,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3.(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans: According to Pierre Bourdieu's the concept of social, cultural, Capital. is one of the means of symbolic violence in social system which affects social interaction of social strata."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Concept of symbolic violence in the context of Pierre Bourdieu's theory of social stratification :-"
+       },
+       {
+        "k": "para",
+        "text": "1. Social __Hierarchy__ - In form of differential"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       347,
+       350,
+       693,
+       737
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing path from symbols to symbolic violence",
+      "labels": [
+       "Symbols",
+       "Interpersonal Interactions",
+       "Creation of Hierarchy",
+       "Predominance of elite section",
+       "social strain",
+       "Symbolic violence"
+      ],
+      "mermaid": "graph TD\n    A[Symbols] --> B[Interpersonal Interactions]\n    B --> C[Creation of Hierarchy]\n    C --> D[Predominance of elite section]\n    D --> E[social strain]\n    E --> F[Symbolic violence]",
+      "file": {
+       "key": "f/663f203a306318fce35a.png",
+       "w": 370,
+       "h": 463,
+       "bytes": 11112
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 15846,
+   "inTok": 1715,
+   "outTok": 266,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "social structures eg: ① __Caste vs class__ hierarchy."
+       },
+       {
+        "k": "para",
+        "text": "② __stratified society__ - leads to differential interest fulfilment through pre existence of strata. ex:- Upper caste Brahman __symbolically__ exploite shudras."
+       },
+       {
+        "k": "para",
+        "text": "③ __presence of Symbolic gesture__ - Hampers violence against gender ex:- UmaChakravarti's concept of Brahmanical __Patriarchy__ through the symbol of motherhood."
+       },
+       {
+        "k": "para",
+        "text": "④ __Differential access to resources__ - leads to difference in social mobility. through class exploitation ex:- __Marxist concept of Polarisation__."
+       },
+       {
+        "k": "para",
+        "text": "__Linguistic Interaction and symbols__ - violate gender norms which leads to verbal symbolic violence against women. ex:- Commodification and objectification of women."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 11570,
+   "inTok": 1715,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 18817,
+   "inTok": 1715,
+   "outTok": 93,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "which is subject matter of sociological__ __body of knowledge__ ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 50221,
+   "inTok": 1719,
+   "outTok": 235,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Critical __Social research__ refers to study of __social facts__ through feminist point of view which reflects the idea of critical feminist ideology of social research."
+       },
+       {
+        "k": "heading",
+        "text": "Features of Critical Social Research:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Qualitative Research Methodology__ :- To study existing social hierarchy. ex:- It studies how and why social phenomena like Patriarchy impact gender mobility.",
+         "__Subject Matter__ :- To study Micro - Sociological Units and social agencies ex:- Family structure, Religion, etc.",
+         "__Methodology Used__ :- Non positivist ideas to understand social reality.. ex:-. __Subjective Understanding__ of objective reality."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 21935,
+   "inTok": 1714,
+   "outTok": 354,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Social Analysis__ :- Existing social systems and __social action__ hampers, individual acts in form of imposition of power and position in public sphere.\n__ex__:- __Karina Ahmed__ study of __Public Patriarchy in Work place__.",
+         "__Critical view__ :- To overcome gender violence and exploitation of marginalised in Capitalist mode of Production (CMOP)\n__ex__:- How cheap labour in Industrial sector are exploited by Capitalist -\n[figure:0]",
+         "__Dysfunctional Social Reality__ and __symbolic violence__ :- objectification and comodification of gender.\n__ex__:- __Pierre Bourdieu__'s study of __Symbolic violence__.",
+         "__Critical Feminism__ :- In form of __shadow Pandemic__ like Concept extreme violence against most women in domestic sphere"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       526,
+       446,
+       581,
+       778
+      ],
+      "kind": "mindmap",
+      "caption": "Marxist School of Thought",
+      "labels": [
+       "A Marxist School of Thought"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/175b8d8b5d3f3d74c3e7.png",
+       "w": 320,
+       "h": 89,
+       "bytes": 2832
+      }
+     }
+    ]
+   }
+  },
+  "19": {
+   "ms": 22529,
+   "inTok": 1714,
+   "outTok": 254,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "depicts Patriarchal Predomination in family structure."
+       },
+       {
+        "k": "para",
+        "text": "eg: __Karuna Ahmad__ study of private Patriarchy."
+       },
+       {
+        "k": "heading",
+        "text": "Criticism of __Critical Social Research__:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Functionalist Point of view__:- Society functions through it social systems and social Action which is functional in nature ultimately helps to continuation of systems. Ex: __Emile Durkheim's__ study of __Social fact__.",
+         "__Intersectionality__:- This Research method does not equally depicted the view of Critical social reality in each section of society where level of exploitation and its intensity is different. Ex: __Kimberley Crenshaw__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 11058,
+   "inTok": 1714,
+   "outTok": 133,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Conclusion :-"
+       },
+       {
+        "k": "para",
+        "text": "Despite criticism in Contemporary world Critical Social Research provide sociological fodder to form policies like. Protection of Women Harrassment at work place which denotes relevance in study of Social faits through the lens of Critical Social Research ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 6896,
+   "inTok": 1721,
+   "outTok": 327,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3.(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Neo-Marxist thought's depict society is driven by not just Capitalist interest as extreme form of violence but provides __functional aspects of __Hegemony' dominance"
+       },
+       {
+        "k": "heading",
+        "text": "__A__ __Neo-Marxist__ __thought__ __of__ __'Hegemony'__ dominance :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Presence__ __of__ __different__ __social__ __agencies__ - \nThru to impose ideology and dominance.\nex: state capitalism, chaony. capitalism.",
+         "__Polarised__ __World__ __Order__ :-\nPolarisation exist beyond domestic class\nsociety, while dependency in globalized\nworld denote exploitation of Neo colonial\n__rulers__. ex:- world system theory -\nWallenstein",
+         "__Social__ __Hierarchy__ __and__ __Exploitative__\n__social__ __structure__ - Which present in\ntodays world order"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 12803,
+   "inTok": 1717,
+   "outTok": 295,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "ex:- __Patriarchal Exploitation__ of Industrial Job sector in form of Pink Collar Jobs - __Kaumna Ahmad__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Differential DOI in Social Hierarchy__:- ex:- Instrumental Role Performance by Men and affectual role performance by Women",
+         "__Criticism__:-",
+         "a. __Post structuralism__ - class hierarchy, __neo norms and values__ and class rules are __dysfunctional__ hence need __surviralisation__ of __social system__.",
+         "b. __Feminism__ - __Existence of Neo Marxist view ignores Marginalized Women status in Social Hierarchy__",
+         "ex:- Exploitation of tribal women during agricultural work."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Conclusion__:-"
+       },
+       {
+        "k": "para",
+        "text": "Although it had some critical reflection __Neo Marxist enlightenend__ the presence of __social facts__ in __Capitalist Mode of Production system__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 11705,
+   "inTok": 1721,
+   "outTok": 209,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5.(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to feminist __gender inequality__ is strengthening due to increasing climate change phenomena, which are often ignored in climate talks."
+       },
+       {
+        "k": "heading",
+        "text": "Concept of __gender inequality__ :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Desertification and drought leading to burden on domestic chores. eg: Fetching water from well.",
+         "Feminisation of poverty due to climate change.",
+         "Participation of women in climate talk is less.",
+         "Strict legislations are not being implemented eg: chipko movement"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 11298,
+   "inTok": 1714,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 42257,
+   "inTok": 1714,
+   "outTok": 291,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5.(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to evolutionist religion evolved through - primitive to modern society, while functionalist say religion has functional role in its function like Durkheim."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       342,
+       114,
+       866,
+       781
+      ],
+      "kind": "table",
+      "caption": "Difference between evolutionist and functionalist understandings of religion",
+      "labels": [
+       "Evolutionist",
+       "Functionalist",
+       "Reflection of Unilinear Society.",
+       "Form of Social functions & Social Unity.",
+       "Evolution from primitive Communism to modern Capitalism",
+       "Drive Conscience Collective.",
+       "shift from ideal worship to idol worship.",
+       "Social Unity",
+       "Practicism of monotheism",
+       "Interdependence in Society or",
+       "changing dynamics of religion in modern society eg- e-pooja, e-darshan",
+       "Mobilisation of social actors",
+       "New modern waves.",
+       "eg:- cult & sects."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/537e2542e8a5209ea4b6.png",
+       "w": 625,
+       "h": 692,
+       "bytes": 29908
+      }
+     }
+    ]
+   }
+  },
+  "26": {
+   "ms": 16352,
+   "inTok": 1714,
+   "outTok": 194,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Dysfunctional roles__ as per post-structuralist",
+         "__Evolution from Tribal to feudal and capitalist mode of Production__ e.g. Religion is opium of mass.",
+         "__Neo functional dynamism__ e.g. of secularisation -"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Conclusion :- Despite distinct feature ultimate role of religion is to unite and bind people together as a social fact."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 26562,
+   "inTok": 1721,
+   "outTok": 463,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5.(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Hermeneutics__ is a study to build __Social research in social field driven by function of Social actions and Social reality__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, __Hermeneutics__ is a field which __provide subject matter of sociology__ as __a study of Social facts, Social Construct__ __social action and Social system theories.__"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       297,
+       214,
+       638,
+       793
+      ],
+      "kind": "mindmap",
+      "caption": "Applications of Hermeneutics in Sociology",
+      "labels": [
+       "Sharing belief and new ideas",
+       "Sociological derive to Sociological research",
+       "Build Social facts",
+       "Reflect social reality",
+       "Strengthen Social Conscience",
+       "Interpersonal exchange of views and expression",
+       "Strengthen Social Interactions",
+       "Hermeneutics"
+      ],
+      "mermaid": "graph TD\n    Hermeneutics --> A[\"Sharing belief and new ideas\"]\n    Hermeneutics --> B[\"Sociological derive to Sociological research\"]\n    Hermeneutics --> C[\"Build Social facts\"]\n    Hermeneutics --> D[\"Reflect social reality\"]\n    Hermeneutics --> E[\"Strengthen Social Conscience\"]\n    Hermeneutics --> F[\"Interpersonal exchange of views and expression\"]\n    Hermeneutics --> G[\"Strengthen Social Interactions\"]",
+      "file": {
+       "key": "f/77a934875a754b78c9a8.png",
+       "w": 544,
+       "h": 457,
+       "bytes": 15315
+      }
+     }
+    ]
+   }
+  },
+  "28": {
+   "ms": 16148,
+   "inTok": 1713,
+   "outTok": 218,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5.(d)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Informal Sector Constitute more than 90% of economic society which provide large sector opportunities for social mobility."
+       },
+       {
+        "k": "heading",
+        "text": "Importance of Informal sector :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Employment opportunities it to semi-skilled worker agricultural labourer.",
+         "Women Empowerment :- Increasing labour force participation",
+         "Social mobility :- Development of rural economy.",
+         "Avenues for economic Capital eg: Pierre Bourdieu.",
+         "Market economy boost :- eg: Marxist school.",
+         "Social Interactions and Social actions eg: Weber."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 17628,
+   "inTok": 1706,
+   "outTok": 123,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Poverty eradication__ will reduce __feminisation of poverty__."
+       },
+       {
+        "k": "para",
+        "text": "Concl: Thus, informal sector provide mobility opportunity of social strata."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 8159,
+   "inTok": 1708,
+   "outTok": 219,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"5.(c)\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Identity politics refers to mobilisation of society based on caste, religion, class and race.\"},\n      {\"k\": \"heading\", \"text\": \"Identity politics as a divisive power\"},\n      {\"k\": \"bullets\", [\n        \"__Caste mobilisation__ in politics ex!- political parties - Harijan Sevak Sangh.\"},\n        \"Casteisation of politics ex!- votebank politics - UP, Bihar.\"},\n        \"class Identity ex!- chronic Capitalism.\"},\n        \"Identity of Race. to grab position and power ex!- germany and Narism.\"},\n        \"Create Social disharmony. ex!- Caste Conflicts in Punjab, Haryana\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []}\n```"
+  },
+  "31": {
+   "ms": 8072,
+   "inTok": 1724,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 47995,
+   "inTok": 1722,
+   "outTok": 367,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "6.(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "C.W. Mills says __The Sociological imagination__ __helps__ __to__ __understand__ __Social__ __Reality__ __and__ __Social__ __Units__ __comprehensively__. and it helps to develope __Sociological__ __Method__ of Social Research."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "A) Social Imagination of C.W. Mills."
+       },
+       {
+        "k": "para",
+        "text": "__①. Individual Idealism__ :- To Understand existing __Social Reality__ and __social facts__.\nex°:- Idealism of. Industrial class Society."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       337,
+       222,
+       689,
+       725
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing stages from individual to social imagination and research",
+      "labels": [
+       "Individual",
+       "Society",
+       "Social imagination",
+       "Developing meanings and ideas",
+       "Understanding Social Reality",
+       "Developing Social Research and Social facts"
+      ],
+      "mermaid": "graph TD\n    A[Individual] --> B[Society]\n    B --> C[Social imagination]\n    C --> D[Developing meanings and ideas]\n    D --> E[Understanding Social Reality]\n    E --> F[Developing Social Research and Social facts]",
+      "file": {
+       "key": "f/0fa1b01517712ec751a3.png",
+       "w": 475,
+       "h": 471,
+       "bytes": 12981
+      }
+     }
+    ]
+   }
+  },
+  "33": {
+   "ms": 12236,
+   "inTok": 1722,
+   "outTok": 267,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(2) __Social Imagination of functions of state__ - To perform welfare practices for social well-being in society.\nex:- Theda Skocpol theory of state Centered Sociology."
+       },
+       {
+        "k": "para",
+        "text": "(3) __Construction of Qualitative and Comparative Social Research__ - By imagination of different societies, social function and social systems.\nex: Haralambos and Holborn Comparative Sociology."
+       },
+       {
+        "k": "para",
+        "text": "(4) __Research Methodology__ - Sociological imagination helps to building of hypothesis to develop social Research.\nex:- Sociological imagination driven hypothesis of Women empowerment led to developing __'Nari Vandan Adhiniyam 2023'__ in."
+       },
+       {
+        "k": "para",
+        "text": "(5) __Social Interdependency and Conscience Collective__ - Scholarly Imagination of societal functions led to development of theories in Sociology."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 19072,
+   "inTok": 1722,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "ex. Emile Durkheim's theory of __Conscience Collective__ and __Social fact__ helped to Understand how primitive Complex and Modern Society functions."
+       },
+       {
+        "k": "para",
+        "text": "5 Abstract Social Understanding :- Society is Vast, Unorganised and chaotic. Hence, __Social imagination__ helped to develop __Ideal types__ of Society."
+       },
+       {
+        "k": "para",
+        "text": "ex. Max Weber."
+       },
+       {
+        "k": "para",
+        "text": "7 Understanding of Social system and Social Action :- Through __social imagination__ of __Weirshtein__ Method."
+       },
+       {
+        "k": "para",
+        "text": "ex. Weirshtein Method helps to Understand how tribal Communities like Sentinelese in Andaman & Nicobar demands Social isolation from mainstream society."
+       },
+       {
+        "k": "heading",
+        "text": "Criticism:-"
+       },
+       {
+        "k": "para",
+        "text": "① Subjectivity involved - __Social imagination__ is abstract and vast. chances of Value biasedness"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 18743,
+   "inTok": 1722,
+   "outTok": 268,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "are high which hampeels Value Neutrality as a __feature of scientific sociology__."
+       },
+       {
+        "k": "para",
+        "text": "ex;- __Positivist__ school of thought."
+       },
+       {
+        "k": "heading",
+        "text": "2 Limitation of social imagination -"
+       },
+       {
+        "k": "para",
+        "text": "As it may lead to imagination of particular society over and above other while non positivist sociology demands intersectional imagination of social reality."
+       },
+       {
+        "k": "para",
+        "text": "ex'"
+       },
+       {
+        "k": "para",
+        "text": "Imagination of Women in general may dilute understanding of tribal women, dalit women etc."
+       },
+       {
+        "k": "heading",
+        "text": "Conclusion :-"
+       },
+       {
+        "k": "para",
+        "text": "Despite such limitation Social Imagination is a fuel to understand social reality which help sociologist like Durkheim, Max Weber to understand society."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 12894,
+   "inTok": 1729,
+   "outTok": 426,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6.(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Modern Society is a reflection of changing nature of __social actions__ and social dynamics which can be studied through method like __ideal type__, __Weirstein__ etc."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "* Emergence of Modern Society was accompanied by important shifts in __Patterns of Social Action__."
+       },
+       {
+        "k": "para",
+        "text": "① __Complexity of Modern Society__ - As it has"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       275,
+       717,
+       692
+      ],
+      "kind": "flowchart",
+      "caption": "Evolution from Primitive Society to Interdependence in Society",
+      "labels": [
+       "Primitive Society",
+       "Change in Production Patterns",
+       "Stream of Specialisation",
+       "structural and functional change",
+       "Different Patterns of Action",
+       "Interdependence in Society"
+      ],
+      "mermaid": "graph TD;\n    A[\"Primitive Society\"] --> B[\"Change in Production Patterns\"];\n    B --> C[\"Stream of Specialisation\"];\n    C --> D[\"structural and functional change\"];\n    D --> E[\"Different Patterns of Action\"];\n    E --> F[\"Interdependence in Society\"];",
+      "file": {
+       "key": "f/ea245f8dac1181a3bf5d.png",
+       "w": 397,
+       "h": 464,
+       "bytes": 12048
+      }
+     }
+    ]
+   }
+  },
+  "37": {
+   "ms": 11757,
+   "inTok": 1717,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 8856,
+   "inTok": 1717,
+   "outTok": 305,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "4] __New Religious movement in Modern Society__:- It helps to strengthen __Capitalist__ aspirations in Religious Social Action ex:- Development of __Protestant ethic and spirit of Capitalism__."
+       },
+       {
+        "k": "para",
+        "text": "5] __Bureaucratic Acts and function__ :- __As Bureaucracy function driven by Rationale rules, regulations, and actions__ ex:- __Merit Based recruitment__ in __Modern Society__."
+       },
+       {
+        "k": "heading",
+        "text": "__Criticism__:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Marxist Sociologist__ overemphasised of Weber theories may __dilute__ the __Pathological Capitalist mode of Production__ in __modern Bureaucracy__",
+         "ex:- __class Consciousness of Bureaucrats__ in American Society:- __self recruitment theory__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 17852,
+   "inTok": 1717,
+   "outTok": 143,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Conclusion :-"
+       },
+       {
+        "k": "para",
+        "text": "Thus Max Weber theories of Social Action strengthened Modern Social phenomenas like Industrial class, status and Political power which are mutually interdependent to perform their vested actions. Thus it provides background to understand __Sociology__ of __21st__ __Century__ ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 11300,
+   "inTok": 1741,
+   "outTok": 329,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6.(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to Oxfam Report, Top 10% social strata holds about 65% wealth which denotes existing wealth and income inequality in globalised world which can be studied through the Modern world system __theory__ of Wallerstein."
+       },
+       {
+        "k": "heading",
+        "text": "__Modern World system __ theory of I. Wallerstein & Dominance."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Dominated strata."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Neo-Colonialism :- Extraction of Resources from Underdeveloped Countries to fulfill Capitalist interest of developed Countries.\nex:- European Resource extraction from."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       535,
+       153,
+       672,
+       792
+      ],
+      "kind": "flowchart",
+      "caption": "Wallerstein world system theory showing Upper global strata and Lower world strata",
+      "labels": [
+       "Upper global strata",
+       "Immanuel Wallerstein",
+       "Lower world strata"
+      ],
+      "mermaid": "graph TD;\nA[Upper global strata] --> B[Lower world strata];\nB --> A;",
+      "file": {
+       "key": "f/af9362b20ddd391f5411.png",
+       "w": 599,
+       "h": 194,
+       "bytes": 7054
+      }
+     }
+    ]
+   }
+  },
+  "41": {
+   "ms": 16519,
+   "inTok": 1734,
+   "outTok": 311,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "African Countries."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Social Pathologies of MNC__ - Using information and data from destination Countries to fulfill profit orientation.\n__ex:__ Amazon, Apple Companies largest Usecpool Companies in India.",
+         "__Restrictive Social Mobility__ - Due to hesitancy of knowledge share and social Upliftment.\n__ex:__ Refusal of India - Africa proposal of vaccine manufacturing technological share."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Criticism:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Feminist School of Thought__ - Ignore __global__ patriarchal nature\n__ex:__ Low wage and low property rights.",
+         "__Technological Colonialism__ led to social __pathologies__ like unemployment due to __Automation__.\n__ex:__ Robert Blauner."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Conc:__ Scholars like __Amartya Sen__, said Functional aspect of this theory as World system and dependency Promote Social Mobility,."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 9423,
+   "inTok": 1743,
+   "outTok": 414,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8.(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to Pluralist school of thought __Civil Society__ is an association represent interest of voiceless strata by promoting __social wellbeing__ and by giving them due __voice.__ __Goal fulfilment and__ __social Integration.__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Civil Society facilitate democratic __governance and promote political stability__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Collective Conscience__ = It fullfills __social interest of each section of Society.__ ex- NGO's work to provide employment __opportunities for poor.__",
+         "__Promoting Voice to Voceless strata__ & To __Present demands, opinions, of Social agencies and__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       426,
+       182,
+       608,
+       804
+      ],
+      "kind": "mindmap",
+      "caption": "Features of Civil Society",
+      "labels": [
+       "Goal fulfilment and social Integration",
+       "Feature of Civil Society",
+       "Collective Conscience and Mobilisation of leadership and Members",
+       "Social Representation",
+       "Social Collectivism"
+      ],
+      "mermaid": "graph TD\n    A[Feature of Civil Society] --> B[Goal fulfilment and social Integration]\n    A --> C[Collective Conscience and Mobilisation of leadership and Members]\n    A --> D[Social Representation]\n    A --> E[Social Collectivism]\n",
+      "file": {
+       "key": "f/b71719858e253fcf25cc.png",
+       "w": 584,
+       "h": 252,
+       "bytes": 10634
+      }
+     }
+    ]
+   }
+  },
+  "43": {
+   "ms": 53874,
+   "inTok": 1719,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Social Beings.\nex: Role of PRS in Social survey."
+       },
+       {
+        "k": "para",
+        "text": "3 __Unionisation of Society__ - Promote Social Mobility by fulfilling sectional interest\nex: SHG Federations."
+       },
+       {
+        "k": "para",
+        "text": "4 __Social Control__ - To prevent Pathological state practices and Socio Political actions\nex: Farm Bill protest 2020."
+       },
+       {
+        "k": "para",
+        "text": "5 __Democratic Participation in Policy making__ - To fulfill interest of Social strata\nex: Civil societies role in policy feedback Mechanism."
+       },
+       {
+        "k": "para",
+        "text": "6. __Cultural Pluralism__ - Represent diverse sectional demands and aspirations.\nex: Transgender, NGO's, environmental Civil Societies like Bombay Natural History, Redcross. etc."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 16876,
+   "inTok": 1719,
+   "outTok": 236,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Critical examination:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Class Mobilisation__: To fulfill class interest of capitalist class. ex:- lobby Culture.",
+         "__Social instability__: Frequent protest, agitations, movements hampers social cohesion and stability. ex:- PAN India farmer protest.",
+         "__Politicisation of caste and Casteisation of Politics in Civil Society functions__: It promotes identity politics. ex:- Recent instances of identity politics in UP during general elections.",
+         "__Women Harassment at workplace and domestic sphere__: Despite frequent civil society activism and protest, legislations, etc. ex: Leela Gulathi study of 2010 - Despite development women are still subjected to exploitation."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 15637,
+   "inTok": 1719,
+   "outTok": 197,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "⑤ __Functionalist__ school of Thought :- Despite Civil Societies active role it functions pathological acts, which destabilise social order."
+       },
+       {
+        "k": "para",
+        "text": "eg:- Creation of law and Order issue due to \"Agnipath\" movement in many areas."
+       },
+       {
+        "k": "heading",
+        "text": "Conclusion :-"
+       },
+       {
+        "k": "para",
+        "text": "Civil Societies provide avenues for social Mobility and builds __socio cultural__ capital as prepounded by __Pierre Bourdieu__, which ultimately strengthens social __Conscience Collective__ ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 14898,
+   "inTok": 1719,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 13809,
+   "inTok": 1719,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 20163,
+   "inTok": 1719,
+   "outTok": 267,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Existing family structure in India is a feature of Indian Society in form of __status-quoism__ and differential role allocation. It helps in continuation of Society."
+       },
+       {
+        "k": "para",
+        "text": "eg:- __Emile Durkheim__ - Understanding society in general and family structure in particular is __social fact__ which denotes __'sui' generous__ nature of Society."
+       },
+       {
+        "k": "para",
+        "text": "Symbolic Interactionist - Social structure and its functions are interdependent and critical rejection of it will lead to __social strain__."
+       },
+       {
+        "k": "heading",
+        "text": "Conclusion:"
+       },
+       {
+        "k": "para",
+        "text": "Despite this __feminist__ understanding of __structural functionalist__ and, although __critical__ rejection of society as presented by feminist it provided sociological understanding of emerging __social facts__ and dynamism in family structure."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 23999,
+   "inTok": 1719,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 16360,
+   "inTok": 1719,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

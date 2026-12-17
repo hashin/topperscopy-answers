@@ -10,9 +10,7 @@
  "pages": 68,
  "unreadPages": [
   57,
-  58,
-  63,
-  64
+  58
  ],
  "answers": [
   {
@@ -2486,7 +2484,8 @@
    "startPage": 60,
    "pages": [
     61,
-    62
+    62,
+    63
    ],
    "blocks": [
     {
@@ -2541,11 +2540,28 @@
       "Following a __human centric__ __eviction process__."
      ],
      "p": 62
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Proper rehabilitation__ before any eviction",
+      "__Exploring innovative solution__\nex Jaga Mission → __for informal__\n(Odisha) __colony__",
+      "__Proposal to government__ to\n__formalise colonies__ on free\n& unused lands.",
+      "Clear and __open__ __open communication__\nwith courts",
+      "__Regular status filling__ of compliance"
+     ],
+     "p": 63
+    },
+    {
+     "k": "para",
+     "text": "Thus a __right 'Balance (Madhyum__\n__Marg)__ is required to balance\nthe two sides",
+     "p": 63
     }
    ],
    "figs": [],
-   "link": "gap",
-   "words": 151,
+   "link": "uncertain",
+   "conclusion": true,
+   "words": 201,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -2583,7 +2599,18 @@
     "Future plans",
     "of all the holders",
     "human centric",
-    "eviction process"
+    "eviction process",
+    "Proper rehabilitation",
+    "Exploring innovative solution",
+    "for informal",
+    "colony",
+    "Proposal to government",
+    "formalise colonies",
+    "open",
+    "open communication",
+    "Regular status filling",
+    "right 'Balance (Madhyum",
+    "Marg)"
    ]
   }
  ]

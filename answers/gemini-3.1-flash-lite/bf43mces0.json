@@ -1,0 +1,2293 @@
+{
+ "cid": "bf43mces0",
+ "url": "https://next-ias-appsquadz.s3.ap-south-1.amazonaws.com/file_library/pdf/original/6df7f0dd101cb9fb1519ae4c086aa556/275/pttp221500_tc077-test-07-gs-03.pdf",
+ "topper": "Shoiab",
+ "air": 730,
+ "year": 2023,
+ "paper": "GS3",
+ "source": "NextIAS",
+ "model": "gemini-3.1-flash-lite",
+ "pages": 56,
+ "unreadPages": [],
+ "answers": [
+  {
+   "i": 0,
+   "q": "Elaborate on the difference between Capital Account and Current Account as components of Balance of Payment (BOP). Suggest a few measures to balance the BOP deficit of India. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 6,
+   "pages": [
+    6,
+    7
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The __Economy__ is divided into __capital__ and __current account__ to measure the __import__ of __Balance of Payment__ situation.",
+     "p": 6
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "current Account",
+       "Capital Account"
+      ],
+      [
+       "The account which doesn't create any __asset__ or liabilities in the future.",
+       "The account which create future liabilities or assets in the future."
+      ],
+      [
+       "e.g. Goods export and Import",
+       "e.g. Investment in Economy."
+      ],
+      [
+       "It shows __short term__ issues and trends",
+       "shows __long term__ issues & trends."
+      ],
+      [
+       "It shows the __financial health__ of __current year__",
+       "It shows the __import__ one long term."
+      ]
+     ],
+     "p": 6
+    },
+    {
+     "k": "heading",
+     "text": "Measures to control BoP deficit",
+     "p": 7
+    },
+    {
+     "k": "heading",
+     "text": "Current Account deficit",
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(i) Reduce import of oil & Gas",
+      "L e.g. Hydrogen as alternative",
+      "L energy efficiency [?] ethanol blending BS-6 norms.",
+      "(ii) Promote export of goods & services",
+      "L current trade deficit of $22bn should be reduced.",
+      "L e.g. Toy products rise in last 5yrs."
+     ],
+     "p": 7
+    },
+    {
+     "k": "heading",
+     "text": "Capital Account",
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) Attract investment [current $92bn].",
+      "(2) __Build assets & reduce loans__",
+      "L will benefit both current & capital accounts",
+      "(3) __Capex investment__ - multiplier effect & crowding in.",
+      "L e.g. 10lakh cr [Budget 2022-23]."
+     ],
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "=> BoP crisis can be tackled through __Fiscal Prudence__",
+     "p": 7
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 177,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "Economy",
+    "capital",
+    "current account",
+    "import",
+    "Balance of Payment",
+    "asset",
+    "short term",
+    "long term",
+    "financial health",
+    "current year",
+    "import",
+    "Build assets & reduce loans",
+    "Capex investment",
+    "Fiscal Prudence"
+   ]
+  },
+  {
+   "i": 1,
+   "q": "The logistics sector is one of the important components of the growth of the manufacturing industry. Discuss. Also, mention various components of the recently announced National Logistics Policy 2022. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 8,
+   "pages": [
+    8,
+    9
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "currently __logistics cost__ is around 13-16% in the economy. This makes __manufacturing__ more redundant.",
+     "p": 8
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Supply side__ → It makes raw material costly. It increases the cost of production.",
+      "__Supply side__ → It makes the delivery cost more high. making product uncompetible in Market.",
+      "__Therefore__, logistics cost makes product pricing __competitive__ in market less 6% logistics cost."
+     ],
+     "p": 8
+    },
+    {
+     "k": "heading",
+     "text": "National Logistics Policy 2022",
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Reducing cost of logistics from current 13-16% to global competitive level (i.e. 6-8%).",
+      "make top country in efficient delivery of products.",
+      "support __manufacturing growth__ through efficient logistics.",
+      "establish __Database__ for logistic service.",
+      "sustainable practices",
+      "Increase __Railway__ to 45% [from 26%]."
+     ],
+     "p": 9
+    },
+    {
+     "k": "para",
+     "text": "=> __Logistics policy__ needs to effecively implemented to make manufacturing share's share from current 17% to 25% as __National Manufacturing Policy__.",
+     "p": 9
+    }
+   ],
+   "figs": [
+    {
+     "page": 8,
+     "kind": "diagram",
+     "caption": "Logistics cost impact on manufacturing",
+     "labels": [
+      "Logistics cost impact on manufacturing"
+     ],
+     "mermaid": null,
+     "file": "f/50a2c08ac8866194c085.png",
+     "box": [
+      373,
+      183,
+      423,
+      775
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "2",
+   "intro": true,
+   "conclusion": true,
+   "words": 122,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "logistics cost",
+    "manufacturing",
+    "Supply side",
+    "Supply side",
+    "Therefore",
+    "competitive",
+    "manufacturing growth",
+    "Database",
+    "Railway",
+    "Logistics policy",
+    "National Manufacturing Policy"
+   ]
+  },
+  {
+   "i": 2,
+   "q": "What is India's stand on the New Agreement on Fisheries Subsidies under WTO? How is the Fisheries sector significant for India? Enumerate the steps taken by the Government to develop this sector. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 10,
+   "pages": [
+    10,
+    11
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Fisheries sector contribute ~7.1% of agriculture GDP. Government provide various subsidies so WTO's new agreement becomes critical.",
+     "p": 10
+    },
+    {
+     "k": "heading",
+     "text": "New Agreement on Fisheries in WTO",
+     "p": 10
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Remove subsidies in unsustainable plays",
+      "e.g. Bottom Trawling",
+      "No subsidies in International waters",
+      "e.g. in high seas no subsidies allowed.",
+      "Reduce effective subsidies in fisheries",
+      "establishing global supply chain.",
+      "full sovereignty in subsidies in Territorial waters"
+     ],
+     "p": 10
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 11
+    },
+    {
+     "k": "heading",
+     "text": "Steps by Government to Develop Sector",
+     "p": 11
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "various schemes by government\n[ PM Matsya Sampada Yojana 6000cr [Budget 2023].\n[ Marine Mission on Fisheries (2016).",
+      "Credit Subsidy\n[ Interest subvention Scheme - 3% & 2% for timely repayment",
+      "Infrastructure development\n[ focus in budget for fisheries infrastructure.",
+      "Extension of schemes from Agriculture like PSL loans.",
+      "Blue Bonds by NABARD, aquaculture development",
+      "Blue revolution plan of Niti Aayog needs holistic development of fishery sector."
+     ],
+     "p": 11
+    }
+   ],
+   "figs": [
+    {
+     "page": 11,
+     "kind": "flowchart",
+     "caption": "Significance for India",
+     "labels": [
+      "sustainable fishing",
+      "Income support to landless farmers",
+      "Increase fish export",
+      "livelihood for farmers",
+      "res of allied work force",
+      "3rd largest producer"
+     ],
+     "mermaid": "graph TD; A[Significance for India] --> B[sustainable fishing]; A --> C[Income support to landless farmers]; A --> D[Increase fish export]; A --> E[livelihood for farmers]; E --> F[res of allied work force]; D --> G[3rd largest producer];",
+     "file": "f/c247ffe79c99f6610bd8.png",
+     "box": [
+      88,
+      135,
+      285,
+      775
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "3",
+   "intro": true,
+   "conclusion": true,
+   "words": 128,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 3,
+   "q": "Analyze the systemic and institutional constraints that continue to hinder land reform efforts in India and propose pragmatic solutions to ensure equitable distribution of land. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 12,
+   "pages": [
+    12,
+    13
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Land Reforms__ - The exercise of changing ownership, control and mode of production of agricultural land.",
+     "p": 12
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 12
+    },
+    {
+     "k": "heading",
+     "text": "Constraints in land Reform efforts",
+     "p": 12
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__systematic__ i) High level corruption \nL land reforms didnt materialize.",
+      "ii) Land Titling Issue \nL Records are not available"
+     ],
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "__Institutional Issues__ - No Institution for land digitalization",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "__Productivity of land is very low__.",
+     "p": 12
+    },
+    {
+     "k": "heading",
+     "text": "solutions to Ensure equitable distribution of land",
+     "p": 13
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Fulfill the land Reforms\n↳ ms [?examination]: Incompleted land forms.",
+      "Land Digitization\n↳ through swamitva scheme.\n↳ Issuing bhu-aadhaar for the same.",
+      "Proper Titling deed\n↳ clear ownership of land.",
+      "Increase productivity of land\n↳ recommended by Ashok Dalwai committee",
+      "Corporatization and FPOs\n↳ land should be pooled and use private investment for development.\n[China Model : Corporatization & Private Investment]."
+     ],
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "⇒ Ashok Dalwai : To double farmer's Income completion of land Reforms is necessary.",
+     "p": 13
+    }
+   ],
+   "figs": [
+    {
+     "page": 12,
+     "kind": "flowchart",
+     "caption": "Flowchart showing land reforms after independence",
+     "labels": [
+      "Land Reforms after Independence",
+      "Abolition of Zamindari",
+      "Tenancy Reforms",
+      "land ceiling",
+      "Reorganization of land distribution"
+     ],
+     "mermaid": "graph TD; A[Land Reforms after Independence] --> B[Abolition of Zamindari]; A --> C[Tenancy Reforms]; A --> D[land ceiling]; A --> E[Reorganization of land distribution];",
+     "file": "f/2cd23d483cc2562ae604.png",
+     "box": [
+      350,
+      160,
+      485,
+      845
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "4",
+   "intro": true,
+   "conclusion": true,
+   "words": 125,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "Land Reforms",
+    "systematic",
+    "Institutional Issues",
+    "Productivity of land is very low"
+   ]
+  },
+  {
+   "i": 4,
+   "q": "What are the unique features and capabilities of the BrahMos supersonic cruise missile, and how has it contributed to India's defence capabilities and strategic position in the region? (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 14,
+   "pages": [
+    14,
+    15
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "BrahMos missile was developed by partnership between Russia & India. Derives its name from Brahmaputra & Moskva Rivers.",
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "Unique Features & Capabilities",
+     "p": 14
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Supersonic speed i.e. it has speed of above 5 mach [speed of sound].",
+      "cruise missile i.e. it has a clear line of sight while attacks.",
+      "Long range Teammis - It reaches for intercontinental Defence.",
+      "It is __state-of-art__ technology that can __impact__ & lock targets at rapid pace."
+     ],
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "Contribution to defence capability & strategy",
+     "p": 15
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "It give Indigenization of manufacturing. \nL [figure 0] Technology Transfer.\nDevelopment of [illegible] capabilities (rev- of Export Promotion Policy 2014)",
+      "give __supersonic missile__ to protect from possible neighbourhood threat.",
+      "__long range capability__ gives security in the Indian Ocean Region.",
+      "It promotes opportunity for Defence Cooperation\nL Defence Partnership.\nL.y. like alternative to BARAK from Israel.",
+      "__Future Explorations of generation 5 missiles__"
+     ],
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "⇒ __Defence manufacturing__ & Indigenization are part of __key ingredients__ of Atmanirbhata under New India @ 75.",
+     "p": 15
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "5",
+   "intro": true,
+   "conclusion": true,
+   "words": 148,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": [
+    "state-of-art",
+    "impact",
+    "supersonic missile",
+    "long range capability",
+    "Future Explorations of generation 5 missiles",
+    "Defence manufacturing",
+    "key ingredients"
+   ]
+  },
+  {
+   "i": 5,
+   "q": "In line with the country's efforts to explore the depths of the ocean and harness the resources it holds, the Indian government has proposed a deep-sea exploration mission Samudrayaan. How can this mission contribute to the advancement of ocean science and technology in the country? (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 16,
+   "pages": [
+    16,
+    17
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__India__ has coastline of 7517 km and 2.17 lakh sq km of __EEZ area__. Therefore the opportunity for ocean exploration is paramount.",
+     "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "__Country's efforts to Harness Resources__",
+     "p": 16
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Earlier Missions: O-SMART mission for harnessing oceans",
+      "Fulfilling needs of Resources: especially rare earth metals. Sea bed floor have ample resources.",
+      "Fiscal benefit: such resources will reduce the dependence on imports.",
+      "Developing Industrial growth: from current 4% to 10% [Target].",
+      "Disruption in supply: due to deglobalization & SC disruptions"
+     ],
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "mission Samudrayaan is holistic mission to send exploration mission to reach for ocean.",
+     "p": 17
+    },
+    {
+     "k": "heading",
+     "text": "Its contribution to Ocean Science & Technology",
+     "p": 17
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Sea floor Mapping\n→ can be done using infrared & lasers.",
+      "Information on Biodiversity & limits\nIn the ocean.",
+      "Give holistic approach to __Blue Revolution__\nunderstanding various aspects.",
+      "Future Deep Ocean Travelling & Tourism\n→ development of technology will\nprovide such opportunity.",
+      "Map Resoures & effective Exploration\n→ in cost effective manner."
+     ],
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "⇒ Samudrayaan Mission allows our __scientific capability__ and economic exploration\nreal for a developed India by 2047.",
+     "p": 17
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "6",
+   "intro": true,
+   "conclusion": true,
+   "words": 157,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "India",
+    "EEZ area",
+    "Country's efforts to Harness Resources",
+    "Blue Revolution",
+    "scientific capability"
+   ]
+  },
+  {
+   "i": 6,
+   "q": "What is Global Methane Pledge? Do you think the Global Methane Pledge is a positive step toward mitigating methane emissions? Explain India's stance on this issue. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 18,
+   "pages": [
+    18,
+    19
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Global Methane Pledge__ is a __global__ __Initiative__ to __reduce__ the __methane__ __emissions__ by 30% by 2030.",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "It set targets for countries & ratification will result into __National Plans__.",
+     "p": 18
+    },
+    {
+     "k": "heading",
+     "text": "__Global methane Pledge : positive step__",
+     "p": 18
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Stop High methane Pollution",
+      "Achieving SDGs by targeting methane emissions.",
+      "methane emissions cause __health hazards__",
+      "Global Guidelines necessary for __efficient shift__ to Green Technology."
+     ],
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "But __It Raises Concerns__",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "Inequality in Emission [developed] | Less finance with Developing countries | No Direct technology transfer | CBDR principle.",
+     "p": 18
+    },
+    {
+     "k": "heading",
+     "text": "India's stance on Methane Pledge",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Though India __committed to climate change mitigation__ but such obligation is not equitable. \n↳ e.g. Developed vs Developing emission not comparable.",
+      "It __doesn't give financial support__ for adaptation.",
+      "India __already taken steps__ \n↳ NDCs at COP27 revised. \n__Parliament__.",
+      "__CBDR principle not followed__ \n↳ as equal responsibility for both developed and developing.",
+      "__Development compromise__ such drastic action may compromise __energy security__ and __developmental needs__."
+     ],
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "⇒ Climate change shouldn't become false alarm, rather __persistent technologies__ are needed to tackle it with __CBDR principle intact__.",
+     "p": 19
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "7",
+   "intro": true,
+   "conclusion": true,
+   "words": 159,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Global Methane Pledge",
+    "global",
+    "Initiative",
+    "reduce",
+    "methane",
+    "emissions",
+    "National Plans",
+    "Global methane Pledge : positive step",
+    "health hazards",
+    "efficient shift",
+    "It Raises Concerns",
+    "committed to climate change mitigation",
+    "doesn't give financial support",
+    "already taken steps",
+    "Parliament",
+    "CBDR principle not followed",
+    "Development compromise",
+    "energy security",
+    "developmental needs",
+    "persistent technologies",
+    "CBDR principle intact"
+   ]
+  },
+  {
+   "i": 7,
+   "q": "The COVID-19 pandemic has highlighted the importance of disaster management in public health. Discuss the key strategies and challenges for managing pandemics and other infectious disease outbreaks. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 20,
+   "pages": [
+    20,
+    21
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "COVID-19 __Pandemic__ brought public health emergency and effective measures were required to deal with it.",
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "__Important of DM in Public Health__",
+     "p": 20
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "rise of health emergencies \n→ e.g. ebola outbreak, SARS, COVID-19.",
+      "Vulnerability addressed through __effective lockdown and welfare schemes__ \n→ e.g. PM garib kalyan yojana.",
+      "widescale spread - due to urbanisation & globalisation. \n→ e.g. spread with > 2 times speed.",
+      "shortage in Healthcare \n→ Doctor pop ratio (~1:800 in India) \n→ Health infrastructure."
+     ],
+     "p": 20
+    },
+    {
+     "k": "heading",
+     "text": "Key strategies for public health emergency",
+     "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Legal isolation__\n< epidemic act 1897\nNDMA 2005.",
+      "__Decentralised approach__ - regulation & relaxions at local level. e.g. Bhilwara Model.",
+      "__Movement Restriction__ & Economic growth need to be balanced.\\ne.g. - china dissent led to cases after opening up.",
+      "__Vaccine development__ & medical facilities\\ne.g. >200 cr doses | e.g. Temporary covid centers"
+     ],
+     "p": 21
+    },
+    {
+     "k": "heading",
+     "text": "Challenges faced",
+     "p": 21
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "⇒ At national level we have to focus __healthcare resilience__ and at global stage need cooperation like __Pandemic Treaty__",
+     "p": 21
+    }
+   ],
+   "figs": [
+    {
+     "page": 21,
+     "kind": "mindmap",
+     "caption": "Challenges faced during pandemics",
+     "labels": [
+      "very old legislation",
+      "epidemic act 1897",
+      "Role of WHO questioned",
+      "e.g. origin issue",
+      "Ineffective decentralization",
+      "e.g. National level not optimum",
+      "Healthcare infrastructure"
+     ],
+     "mermaid": "graph TD\nA[Challenges faced] --> B[very old legislation]\nB --> B1[epidemic act 1897]\nA --> C[Role of WHO questioned]\nC --> C1[e.g. origin issue]\nA --> D[Ineffective decentralization]\nD --> D1[e.g. National level not optimum]\nA --> E[Healthcare infrastructure]",
+     "file": "f/5798834579297731522f.png",
+     "box": [
+      645,
+      115,
+      815,
+      835
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "8",
+   "intro": true,
+   "conclusion": true,
+   "words": 148,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Pandemic",
+    "Important of DM in Public Health",
+    "effective lockdown and welfare schemes",
+    "Legal isolation",
+    "Decentralised approach",
+    "Movement Restriction",
+    "Vaccine development",
+    "healthcare resilience",
+    "Pandemic Treaty"
+   ]
+  },
+  {
+   "i": 8,
+   "q": "\"The resource curse of Eastern and Central India has been a crucial driver of LWE\". Elaborate and suggest measures for sustainable and inclusive development of the region. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 22,
+   "pages": [
+    22,
+    23
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__LWE__ It is a form of armed insurgency against the __state__ motivated by __leftist ideologies__.",
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "It has risen in __Naxalbari__ in 1967 and afterward.",
+     "p": 22
+    },
+    {
+     "k": "heading",
+     "text": "__Resource curse of Eastern & Central India__",
+     "p": 22
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Resulted in __Development deficit__ in the area due to __lack of proper mining and resource use__.",
+      "e.g. districts with mining worst in HDI parameters.",
+      "__Polluted Environment__ → Polluted air, water scarcity",
+      "__Underdevelopment__ i.e. ineffective use of resources.",
+      "__corruption & Malpractices__ e.g. Chhattisgarh, Rajasthan, Orissa, etc all are in __BIMARU category__"
+     ],
+     "p": 22
+    },
+    {
+     "k": "heading",
+     "text": "measures for Inclusive Development",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Focus on __Good Human Development__ i.e. improve skilling & livelihood.",
+      "work through __CSR and ESG models__.",
+      "Participation from all sections of society esp. vulnerable like SCs/STs.",
+      "e.g. SJS, SRE schemes.",
+      "__confidence building measures__ e.g. Himayat & Relief Initiatives",
+      "__Innovative solutions__ e.g. D.P. Chaudhary's work on education."
+     ],
+     "p": 23
+    },
+    {
+     "k": "heading",
+     "text": "measures for Environment",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "focus on Clean Technologies (e.g. coal washing, Recirculation of exhaust)",
+      "SDG through aspirational district programme ↓ all LWE in ADP",
+      "Community Participation & Traditional conservation e.g. Manyam Bio-Diversity in surveillance"
+     ],
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "⇒ (PM) - \"Development can restrict any form of violence\".",
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "Thus development should be Inclusive & Sustainable",
+     "p": 23
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "9",
+   "intro": true,
+   "conclusion": true,
+   "words": 183,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "LWE",
+    "state",
+    "leftist ideologies",
+    "Naxalbari",
+    "Resource curse of Eastern & Central India",
+    "Development deficit",
+    "lack of proper mining and resource use",
+    "Polluted Environment",
+    "Underdevelopment",
+    "corruption & Malpractices",
+    "BIMARU category",
+    "Good Human Development",
+    "CSR and ESG models",
+    "confidence building measures",
+    "Innovative solutions"
+   ]
+  },
+  {
+   "i": 9,
+   "q": "In light of the declining trend of violence in the North East and J&K region do you think that AFSPA has lived its utility? Comment. (Answer in 150 words)",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 24,
+   "pages": [
+    24,
+    25
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "AFSPA",
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "Armed forces special powers act was first brought to control the quit India Movement. Later post Independence. It has been used to arrest violence in North-East, Kashmir, Punjab, etc.",
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "Declining Trends of violence",
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "In North-East",
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "The no of deaths have been reduced",
+      "Peace accords with different communities eg Naga, Bodo, etc.",
+      "Development Programs - SIS, SRE, Roshni, et."
+     ],
+     "p": 24
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "In J&K",
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "MHA data → 70% declining in incidents & 78% decline in death of army personelle. Reasons → Removal of Article 370, Development.",
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "Need To analyse AFSPA",
+     "p": 25
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Declining trends__ - show need to focus on development.",
+      "SC questioned the efficacy of AFSPA",
+      "Allegation of Human Rights violation",
+      "AFSPA can counter results into more insurgency."
+     ],
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "But still __needed because__",
+     "p": 25
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "__Jeevan Reedy Committee__ has said to have not AFSPA can be __diluted__ or __repealed__ with transfer of provision to UAPA.",
+     "p": 25
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__2nd ARC__ have also recommended to control rape and violence under AFSPA."
+     ],
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "Thus there is need to __reanalyse__ the __relevance__.",
+     "p": 25
+    }
+   ],
+   "figs": [
+    {
+     "page": 24,
+     "kind": "graph",
+     "caption": "Bar graph showing declining trend of deaths due to violence",
+     "labels": [
+      ">900",
+      "309",
+      "<150",
+      "2009",
+      "2014",
+      "2021",
+      "Death due to violence"
+     ],
+     "mermaid": null,
+     "file": "f/9110cc66c467164d5e0d.png",
+     "box": [
+      515,
+      625,
+      675,
+      875
+     ]
+    },
+    {
+     "page": 25,
+     "kind": "flowchart",
+     "caption": "Reasons why AFSPA is still needed",
+     "labels": [
+      "Deterrent & precaution guidelines by SC",
+      "internal strife exist e.g. Naga NSCN-IM",
+      "community clashes e.g. Kuki & Meitis",
+      "context New Insurgency e.g. Kuki"
+     ],
+     "mermaid": "graph TD; A[needed because] --> B[Deterrent & precaution guidelines by SC]; A --> C[internal strife exist e.g. Naga NSCN-IM]; A --> D[community clashes e.g. Kuki & Meitis]; A --> E[context New Insurgency e.g. Kuki];",
+     "file": "f/d6f1012907b3406fd78b.png",
+     "box": [
+      475,
+      135,
+      675,
+      840
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "10",
+   "intro": true,
+   "conclusion": true,
+   "words": 156,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Declining trends",
+    "needed because",
+    "Jeevan Reedy Committee",
+    "diluted",
+    "repealed",
+    "2nd ARC",
+    "reanalyse",
+    "relevance"
+   ]
+  },
+  {
+   "i": 10,
+   "q": "International trade is centred on the dominant currency paradigm (DCM). Critically Analyze the importance of Hard currency in International trade and Discuss the potential of rupee acceptance in global trade as an alternative to dollar imperialism. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 26,
+   "pages": [
+    26,
+    27,
+    28
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Dominant Currency Paradigm__ - The phenomenon which suggest that most trade occurs in __dominant currency__.",
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "e.g. > 70% in Dollar [American].",
+     "p": 26
+    },
+    {
+     "k": "heading",
+     "text": "__currency Influence Trade__",
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Dominant currency derives Inflation__ and __Trading balance__",
+      "__Trade Manipulation__ - alleged by countries on __Dominant currency__ e.g. - alleged __cuses__ in 1997.",
+      "__Unilateral restrictions__ e.g. One Russia during Russia-Ukraine war.",
+      "__Global Impact__ - USA 2008 __cuses__ caused global slowdown.",
+      "__Regional Ties__ can be __established through__ __regional currency__ trade."
+     ],
+     "p": 26
+    },
+    {
+     "k": "heading",
+     "text": "Importance of Hard Currency in International Trade",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Dictate Global Trade\n- __Imports__ - costlier leading to trade deficit if currency weak.\n- __Exports__ - will become easy in cheap currency (difficult in hard currency).\n- e.g. Currency Manipulation allegation on China.",
+      "Hard Currency is used as medium of exchange making domestic currency important player.",
+      "Regional Trade - can be enhanced by hard currency.\n- e.g. Chinese Yuan's strong position lead to use in trade.",
+      "Create Global Demand\n- due to demand of strong currency."
+     ],
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "⇒ Transfer hard currency can dictate trade but __other factors__ [fig 0] export competitiveness, supply side cost factors, technology, logistics cost, absorption.",
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "Ruppe alternative to global Dollar imperialism",
+     "p": 28
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "strong position\n↳ even during Russia-Ukraine war & COVID-19 disruption.",
+      "5th largest economy\n↳ shows significance of Rs.",
+      "Bright star in world (IMF) & high growth\n↳ fastest growing major economy.",
+      "Increasing Regional Ties & Currency Trade\\ne.g. currency swap with Russia."
+     ],
+     "p": 28
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 28
+    },
+    {
+     "k": "para",
+     "text": "⇒ To establish Rupee as __International__ currency there is need for __diplomatic__, __Economic__ and __competitive__ __negotiations__ in world Trade Deal.",
+     "p": 28
+    }
+   ],
+   "figs": [
+    {
+     "page": 28,
+     "kind": "flowchart",
+     "caption": "Limitations of Rupee as a global currency",
+     "labels": [
+      "But there are Certain Limitations",
+      "low share in global trade < 2%.",
+      "volatility compared to dollar",
+      "Dollar's hegemony difficult to shake",
+      "Chinese claim to establish Yuan as currency"
+     ],
+     "mermaid": "graph TD\n  A[But there are Certain Limitations] --> B[low share in global trade < 2%.]\n  A --> C[volatility compared to dollar]\n  A --> D[Dollar's hegemony difficult to shake]\n  A --> E[Chinese claim to establish Yuan as currency]",
+     "file": "f/072a4c8b78cf2b97c802.png",
+     "box": [
+      575,
+      195,
+      715,
+      875
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "11",
+   "intro": true,
+   "conclusion": true,
+   "words": 234,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Dominant Currency Paradigm",
+    "dominant currency",
+    "currency Influence Trade",
+    "Dominant currency derives Inflation",
+    "Trading balance",
+    "Trade Manipulation",
+    "Dominant currency",
+    "cuses",
+    "Unilateral restrictions",
+    "Global Impact",
+    "cuses",
+    "Regional Ties",
+    "established through",
+    "regional currency",
+    "Imports",
+    "Exports",
+    "other factors",
+    "International",
+    "diplomatic",
+    "Economic",
+    "competitive",
+    "negotiations"
+   ]
+  },
+  {
+   "i": 11,
+   "q": "A demographic Dividend does not ensure growth; it only generates potential. Discuss the steps made by the government to take advantage of the opportunities presented by the demographic transition. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 29,
+   "pages": [
+    29,
+    30,
+    31
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Demographic Dividend__ is the opportunity to capture advantage of __high working age population__ as a stimulus for growth.",
+     "p": 29
+    },
+    {
+     "k": "para",
+     "text": "→ e.g. India supposedly entered dividend phase of 37 years from 2018.",
+     "p": 29
+    },
+    {
+     "k": "heading",
+     "text": "__Potential of Demographic Dividend__",
+     "p": 29
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__High labour force participation__ 41.6% in India.",
+      "__Less dependent population__ reduce fiscal burden.",
+      "Growth in production and __export__. e.g. China reaped benefit of low cost labour for economic rise.",
+      "__High employment in manufacturing__ lead to share in world trade"
+     ],
+     "p": 29
+    },
+    {
+     "k": "para",
+     "text": "but not always potential lead to growth.",
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Participation__ - without participation will result in high unemployment",
+      "__Productivity of labour force__\\ne.g. only 50% graduates employable.",
+      "__Skilling missing & lack of training__\\ne.g. <5% formally skilled in India (India skill report).",
+      "__Lack of Inclusive growth__\nlead to inequality in population.\\ne.g. Oxfam Report top 1% hold 40% wealth.\nlack of vulnerable section participation",
+      "__Gender Exclusiveness__\nonly 25% LFPR currently.",
+      "__Technology adoption__ - technology adoption can accelerate high rate growth.",
+      "__Sustainable growth__ - need green growth."
+     ],
+     "p": 30
+    },
+    {
+     "k": "heading",
+     "text": "steps by Government",
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Skilling provisions\nPM Kausal Vikas Yojana.\nIT Skills - Future Skills prime.",
+      "Inclusive & Participation of all\nInformal sector - Vishwakarma Scheme (13k cr outlay)\\ne-shram Portal\nlinked with National Career Scheme.\nSC/STs / women\nStandup India scheme -> cheap credit\nMahila Samman Bachat\nLakhpati Didi",
+      "Sustainable growth / Green growth\nNational Green Hydrogen Mission\\ne-vehicles\nMNRE\nSolar & wind energy Trust.",
+      "Technology adoption\nNational supercomputing Mission\nNational Centre on IR 4.0 [Niti Aayog]"
+     ],
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "=> Demographic dividend may turn to demographic disaster if such actions are not taken.",
+     "p": 31
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "12",
+   "intro": true,
+   "conclusion": true,
+   "words": 245,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Demographic Dividend",
+    "high working age population",
+    "Potential of Demographic Dividend",
+    "High labour force participation",
+    "Less dependent population",
+    "export",
+    "High employment in manufacturing",
+    "Participation",
+    "Productivity of labour force",
+    "Skilling missing & lack of training",
+    "Lack of Inclusive growth",
+    "Gender Exclusiveness",
+    "Technology adoption",
+    "Sustainable growth"
+   ]
+  },
+  {
+   "i": 12,
+   "q": "'Genome editing holds immense potential for crop improvement, but it also raises ethical and safety concerns'. How far do the new guidelines for the safety assessment of genome-edited plants in India, ensure the safety of genetically modified crops? (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 32,
+   "pages": [
+    32,
+    33,
+    34
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "Genome Editing",
+     "p": 32
+    },
+    {
+     "k": "para",
+     "text": "The process of adding deleting a gene to modify the DNA or genome structure of the species.",
+     "p": 32
+    },
+    {
+     "k": "para",
+     "text": "e.g. - LAMA & MANA.",
+     "p": 32
+    },
+    {
+     "k": "heading",
+     "text": "Genome editing for crop Improvement",
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "GM crops has pest resistance may lower the use of pesticide",
+      "It can produce climatically sustainable & extreme weather surviving crops.",
+      "High productivity from GM crops e.g. BT cotton yield is higher."
+     ],
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(4) It can improve __resistance against weeds & weedicides__\n↳ E.g. GM mustard weed trial",
+      "(5) __More nutritious crops & health security__\n↳ achieve target of __SDG 1 & 2__"
+     ],
+     "p": 33
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 33
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 33
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Health Impacts__ on consumption\n↳ digestive quality, poisonous or toxicity.",
+      "(2) May act as __Invasive species__.",
+      "(3) May cause harm to __Environment & sustainability__."
+     ],
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "To __highlight__ of the concerns, the government has released __guidelines__ for the same :-",
+     "p": 34
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Restriction on Import of GM crops. \n→ highlight extent of crops allowed \\ne.g. soya residue allowed.",
+      "Percentage limit for GM product in import \\ne.g. 1% max limit. \n& FSSAI approval",
+      "__Extended Trials__ for implementing GM crop in a phased manner.",
+      "__Consumers must be aware__ so mark on GM crop products."
+     ],
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "⇒ GM crops have the potential to help deal with __climate Issues__ and __food security__ but the potential challenges should be solved.",
+     "p": 34
+    }
+   ],
+   "figs": [
+    {
+     "page": 33,
+     "kind": "diagram",
+     "caption": "Concerns Regarding GM crops",
+     "labels": [
+      "Concerns Regarding GM crops"
+     ],
+     "mermaid": null,
+     "file": "f/c191690bb0e614610b6c.png",
+     "box": [
+      368,
+      135,
+      425,
+      655
+     ]
+    },
+    {
+     "page": 33,
+     "kind": "flowchart",
+     "caption": "Ethical and Security concerns",
+     "labels": [
+      "Ethical Concerns",
+      "Consumer may not be aware",
+      "One started may capture market & alternatives not available",
+      "would shifting towards Organic & Manual farming",
+      "Security Concerns"
+     ],
+     "mermaid": "graph TD\nEthical_Concerns --> A[Consumer may not be aware]\nEthical_Concerns --> B[One started may capture market & alternatives not available]\nEthical_Concerns --> C[would shifting towards Organic & Manual farming]",
+     "file": "f/d7d70624b60c34524453.png",
+     "box": [
+      445,
+      145,
+      675,
+      765
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "13",
+   "intro": true,
+   "conclusion": true,
+   "words": 193,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "resistance against weeds & weedicides",
+    "More nutritious crops & health security",
+    "SDG 1 & 2",
+    "Health Impacts",
+    "Invasive species",
+    "Environment & sustainability",
+    "highlight",
+    "guidelines",
+    "Extended Trials",
+    "Consumers must be aware",
+    "climate Issues",
+    "food security"
+   ]
+  },
+  {
+   "i": 13,
+   "q": "Discuss the impact of direct and indirect farm subsidies on the agriculture sector in India. How have Minimum Support Prices (MSP) affected the agricultural economy? (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 35,
+   "pages": [
+    35,
+    36,
+    37
+   ],
+   "blocks": [
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 35
+    },
+    {
+     "k": "heading",
+     "text": "Impacts of Direct & Indirect farm subsidies",
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Food Security :- It has ensure food security for country 315mn tonn crop production [seemy] 2022",
+      "It also provide __Income support__ to farmers [~45% population in Agriculture]",
+      "skewed the production to __Rice & wheat economy__."
+     ],
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(4) __crop productivity stagnant__ \n→ No private investment",
+      "(5) Large farmers benefited, while smaller didnt \n→ only 12% farmers sell crops under MSP regime.",
+      "(6) Stagnant agriculture & Allied sector \n→ only ~4.6% average growth in last 5 years."
+     ],
+     "p": 36
+    },
+    {
+     "k": "heading",
+     "text": "MSP regime & its Impact on Agri-Economy",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "The minimum support prices is guaranteed price for crops by government for few crops. \n→ announced for 22 crops."
+     ],
+     "p": 36
+    },
+    {
+     "k": "heading",
+     "text": "Impact",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Grain Dominant Economy__ \n→ eg: wheat & rice due to open procurement."
+     ],
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(2) __Economy is non stagnant__\n→ less growth compared to other\ncountry (4.1% in 2022-23).",
+      "(3) __Low production of cash crops__",
+      "(4) __Vicious cycle for farmers__",
+      {
+       "k": "figure",
+       "fig": 0
+      },
+      "(5) __Low crop diversification & allied sector__\n__development__ [given growth by 7-8%]"
+     ],
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "To deal with issues we must\nImplement __Recommendations__ of\nAshok Dalwai\nCommittee\n[arrow] crop diversification\n[arrow] Non farm sector focus\\neg. Food processing.\n\nShanta Kumar\nCommittee\n[arrow] better APMC regulation\n[arrow] food wastage\n[arrow] higher storage production\n\n- __Agriculture__ is key to both __sustainable__\n__development__ & Food security.",
+     "p": 37
+    }
+   ],
+   "figs": [
+    {
+     "page": 35,
+     "kind": "flowchart",
+     "caption": "Classification of farm subsidies into direct and indirect types",
+     "labels": [
+      "Farm subsidies",
+      "The fiscal support provided by the government to support production of crops.",
+      "2 types",
+      "Direct",
+      "Indirect",
+      "MSP",
+      "Income Support PM KISAN",
+      "Fertilizer water Electricity, etc."
+     ],
+     "mermaid": "graph TD; A[Farm subsidies] --> B[2 types]; B --> C[Direct]; B --> D[Indirect]; C --> E[MSP]; C --> F[Income Support PM KISAN]; D --> G[Fertilizer]; D --> H[water]; D --> I[Electricity, etc.]",
+     "file": "f/dacbc854c76139809c0f.png",
+     "box": [
+      213,
+      133,
+      525,
+      772
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "14",
+   "intro": true,
+   "conclusion": true,
+   "words": 198,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Income support",
+    "Rice & wheat economy",
+    "crop productivity stagnant",
+    "Grain Dominant Economy",
+    "Economy is non stagnant",
+    "Low production of cash crops",
+    "Vicious cycle for farmers",
+    "Low crop diversification & allied sector",
+    "development",
+    "Recommendations",
+    "Agriculture",
+    "sustainable",
+    "development"
+   ]
+  },
+  {
+   "i": 14,
+   "q": "Antimicrobial resistance (AMR) is a rapidly escalating crisis that poses a grave threat to public health worldwide. What are the major contributing factors to the growing problem of antimicrobial resistance, and what steps can be taken to address this global health threat? (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 38,
+   "pages": [
+    38,
+    39,
+    40
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "AMR - The __resistance developed in__ __the pathogens due to adaptability to__ __the various anti-microbial or anti-biotics__ __medicines__.",
+     "p": 38
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "=> __AMR__ __cuses__ has occured due to",
+     "p": 38
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "(1) __Improper use of medicines__",
+     "p": 38
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "spread through animals - animals are also given antibiotics, which transfers to animal food products.",
+      "__medical & pharma Residues__\n↳ anti-biotic residues are mixed with drains without treatment.",
+      "Unhealthy lifestyle & growing demand\n↳ lower immune capabilities ↳ Due to explosion of Pathogens.",
+      "Viral Impact also - virus infections also cause bacterial diseases.\n↳ e.g. COVID-19 reduced immune & throat infections were common."
+     ],
+     "p": 39
+    },
+    {
+     "k": "heading",
+     "text": "Steps that can be Taken",
+     "p": 39
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Focus on __One Health principle__\n[fig:0]",
+      "Regulation of __Pharma Production and residue control__"
+     ],
+     "p": 39
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) __Government action to control improper usage__\n↳ e.g. Schedule H1 drugs\n↳ Red mark on medicines not permitted w/o prescription.",
+      "(4) __Global cooperation__\n↳ e.g. AWaRe tool by WHO.\n↳ guidelines to control AMR by WHO.",
+      "(5) __Awareness among public__\n↳ campaigns\n↳ Healthcare messaging, etc",
+      "(6) __Creative to Preventive shift [AIIMS Director]__\n↳ we should focus on Preventive healthcare.",
+      "(7) __Pathogen explosion resistance__\n↳ e.g. WHO's restriction on sea food & often animal food markets."
+     ],
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "⇒ The idea is to __balance the consumption, proper regulation and proper health care__ for future. [SDG-3].",
+     "p": 40
+    }
+   ],
+   "figs": [
+    {
+     "page": 38,
+     "kind": "flowchart",
+     "caption": "Flowchart showing causes and effects of AMR",
+     "labels": [
+      "Public uses",
+      "Pathogen Explosion",
+      "COVID-19, etc.",
+      "Higher burden on Healthcare",
+      "low sanitation",
+      "AMR Escating",
+      "Anti-biotics in cheap solution",
+      "AMR reducing capasity to cope with it"
+     ],
+     "mermaid": "graph TD; A[Public uses] --> B[Pathogen Explosion]; A --> C[COVID-19, etc.]; A --> D[Higher burden on Healthcare]; A --> E[low sanitation]; B --> F[AMR Escating]; F --> G[Anti-biotics in cheap solution]; F --> H[AMR reducing capasity to cope with it];",
+     "file": "f/46530259b61eb8f1a64b.png",
+     "box": [
+      375,
+      163,
+      655,
+      848
+     ]
+    },
+    {
+     "page": 38,
+     "kind": "other",
+     "caption": "Heading for factors",
+     "labels": [
+      "following factors"
+     ],
+     "mermaid": null,
+     "file": "f/ad665a53fa1f8b0d60aa.png",
+     "box": [
+      695,
+      163,
+      765,
+      565
+     ]
+    },
+    {
+     "page": 38,
+     "kind": "flowchart",
+     "caption": "Flowchart showing improper use of medicines",
+     "labels": [
+      "Taping medicine without consultation",
+      "Overdose of Anti-biotics",
+      "Proper Treatment not followed [stopped in between]"
+     ],
+     "mermaid": "graph TD; A[Improper use of medicines] --> B[Taping medicine without consultation]; A --> C[Overdose of Anti-biotics]; A --> D[Proper Treatment not followed [stopped in between]];",
+     "file": "f/1fb50f279d6fbc1deb6c.png",
+     "box": [
+      795,
+      213,
+      955,
+      875
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "15",
+   "intro": true,
+   "conclusion": true,
+   "words": 195,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "resistance developed in",
+    "the pathogens due to adaptability to",
+    "the various anti-microbial or anti-biotics",
+    "medicines",
+    "AMR",
+    "cuses",
+    "Improper use of medicines",
+    "medical & pharma Residues",
+    "One Health principle",
+    "Pharma Production and residue control",
+    "Government action to control improper usage",
+    "Global cooperation",
+    "Awareness among public",
+    "Creative to Preventive shift [AIIMS Director]",
+    "Pathogen explosion resistance",
+    "balance the consumption, proper regulation and proper health care"
+   ]
+  },
+  {
+   "i": 15,
+   "q": "What do you understand by Disruptive innovations? What are some examples of disruptive innovation in recent times, and how have they changed the way industries operate? (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 41,
+   "pages": [
+    41,
+    42,
+    43
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "__Disruptive Innovations__ - The innovations",
+     "p": 41
+    },
+    {
+     "k": "para",
+     "text": "which tend to __engineer a product__ to __cater the needs of the society__.",
+     "p": 41
+    },
+    {
+     "k": "para",
+     "text": "L.e.g. Genome editing → BT cotton.",
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "__Features of Disruptive Technology__",
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Usually based on latest Technology\nL.e.g. Chat GPT - on AI (Neural Networks).",
+      "__Impact & cater to needs of large__ section of society.\nL.e.g. gene editing → production & consumption of crops\nL.e.g. soya in USA.",
+      "can __solve larger issues__\nL.e.g. Defence, food security, __Ease of Doing Business__ and __Ease of living__."
+     ],
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "Examples of Disruptive Technology",
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "ChatGPT based on Generative AI\n↳ The capability to answers to multiple themed question.\n↳ catered to public at large",
+      "Gene Editing - in crops like BT cotton, mustard, soya, rice, etc.",
+      "Cryptography - it is way to secure communication and Innovations.\\ne.g. used in crypto currency.",
+      "Blockchain - distributed ledger which chronologically arranges Information\\ne.g. India chain - proposed architecture for all services.",
+      "Digital Media / Social Media\n↳ Information but also challenges of fake news & security."
+     ],
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(6) Space Technologies e.g. Chandrayaan 3.",
+      "(7) Optical fibre e.g. High speed Internet.",
+      "They don't only impact people but also __changed the way industries operate__"
+     ],
+     "p": 43
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) shift to digital world \n→ account of companies, functioning of various [illegible]s",
+      "(2) Demand of products \n→ digital goods required.",
+      "(3) companies starting to use __Disruptive Technologies__ \\ne.g. digital Media Marketing.",
+      "(4) Threat to companies \\ne.g. Zomato Data breach.",
+      "(5) asset for building security"
+     ],
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "But we have to take innovate steps to control these \"__Creative Disruptions__\" and generalise __Subhash Garg committee__ on digital economy to all such sectors.",
+     "p": 43
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "16",
+   "intro": true,
+   "conclusion": true,
+   "words": 256,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": [
+    "Disruptive Innovations",
+    "engineer a product",
+    "cater the needs of the society",
+    "Features of Disruptive Technology",
+    "Impact & cater to needs of large",
+    "solve larger issues",
+    "Ease of Doing Business",
+    "Ease of living",
+    "changed the way industries operate",
+    "Disruptive Technologies",
+    "Creative Disruptions",
+    "Subhash Garg committee"
+   ]
+  },
+  {
+   "i": 16,
+   "q": "Trace the evolution of the Loss and Damage fund. What are the major development related to loss and damage funds in COP 27?, What are the commitments made by India in this conference? (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 44,
+   "pages": [
+    44,
+    45,
+    46
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Loss & Damage Fund It is based on the __principle of common-but differentiated responsibilities__, which establishes fund for damage in developing countries.",
+     "p": 44
+    },
+    {
+     "k": "heading",
+     "text": "Evolution of fund",
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "The idea was first mused in Warsaw agreement in COP 19 [2013].",
+      "Later through diffrent COP, idea materialised.",
+      "It was __included in Paris Agreement__ but in diluted form.",
+      "COP 27, also recognized the CBDR principle and __loss & damage fund__."
+     ],
+     "p": 44
+    },
+    {
+     "k": "heading",
+     "text": "Loss & Damage Fund in COP 27",
+     "p": 45
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "The fund got __recognition__ and established under the __paris treaty__.",
+      "__warsaw agreement__ & __CBDR principle__ was agreed.",
+      "__development__ of __concrete__ fund was not __finalised__.",
+      "__Agreement on finance__\nL source of __funding__ __could__ be __finalised__ in the agreement.",
+      "The __developed countries__ are not willing to contribute significantly to the fund.",
+      "while __developing countries__ want $ 100bn every year to tackle the challenges."
+     ],
+     "p": 45
+    },
+    {
+     "k": "heading",
+     "text": "__India's stance on the Fund__",
+     "p": 46
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__developing country's demand__ & __CBDR principle__ favoured by India.",
+      "__India's stance__ was aligned with disasters due to climate in __developing country__.",
+      "(i) most pollution result of developed country. ~4% contribution in pollution from 1901-2019 [Economic Survey].",
+      "(ii) Developing countries are unable to __adopt to green technologies__ esp. global south.",
+      "(iii) Transfer developed countries should fund developing countries."
+     ],
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "⇒ __Mechanism like Carbon Trading__ (under article-6), CERs, etc can be used for __technology transfer and funding of__ climate issue",
+     "p": 46
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "17",
+   "intro": true,
+   "conclusion": true,
+   "words": 211,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "principle of common-but differentiated responsibilities",
+    "included in Paris Agreement",
+    "loss & damage fund",
+    "recognition",
+    "paris treaty",
+    "warsaw agreement",
+    "CBDR principle",
+    "development",
+    "concrete",
+    "finalised",
+    "Agreement on finance",
+    "funding",
+    "could",
+    "finalised",
+    "developed countries",
+    "developing countries",
+    "India's stance on the Fund",
+    "developing country's demand",
+    "CBDR principle",
+    "India's stance",
+    "developing country",
+    "adopt to green technologies",
+    "Mechanism like Carbon Trading",
+    "technology transfer and funding of"
+   ]
+  },
+  {
+   "i": 17,
+   "q": "Disaster management is not just about responding to emergencies but also about building resilient communities. Discuss the key strategies that can be used to build community resilience and reduce the impact of disasters. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 47,
+   "pages": [
+    47,
+    48,
+    49
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Disaster Management__ the ability to establish __resilience__ or resilience against impacts of disaster.",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "e.g. Early warnings to prepare for upcoming disaster.",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "__Disaster management for responding to__ __emergencies__",
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Early warning system e.g. __SWAM systems__.",
+      "Regular information to tackle __urgent challenges__.",
+      "__Reflecting__ __lives__ through __non-structural__ __measures__ e.g. NDMA Plan 2016.",
+      "__supply of emergency needs__ [food, water, medicines]",
+      "__Immediate Rehabilitation__ e.g. shelter homes etc."
+     ],
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "ways for building Resilience",
+     "p": 48
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "creating __aware resilient infrastructure__\nL.g. CDRI Initiative.",
+      "making plan and guidelines\nL.g. National Disaster management Plan\ngives 5 key guidelines.",
+      "making strategies to tackle\n→ deciding shelter homes before.\n→ Mapping of vulnerable areas.",
+      "Community participation & involving all __stakeholders__."
+     ],
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "Thus disaster management is __two fold__ __approach__",
+     "p": 48
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 48
+    },
+    {
+     "k": "heading",
+     "text": "__strategies to build community resilience__",
+     "p": 49
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Early warning and color coding__\n\\u21b3 like EWAM systems and color coding for cyclones [orange, red, green, etc].",
+      "__Inter-Ministerial coordination__ for effective response and multi-pronged action.",
+      {
+       "k": "figure",
+       "fig": 0
+      },
+      {
+       "k": "figure",
+       "fig": 1
+      }
+     ],
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 __Disaster management__ is about __vulnerability__ and __resilience__. If resilience can reduce vulnerability it will reduce its impacts.",
+     "p": 49
+    }
+   ],
+   "figs": [
+    {
+     "page": 48,
+     "kind": "diagram",
+     "caption": "A diagram showing the two-fold approach to disaster management",
+     "labels": [
+      "Prepan",
+      "Prevent",
+      "3Ps",
+      "Predict",
+      "Impact Assessment",
+      "Recon",
+      "Reform",
+      "Rebuild"
+     ],
+     "mermaid": null,
+     "file": "f/50d371775f38eb80b3d6.png",
+     "box": [
+      755,
+      320,
+      975,
+      820
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "18",
+   "intro": true,
+   "conclusion": true,
+   "words": 171,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Disaster Management",
+    "resilience",
+    "Disaster management for responding to",
+    "emergencies",
+    "SWAM systems",
+    "urgent challenges",
+    "Reflecting",
+    "lives",
+    "non-structural",
+    "measures",
+    "supply of emergency needs",
+    "Immediate Rehabilitation",
+    "aware resilient infrastructure",
+    "stakeholders",
+    "two fold",
+    "approach",
+    "strategies to build community resilience",
+    "Early warning and color coding",
+    "Inter-Ministerial coordination",
+    "Disaster management",
+    "vulnerability",
+    "resilience"
+   ]
+  },
+  {
+   "i": 18,
+   "q": "The transformation of terrorism through the use of new and emerging technologies like metaverse and virtual assets is a matter of concern. How can we counter the Use of New and Emerging Technologies for Terrorist Purposes and Elucidate the importance of the \"Delhi declaration\" in this regard? (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 50,
+   "pages": [
+    50,
+    51,
+    52
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Terrorism A form of organised violence to bring change or pursue socio-political goal in society. e.g. Boko Haram, ISIS, etc.",
+     "p": 50
+    },
+    {
+     "k": "heading",
+     "text": "Transformation Through Modern Technology",
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "New platform of Cyberspace used for radicalization, Terror to critical cyber infrastructure",
+      "Metaverse use for practicing attack",
+      "Drones - used for surveillance e.g. attacks in Iran. used for smuggling e.g. drug & weapons supply from across pakistan border."
+     ],
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Artificial Intelligence - can be used to develop state-of-art defence system, morphed videos, fake news etc.",
+      "more collaboration & funding\n- with organised crime, etc.\n- crypto\n- money laundering"
+     ],
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "But they can also be use to counter.",
+     "p": 51
+    },
+    {
+     "k": "heading",
+     "text": "Technology as Defence & Deterrence",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Preventive Measures\n- like drone detection technology (by DRDO)\n- cyber security Policies\n- Robust critical infrastructure (NCIIPC).",
+      "To attack terrorist groups\n- e.g. - drone attacks used by Israel on HAMAS.",
+      "Use __digital space for positive speech__\n& __Deradicalization__"
+     ],
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__warfare simulation__",
+      "e.g. metaverse simulation by Interpol recently."
+     ],
+     "p": 52
+    },
+    {
+     "k": "heading",
+     "text": "__significance of Delhi Declaration__",
+     "p": 52
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "It was recently adopted to counter __Cyber Terrorism__ & impacts on the global peace.",
+      {
+       "k": "figure",
+       "fig": 0
+      },
+      "Technology is a __double edged__ __sword__ which can __both aid__ & curb terrorist activities. we must take early steps."
+     ],
+     "p": 52
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "19",
+   "intro": true,
+   "conclusion": true,
+   "words": 184,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "digital space for positive speech",
+    "Deradicalization",
+    "warfare simulation",
+    "significance of Delhi Declaration",
+    "Cyber Terrorism",
+    "double edged",
+    "sword",
+    "both aid"
+   ]
+  },
+  {
+   "i": 19,
+   "q": "\"The Agnipath scheme is a bitter pill needed for the resilience and efficacy of our armed forces.\" Critically Analyze the statement with relevant arguments. (Answer in 250 words)",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 53,
+   "pages": [
+    53,
+    54,
+    55
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Agnipath Scheme establishes new post in the army of agniveer and modernize the recruitment process",
+     "p": 53
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "Bitter Pill : Agnipath Scheme",
+     "p": 53
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Reduce training period of army officers \n↳ can be negative like Russian force ineffective during recent war.",
+      "__No permanent position__ may not attract best talent as job than security",
+      "__No pension__ & other benefits for the officers."
+     ],
+     "p": 53
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Reducs intake in army\n→ earlier 65000 in a year, 1st year of agniveer only ~21000",
+      "All pending recruitment\n→ government scrapped the earlier recruitment of previous years [selected candidates] suffer."
+     ],
+     "p": 54
+    },
+    {
+     "k": "heading",
+     "text": "Agniveer : As Resilient & efficient change",
+     "p": 54
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "It will __modernize__ the army for\n→ eg. new skilled participants.",
+      "__make profile young__\n→ PIB → reduce age profile by 5 years.",
+      "Reducs employment among Youth\n→ recruitment in Army & skill certificates.",
+      "Hire the __best talent__ to arm forces\n→ 25% are chosen for Agniveer.",
+      "It create __military ethos__ in the society"
+     ],
+     "p": 54
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "will give __seva nidhi__ & skill certificates and also they will be __preferred__ in central & state vacancies.",
+      "most accepted practices L e.g. __Israel__ - 2 year military service for everyone. __Russia__",
+      "Reserved force for emergency L for any future possible war. e.g. - Russia faced deficiency of soldiers, hired private (WAGNER group)."
+     ],
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "=> As Lt. Col. Raj Shukla, who was the key architect of scheme, that military service is about __National__ __security__ and hiring best talent rather than mere __job__ __opportunity__.",
+     "p": 55
+    }
+   ],
+   "figs": [
+    {
+     "page": 53,
+     "kind": "flowchart",
+     "caption": "Features of Agnipath scheme",
+     "labels": [
+      "Features",
+      "Recruitment through exam (Agniveer selection)",
+      "4 years of service",
+      "Seva Nidhi & certificate",
+      "After 4 years 25% will be selected for permanent position"
+     ],
+     "mermaid": "graph TD\nFeatures --> A[Recruitment through exam (Agniveer selection)]\nFeatures --> B[4 years of service]\nFeatures --> C[Seva Nidhi & certificate]\nFeatures --> D[After 4 years 25% will be selected for permanent position]",
+     "file": "f/722c7e20b4722f47a94c.png",
+     "box": [
+      345,
+      145,
+      585,
+      655
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "20",
+   "intro": true,
+   "conclusion": true,
+   "words": 215,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "No permanent position",
+    "No pension",
+    "modernize",
+    "make profile young",
+    "best talent",
+    "military ethos",
+    "seva nidhi",
+    "preferred",
+    "Israel",
+    "Russia",
+    "National",
+    "security",
+    "job",
+    "opportunity"
+   ]
+  }
+ ]
+}

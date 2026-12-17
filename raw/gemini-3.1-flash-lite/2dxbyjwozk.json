@@ -1,0 +1,472 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "2dxbyjwozk",
+ "pages": {
+  "3": {
+   "ms": 12918,
+   "inTok": 1706,
+   "outTok": 188,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Celebrity brand endorsements rely on the method of social influence and exploit the popularity of celebrities to sell their products."
+       },
+       {
+        "k": "para",
+        "text": "This practice runs deeper than mere surface appeal because:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Common people follow the celebrity ideals blindly.",
+         "The consumption pattern is decided by one's favorite celebrity eg makeup products of Lakmé endorsed by Kareena Kapoor",
+         "It drives on the dreams and expectation of people and often exploit their"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 24048,
+   "inTok": 1750,
+   "outTok": 287,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "insecurities. eg skin tone enhancing creams."
+       },
+       {
+        "k": "para",
+        "text": "All these result in following ethical challenges:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Blind follow of celebrity endorsed brands.",
+         "Health effects eg Tobacco products being endorsed by celebrity.",
+         "Undue pressure on common people and unrealistic expectations eg change in skin tone after applying certain creme."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "These ethical challenges can be addressed by:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Responsible brand selection - eg not endorsing ill-health product",
+         "Informed contracts - eg Hollywood actor duped to perform for Tobacco product.",
+         "Societal impact to be considered eg Kangana did not accept skin whitening creme advertisement."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, both celebrities and people should meet their __responsibility__ in consuming different products."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 10713,
+   "inTok": 1725,
+   "outTok": 234,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "'Man is a rational animal', but the rationality takes backseat in face of prejudices, biases and other impulsive inclination."
+       },
+       {
+        "k": "para",
+        "text": "This has resulted following contemporary challenges :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Superstition - eg: people using lemons in front of car, homes, etc",
+         "Social prejudices - eg: Caste-based discrimination eg: recent urination incident in MP.",
+         "Subjugation of women - eg: dowry practice",
+         "Taboos - eg: not crossing road after black cat crosses it."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Scientific thinking can help fight these challenges and lead to social progress in following ways :-"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 18199,
+   "inTok": 1725,
+   "outTok": 384,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Scientific thinking can be cultivated in society through :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Education - shift from rote learning",
+         "- cross-discipline education",
+         "Attitudinal change - eg every Indian's eagerness for successful landing of Chandrayaan 3.",
+         "Awareness in society - eg reminder on FM regarding social taboos."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Scientific attitude is the mark of success of society and must be adopted for pursuit of truth."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       75,
+       165,
+       345,
+       885
+      ],
+      "kind": "mindmap",
+      "caption": "Benefits of scientific thinking",
+      "labels": [
+       "scientific thinking",
+       "Individual dignity upheld",
+       "real sense of education",
+       "in line with Fundamental Duty (A-51A)",
+       "Rationality - innovation R&D",
+       "social progress",
+       "Atal Innovation Mission"
+      ],
+      "mermaid": "graph LR\nST[scientific thinking] --> ID[Individual dignity upheld]\nST --> RS[real sense of education]\nST --> FD[in line with Fundamental Duty (A-51A)]\nST --> R[Rationality - innovation R&D]\nR --> AIM[Atal Innovation Mission]\nR --> SP[social progress]",
+      "file": {
+       "key": "f/66da45c4074e2b26a266.png",
+       "w": 672,
+       "h": 365,
+       "bytes": 14076
+      }
+     }
+    ]
+   }
+  },
+  "7": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "8": {
+   "ms": 10535,
+   "inTok": 1729,
+   "outTok": 301,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, __moral values__ too are needed in __professional areas__ because:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Decision-making__ in interest of everyone",
+         "Avoiding __corruption__, lack of __sincerity__ in work. eg Chanda Kocher in ICICI",
+         "__Team-work__",
+         "__Efficient organization__ eg TCS's success because of Narayan Murthy's __moral standards__ and high stature of TCS"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "If faced with a choice to hire someone with professional competence or with strong __moral values__ I would prefer to hire the __latter one__, given minimum eligibility criteria is met. __Knowledge__ / skill can be learnt over time but __morality is one's nature__."
+       },
+       {
+        "k": "para",
+        "text": "While __knowledge__ acts as __engine__, __morals__ acts as __steering wheel__, thus both are important."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 38486,
+   "inTok": 1759,
+   "outTok": 386,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Patriotism__ is understood as __love for one's nation__, which is of __unconditional__ form. It holds __different meaning__ for different people such as"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "For me __Patriotism__ is the __love for one's nation__ in purest form. It includes __pride over its culture, history__, alongside the __constant diversity__."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       395,
+       83,
+       615,
+       775
+      ],
+      "kind": "flowchart",
+      "caption": "Different meanings of patriotism for different people",
+      "labels": [
+       "Patriotism",
+       "Army -> ready to give one's life",
+       "Politician -> serving the people",
+       "Teacher -> readying the future of nation",
+       "Common Man -> even by honestly paying taxes, he/she exhibits patriotism"
+      ],
+      "mermaid": "graph TD\nPatriotism --> Army\nPatriotism --> Politician\nPatriotism --> Teacher\nPatriotism --> CommonMan\nArmy --> ready_to_give_one's_life\nPolitician --> serving_the_people\nTeacher --> readying_the_future_of_nation\nCommonMan --> even_by_honestly_paying_taxes_he/she_exhibits_patriotism",
+      "file": {
+       "key": "f/e48c2eb083fe0274fc92.png",
+       "w": 648,
+       "h": 301,
+       "bytes": 16119
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 8521,
+   "inTok": 1726,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "endeavour to strive for better living upto the title of __Vishwaguru__ at global level."
+       },
+       {
+        "k": "para",
+        "text": "Incidents from life when I exhibited patriotism :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "I encountered my friend's arguments against India's stature as __Vishwaguru__, who had returned from developed country and",
+         "I maintain __cleanliness in my locality__ in line with __SBM__ ensuring cleanliness of my country.",
+         "I helped one foreigner at metro station exhibiting '__Atithi Devo Bhava__' and ensuring good image of my country."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Daily acts, too in accordance with __fundamental duties__ of A-51A are the acts of patriotism performed by each one of us."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 12615,
+   "inTok": 1764,
+   "outTok": 305,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3a",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Max Weber laid foundation of systematized bureaucracy in early 20th c., which still influences today's administration structure."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "However, today's rapidly changing world is marked by complexities of administration such as climate change, economic crimes, multi-"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       447,
+       62,
+       558,
+       277
+      ],
+      "kind": "flowchart",
+      "caption": "Features of Weberian Bureaucracy",
+      "labels": [
+       "Features of Weberian Bureaucracy",
+       "Objective, Impartial",
+       "Neutrality",
+       "Anonymity",
+       "Rules-based",
+       "Strict adherence to Code of Conduct"
+      ],
+      "mermaid": "graph TD\nA[Features of Weberian Bureaucracy] --> B[Objective, Impartial]\nA --> C[Neutrality]\nA --> D[Anonymity]\nA --> E[Rules-based]\nA --> F[Strict adherence to Code of Conduct]",
+      "file": {
+       "key": "f/4ee733d6911fb024b1f1.png",
+       "w": 213,
+       "h": 161,
+       "bytes": 2339
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 9974,
+   "inTok": 1733,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "-faceted demands of different sectors, etc."
+       },
+       {
+        "k": "para",
+        "text": "In this context Weberian system seems outdated because:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "There is need to change from rule-bound to role-bound bureaucracy.",
+         "There is need of innovation in decision making. Eg: Vadodara IAS 'Varshal Kel Nidhi Scheme'",
+         "There is demand for empathy in public service rather than disinterestedness.",
+         "The work pressure and 'yes-minister' culture demands reforms."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Though its relevance holds because"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "rules are the priority in governance",
+         "impartiality and objectivity are the defining features of bureaucracy."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, the Weberian bureaucracy must be complemented with empathy and proactiveness as envisaged by Mission Karmayogi."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "14": {
+   "error": "quota (per day)",
+   "runs": 1
+  }
+ }
+}

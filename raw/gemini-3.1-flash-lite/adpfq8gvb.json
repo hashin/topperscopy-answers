@@ -1,0 +1,3086 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "adpfq8gvb",
+ "pages": {
+  "3": {
+   "ms": 2840,
+   "inTok": 1695,
+   "outTok": 222,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__All our great leaders like Mahatma Gandhi, Swami Vivekanand, etc.__ had __altruistic values__ which refers to actions done keeping __social welfare in mind__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Public duty of welfare of all.__",
+         "Altruism inculcates __other values like__ compassion, Accountability."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       575,
+       145,
+       628,
+       703
+      ],
+      "kind": "other",
+      "caption": "Heading box",
+      "labels": [
+       "Why Altruism is core value in public life?"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/e3e85bc649d0c1db04cf.png",
+       "w": 526,
+       "h": 86,
+       "bytes": 5324
+      }
+     }
+    ]
+   }
+  },
+  "4": {
+   "ms": 9921,
+   "inTok": 1728,
+   "outTok": 514,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3) To attain the goal of a social order permeated by justice (Art. 38)",
+         "4) To secure fundamental rights of citizens (Art. 14-36)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Steps to foster Altruism"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __At three levels__ → During recruitment, During training, After posting, mid-career review.",
+         "2. Field work & visit → slums, rural areas, prisons → Empathy & Compassion",
+         "3. __Role models__ (Eg) → Armstrong Pame's People's Road",
+         "4. Rewarding and punishing (Eg) → PM's Excellence in public service award."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Altruism is necessary to maintain robustness of public service delivery."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       445,
+       495,
+       800
+      ],
+      "kind": "flowchart",
+      "caption": "Three levels of fostering altruism",
+      "labels": [
+       "During recruitment",
+       "During training",
+       "After posting",
+       "mid-career review"
+      ],
+      "mermaid": "graph TD; A[At three levels] --> B[During recruitment]; A --> C[During training]; A --> D[After posting, mid-career review];",
+      "file": {
+       "key": "f/e81686509c6b2a187f1a.png",
+       "w": 341,
+       "h": 179,
+       "bytes": 6593
+      }
+     },
+     {
+      "box": [
+       500,
+       375,
+       625,
+       800
+      ],
+      "kind": "flowchart",
+      "caption": "Field work and visits to foster empathy",
+      "labels": [
+       "slums",
+       "rural areas",
+       "prisons",
+       "Empathy & Compassion"
+      ],
+      "mermaid": "graph TD; A[Field work & visit] --> B[slums]; A --> C[rural areas]; A --> D[prisons]; B & C & D --> E[Empathy & Compassion];",
+      "file": {
+       "key": "f/47c4774e3ecf50a084f0.png",
+       "w": 405,
+       "h": 179,
+       "bytes": 7202
+      }
+     }
+    ]
+   }
+  },
+  "5": {
+   "ms": 10340,
+   "inTok": 1752,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __rightness__ or __wrongness__ of actions is determined by various factors like its __consequences__ (utilitarianism) or __ethics__ (standards set by society or religion)."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Following __societal norms__ → intra-caste marriage, women confined to household.",
+         "Religious sanctions - Eg → Prohibition on abortion, use of contraceptives, etc."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       474,
+       181,
+       582,
+       775
+      ],
+      "kind": "other",
+      "caption": "Boxed heading for the list of examples",
+      "labels": [
+       "Actions which are right despite not producing maximum good"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/71726d34fcc89317a74f.png",
+       "w": 559,
+       "h": 157,
+       "bytes": 10296
+      }
+     }
+    ]
+   }
+  },
+  "6": {
+   "ms": 21016,
+   "inTok": 1734,
+   "outTok": 243,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Professional ethics & norms__ → (Eg) → concealing certain inform-ation from customers. (Eg) → IPR, etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, need is to adopt actions which produce maximum good as per __Jeremy Bentham's utilitarian principle__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Actions should not violate fundamental rights. (Eg) → Right against abortion (against Art-21).",
+         "(2) Actions for welfare of larger good - __Gandhi's Talisman__",
+         "(3) Actions securing the goal of __developed India__ an PM's __Panch Pran__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 18672,
+   "inTok": 1751,
+   "outTok": 198,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Police is regarded as the __protector of the people and society at large__. However, __justice delivery__ is sometimes mired by many ethical challenges."
+       },
+       {
+        "k": "para",
+        "text": "__Ethical challenges involved in policing__ are :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Accountability__ compromised by arbitrary arrests (against Art. 22)",
+         "__Custodial violence__ - (Eg) - P. Jeyaraj Case of Tamil Nadu",
+         "__Bribe-taking__ and corruption in"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 14504,
+   "inTok": 1727,
+   "outTok": 509,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "everyday administration. Eg → Traffic violators go scot-free after paying bribe."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Reasons behind Corruption"
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Policing need to be made people-friendly to promote trust and credibility"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       195,
+       170,
+       475,
+       775
+      ],
+      "kind": "flowchart",
+      "caption": "Ethical challenges related to women in policing",
+      "labels": [
+       "Women related challenges",
+       "rape in prisons",
+       "not registering FIRs",
+       "patriarchal mindset",
+       "mocking of women's character at police stations"
+      ],
+      "mermaid": "graph TD; A[Women related challenges] --> B[rape in prisons]; A --> C[not registering FIRs]; A --> D[patriarchal mindset]; D --> E[mocking of women's character at police stations];",
+      "file": {
+       "key": "f/7f7c46e2949ce488a837.png",
+       "w": 568,
+       "h": 378,
+       "bytes": 20639
+      }
+     },
+     {
+      "box": [
+       495,
+       120,
+       805,
+       780
+      ],
+      "kind": "flowchart",
+      "caption": "Reasons behind corruption in the police force",
+      "labels": [
+       "Ineffective Training",
+       "Insensitivity to gender crimes",
+       "Eg",
+       "Rape, dowry",
+       "digital illiteracy",
+       "Huge burden of work",
+       "Huge vacancy (137 per lakh personnel vs 220 per lakh by UN)",
+       "less salary"
+      ],
+      "mermaid": "graph TD; A[Ineffective Training] --> B[Insensitivity to gender crimes]; B --> C[Eg]; C --> D[Rape, dowry]; A --> E[digital illiteracy]; F[Huge burden of work] --> G[Huge vacancy (137 per lakh personnel vs 220 per lakh by UN)]; F --> H[less salary];",
+      "file": {
+       "key": "f/2f525401874086893e27.png",
+       "w": 619,
+       "h": 417,
+       "bytes": 33069
+      }
+     }
+    ]
+   }
+  },
+  "9": {
+   "ms": 24140,
+   "inTok": 1731,
+   "outTok": 249,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ethical corporate governance refers to doing business in an __ethical way__ so as to promote __collective well-being of society__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __Trusteeship principle__ of Mahatma Gandhi. (Eg) -> Azim Premji, Ratan Tata, etc.",
+         "2. Spirit of __Accountability__ at several levels -> to investors and shareholders, -> to environment, -> to society and consumers"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       422,
+       228,
+       507,
+       690
+      ],
+      "kind": "diagram",
+      "caption": "Spirit in ethical corporate governance",
+      "labels": [
+       "Spirit in ethical corporate governance"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/bf20582ce80d4f04a93a.png",
+       "w": 439,
+       "h": 128,
+       "bytes": 6721
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 12626,
+   "inTok": 1714,
+   "outTok": 328,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3. __Spirit of Corporate Social Responsibility__ under Sec 135 of Companies Act, 2013."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Appropriate no. of __independent directors__ on board.",
+         "2. effective designing of __citizen's charter__ \\u2192 services \\u2192 feedback \\u2192 grievance redressal.",
+         "3. __environmental ethics__ to be followed by investing more in [Green bonds]."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Ethical Corporate Governance is the key to securing goals of social welfare under Art 38 & 39."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       205,
+       195,
+       315,
+       675
+      ],
+      "kind": "diagram",
+      "caption": "A box containing the text 'Structure for ethical corporate governance'",
+      "labels": [
+       "Structure for ethical corporate governance"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d7f456a8824f6506c957.png",
+       "w": 455,
+       "h": 159,
+       "bytes": 6828
+      }
+     }
+    ]
+   }
+  },
+  "11": {
+   "ms": 14879,
+   "inTok": 1734,
+   "outTok": 201,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Public service delivery becomes much more effective with Jan Bhagidari (People's Participation) at all levels of Governance."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Eg → Jal Jeevan Mission, a huge success due to __community participation__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Role of Public servants →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Public Duty for welfare of all.",
+         "Eg → P. Sugayam, IAS thwarted attempts of bribing voters.",
+         "2. Maintaining high integrity.",
+         "Eg → Ashok Khemka, IAS exposed"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 20377,
+   "inTok": 1730,
+   "outTok": 284,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "irregalarities in land deal."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "3: Being __transparent__ and open. Eg \\u2192 Psugayam made public his assets.",
+         "4. Adopting __responsibility__ of actions. Eg \\u2192 Vikram Sarabhai of ISRO"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Role of Common Citizens \\u2192"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Active in implementing __social programmes__. Eg \\u2192 social audit in MGNREGA",
+         "2. Working in tandem with adminis-tration. Eg \\u2192 Role of NGOs for migrants rehabilitation during COVID.",
+         "3. Use of __accountability mechanisms__. Eg \\u2192 RTI exposed Coal Scam."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Bottom up development__ is essential to achieve the aim of Aatmanirbhar Bharat"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 11138,
+   "inTok": 1753,
+   "outTok": 234,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Individual effort promotes narrow goals while Team work leads to benefit at larger scale."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Each dept. works to secure its own goals. Eg → Ministry of Commerce and Industry.",
+         "Importance and benefits of coordination are undermined. Eg → Cooperation b/w Commerce Ministry and environmental ministry."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       400,
+       175,
+       475,
+       775
+      ],
+      "kind": "diagram",
+      "caption": "Work-in-silos' culture in Public administration",
+      "labels": [
+       "Work-in-silos' culture in Public administration"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d1535bdbe0a135daec27.png",
+       "w": 564,
+       "h": 114,
+       "bytes": 7471
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 15212,
+   "inTok": 1732,
+   "outTok": 304,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Importance of Cooperation and coordination"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Sustainable Development Goals require collaboration among various departments - Eg → SDG 8",
+         "To tackle crisis situation like Covid Pandemic.",
+         "Gender Sensitisation required in all departments.",
+         "To fulfill the aims of __Panch Pran__ mentioned by PM."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, Cooperation through cooperative & competitive spirit is the need of the hour."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       245,
+       210,
+       425,
+       810
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing collaboration for SDG 8",
+      "labels": [
+       "SDG 8",
+       "ministry of women & child",
+       "Finance ministry",
+       "Commerce ministry"
+      ],
+      "mermaid": "graph TD; A[SDG 8] --> B[ministry of women & child]; A --> C[Finance ministry]; A --> D[Commerce ministry];",
+      "file": {
+       "key": "f/9567063943fd07ebef19.png",
+       "w": 564,
+       "h": 249,
+       "bytes": 16971
+      }
+     }
+    ]
+   }
+  },
+  "15": {
+   "ms": 16089,
+   "inTok": 1751,
+   "outTok": 190,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Emotional Intelligence refers to the ability to understand and manage one's own emotions and the emotions of others."
+       },
+       {
+        "k": "heading",
+        "text": "Importance of EI"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "To assure people during crisis. Eg → PM Modi through Thali Bajao, Deep Jalao during Covid.",
+         "To tackle hostile situations. Eg → Appealing to people to avoid panic during Disaster",
+         "To promote team work. Eg → MS Dhoni as Captain"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 12278,
+   "inTok": 1729,
+   "outTok": 343,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of team India."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "For sustainable development.",
+         "Eg → Understanding the concerns of tribals about a project."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Misuse of EI to manipulate people →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "To secure personal goals.",
+         "Eg → Politicians during elections",
+         "To promote racism, casteism, etc.",
+         "Eg → Hitler in Nazi Germany."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Forward"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "EI as a tool must be used for larger good to realise the aim of public welfare."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       665,
+       145,
+       775,
+       805
+      ],
+      "kind": "flowchart",
+      "caption": "Way forward for using EI",
+      "labels": [
+       "people to be treated as an end in their own",
+       "Integrity must be maintained"
+      ],
+      "mermaid": "graph TD; A[Way Forward] --> B[people to be treated as an end in their own]; A --> C[Integrity must be maintained];",
+      "file": {
+       "key": "f/81ab897909d2fcf10558.png",
+       "w": 619,
+       "h": 159,
+       "bytes": 11775
+      }
+     }
+    ]
+   }
+  },
+  "17": {
+   "ms": 15740,
+   "inTok": 1746,
+   "outTok": 246,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Social Influence__ as an ambivalent concept refers to influencing public to secure personal aims or for larger public goal."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "To achieve larger goal of welfare of nation. (Eg) → Mahatma Gandhi during freedom struggle.",
+         "Act as __Role Model__ for youth. (Eg) → Sreedharan - Metro Man.",
+         "Promote egalitarian society. (Eg) → JP Narayan, RM Lohia,"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       422,
+       185,
+       484,
+       483
+      ],
+      "kind": "diagram",
+      "caption": "Boxed heading for source of good",
+      "labels": [
+       "Source of Good"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f271a87cb80d0b57c235.png",
+       "w": 289,
+       "h": 98,
+       "bytes": 3272
+      }
+     }
+    ]
+   }
+  },
+  "18": {
+   "ms": 15804,
+   "inTok": 1727,
+   "outTok": 287,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "to secure fundamental rights of citizens"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(4). Reduce Gender Inequality",
+         "Eg \\u2192 Hansa Bai Mehta vocal for women empowerment."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Source of Bad \\u2192"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1). Misleading advertisements Eg \\u2192 claiming certain drink as growth promoter for children.",
+         "(2). Celebrities promoting __deep sense of insecurity__ related to bodies in youth."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Source of Evil \\u2192"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Communal forces Eg \\u2192 Muslim league.",
+         "Hitler during Nazi Germany."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Social Influence by Public servants must be used in a responsible manner __by taking interests of all into considerati__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 16824,
+   "inTok": 1737,
+   "outTok": 261,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Public service delivery__ becomes __effective__ when done in a __cooperative manner__ using technology promoting __end-to-end delivery__ of __service__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "People at the __centre__ of __policy making__. Eg → Social Audit under MGNREGA",
+         "People's __participation__ in public programmes. Eg → Swachh Bharat Abhiyaan.",
+         "Role of Gram Sabha in Autonom"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       473,
+       225,
+       527,
+       741
+      ],
+      "kind": "diagram",
+      "caption": "People-Centric Approach",
+      "labels": [
+       "People-Centric Approach"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/fc35c17343a4c8e2c45a.png",
+       "w": 488,
+       "h": 87,
+       "bytes": 4908
+      }
+     }
+    ]
+   }
+  },
+  "20": {
+   "ms": 16927,
+   "inTok": 1720,
+   "outTok": 369,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "- ous areas under 5th & 6th Schedule."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __among departments__ to alleviate poverty → Ministry of women & child, Ministry of Social Justice",
+         "2. __Public-Private Partnership__ → Viability Gap Funding in UDAN scheme.",
+         "3. __People and Public Servant__ → EIA, Social Audit."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       135,
+       245,
+       220,
+       710
+      ],
+      "kind": "diagram",
+      "caption": "Coordination among various stakeholders",
+      "labels": [
+       "Coordination among various stakeholders"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/01b24d5bafe75bcce06a.png",
+       "w": 441,
+       "h": 128,
+       "bytes": 5291
+      }
+     },
+     {
+      "box": [
+       655,
+       150,
+       835,
+       800
+      ],
+      "kind": "flowchart",
+      "caption": "Use of technology for service delivery",
+      "labels": [
+       "Use of Technology",
+       "transparency enhancement",
+       "Jan Soochna Portal",
+       "data based policy",
+       "POSHAN tracker"
+      ],
+      "mermaid": "graph LR\nA[Use of Technology] --> B[transparency enhancement]\nB --> C[Jan Soochna Portal]\nA --> D[data based policy]\nD --> E[POSHAN tracker]",
+      "file": {
+       "key": "f/eb5adba5258b4513df2c.png",
+       "w": 609,
+       "h": 249,
+       "bytes": 16294
+      }
+     }
+    ]
+   }
+  },
+  "21": {
+   "ms": 16690,
+   "inTok": 1730,
+   "outTok": 251,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Kautilya__ through this teachings of statiscraft propounded the ideal of \"Janniti rather than Rajniti\"."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Policy making for __Kalyan of Praja__ (welfare of society).",
+         "Happiness of king lies in happiness of its society.",
+         "__Corruption__ at all levels to be prevented and curbed.",
+         "Strong King to protect people"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       395,
+       225,
+       492,
+       650
+      ],
+      "kind": "diagram",
+      "caption": "Boxed heading for list of teachings",
+      "labels": [
+       "Important teachings of Kautilya"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d860f28470a06fe24f4b.png",
+       "w": 405,
+       "h": 143,
+       "bytes": 7430
+      }
+     }
+    ]
+   }
+  },
+  "22": {
+   "ms": 16393,
+   "inTok": 1720,
+   "outTok": 339,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "from military attacks and economic crisis."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "5. Promoting __communal harmony__ among different cultural groups."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. To secure __socio-economic welfare__ of society enshrined in DPSPs (Art 37-51).",
+         "2. To tackle __corruption__ (Eg → Coal Gate Scam, Sahara Scam, etc.",
+         "3. __Egalitarian society__ by punishing fugitive economic offenders (Eg → Vijaya Mallya, Neerav Modi.",
+         "4. Prevention from outside attacks (Eg → Galwan Clashes in 2021.",
+         "5. To avoid crimes like __mob lynching__, riots, etc. (eg → Godhara riots, 2010."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       272,
+       263,
+       348,
+       633
+      ],
+      "kind": "other",
+      "caption": "Relevance for 21st Century India",
+      "labels": [
+       "Relevance for 21st Century India"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/5d7b2c4651bdedee63ea.png",
+       "w": 355,
+       "h": 116,
+       "bytes": 4434
+      }
+     }
+    ]
+   }
+  },
+  "23": {
+   "ms": 19229,
+   "inTok": 1762,
+   "outTok": 204,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"__Service to Jiva is worship of shiva__\" or (Service of man is the service of God). The above quote emphasises upon actions which are in the interests of all."
+       },
+       {
+        "k": "para",
+        "text": "Difference made to the lives of others through →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Compassion__ : (Eg) → Mother Teresa, Mahatma Gandhi, etc.",
+         "__Being upright & honest__ : (Eg) → Saurabh Kumar, IAS promoted employment in Naxal hotbed."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 17118,
+   "inTok": 1737,
+   "outTok": 235,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) working selflessly Eg -> lal Bahadur Shastri didn't take a single holiday during his tenure as PM.",
+         "(4) __Dedication to public service__ Eg -> Sreedharan even at an older age doing work selentlessly."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Merely living life for securing narrow interests defeat the purpose of life. Eg -> Bofors Scandal, 2G Spectrum, etc."
+       },
+       {
+        "k": "para",
+        "text": "Thus, life lived for serving the society justifies the true meaning of life. This is important to make India [Vishwa Guru] and promoting __peace and prosperity__ in world (Art-51)."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 17175,
+   "inTok": 1737,
+   "outTok": 249,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Measuring every action using the balance of means and goals is important for welfare of humankind."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Actions guided by values of Compassion and probity.",
+         "Eg → Nelson Mandela struggled to fight Apartheid.",
+         "Working for the sake of Karma and not fruits.",
+         "Eg → LD Asora, Additional Commi"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       395,
+       245,
+       495,
+       805
+      ],
+      "kind": "diagram",
+      "caption": "Importance of Spirit as a guide to right actions",
+      "labels": [
+       "Importance of Spirit as a guide to right actions"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/dca55ea754fb81e65d64.png",
+       "w": 527,
+       "h": 147,
+       "bytes": 9951
+      }
+     }
+    ]
+   }
+  },
+  "26": {
+   "ms": 300208,
+   "inTok": 1737,
+   "outTok": 208,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "-ssioner, Mumbai police sacrificed his life to bust smuggling racket."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Maintaing transparency and openness__. Eg → TN Seshan brought various electoral reforms.",
+         "__Serving societal goals__: Eg → Jawahar lal Nehru in Independent India.",
+         "__Public utilization of funds__. Eg → CAG Vinod Arora exposed CWG scam, 2G scam, etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, means must be value-driven to secure the end of prosperous society."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 34345,
+   "inTok": 1737,
+   "outTok": 255,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Justice delivery by ensuring accessibility and affordability is the key to a peaceful society."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Presence of crimes is __inevitable__ in any society. (Eg) → Robbery, rape cases, etc.",
+         "Societal strain (anomic) due to ineffective structural means. (Eg) → Inequality b/w Public and private schools."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       418,
+       228,
+       503,
+       743
+      ],
+      "kind": "diagram",
+      "caption": "A box containing the phrase 'True peace is not absence of tension' with an arrow pointing to the right.",
+      "labels": [
+       "True peace is not absence of tension"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/c97ccf2c41aa0a209e28.png",
+       "w": 487,
+       "h": 128,
+       "bytes": 6952
+      }
+     }
+    ]
+   }
+  },
+  "28": {
+   "ms": 16582,
+   "inTok": 1737,
+   "outTok": 305,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) Crisis like situations \\u2192 Covid Pandemic, Economic crisis, 2008, Communal tensions."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Effective and efficient criminal justice system \\u2192 Sensitive police, Robust judicial infrastructure, Awareness among people",
+         "(2) e-courts mission & legal aid (Art 39A) for justice to all.",
+         "(3) Checks and balance system b/w executive, legislature and judiciary \\u2192 Judicial Review, No confidence motion.",
+         "Thus, peaceful society is possible with effective justice delivery mechanism"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       192,
+       305,
+       305,
+       732
+      ],
+      "kind": "diagram",
+      "caption": "Presence of justice required for peace",
+      "labels": [
+       "Presence of justice required for peace"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/dbfce50ea89d659d0143.png",
+       "w": 406,
+       "h": 164,
+       "bytes": 7618
+      }
+     }
+    ]
+   }
+  },
+  "29": {
+   "ms": 18976,
+   "inTok": 1737,
+   "outTok": 85,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above case study shows the importance"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 7528,
+   "inTok": 1737,
+   "outTok": 198,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of education of values and morals to children as real peace in society is possible only when its children are educated."
+       },
+       {
+        "k": "heading",
+        "text": "(a) __Factors driving children towards committing crimes__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Improper child-care and socialisation__. (Eg) → working parents, orphan children, etc.",
+         "__Bad Company__ in schools or neighbourhood. (Eg) → smoking, drug abuse, etc.",
+         "__Unemployment among parents__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 6356,
+   "inTok": 1737,
+   "outTok": 336,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "leading to frustration and domestic violence at homes."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "4. Education curriculum focussing on rote learning and not inculcating essential values → morality, Compassion, Gender equality.",
+         "5. Poor __enrolment ratio__ of children in schools and __high drop-out rates__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "b) __Two choices are available__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __Punishing children as adults__ →"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       735,
+       198,
+       865,
+       765
+      ],
+      "kind": "flowchart",
+      "caption": "Merits of punishing children as adults",
+      "labels": [
+       "Merits",
+       "1. Immediate effect of deterrence on other children",
+       "2. Crime Rates will go down"
+      ],
+      "mermaid": "graph TD\nMerits --> 1\nMerits --> 2\n1[Immediate effect of deterrence on other children]\n2[Crime Rates will go down]",
+      "file": {
+       "key": "f/ccdbe0268afc154dbd19.png",
+       "w": 534,
+       "h": 186,
+       "bytes": 11877
+      }
+     }
+    ]
+   }
+  },
+  "32": {
+   "ms": 9131,
+   "inTok": 1737,
+   "outTok": 379,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Reforming children at Juvenile reform centres \\u2192"
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       95,
+       223,
+       485,
+       855
+      ],
+      "kind": "mindmap",
+      "caption": "Demerits of juvenile justice",
+      "labels": [
+       "Demerits",
+       "1. children not able to understand the gravity of crime",
+       "2. ruin the productive years of youth as he would be in jail",
+       "3. may lead to more __crimes__ due to ineffective reformation of soul"
+      ],
+      "mermaid": "graph TD\nDemerits --> 1\nDemerits --> 2\nDemerits --> 3",
+      "file": {
+       "key": "f/ae95926c9ebf104024de.png",
+       "w": 593,
+       "h": 520,
+       "bytes": 30580
+      }
+     },
+     {
+      "box": [
+       625,
+       158,
+       885,
+       795
+      ],
+      "kind": "mindmap",
+      "caption": "Merits of juvenile reform centres",
+      "labels": [
+       "Merits",
+       "1. Help in __weeding out__ crime as children are future makers of nation",
+       "2. Chance to get __value-laiden education__",
+       "3. Understanding of gender"
+      ],
+      "mermaid": "graph TD\nMerits --> 1\nMerits --> 2\nMerits --> 3",
+      "file": {
+       "key": "f/538cf90e4d9c3a38b8f8.png",
+       "w": 598,
+       "h": 353,
+       "bytes": 23665
+      }
+     }
+    ]
+   }
+  },
+  "33": {
+   "ms": 7967,
+   "inTok": 1737,
+   "outTok": 347,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "equality and egalitarian society"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Steps to be taken"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Proper classification of heinous and non-heinous crimes under which child to be treated as adult",
+         "effective Rehabilitation and reformation centres.",
+         "education to children (Art. 21A).",
+         "employment to parents (Art. 41)."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       115,
+       185,
+       485,
+       760
+      ],
+      "kind": "flowchart",
+      "caption": "Demerits of current system and steps to be taken",
+      "labels": [
+       "Demerits",
+       "Child might not get reformed due to ineffectiveness of rehabilitation",
+       "Poor deterrence effect",
+       "Justice not given to victim",
+       "Arbitrary",
+       "Steps to be taken"
+      ],
+      "mermaid": "graph TD\nDemerits --> A[Child might not get reformed due to ineffectiveness of rehabilitation]\nDemerits --> B[Poor deterrence effect]\nDemerits --> C[Justice not given to victim]\nDemerits --> D[Arbitrary]",
+      "file": {
+       "key": "f/ec6a9af23517ade78efb.png",
+       "w": 541,
+       "h": 494,
+       "bytes": 32448
+      }
+     }
+    ]
+   }
+  },
+  "34": {
+   "ms": 9604,
+   "inTok": 1781,
+   "outTok": 114,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The situation presents a classic conflict between __fiduciary duty__ to investors and __ethical responsibility__ towards employees. As a CEO, I must balance financial sustainability with human capital preservation."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 12734,
+   "inTok": 1732,
+   "outTok": 269,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above case study shows the __cost-benefit ratio__ of cutting cost of production of companies and welfare of employees."
+       },
+       {
+        "k": "para",
+        "text": "(a) Stakeholders"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       585,
+       288,
+       822,
+       775
+      ],
+      "kind": "diagram",
+      "caption": "A diagram showing the stakeholders of the company",
+      "labels": [
+       "CEO-founder of company",
+       "Investors and shareholders",
+       "employees of company",
+       "society at large"
+      ],
+      "mermaid": "graph LR\n    A[Stakeholders] --> B[CEO-founder of company]\n    A --> C[Investors and shareholders]\n    A --> D[employees of company]\n    A --> E[society at large]",
+      "file": {
+       "key": "f/3522408bb7f2f8343d68.png",
+       "w": 461,
+       "h": 323,
+       "bytes": 18486
+      }
+     }
+    ]
+   }
+  },
+  "36": {
+   "ms": 44381,
+   "inTok": 1732,
+   "outTok": 351,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "ethical Issues involved →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Personal motive of profit as investors emphasis on dounsizing.",
+         "2. __Transparency__ → as employees fired at will → no notice given before firing.",
+         "3. __Social Cohesion__ getting disturbed due to agitation among employees.",
+         "4. __Integrity of CEO-founder__ as ethical dilemma b/w profit and welfare of employees."
+        ]
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "* productivity of company won't be compromised.",
+          "* Opaque procedure to decide who is high performer."
+         ],
+         [
+          "* talented ones won't",
+          "* larger no. of"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       625,
+       115,
+       885,
+       885
+      ],
+      "kind": "table",
+      "caption": "Merits and Demerits of the situation",
+      "labels": [
+       "Merits",
+       "Demerits",
+       "productivity of company won't be compromised.",
+       "talented ones won't",
+       "Opaque procedure to decide who is high performer.",
+       "larger no. of"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/4b0e1b828c03d08ade30.png",
+       "w": 719,
+       "h": 353,
+       "bytes": 27914
+      }
+     }
+    ]
+   }
+  },
+  "37": {
+   "ms": 39966,
+   "inTok": 1732,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "lose jobs",
+          "employees would be fired."
+         ],
+         [
+          "(ii) Merits",
+          "Demerits"
+         ],
+         [
+          "* __Income security__ and __social security__ for employees.",
+          "* __Reduced wages__ and hence, probabi-lity of slipping below poverty line"
+         ],
+         [
+          "* values like public welfare would be held.",
+          "* Issue of seasonal unemployment"
+         ],
+         [
+          "(iii) Merits",
+          "Demerits"
+         ],
+         [
+          "* Profitability of company would increa-se due to dip in cost of production.",
+          "* protests by Trade unions \\u21d3 Conflict and violence"
+         ],
+         [
+          "* Benefits to investors",
+          "* Reputation of Company would take a hit."
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 39297,
+   "inTok": 1732,
+   "outTok": 329,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "",
+          "of workers left with no means of income"
+         ],
+         [
+          "Merits",
+          "Dements"
+         ],
+         [
+          "Social cohesion could be maintained.",
+          "misled of employces by the company"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "C I as CEO-founder of an Ed-Tech Company would take following actions \\u2192"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Improving communication climate of company \\u2192 listening to the views of investors and employees.",
+         "Sharing the concerns of investors with employees.",
+         "Upskilling & re-skilling of employees",
+         "Social security to laid off employees."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       75,
+       165,
+       375,
+       835
+      ],
+      "kind": "table",
+      "caption": "Table showing merits and demerits of downsizing",
+      "labels": [
+       "Merits",
+       "Dements",
+       "Social cohesion could be maintained.",
+       "misled of employces by the company",
+       "of workers left with no means of income"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/c1007d70e90d7c14abf8.png",
+       "w": 628,
+       "h": 404,
+       "bytes": 22535
+      }
+     }
+    ]
+   }
+  },
+  "39": {
+   "ms": 3529,
+   "inTok": 1732,
+   "outTok": 151,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Assuaging the __concerns__ of investors and asking them to think of long-term benefits.",
+         "Increasing cohesion b/w existing and terminated employees by effective communication."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Welfare of all by adhering to ethical Corporate Governance is the need of the hour."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 5832,
+   "inTok": 1769,
+   "outTok": 111,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India firmly adheres to the ideal of \"Vasudeva Kutumbakam\" i.e. the whole world is one family. Also, the Art-51"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 7029,
+   "inTok": 1728,
+   "outTok": 197,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "under DPSPs of the constitution puts responsibility on the State to promote a peaceful world order."
+       },
+       {
+        "k": "para",
+        "text": "The above case study pertains to the ongoing conflict going on in neighbouring state and its consequences like refugee crisis. Eg → Rohingya crisis, etc."
+       },
+       {
+        "k": "para",
+        "text": "@ __Moral issues related to the rights of international refugees__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Left on their own__ → refugees not given space in their own country or outside their country."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 10007,
+   "inTok": 1728,
+   "outTok": 192,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __Treated as sub humans__ by their own country and others.",
+         "(3) Various __international conventions__ have proved ineffective : (Eg) → European countries closing doors to refugees from west Asia.",
+         "(4) __Immigrant-host model__ where refugees treated as responsible for unemployment, crimes, etc. (Eg) → US → Mexicans are discriminated",
+         "(5) Dominant powers make institu-tions like UNHRC, etc. ineffective. (Eg) → no effective rehabilitation of Syrian refugees."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 39943,
+   "inTok": 1728,
+   "outTok": 191,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India has also seen the large influx of refugees since long."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "eg → Bangladeshi refugees in Assam and other NE states",
+         "After partition in 1947, from Pakistan.",
+         "Rohingya refugees from Myanmar",
+         "Tamil Srilankans in wake of Srilankan economic crisis.",
+         "Refugees from Afghanistan & other west Asian regions."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Above instances show the need of accomodation of"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 12171,
+   "inTok": 1728,
+   "outTok": 222,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "refugees along with balancing the interests of natives. Thus, I would make following recommendations as an official of __Ministry of External Affairs__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Adhering to various __international Convention on refugees__ signed by India.",
+         "Making & developing __Rehabilitation centres__ for refugees.",
+         "Assuaging the __concerns__ of natives.",
+         "Preventing the issue from getting __politicised__.",
+         "__Dialogue at International level__ to ensure peace in neighbouring country.",
+         "__Collaborating with other countries__ to accomodate the concerns of refugees"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 20783,
+   "inTok": 1761,
+   "outTok": 573,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(a) Moral issues involved in the case:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Freedom of Speech vs. Inclusivity__: The conflict between the right of the panellist to express their views and the need for an inclusive environment for sexual minorities.",
+         "__Dignity and Respect__: The issue of using correct pronouns and names as a fundamental aspect of gender affirmation and human dignity.",
+         "__Tolerance and Pluralism__: The challenge of maintaining a space for diverse opinions in an academic setting without compromising the safety of marginalized groups.",
+         "__Institutional Responsibility__: The university's duty to balance academic freedom with the protection of students from harassment or exclusionary rhetoric.",
+         "__Social Media Ethics__: The impact of public outrage and media pressure on nuanced academic debates, potentially leading to polarization."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "(b) Steps to resolve the issue:"
+       },
+       {
+        "k": "para",
+        "text": "As the Chairperson of the committee, my approach would be guided by the principles of dialogue, empathy, and institutional integrity:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Facilitating Dialogue__: Organize a closed-door meeting between the panellist and the representatives of the student association to foster mutual understanding.",
+         "__Sensitization Workshop__: Recommend mandatory sensitization workshops for faculty and students on gender identity and the importance of inclusive language.",
+         "__Policy Formulation__: Draft a clear university policy on 'Inclusive Communication' that respects both academic freedom and the dignity of all individuals.",
+         "__Public Statement__: Issue a balanced statement from the university emphasizing its commitment to both free speech and a safe, respectful campus environment."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Arguments in support:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Academic Freedom__: Essential for the pursuit of truth, but it must be exercised with responsibility and awareness of its impact on others.",
+         "__Human Rights__: Gender affirmation is not just a matter of preference but a core component of the right to life with dignity (as upheld in NALSA vs. Union of India).",
+         "__Conflict Resolution__: Dialogue is more effective than public shaming in changing mindsets and building a cohesive community."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 9858,
+   "inTok": 1727,
+   "outTok": 205,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Sexual minorities are the most vulnerable lot in terms of exploitation, deprivation and discrimination that they suffer."
+       },
+       {
+        "k": "para",
+        "text": "The above case study shows the __apathy__ of public towards the issues faced by sexual minorities and hinders their __right of self-determination and self-identity__ (Art 21)."
+       },
+       {
+        "k": "heading",
+        "text": "Moral Issues Involved"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Tolerance__ - Intolerant attitude of panellist towards the identity of sexual minorities"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 42239,
+   "inTok": 1727,
+   "outTok": 197,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Apathy and __lack of empathetic understanding__ of concerns of transgenders.",
+         "Violation of fundamental rights under Art. 14, 15, 21.",
+         "__Stigmatising__ the community and abrogating its right to self-identity",
+         "__lack of awareness__ among people about the identity issues of sexual minorites.",
+         "Ineffective steps by State to provide __social security__ and rights to sexual minorities",
+         "As Chairperson of the Committee __appointed__ by V-C to resolve"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 39768,
+   "inTok": 1727,
+   "outTok": 193,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "the issue, I would take __following steps__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "①. __Asking the panellist to apologise__ and make a public statement to cool down the national heat and sentiments of community.",
+         "②. __Promoting an environment of tolerance in college.__\n↳ arguments by other panellists made widespread.\n→ Dissent by one panelist not taken as offensive by community",
+         "③. __Association__ talks with association to include their concerns in future steps -"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 2560,
+   "inTok": 1727,
+   "outTok": 206,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Arguments for the steps taken__ →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Cooling down__ the heated up atmosphere is of immediate importance.",
+         "__Awareness__ among students and community at large by making widespread the opinion of other panellists.",
+         "__Inclusive approach__ by considering the views of sexual minorities for long-term goals."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, sexual minorities must be given their due rights as provided by SC in Navtej Singh Case by __decriminalising__ Sec 377."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 4408,
+   "inTok": 1766,
+   "outTok": 109,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "World Anti-Doping Agency (WADA) and National Anti-Doping Agency (NADA) has highlighted the rising instances of doping in sports"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 4452,
+   "inTok": 1729,
+   "outTok": 202,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "which has led to subsequent ban of sportsperson and damage to the reputation of the country."
+       },
+       {
+        "k": "para",
+        "text": "The above case study shows the use of doping considered normal by senior Atheletes which is being promoted as a __culture__ by coach himself leading to poor impact on young atheletes like me."
+       },
+       {
+        "k": "para",
+        "text": "Several Options as follows are available to me →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Doing nothing as the coach himself is encouraging →"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 56211,
+   "inTok": 1729,
+   "outTok": 423,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "\\u2742 I would be saved from wrath of coach",
+          "\\u2742 Damage to health of atheletes"
+         ],
+         [
+          "\\u2742 If I start to take doping agents my performance would be enhanced",
+          "\\u2742 Poor Impact on young atheletes"
+         ],
+         [
+          "",
+          "\\u2742 Damage to reputation of India, if exposed."
+         ]
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "(2) Reporting to higher authorities \\u2192"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "\\u2742 Punishment to senior atheletes & coach involved",
+          "\\u2742 Immediate action might not be taken due to __red-tapism__"
+         ],
+         [
+          "\\u2742 Culture of doping would be eliminated",
+          "\\u2742 Higher authorities might also be involved"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       95,
+       115,
+       455,
+       795
+      ],
+      "kind": "table",
+      "caption": "Merits and Demerits of not reporting",
+      "labels": [
+       "Merits",
+       "Demerits"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/7fc6a7e6d5319c6cc480.png",
+       "w": 637,
+       "h": 481,
+       "bytes": 32053
+      }
+     },
+     {
+      "box": [
+       555,
+       95,
+       895,
+       795
+      ],
+      "kind": "table",
+      "caption": "Merits and Demerits of reporting to higher authorities",
+      "labels": [
+       "Merits",
+       "Demerits"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/4d2dfdf058fc35ab2715.png",
+       "w": 655,
+       "h": 455,
+       "bytes": 34209
+      }
+     }
+    ]
+   }
+  },
+  "53": {
+   "ms": 35440,
+   "inTok": 1729,
+   "outTok": 209,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "or reduced from Indian sports.",
+          "I might be thrown out of coaching."
+         ],
+         [
+          "precedent for young aspirants",
+          ""
+         ],
+         [
+          "Indian reputation saved from getting damaged at international arena.",
+          ""
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "I would take second course of action i.e __reporting to higher authority__ due to following reasons →."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "To save Indian sports from this menace.",
+         "To set a precedent for youth.",
+         "To save India's reputation."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 134750,
+   "inTok": 1729,
+   "outTok": 211,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Reasons behind use of doping →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "To make quick gains.",
+         "peer pressure",
+         "Emotional sentiments - bring home a medal or seeing national flag in international forum."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Steps to be taken →"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Awareness among sportsperson regarding __side-effects__.",
+         "Adequate punishment to offenders at the beginning itself.",
+         "Strengthening bodies such as NADA, WADA, etc."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "55": {
+   "ms": 7836,
+   "inTok": 1768,
+   "outTok": 836,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "12",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The given case presents a classic dilemma between __professional integrity__ and __political pressure__. As a District Magistrate, my primary duty is towards the Constitution and the law of the land, not towards any political executive."
+       },
+       {
+        "k": "heading",
+        "text": "(a) Stakeholders and Ethical Issues"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Stakeholders:__",
+         "1. Myself (District Magistrate)",
+         "2. Minister of Mines and Minerals",
+         "3. Junior government employees (potential scapegoats)",
+         "4. The ruling political party",
+         "5. The public/citizens of the district",
+         "6. The institution of the District Administration"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Ethical Issues:__",
+         "1. __Integrity vs. Expediency:__ Upholding truth vs. succumbing to political pressure.",
+         "2. __Justice vs. Injustice:__ Protecting innocent junior employees vs. making them scapegoats.",
+         "3. __Accountability:__ Ensuring the Minister is held accountable for illegal mining.",
+         "4. __Conflict of Interest:__ The Minister's personal gain vs. public interest.",
+         "5. __Rule of Law:__ Maintaining the sanctity of the legal process."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "(b) Options and Course of Action"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Option 1: Comply with the Minister's directive.__",
+         "Pros: Career safety, avoiding immediate political confrontation.",
+         "Cons: Unethical, injustice to juniors, violation of oath of office, complicity in corruption.",
+         "__Option 2: Resign from the post.__",
+         "Pros: Personal moral satisfaction.",
+         "Cons: Cowardice, leaves the district in the hands of corrupt elements, does not solve the problem.",
+         "__Option 3: Conduct a fair, impartial, and evidence-based enquiry.__",
+         "Pros: Upholds the rule of law, protects innocent juniors, ensures accountability, maintains institutional integrity.",
+         "Cons: High risk of transfer, harassment, or career derailment."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Course of Action:__ I will choose Option 3. My steps will be:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __Document everything:__ Maintain a detailed record of the Minister's instructions and the enquiry findings.",
+         "2. __Complete the enquiry:__ Ensure the report is based on solid evidence, including the Minister's involvement.",
+         "3. __Follow due process:__ Submit the report to the appropriate higher authorities (e.g., Chief Secretary, Lokayukta) rather than just the Minister.",
+         "4. __Protect juniors:__ Ensure no disciplinary action is taken against innocent employees based on false charges.",
+         "5. __Transparency:__ If the situation demands, I will seek legal counsel or approach the judiciary to ensure the investigation is not compromised."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "As a civil servant, my loyalty is to the __Constitution__. While political pressure is a reality, the long-term credibility of the administration depends on its ability to remain __impartial__ and __fearless__."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "56": {
+   "ms": 31524,
+   "inTok": 1729,
+   "outTok": 295,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Illegal mining has become a prominent issue with involvement of state politicians. Eg → Recent case of murder of DSP in Nuh district of Haryana due to confronting mafia at sites."
+       },
+       {
+        "k": "para",
+        "text": "The above case study shows the collusion of politicians in illegal mining."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       595,
+       100,
+       855,
+       730
+      ],
+      "kind": "flowchart",
+      "caption": "Stakeholders involved in the illegal mining issue",
+      "labels": [
+       "Stakeholders Involved",
+       "State Minister",
+       "Illegal mafias",
+       "Me as DM",
+       "People at large",
+       "junior govt. employees"
+      ],
+      "mermaid": "graph TD\n  A[Stakeholders Involved] --> B[State Minister]\n  A --> C[Illegal mafias]\n  A --> D[Me as DM]\n  A --> E[People at large]\n  A --> F[junior govt. employees]",
+      "file": {
+       "key": "f/6f54bcd0accf13375883.png",
+       "w": 591,
+       "h": 353,
+       "bytes": 23860
+      }
+     }
+    ]
+   }
+  },
+  "57": {
+   "ms": 6208,
+   "inTok": 1729,
+   "outTok": 210,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Ethical Issues involved in this case are__ \\u2192"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Corruption__ \\u2192 State minister involved in illegal mining.",
+         "__lack of transparency__ as voters misled during elections.",
+         "__lack of integrity__ among politicians as idea is to make junior govt. employees as scapegoats.",
+         "__Ethical dilemma__ \\u2192 career progression / public welfare.",
+         "__Objectivity__ \\u2192 taking illegal mining & offenders as such or hiding them for personal gains."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "58": {
+   "ms": 103065,
+   "inTok": 1729,
+   "outTok": 344,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__b) Options available to me are as follows →__"
+       },
+       {
+        "k": "para",
+        "text": "1. __Acting as per directives of Minister → showing govt employees as offenders.__"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "My personal career related goals are secured",
+          "Innocents are punished"
+         ],
+         [
+          "Minister's election motives are secured.",
+          "Corruption not tackled."
+         ],
+         [
+          "",
+          "voters misled"
+         ],
+         [
+          "",
+          "Offenders go scot-free"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "2. __Continuing with fair investigation and punishing true offenders →__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       305,
+       115,
+       715,
+       775
+      ],
+      "kind": "table",
+      "caption": "Table comparing merits and demerits of acting as per Minister's directives",
+      "labels": [
+       "Merits",
+       "Demerits",
+       "My personal career related goals are secured",
+       "Minister's election motives are secured.",
+       "Innocents are punished",
+       "Corruption not tackled.",
+       "voters misled",
+       "Offenders go scot-free"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d01fa9c9b34175697219.png",
+       "w": 619,
+       "h": 546,
+       "bytes": 37466
+      }
+     }
+    ]
+   }
+  },
+  "59": {
+   "ms": 28698,
+   "inTok": 1729,
+   "outTok": 334,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "Menance of illegal mining can be curbed",
+          "My career goals in danger"
+         ],
+         [
+          "A precedent would be set",
+          "My life in danger as cases of murders of DMs on rise"
+         ],
+         [
+          "Interests of voters and public at large would be safeguarded",
+          ""
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__I as DM of the district would continue with fair enquiry and bring justice to the book.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Continuing with fair enquiry and investigation."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       37,
+       60,
+       525,
+       785
+      ],
+      "kind": "table",
+      "caption": "A table comparing the merits and demerits of the situation.",
+      "labels": [
+       "Merits",
+       "Demerits",
+       "Menance of illegal mining can be curbed",
+       "A precedent would be set",
+       "Interests of voters and public at large would be safeguarded",
+       "My career goals in danger",
+       "My life in danger as cases of murders of DMs on rise"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/3cb12a5746e50f7126ea.png",
+       "w": 678,
+       "h": 645,
+       "bytes": 50411
+      }
+     }
+    ]
+   }
+  }
+ }
+}

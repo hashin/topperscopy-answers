@@ -1,0 +1,2278 @@
+{
+ "cid": "1dg5w0z54l",
+ "url": "https://forumias.com/blog/wp-content/uploads/2026/03/ANUPRIYA-RAIUPSC-IAS-2025-Toppers-AIR-258-Sample-MGP-Copy-1.pdf",
+ "topper": "Anupriya Rai",
+ "air": 258,
+ "year": 2025,
+ "paper": "GS3",
+ "source": "ForumIAS",
+ "model": "gemini-3.1-flash-lite",
+ "pages": 52,
+ "unreadPages": [],
+ "answers": [
+  {
+   "i": 0,
+   "q": "Q.1) Open Network for Digital Commerce (ONDC) seeks to democratize the nation's online market by catalysing a shift from a platform centric to an open model of e-commerce. Enumerate the issues in platform centric e-commerce model and discuss the significance of ONDC.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 3,
+   "pages": [
+    3,
+    4
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The Open Network for Digital Commerce is set to be launched by __Ministry of Commerce__. It seeks to provide a __level-playing field__ to all the traders by helping them compete with __online platforms__.",
+     "p": 3
+    },
+    {
+     "k": "heading",
+     "text": "__Issues associated with platform centric e-commerce model__ :",
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Monopolize the market__ by their sheer __large size and economic strength__.",
+      "__Flash sale sales__ during festive seasons __brings down the market prices of commodities__."
+     ],
+     "p": 3
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) Give __special preference__ to __few traders__ over others",
+      "(4) Engage in __price manipulation__ by showing higher prices for __cheap goods__ that are cheap in reality"
+     ],
+     "p": 4
+    },
+    {
+     "k": "heading",
+     "text": "__Significance of ONDC__",
+     "p": 4
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) Give __retail traders__ a platform to sell their goods online.",
+      "(2) Ensure __level-playing field__ for all players, including small traders, hitherto losing to e-commerce companies.",
+      "(3) __Government regulation__ will ensure that __no malpractices__ in trade takes place."
+     ],
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "Thus, __ONDC__ is a __step towards inclusive growth__ which gives equal opportunities to all,",
+     "p": 4
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 149,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Ministry of Commerce",
+    "level-playing field",
+    "online platforms",
+    "Issues associated with platform centric e-commerce model",
+    "Monopolize the market",
+    "large size and economic strength",
+    "Flash sale sales",
+    "brings down the market prices of commodities",
+    "special preference",
+    "few traders",
+    "price manipulation",
+    "cheap goods",
+    "Significance of ONDC",
+    "retail traders",
+    "level-playing field",
+    "Government regulation",
+    "no malpractices",
+    "ONDC",
+    "step towards inclusive growth"
+   ]
+  },
+  {
+   "i": 1,
+   "q": "Q.2) Highlighting the existing bottlenecks in infrastructure development in the country, examine the role of PM Gati Shakti-National Master Plan for Multi-Modal Connectivity to overcome these challenges.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 5,
+   "pages": [
+    5,
+    6
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Prime Minister launched $ 100 trillion National Master Plan for Multi-Modal connectivity - PM Gati Shakti to correct existing bottlenecks in infrastructure development",
+     "p": 5
+    },
+    {
+     "k": "heading",
+     "text": "Existing bottlenecks",
+     "p": 5
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 5
+    },
+    {
+     "k": "heading",
+     "text": "Gati shakti can overcome these challenges",
+     "p": 6
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "By bringing 16 ministries engaged in infrastructure development in a single __platform__ [having coordination] Eg - Ministry of Shipping, Ports; MoRTH",
+      "Increasing __transparency__ by launching online portal- Gati shakti portal to track progress.",
+      "Subsuming existing plan such as __National Infrastructure pipeline__",
+      "Laying out a __plan of action for next 4 years__\n↳ 200 airports\n↳ extention of gas pipeline by __17,000 km__"
+     ],
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": ".... Thus, __Gati shakti__ has a potential to revive __India's growth__ by launching __Industrial Corridors__, __defence corridor__, __road__.",
+     "p": 6
+    }
+   ],
+   "figs": [
+    {
+     "page": 5,
+     "kind": "flowchart",
+     "caption": "Flowchart showing existing bottlenecks in infrastructure development",
+     "labels": [
+      "Duplication of efforts",
+      "lack of coordination between different ministries",
+      "Existing bottlenecks",
+      "High cost incurred due to poor coordination",
+      "Poor logistics",
+      "World Bank- logistics cost in India - 13-14% of GDP",
+      "load development under National highway + Bharatmala + Sagarmala",
+      "Digging road to lay underground pipeline, then laying the road again"
+     ],
+     "mermaid": "graph TD\n    A[Existing bottlenecks] --> B[Duplication of efforts]\n    A --> C[lack of coordination between different ministries]\n    A --> D[High cost incurred due to poor coordination]\n    A --> E[Poor logistics]\n    B --> F[load development under National highway + Bharatmala + Sagarmala]\n    E --> G[World Bank- logistics cost in India - 13-14% of GDP]\n    D --> H[Digging road to lay underground pipeline, then laying the road again]",
+     "file": "f/aca5f6eb6b69ce28b4a3.png",
+     "box": [
+      475,
+      45,
+      815,
+      845
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "2",
+   "intro": true,
+   "conclusion": true,
+   "words": 107,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "platform",
+    "transparency",
+    "National Infrastructure pipeline",
+    "plan of action for next 4 years",
+    "17,000 km",
+    "Gati shakti",
+    "India's growth",
+    "Industrial Corridors",
+    "defence corridor",
+    "road"
+   ]
+  },
+  {
+   "i": 2,
+   "q": "Q.3) Often cited as responsible for many of the agriculture's maladies, Minimum Support Price (MSP) policy can also provide their remedies. Analyze the statement with special reference to issues related to mono-cropping and climate change.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 7,
+   "pages": [
+    7,
+    8
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Minimum support price refers to the price that government offers when price of an agricultural commodity falls below a certain level.",
+     "p": 7
+    },
+    {
+     "k": "heading",
+     "text": "MSP related Issues",
+     "p": 7
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Promotes mono-cropping__: __rice__, __wheat__ which are procured by government have led farmers to ignore other crops and grow them.",
+      "__Accelerating climate change__",
+      "↳ paddy cultivation - a major source of methane, a greenhouse gas",
+      "↳ shift from __millets__ to __rice-wheat system__"
+     ],
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "is making crops vulnerable to climate change led __crop failures__.",
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) leading to chain of negative effect.",
+      "↳ Rice cultivation - 1 kg of rice require 3000-5000 litre of water for production → groundwater depletion."
+     ],
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(4) __Distort market__ for agriculture goods."
+     ],
+     "p": 8
+    },
+    {
+     "k": "heading",
+     "text": "MSP itself provides solution",
+     "p": 8
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) Expanding MSP coverage to other crops (Ashok Dalwai committee)",
+      "(2) Giving __MSP for millets__ will promote growing of __climate-resilient crop__.",
+      "(3) Other ways to → promote investment in agriculture\ndeal with the → organize farmers into FPOs\nissue"
+     ],
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "Only an organized, well-thought out strategy can help in achieve vision of doubling farmers income.",
+     "p": 8
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "3",
+   "intro": true,
+   "conclusion": true,
+   "words": 161,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Promotes mono-cropping",
+    "rice",
+    "wheat",
+    "Accelerating climate change",
+    "millets",
+    "rice-wheat system",
+    "crop failures",
+    "Distort market",
+    "MSP for millets",
+    "climate-resilient crop"
+   ]
+  },
+  {
+   "i": 3,
+   "q": "Q.4) Explain the critical role of the fisheries sector for development of coastal areas. Describing the major outcomes of the 12th ministerial of WTO, discuss India's concerns related to the impact of these outcomes on fisheries sector in the country.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 9,
+   "pages": [
+    9,
+    10
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__India is the 3rd largest producer of fishes and second largest aquaculture country, as per Economic Survey 2021.__",
+     "p": 9
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 9
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) Provides __employment__ to people, especially as agriculture in coastal area is not well developed due to __saline ingression in soil__ ,",
+      "(2) __11% of agriculture exports__ from India are __marine fisheries__ , thus boosting income.",
+      "(3) Processing and packaging of fishes employs many people.",
+      "(4) Development of __fishing harbours__ (Budget 2021)"
+     ],
+     "p": 9
+    },
+    {
+     "k": "para",
+     "text": "in kochi, __Vishakhapatnam__ will lead to accelerate economic development.",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "The major outcome of __12th WTO ministerial__ were to ensure __proper sanitary measures in fish exports__. India expressed its concerns as India is often charged of __use of formalin__ in __fisheries sector__. In addition, the __unorganized nature of fisheries sector__ in India makes it difficult to __adhere to the strict norms__.",
+     "p": 10
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "India, with its recent __effort to launch a policy for Blue economy__ is set to reap advantage of its __\"Ocean potential\"__.",
+     "p": 10
+    }
+   ],
+   "figs": [
+    {
+     "page": 9,
+     "kind": "other",
+     "caption": "Critical role of fisheries sector for development of coastal areas",
+     "labels": [
+      "Critical role of fisheries sector for development of coastal areas"
+     ],
+     "mermaid": null,
+     "file": "f/6bdf69d81812ea9ab978.png",
+     "box": [
+      405,
+      82,
+      507,
+      765
+     ]
+    },
+    {
+     "page": 10,
+     "kind": "flowchart",
+     "caption": "Steps taken by India to develop fisheries sector",
+     "labels": [
+      "Steps taken by India to develop fisheries sector",
+      "PM Matsya Sampada Yojana",
+      "Support of Kisan Credit Carde to fishermen"
+     ],
+     "mermaid": "graph TD\n  A[Steps taken by India to develop fisheries sector] --> B[PM Matsya Sampada Yojana]\n  A --> C[Support of Kisan Credit Carde to fishermen]",
+     "file": "f/aafec8d5618954af165b.png",
+     "box": [
+      652,
+      217,
+      781,
+      845
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "4",
+   "intro": true,
+   "conclusion": true,
+   "words": 149,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "India is the 3rd largest producer of fishes and second largest aquaculture country, as per Economic Survey 2021.",
+    "employment",
+    "saline ingression in soil",
+    "11% of agriculture exports",
+    "marine fisheries",
+    "fishing harbours",
+    "Vishakhapatnam",
+    "12th WTO ministerial",
+    "proper sanitary measures in fish exports",
+    "use of formalin",
+    "fisheries sector",
+    "unorganized nature of fisheries sector",
+    "adhere to the strict norms",
+    "effort to launch a policy for Blue economy",
+    "\"Ocean potential\""
+   ]
+  },
+  {
+   "i": 4,
+   "q": "Q.5) What are the advantages of liquid nano urea over conventional fertilizers? Also bring out other applications of nanotechnology in the agriculture sector.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 11,
+   "pages": [
+    11,
+    12
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The __Economic Survey 2022__ called for promotion of __use of nano urea__ in agriculture over conventional fertilizers to correct the existing __overuse of fertilizer (8:3:1 for N:P:K against recommended 4:2:1)__.",
+     "p": 11
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 11
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Precise application on crops__\n↳ reduce overflow → resulting water pollution → eutrophication, groundwater contamination.",
+      "__Slow release of urea throughout crop cycle__ to ensure __uniform supply of urea__ throughout.",
+      "__Better Cost saving__"
+     ],
+     "p": 11
+    },
+    {
+     "k": "heading",
+     "text": "Application of nanotechnology in agriculture sector",
+     "p": 12
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Nano irrigation__ : to enable __precision irrigation__ to __roots__ of plants.",
+      "(2) __Nano packaging__ : to provide __anti-microbial__ protection to perishable crops.",
+      "(3) __Nano-urea__ for precise application of fertilizers"
+     ],
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "thus, government under __National Nanotechnology Mission__ must promote research on nano-technology __applications in agriculture__.",
+     "p": 12
+    }
+   ],
+   "figs": [
+    {
+     "page": 11,
+     "kind": "other",
+     "caption": "Boxed heading for advantages of liquid nano urea",
+     "labels": [
+      "Advantage of liquid nano urea over conventional fertilizer"
+     ],
+     "mermaid": null,
+     "file": "f/d591b78ef306f5a94491.png",
+     "box": [
+      450,
+      118,
+      547,
+      742
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "5",
+   "intro": true,
+   "conclusion": true,
+   "words": 116,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Economic Survey 2022",
+    "use of nano urea",
+    "overuse of fertilizer (8:3:1 for N:P:K against recommended 4:2:1)",
+    "Precise application on crops",
+    "Slow release of urea throughout crop cycle",
+    "uniform supply of urea",
+    "Better Cost saving",
+    "Nano irrigation",
+    "precision irrigation",
+    "roots",
+    "Nano packaging",
+    "anti-microbial",
+    "Nano-urea",
+    "National Nanotechnology Mission",
+    "applications in agriculture"
+   ]
+  },
+  {
+   "i": 5,
+   "q": "Q.6) Discuss the reasons for rising anti-microbial resistance (AMR) in India and the efforts to control it. Can traditional medicine help in controlling AMR in the country?",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 13,
+   "pages": [
+    13,
+    14
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Anti-microbial resistance__ refers to __decreasing potential or inability of__",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "Anti-microbial resistance refers to the resistance developed by certain __bacterial strains__ and other microorganism against the treatments that have been conventionally used to treat disease caused by them. [Eg]- __Drug-resistant TB__",
+     "p": 13
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 13
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "Traditional medicine can help in controlling AMR",
+     "p": 14
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Have little __sideeffects__.",
+      "Do not cause __Other diseases__ due to carcinogenicity or other reasons.",
+      "__Targetted__ on __specific__ disease, such as __Ashvagandha__ to relieve mental stress"
+     ],
+     "p": 14
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "Thus, a small step in controlling AMR, can save millions of lives.",
+     "p": 14
+    }
+   ],
+   "figs": [
+    {
+     "page": 13,
+     "kind": "flowchart",
+     "caption": "Reasons for AMR",
+     "labels": [
+      "Reasons for AMR",
+      "Increase use of antibiotics in livestock, poultry to increase productivity",
+      "taking medicines without due medical advise/prescription",
+      "Use of antibiotics in agriculture production"
+     ],
+     "mermaid": "graph TD\n  A[Reasons for AMR] --> B[Increase use of antibiotics in livestock, poultry to increase productivity]\n  A --> C[taking medicines without due medical advise/prescription]\n  A --> D[Use of antibiotics in agriculture production]",
+     "file": "f/e3a37d82c28233deb459.png",
+     "box": [
+      650,
+      275,
+      850,
+      775
+     ]
+    },
+    {
+     "page": 14,
+     "kind": "flowchart",
+     "caption": "India's efforts to control AMR",
+     "labels": [
+      "India's efforts to control AMR",
+      "Red line campaign on medicine",
+      "Ban on use of oxytocin in livestock sector",
+      "Increasing awareness",
+      "GLASS"
+     ],
+     "mermaid": "graph TD; A[India's efforts to control AMR] --> B[Red line campaign on medicine]; A --> C[Ban on use of oxytocin in livestock sector]; A --> D[Increasing awareness]; A --> E[GLASS];",
+     "file": "f/d5cfa8af2f7cb6536b25.png",
+     "box": [
+      115,
+      215,
+      415,
+      775
+     ]
+    },
+    {
+     "page": 14,
+     "kind": "flowchart",
+     "caption": "Other measures needed",
+     "labels": [
+      "Others measures needed",
+      "curbing use of antibiotics in agriculture & livestock sector",
+      "Increasing awareness on AMR"
+     ],
+     "mermaid": "graph TD; A[Others measures needed] --> B[curbing use of antibiotics in agriculture & livestock sector]; A --> C[Increasing awareness on AMR];",
+     "file": "f/018610dc798f6d972bf0.png",
+     "box": [
+      650,
+      235,
+      815,
+      795
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "6",
+   "intro": true,
+   "conclusion": true,
+   "words": 87,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Anti-microbial resistance",
+    "decreasing potential or inability of",
+    "bacterial strains",
+    "Drug-resistant TB",
+    "sideeffects",
+    "Other diseases",
+    "Targetted",
+    "specific",
+    "Ashvagandha"
+   ]
+  },
+  {
+   "i": 6,
+   "q": "Q.7) Critically evaluate the various government initiatives to promote renewable energy in the country. How far can the Energy Conservation (Amendment) Bill, 2022 contribute towards the objective of decarbonizing the economy?",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 15,
+   "pages": [
+    15,
+    16
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "India under its __revised Nationally Determined Contributions__ seek to achieve __50% of its total energy requirement from renewable or non-fossil sources of energy.__",
+     "p": 15
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 15
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Program",
+       "Positives",
+       "Negatives"
+      ],
+      [
+       "(1) National solar Mission",
+       "→Raised solar energy production.\n→ __solar parks in Kutch__",
+       "→ Yet to achieve the __upgraded target__"
+      ],
+      [
+       "(2) National wind Energy policy",
+       "→ set up wind mills in Jaisalmer (Rajasthan), Tamil Nadu",
+       "→ Yet...poor maintenance of wind mills."
+      ]
+     ],
+     "p": 15
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "(3) PM Kusum",
+       "→ provided solar pumps to many",
+       "→ progress remains suboptimal"
+      ]
+     ],
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "Energy conservation (Amendment) Bill 2022 contribute towards objective of decarbonizing the economy",
+     "p": 16
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) Promote __carbon credit market__",
+      "(2) Promotion of __renewable energy__",
+      "(3) Increase __energy efficiency__"
+     ],
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "However, energy conservation bill needs to be supplemented with increasing __semiconductor__, __solar panel domestic manufacturing__; usage of incentivising usage of renewaltes to unleash the true potential of renewable energy growth.",
+     "p": 16
+    }
+   ],
+   "figs": [
+    {
+     "page": 15,
+     "kind": "table",
+     "caption": "Table showing various government initiatives to promote renewable energy",
+     "labels": [
+      "Various government initiatives to promote renewable energy"
+     ],
+     "mermaid": null,
+     "file": "f/0970417a518d98cc94d5.png",
+     "box": [
+      445,
+      107,
+      550,
+      800
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "7",
+   "intro": true,
+   "conclusion": true,
+   "words": 132,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "revised Nationally Determined Contributions",
+    "50% of its total energy requirement from renewable or non-fossil sources of energy.",
+    "solar parks in Kutch",
+    "upgraded target",
+    "carbon credit market",
+    "renewable energy",
+    "energy efficiency",
+    "semiconductor",
+    "solar panel domestic manufacturing"
+   ]
+  },
+  {
+   "i": 7,
+   "q": "Q.8) Frequent sea incursions and accelerated coastal erosion pose a grave threat to our environment. Analyzing their impacts, propose some corrective measures.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 17,
+   "pages": [
+    17,
+    18
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Ministry of Earth Science__ recent report brought out that __coastal erosion__ is taking place at the rate of __28%__ annually. This is supplemented by frequent sea incursions",
+     "p": 17
+    },
+    {
+     "k": "heading",
+     "text": "Impact of these",
+     "p": 17
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Reducing fertility of soil : due to saline water ingression.",
+      "Damage to coastal ecosystem: __beaches__, __sand dunes__, erode",
+      "__Pollution of groundwater__ due to __salinity__",
+      "Damage to __mangroves__, __corals__"
+     ],
+     "p": 17
+    },
+    {
+     "k": "heading",
+     "text": "Corrective measures",
+     "p": 17
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Promoting blue-green infrastructure__ (Mihir shah-Committee) - __mangroves__, sea grasses",
+      "(2) __Ensuring sustainable island development__ and regular inspection of beaches.",
+      "(3) __Implementation of Coastal Regulatory zone rules__",
+      "(4) __Desalination plant waste__ should be disposed properly."
+     ],
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "A __collaborative approach based on participation of local communities__ can help ensure protection of the __coastal ecosystem__.",
+     "p": 18
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "8",
+   "intro": true,
+   "conclusion": true,
+   "words": 112,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Ministry of Earth Science",
+    "coastal erosion",
+    "28%",
+    "beaches",
+    "sand dunes",
+    "Pollution of groundwater",
+    "salinity",
+    "mangroves",
+    "corals",
+    "Promoting blue-green infrastructure",
+    "mangroves",
+    "Ensuring sustainable island development",
+    "Implementation of Coastal Regulatory zone rules",
+    "Desalination plant waste",
+    "collaborative approach based on participation of local communities",
+    "coastal ecosystem"
+   ]
+  },
+  {
+   "i": 8,
+   "q": "Q.9) Emerging internal security threats of the 21st century call for a modern, efficient and responsive police force. In this perspective, present a case for well-rounded police reforms.",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 19,
+   "pages": [
+    19,
+    20
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The increasing internal security threats emerging from cases of mob-lynching, riots (Delhi riots), hate speeches (Haridwar Dharma sansad), overground workers (Kashmiri Pandit killings) demand a modan, efficient police force.",
+     "p": 19
+    },
+    {
+     "k": "heading",
+     "text": "Need for police reforms",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Poor police to population ratio.",
+      "Outdated technology, arms, used by police",
+      "Emergence of new threats- __cybercrimes__, harassment"
+     ],
+     "p": 19
+    },
+    {
+     "k": "heading",
+     "text": "Police reforms",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Malimath commission recommended modernization__"
+     ],
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "of __police__ using new technology such as DNA, fingerprinting technologies.",
+      "(2) Increasing recruitment of __police personnel__",
+      "(3) __Digital training__ to tackle __cyberfrauds__.",
+      "(4) __Sensitivity training__ to deal with women and children related crimes."
+     ],
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "(5) A __strong police force__ can ensure a __strong country__ equipped to deal with challenges of __internal security__.",
+     "p": 20
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "9",
+   "intro": true,
+   "conclusion": true,
+   "words": 109,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "cybercrimes",
+    "Malimath commission recommended modernization",
+    "police",
+    "police personnel",
+    "Digital training",
+    "cyberfrauds",
+    "Sensitivity training",
+    "strong police force",
+    "strong country",
+    "internal security"
+   ]
+  },
+  {
+   "i": 9,
+   "q": "Q.10) Money laundering undermines the integrity of the financial system and threatens national security. Elaborate. How effective has Prevention of Money Laundering Act, 2002 (PMLA) been in checking the problem of money laundering in the country?",
+   "marks": 10,
+   "limit": 150,
+   "startPage": 21,
+   "pages": [
+    21,
+    22
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The Prevention of Money laundering Act 2002 defined money laundering as __activities involving effort to translate proceeds from illegal activities into rightful money.__",
+     "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "It undermines the __integrity of financial system__",
+      "↳ by __defrauding the system__",
+      "↳ causing loss to banking system",
+      "↳ __Eg__ - Nirav Modi case."
+     ],
+     "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Threatens national security__",
+      "↳ Money laundering is directly linked to organized crime such as __drug trafficking__",
+      "↳ human trafficking",
+      "↳ illegal arms trade."
+     ],
+     "p": 21
+    },
+    {
+     "k": "heading",
+     "text": "__Effectiveness of PMLA Act 2002__",
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "Though PMLA Act has __curbed diversion of money & money laundering__, it has __not been very effective__ as:-",
+     "p": 22
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__low conviction rate__",
+      "__Scams continued even after its implementation - eg scam, Coal gate scam__"
+     ],
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "The __recent amendment that made PMLA Act stronger__, making __bail in PMLA cases difficult__ has been upheld by supreme court. It can help in __curbing money laundering__.",
+     "p": 22
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "10",
+   "intro": true,
+   "conclusion": true,
+   "words": 126,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "activities involving effort to translate proceeds from illegal activities into rightful money.",
+    "integrity of financial system",
+    "defrauding the system",
+    "Eg",
+    "Threatens national security",
+    "drug trafficking",
+    "Effectiveness of PMLA Act 2002",
+    "curbed diversion of money & money laundering",
+    "not been very effective",
+    "low conviction rate",
+    "Scams continued even after its implementation - eg scam, Coal gate scam",
+    "recent amendment that made PMLA Act stronger",
+    "bail in PMLA cases difficult",
+    "curbing money laundering"
+   ]
+  },
+  {
+   "i": 10,
+   "q": "Q.1) In the five years since its launch to create 'One Nation, One Tax, One Market', Goods and Services Tax (GST) has been a cause of celebration as well as a source of worry for the stakeholders. In light of this statement, assess the performance of GST.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 23,
+   "pages": [
+    23,
+    24,
+    25
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The Goods and Services Act was enacted in 2017 under 101st Constitutional Amendment. It provided for a single tax regime for the country marked by a __value-added destination-based tax__.",
+     "p": 23
+    },
+    {
+     "k": "heading",
+     "text": "Performance of GST",
+     "p": 23
+    },
+    {
+     "k": "heading",
+     "text": "Cause of celebration",
+     "p": 23
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Expanded the tax net : from initial __64 lakh firms__ to __1.3 crore firms__ paying GST",
+      "Removed __multitude of taxes__ and reduced them to mere __4 tax slabs__ of 5, 12, 18, 28"
+     ],
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "pucent.",
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) __Increase the efficiency of logistics__ by way of __e-way bills__, doing away with border check-post.",
+      "(4) __Increased transparency in taxation__ by launching Gst portal Network",
+      "(5) __Increased government revenue mobilization__ [eg]. from 0.98 lakh crore of india GST collection in 2017 to highest ever __1.64 lakh crore in April 2022__"
+     ],
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "However Gst also sometimes becomes a __source of worry for stakeholder__ :-",
+     "p": 24
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __High GST rates on essential items__ such as biscuits charged at 18%, increases __inflation__",
+      "(2) __Glitches in GST-Network__ __causes__"
+     ],
+     "p": 24
+    },
+    {
+     "k": "heading",
+     "text": "__Inconvenience__",
+     "p": 25
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) Difficulty in __claiming input tax credit__",
+      "(4) __Gst related frauds__ with use of __fake bills__ have caused lose of revenue-",
+      "(5) Items like __electricity__, __petrol__, __alcohol__ remain outside the __ambit of gst__."
+     ],
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "A tax reform as wide as GST is bound to __face certain hurdles__. However a __collaborative effort__ of all stakeholders, __cooperative federalism__ in GST council can overcome such hurdles smoothly.",
+     "p": 25
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 222,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "value-added destination-based tax",
+    "64 lakh firms",
+    "1.3 crore firms",
+    "multitude of taxes",
+    "4 tax slabs",
+    "Increase the efficiency of logistics",
+    "e-way bills",
+    "Increased transparency in taxation",
+    "Increased government revenue mobilization",
+    "1.64 lakh crore in April 2022",
+    "source of worry for stakeholder",
+    "High GST rates on essential items",
+    "inflation",
+    "Glitches in GST-Network",
+    "causes",
+    "Inconvenience",
+    "claiming input tax credit",
+    "Gst related frauds",
+    "fake bills",
+    "electricity",
+    "petrol",
+    "alcohol",
+    "ambit of gst",
+    "face certain hurdles",
+    "collaborative effort",
+    "cooperative federalism"
+   ]
+  },
+  {
+   "i": 11,
+   "q": "Q.12) Discussing the reasons for high Non-Performing Assets (NPAs) in Indian banking sector, critically examine the utility of Insolvency and Bankruptcy Code (IBC) and National Asset Reconstruction Company Ltd (NARCL) for reducing financial stress on banks.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 26,
+   "pages": [
+    26,
+    27,
+    28
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The IBC completed 5 years of its launch. Additionally, in Budget 2021, the government announced setting up a National Asset Reconstruction company Ltd to deal with __stressed companies__. All these efforts are meant to release companies and banks from distress.",
+     "p": 26
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 26
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) Unchecked lending by banks post 2008 financial crisis to boost liquidity (.Economic Survey 2021)",
+      "(2) Priority sector lendings to __MSMEs__, low-profit, low-productivity sectors such as education"
+     ],
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "turn into NPAs.",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Farm loan waivers.",
+      "(3) Bank __frauds__. [eg]- Mehul choksi fraud.",
+      "↳ Yes Bank fraud.",
+      "(5) __Poor audit mechanism in banks__"
+     ],
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "__Utility of IBC and NARCL in reducing financial stress on banks__",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Increase asset recovery for distressed companies__, which help in __repaying banks__....",
+      "(2) Enable __easy exit__ for companies, thereby preventing the __phenomena of evergreening of loans for distressed companies__.",
+      "(3) __NARCL__ remove __distress loans__ from the __books of bank__, thus,"
+     ],
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "__clearing of bank's balance sheets__.",
+     "p": 28
+    },
+    {
+     "k": "para",
+     "text": "However, __IBC and NARCL__ have not been able to provide complete relief to banking sector due to:-",
+     "p": 28
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Delays__ in the process. [Eg] - 2.5 years on average in IBC against 180 days limit",
+      "__Huge haircut__ leads to loss of value of asset.",
+      "__Structural problems__ such as lax auditing is not corrected."
+     ],
+     "p": 28
+    },
+    {
+     "k": "para",
+     "text": "Thus, an __integrated approach__ that deals with __NPAs__, alongwith __insurance support to companies__ can help deal with banking distress.",
+     "p": 28
+    }
+   ],
+   "figs": [
+    {
+     "page": 26,
+     "kind": "other",
+     "caption": "Heading for reasons for high NPAs",
+     "labels": [
+      "Reasons for high NPAs in banking sector"
+     ],
+     "mermaid": null,
+     "file": "f/da9835a208a74d91ea8a.png",
+     "box": [
+      573,
+      190,
+      613,
+      821
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "12",
+   "intro": true,
+   "conclusion": true,
+   "words": 217,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "stressed companies",
+    "MSMEs",
+    "frauds",
+    "Poor audit mechanism in banks",
+    "Utility of IBC and NARCL in reducing financial stress on banks",
+    "Increase asset recovery for distressed companies",
+    "repaying banks",
+    "easy exit",
+    "phenomena of evergreening of loans for distressed companies",
+    "NARCL",
+    "distress loans",
+    "books of bank",
+    "clearing of bank's balance sheets",
+    "IBC and NARCL",
+    "Delays",
+    "Huge haircut",
+    "Structural problems",
+    "integrated approach",
+    "NPAs",
+    "insurance support to companies"
+   ]
+  },
+  {
+   "i": 12,
+   "q": "Q.13) While post-independence policies have transformed India from a 'ship to mouth' economy to a net exporter of agri-products, nutrition security is yet an unrealized objective. Analyze.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 29,
+   "pages": [
+    29,
+    30,
+    31
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The __National Family Health Survey-5__ pointed out that __32% of children are malnourished__, __35% stunted__, __57% anaemic__.",
+     "p": 29
+    },
+    {
+     "k": "para",
+     "text": "This shows that despite India being an __agriculture exporter__, nutrition security remains in __perilous state__.",
+     "p": 29
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 29
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Green Revolution increased crop yield and productivity__ multiple times.",
+      "(2) __MSP policy__ also increased production of __rice, wheat__ making India 2nd largest"
+     ],
+     "p": 29
+    },
+    {
+     "k": "para",
+     "text": "producer of both rice and wheat.",
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) __land reform__ provided land for the tiller increasing crop production.",
+      "(4) Kisan credit card scheme increased __agriculture credit supply__"
+     ],
+     "p": 30
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Improper identification of beneficiaries__ in PDS: Expert committee in 2009 pointed out 61% __exclusion error__, 25% inclusion error.",
+      "(2) __leakage__: __parliamentary committee__ pointed out 47% leakage in PDS.",
+      "(3) consumption of __cereal centric diet__ ignoring __vitamins, minerals__ requirement which can"
+     ],
+     "p": 30
+    },
+    {
+     "k": "para",
+     "text": "be gained from __pulses__, __vegetables__, fruits",
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(4) low __exclusive breastfeeding__. __MoHFW__ says 55% shortage.",
+      "(5) __Poor sanitation__ → increases vulnerability to diseases → weaken immune system"
+     ],
+     "p": 31
+    },
+    {
+     "k": "heading",
+     "text": "way forward",
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "__NITI Aayog India @ 75__ suggest:-",
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Resolving governance issue__ \n↳ independent audit of PDS",
+      "(2) __shift from food-centric approach to holistic approach__ \n↳ breastfeeding \n↳ birth spacing \n↳ education of mother"
+     ],
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "Ther an __Atmanirbhar__ Bharat of Amrit kaal can emerge only on strong foundation of __nourished and healthy Bharat__",
+     "p": 31
+    }
+   ],
+   "figs": [
+    {
+     "page": 29,
+     "kind": "other",
+     "caption": "A box containing a summary statement of the question",
+     "labels": [
+      "post-Independence policies have transformed India from 'ship to mouth' economy to net exporter of agri-products"
+     ],
+     "mermaid": null,
+     "file": "f/ac0cf44b8052f404489e.png",
+     "box": [
+      524,
+      98,
+      667,
+      760
+     ]
+    },
+    {
+     "page": 30,
+     "kind": "diagram",
+     "caption": "Boxed heading for the second part of the answer",
+     "labels": [
+      "Nutrition security - yet an unrealized objective due to:"
+     ],
+     "mermaid": null,
+     "file": "f/d913b5ac24eeda07369e.png",
+     "box": [
+      421,
+      198,
+      487,
+      825
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "13",
+   "intro": true,
+   "conclusion": true,
+   "words": 195,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "National Family Health Survey-5",
+    "32% of children are malnourished",
+    "35% stunted",
+    "57% anaemic",
+    "agriculture exporter",
+    "perilous state",
+    "Green Revolution increased crop yield and productivity",
+    "MSP policy",
+    "rice, wheat",
+    "land reform",
+    "agriculture credit supply",
+    "Improper identification of beneficiaries",
+    "exclusion error",
+    "leakage",
+    "parliamentary committee",
+    "cereal centric diet",
+    "vitamins, minerals",
+    "pulses",
+    "vegetables",
+    "exclusive breastfeeding",
+    "MoHFW",
+    "Poor sanitation",
+    "NITI Aayog India @ 75",
+    "Resolving governance issue",
+    "shift from food-centric approach to holistic approach",
+    "Atmanirbhar",
+    "nourished and healthy Bharat"
+   ]
+  },
+  {
+   "i": 13,
+   "q": "Q.14 Examine the critical role of Food Corporation of India (FCI) in food management in the country. Highlight various challenges faced by the FCI and suggest reforms to make it more effective in its functioning.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 32,
+   "pages": [
+    32,
+    33,
+    34
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The __Food Corporation of India__ operates under the __Ministry of Consumer Affairs__. It is the nodal agency for undertaking __procurement of food agriculture commodities__ under government __MSP minimum support price programme__ and __buffer stock programme__.",
+     "p": 32
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Procures agri commodities at MSP.",
+      "Maintains __buffer stocks__. [Eg]. FCI had __470 MMT of rice in buffer stock in June 2022__",
+      "↳ release buffer stock in case of food"
+     ],
+     "p": 32
+    },
+    {
+     "k": "para",
+     "text": "crisis.",
+     "p": 33
+    },
+    {
+     "k": "heading",
+     "text": "Various challenges faced by FCI",
+     "p": 33
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Procurement side__",
+      "↳ Open ended procurement policy leads to __overflowing of buffer stocks__",
+      "↳ Fewer FCI collection centres are concentrated in fewer states - Punjab, Haryana.",
+      "(2) __Storage issue__:-",
+      "↳ Traditional gunny bag storage - __CAG__ highlighted __rotting of grains__.",
+      "↳ Inadequate warehousing facilities.",
+      "(3) __Distribution issue__:-",
+      "↳ Diversion of grains to black market"
+     ],
+     "p": 33
+    },
+    {
+     "k": "heading",
+     "text": "Reforms needed",
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "Shanta Kumar Committee suggests:-",
+     "p": 33
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) Delegating procurement in state having sufficient experience in MSP like Punjab, Haryana to state government, and focusing on state like __Bihar UP__, where farmers resort to distress selling.",
+      "(2) Collaborating with private players in __storage__, __warehousing__.",
+      "(3) Use of __silo bag technology__."
+     ],
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "Wardha committee recommends: -",
+     "p": 34
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) End-to-end computerization of FCI",
+      "(2) Geotagging of trucks carrying grains as done in Chhatisgarh."
+     ],
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "Thus, use of __technology__, __private-public partnership__ can help FCI in delivery its role effectively.",
+     "p": 34
+    }
+   ],
+   "figs": [
+    {
+     "page": 32,
+     "kind": "diagram",
+     "caption": "Critical role of FCI in food management in country",
+     "labels": [
+      "Critical role of FCI in food management in country"
+     ],
+     "mermaid": null,
+     "file": "f/ee01f75227c09736aa7d.png",
+     "box": [
+      552,
+      178,
+      650,
+      825
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "14",
+   "intro": true,
+   "conclusion": true,
+   "words": 201,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Food Corporation of India",
+    "Ministry of Consumer Affairs",
+    "procurement of food agriculture commodities",
+    "MSP minimum support price programme",
+    "buffer stock programme",
+    "buffer stocks",
+    "470 MMT of rice in buffer stock in June 2022",
+    "Procurement side",
+    "overflowing of buffer stocks",
+    "Storage issue",
+    "CAG",
+    "rotting of grains",
+    "Distribution issue",
+    "Bihar UP",
+    "storage",
+    "warehousing",
+    "silo bag technology",
+    "technology",
+    "private-public partnership"
+   ]
+  },
+  {
+   "i": 14,
+   "q": "Q.15) What do you understand by Artificial Intelligence (AI)? Analyze its predictive and prescriptive applications to improve governance in the country and list out the challenges inherent in AI.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 35,
+   "pages": [
+    35,
+    36,
+    37
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Artificial Intelligence__ refers to the __technology__ that has __potential__ to __mimic human intelligence__. The NITI Aayog released National AI policy",
+     "p": 35
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Identification of __loopholes__. [Eg] - Ola company and Hyderabad city administration collaborated to launch AI system that detect __potholes__ in roads which are then __filled__ in short duration.",
+      "__Grievance redressal__: by using AI to"
+     ],
+     "p": 35
+    },
+    {
+     "k": "para",
+     "text": "respond to __similar nature of grievances__.",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) __Increasing awareness about laws among citizens__: [Eg] - AI chatbots are used in Brazil to spread awareness on laws protecting women.",
+      "(4) __Undertaking repetative montonous administrative tasks__ : such as file management.",
+      "(5) __Predicting corruption cases__."
+     ],
+     "p": 36
+    },
+    {
+     "k": "heading",
+     "text": "__Challenges inherent in AI__",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Biased nature of data produces biased decision__. for [Eg] - Netherland court recenty struck down a AI tool used by police as it was __biased against black minority__"
+     ],
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(2) __Inadequate digital infrastructure__, __Internet penetration__.",
+      "(3) __lack of skilled workforce__ to __run AI-based system__.",
+      "(4) __AI systems are energy-intensive__."
+     ],
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "The __way forward__ lay in boosting internet connectivity using __5G technology__, __increasing digital literacy__ through __PM Digital saksharta program__, __increasing data centres__ to cater storage of __data__.",
+     "p": 37
+    }
+   ],
+   "figs": [
+    {
+     "page": 35,
+     "kind": "diagram",
+     "caption": "Boxed heading for the section on AI applications",
+     "labels": [
+      "Application of predictive and prescriptive nature of AI in governance"
+     ],
+     "mermaid": null,
+     "file": "f/883d0353a6f29a70c3f6.png",
+     "box": [
+      463,
+      95,
+      552,
+      697
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "15",
+   "intro": true,
+   "conclusion": true,
+   "words": 175,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Artificial Intelligence",
+    "technology",
+    "potential",
+    "mimic human intelligence",
+    "loopholes",
+    "potholes",
+    "filled",
+    "Grievance redressal",
+    "similar nature of grievances",
+    "Increasing awareness about laws among citizens",
+    "Undertaking repetative montonous administrative tasks",
+    "Predicting corruption cases",
+    "Challenges inherent in AI",
+    "Biased nature of data produces biased decision",
+    "biased against black minority",
+    "Inadequate digital infrastructure",
+    "Internet penetration",
+    "lack of skilled workforce",
+    "run AI-based system",
+    "AI systems are energy-intensive",
+    "way forward",
+    "5G technology",
+    "increasing digital literacy",
+    "PM Digital saksharta program",
+    "increasing data centres",
+    "data"
+   ]
+  },
+  {
+   "i": 15,
+   "q": "Q.16) How is 5G different from previous generations of tele-communication technology? Underlining the transformative application of 5G technology, discuss various challenges in its roll-out.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 38,
+   "pages": [
+    38,
+    39,
+    40
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "India recenty conducted 5G spectrum auction. With this, India is set to join the league of countries like South korea, who have revolutionized their digital space using 5G technology.",
+     "p": 38
+    },
+    {
+     "k": "heading",
+     "text": "5G vis-a-vis previous generation tele-communication technology",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __high speed data__ vis-a-vis 4G, 3G, 2G.",
+      "(2) __low latency__ which boost data speed",
+      "(3) Available in __multiple frequency bands - high, low, medium__, each with its own advantage.",
+      "(4) __Potential high data density__."
+     ],
+     "p": 38
+    },
+    {
+     "k": "heading",
+     "text": "Transformative applications of 5G technology",
+     "p": 39
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "In promoting __AI__, __Internet of Things__, Machine learning driven __Industrial Revolution 4.0__.",
+      "In building __smart-cities__, __smart-grid__",
+      "__Telemedicine__ to expand health services.",
+      "__Teleeducation__ to give boost to __MOOCS__, e-learning.",
+      "__Automation__ in industries."
+     ],
+     "p": 39
+    },
+    {
+     "k": "heading",
+     "text": "Challenges in roll out of 5G",
+     "p": 39
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__low fibrisation__ density in India.",
+      "Need for __increased expenditure__ on 5G infrastructure such as increasing __tower density__.",
+      "__Dependence of India on 5G__"
+     ],
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "equipments from China. [Eg] - __Huawei__ company.",
+     "p": 40
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "low digital literacy."
+     ],
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "The __way forward__ lay in supporting the telecom sector to launch 5G in India, alongwith development of indigenous manufacturing and technological capacity to produce 5G equipments. Making Indian citizen __'digitally smart'__ can boost quick adoption of 5G technology",
+     "p": 40
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "16",
+   "intro": true,
+   "conclusion": true,
+   "words": 189,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "high speed data",
+    "low latency",
+    "multiple frequency bands - high, low, medium",
+    "Potential high data density",
+    "AI",
+    "Internet of Things",
+    "Industrial Revolution 4.0",
+    "smart-cities",
+    "smart-grid",
+    "Telemedicine",
+    "Teleeducation",
+    "MOOCS",
+    "Automation",
+    "low fibrisation",
+    "increased expenditure",
+    "tower density",
+    "Dependence of India on 5G",
+    "Huawei",
+    "way forward",
+    "'digitally smart'"
+   ]
+  },
+  {
+   "i": 16,
+   "q": "Q.17) Why is Environmental Impact Assessment (EIA) seen as a regulatory hurdle to development rather than an integral part of developmental planning? How far can the recently proposed ranking system for State EIA Authorities (SEIAA) help in changing this perception?",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 41,
+   "pages": [
+    41,
+    42,
+    43
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Environmental Impact Assessment (EIA) is a regulatory procedure that __analyzes__ a development project cost by __assessing__ its impact on the __environment__, flora and fauna",
+     "p": 41
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 41
+    },
+    {
+     "k": "para",
+     "text": "__NITI Aayog__ in its recent report revealed that NGT and Supreme court orders __upholding__ EIA has led to loss of __revenue__ to government, job losses.",
+     "p": 41
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Narrow view of development__ which"
+     ],
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "ignores the __environment cost__ of development",
+      "(2), __Shortsightedness__ which prevents long-term impact of violation of environment on the project. [Eg] - __Avalanche__ leading to damage at __Vishnuganga project__ in __Uttarakhand__",
+      "(3), Time-taking nature of __EIA__.",
+      "(4), Use of __EIA__ to __obstruct projects__ by vested interests. [Eg] - __Kundakulam Nuclear power plant__ in __Tamil Nadu__."
+     ],
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "Proposed ranking system of state EIA authorities can help in changing this perception by:-",
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1), __Increasing healthy competition__ among __states__ to __undertake EIA__",
+      "(2), __spread of awareness__ about the"
+     ],
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "importance of EIA among people.",
+     "p": 43
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) Training of __environmental experts__ in assessment of environment impact"
+     ],
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "However, __SEIAA alone cannot help__ without increasing awareness among people and industries about EIA, firm commitment of the government to __uphold EIA__, __development of scientific techniques to assess EIA and social impact of project holistically__.",
+     "p": 43
+    }
+   ],
+   "figs": [
+    {
+     "page": 41,
+     "kind": "other",
+     "caption": "Boxed text stating EIA is a regulatory hurdle",
+     "labels": [
+      "EIA is seen as a regulatory hurdle to development"
+     ],
+     "mermaid": null,
+     "file": "f/8e1e89e4332617fd6099.png",
+     "box": [
+      498,
+      101,
+      572,
+      692
+     ]
+    },
+    {
+     "page": 41,
+     "kind": "other",
+     "caption": "Boxed heading for reasons",
+     "labels": [
+      "Reason for such view"
+     ],
+     "mermaid": null,
+     "file": "f/ee583b59d0d40aab2d10.png",
+     "box": [
+      795,
+      128,
+      836,
+      431
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "17",
+   "intro": true,
+   "conclusion": true,
+   "words": 187,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "analyzes",
+    "assessing",
+    "environment",
+    "NITI Aayog",
+    "upholding",
+    "revenue",
+    "Narrow view of development",
+    "environment cost",
+    "Shortsightedness",
+    "Avalanche",
+    "Vishnuganga project",
+    "Uttarakhand",
+    "EIA",
+    "EIA",
+    "obstruct projects",
+    "Kundakulam Nuclear power plant",
+    "Tamil Nadu",
+    "Increasing healthy competition",
+    "states",
+    "undertake EIA",
+    "spread of awareness",
+    "environmental experts",
+    "SEIAA alone cannot help",
+    "uphold EIA",
+    "development of scientific techniques to assess EIA and social impact of project holistically"
+   ]
+  },
+  {
+   "i": 17,
+   "q": "Q.18 Unscientific, unmindful and unregulated tourism in the ecologically fragile areas has increased the vulnerabilities of these regions towards a plethora of disasters. Examine the statement and suggest strategies for sustainable tourism.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 44,
+   "pages": [
+    44,
+    45,
+    46
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The __Kedarnath flash floods of 2013__ reminds us of the grave consequences of unregulated, unmindful and unscientific tourism in ecologically fragile areas.",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "__Unscientific, unregulated tourism results in__",
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Increasing population pressure on fragile regions.__",
+      "__Unregulated development__",
+      "__Unsustainable waste generation__",
+      "__Deforestation, encroachment of natural habitat__ for in the name of __infrastructure development__."
+     ],
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "__Unregulated tourism increases vulnerabilities of disasters in fragile regions__",
+     "p": 45
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Tectonic disturbances__ caused by blasting in __road construction__, infrastructure development leads to __earthquakes__, __landslides__. [eg] - Recent landslide in __Manipur__",
+      "(2) __Deforestation__ __disturbs__ the evapo-transpiration and water cycle leading to fluctuation in __rainfall pattern__ → __droughts__, water stress.",
+      "(3) __Development of artificial lakes__ in tourist places → __flooding__, flash flood",
+      "(4) __Damage to mangroves__, __coral__ in coastal tourism development increases __vulnerability__ to __cyclones__. [eg] Amphan in Bengal"
+     ],
+     "p": 45
+    },
+    {
+     "k": "heading",
+     "text": "Strategies for __sustainable tourism__",
+     "p": 46
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Ecotourism__: that promotes ecology health for tourist development.",
+      "(2) Promotion of __circular economy__ in tourist sites to reduce __waste crisis__.",
+      "(3) limiting __tourist entry__. [Eg] - In Nainital tourist entry is rationed during peak season.",
+      "(4) __Taking care of fauna and flora__. [Eg] - __Bamboo bridge for reptiles to cross highway in Nainital-Haldwani highway__."
+     ],
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "Thus, __tourism__ and ecological health can go hand in hand with joint efforts of all __stakeholders__.",
+     "p": 46
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "18",
+   "intro": true,
+   "conclusion": true,
+   "words": 199,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Kedarnath flash floods of 2013",
+    "Unscientific, unregulated tourism results in",
+    "Increasing population pressure on fragile regions.",
+    "Unregulated development",
+    "Unsustainable waste generation",
+    "Deforestation, encroachment of natural habitat",
+    "infrastructure development",
+    "Unregulated tourism increases vulnerabilities of disasters in fragile regions",
+    "Tectonic disturbances",
+    "road construction",
+    "earthquakes",
+    "landslides",
+    "Manipur",
+    "Deforestation",
+    "disturbs",
+    "rainfall pattern",
+    "droughts",
+    "Development of artificial lakes",
+    "flooding",
+    "Damage to mangroves",
+    "coral",
+    "vulnerability",
+    "cyclones",
+    "sustainable tourism",
+    "Ecotourism",
+    "circular economy",
+    "waste crisis",
+    "tourist entry",
+    "Taking care of fauna and flora",
+    "Bamboo bridge for reptiles to cross highway in Nainital-Haldwani highway",
+    "tourism",
+    "stakeholders"
+   ]
+  },
+  {
+   "i": 18,
+   "q": "Q.19 How are 'hybrid-militants' different from militants and Over Ground Workers (OGW)? In what ways have hybrid-militants changed the security concerns in Jammu and Kashmir? Also recommend effective measures to counter them.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 47,
+   "pages": [
+    47,
+    48,
+    49
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The spurt of killings of __Kashmiri Pandits__ and __migrants__ in Kashmir has drawn attention towards the __hybrid-militants__.",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "__Hybrid-militants are militants__ that are causing security issues",
+     "p": 47
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "Hybrid militants have changed security concerns in Jammu and Kashmir",
+     "p": 48
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Undertake __covert missions__ which are difficult to predict.",
+      "Difficult to __identify__ hybrid militants as they live among local population.",
+      "__Raids__ and investigation undertaken to identify hybrid militants → leads to harassment of innocent → increases discontent → add to strength and support to hybrid militants.",
+      "Supported by terrorist groups like __Jaish__, __Al-Qaeda__"
+     ],
+     "p": 48
+    },
+    {
+     "k": "heading",
+     "text": "Measures to counter them",
+     "p": 48
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Increasing __community policing__ on models"
+     ],
+     "p": 48
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "on __Ifs A Amcho Bastar, Amcho Police__.",
+      "Increasing __confidence__ among local population through __Operation Sauhaid__.",
+      "Using __Operation All Out__ to use military special officers team to dedicate themselves in identification of hybrid-militants.",
+      "Curbing __cross-border infiltration__ of arms"
+     ],
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "thus, the new __security challenge need new approach__ to __tackle__ the challenge. A __safe Kashmir__ will __inspire confidence among all Indians__ and India as a __nation__.",
+     "p": 49
+    }
+   ],
+   "figs": [
+    {
+     "page": 47,
+     "kind": "table",
+     "caption": "Comparison between hybrid-militants, militants and Over Ground Workers",
+     "labels": [
+      "Hybrid militant",
+      "Militant",
+      "Over Ground Workers"
+     ],
+     "mermaid": null,
+     "file": "f/7cea1f5b29635cc68870.png",
+     "box": [
+      430,
+      100,
+      885,
+      775
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "19",
+   "intro": true,
+   "conclusion": true,
+   "words": 161,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Kashmiri Pandits",
+    "migrants",
+    "hybrid-militants",
+    "Hybrid-militants are militants",
+    "covert missions",
+    "identify",
+    "Raids",
+    "Jaish",
+    "Al-Qaeda",
+    "community policing",
+    "Ifs A Amcho Bastar, Amcho Police",
+    "confidence",
+    "Operation Sauhaid",
+    "Operation All Out",
+    "cross-border infiltration",
+    "security challenge need new approach",
+    "tackle",
+    "safe Kashmir",
+    "inspire confidence among all Indians",
+    "nation"
+   ]
+  },
+  {
+   "i": 19,
+   "q": "Q.20) Explain the linkages of human trafficking with other illicit activities such as drug trafficking, gun-running, and terrorism. Discuss the measures to tackle the menace of human trafficking with special reference of draft Trafficking in Persons (Prevention, Care & Rehabilitation) Bill 2021.",
+   "marks": 15,
+   "limit": 250,
+   "startPage": 50,
+   "pages": [
+    50,
+    51,
+    52
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Human trafficking has acquired form of a grave challenge especially in the backdrop of COVID-19, which rendered many children orphan, many elderly and women absent of any social support.",
+     "p": 50
+    },
+    {
+     "k": "heading",
+     "text": "Linkage of human trafficking with other illicit activities",
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) Drug trafficking",
+      "Both drug trafficking and human trafficking are done parallelly by __organized syndicates__ to make...money.",
+      "Drugs are used to __target the victims__."
+     ],
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "many victims are entrapped when they are __intoxicated__.",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(2) __Gun-running__",
+      "Human-trafficking is often done at __gun-point__",
+      "proceeds from gun-running are used to ~~make invest~~ in human-trafficking.",
+      "[Eg] - Human-trafficking by __Boko Haram__"
+     ],
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) __Terrorism__",
+      "Human-trafficking bring __manpower__, __finances__ to __finance terrorism__. [Eg] - kidnapping by __Islamic State__"
+     ],
+     "p": 51
+    },
+    {
+     "k": "heading",
+     "text": "__Measures to tackle human trafficking__",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) __Draft trafficking in Persons Bill 2021__"
+     ],
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "call for empowering security agencies with __manpower__, __latest technology__ to tackle cases.",
+     "p": 52
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Increasing __social security net__ for __women__, poor children.",
+      "Using __community policing__ to __identify__ __syndicates__ engaged in trafficking. Eg - friends of __police__ in __Kerala__",
+      "Increasing use of __AI__ to __detect__ similar criminals. Eg - use of __facial recognition technology__"
+     ],
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "__Upholding Human dignity__ remains of utmost importance for the democracy like India. India must make consistent efforts in this direction.",
+     "p": 52
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "20",
+   "intro": true,
+   "conclusion": true,
+   "words": 196,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "organized syndicates",
+    "target the victims",
+    "intoxicated",
+    "Gun-running",
+    "gun-point",
+    "Boko Haram",
+    "Terrorism",
+    "manpower",
+    "finances",
+    "finance terrorism",
+    "Islamic State",
+    "Measures to tackle human trafficking",
+    "Draft trafficking in Persons Bill 2021",
+    "manpower",
+    "latest technology",
+    "social security net",
+    "women",
+    "community policing",
+    "identify",
+    "syndicates",
+    "police",
+    "Kerala",
+    "AI",
+    "detect",
+    "facial recognition technology",
+    "Upholding Human dignity"
+   ]
+  }
+ ]
+}

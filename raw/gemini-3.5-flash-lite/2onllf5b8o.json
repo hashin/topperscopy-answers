@@ -1,0 +1,905 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "2onllf5b8o",
+ "pages": {
+  "3": {
+   "ms": 1704,
+   "inTok": 1709,
+   "outTok": 268,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__India's Rising Aspirations in Space__"
+       },
+       {
+        "k": "para",
+        "text": "Last week, prime minister __Narendra__ __Modi visited Russia__. Of many __momerandom__ __of Understandings (MoUs)__ signed, one was related with space where Russia will assist in __training__ __Indian astraunouts__ for India's '__mission Gaganyan__'. These __astraunouts__ will undergo __training__ for almost __14 months__ starting next year."
+       },
+       {
+        "k": "para",
+        "text": "'__Mission__ __Gaganyan__, one of the highly sophisticated mission where India will try to send __manned mission to space__. Prime Minister last year, from the podium __of Red Fort__ declared that India will reach space before __2022__ i.e __75th__ __year__ of"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 6291,
+   "inTok": 1699,
+   "outTok": 286,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "independence. This mission if successful will make India only the __fourth country__ in the world to do so after __Russia__, U.S.A and __China__."
+       },
+       {
+        "k": "para",
+        "text": "The above discussion makes it even more special considering our space program is not older than 60 years. The seed was shown in early 1960s when a small piece of land in __Kerala__ was granted to __Vikram Sarabhai__ and other scientists for research related to space."
+       },
+       {
+        "k": "para",
+        "text": "Since then India has progressed a lot, achieving many success. The success of __ISRO__ (Indian Space Research Organisation) can be felt in many fields like __Agriculture__, __communication__, __defence__ etc. This has also helped in increasing India's __global stature__ - But all these successes have not been achieved without any __challenges__. In this essay we will try to analyse all these aspects :- Our growing"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 48198,
+   "inTok": 1699,
+   "outTok": 304,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "aspirations, prospects and challenges along with what future holds for India."
+       },
+       {
+        "k": "para",
+        "text": "Before diving into it further, let us first look at our __space history__. As discussed above, it all started in early 1960s. During that time the __budget__ for space research was __meagre__. One must be __feimiliar__ with the __pictures of scientists carrying missiles on the back of a bicycle__."
+       },
+       {
+        "k": "para",
+        "text": "Indian scientists were interested in first testing the __sounding rockets__ which is used either to test missiles or for __study of atmosphere__. After few year, with the hardwork of team led by, __Vikram Sarabhai__, India made it's first satellite named '__Aryabhatta__' which was launched by __Russian Space Agency__."
+       },
+       {
+        "k": "para",
+        "text": "Few years later India tried launching satellite via it's own __satellite launching vehicle__ (SLV) but failed in it's very first attempt. But this incident didn't"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 56840,
+   "inTok": 1699,
+   "outTok": 312,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "decreased the moral of young scientists who within few years succeeded in __launching satellite from Indian soil__."
+       },
+       {
+        "k": "para",
+        "text": "Subsequently in __1984__, __Rakesh Mishra__ became first Indian to reach space with the help of Russian space mission. Later in 1980s & in 1990s, ISRO scientists developed more advanced launching vehicles like __Polar Synchronous Launching Vehicle (PSLV)__, which can put satellite in __polar synchronous orbit__ as well as __geo__ __sun__ __synchronous transfer orbit__."
+       },
+       {
+        "k": "para",
+        "text": "This helped India in launching many important satellites in domain of __mapping__, study of __climate change__ and __weather__ etc. For example series of __CARTOSAT__ satellites."
+       },
+       {
+        "k": "para",
+        "text": "Around 2000 and in early 2000s India developed __GSLV__ (Geo Synchronous launch vehicle) which have not only __greater__ __carrying__ __capacity__ then PSLV, but"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 49171,
+   "inTok": 1699,
+   "outTok": 302,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "can also launch satellites directly into geo synchronous orbits. A series of communication satellites were launched."
+       },
+       {
+        "k": "para",
+        "text": "Later ISRO scientists also developed __cryogenic engine__ in GSLV Mark III which will be used in '__Gaganyan mission__'."
+       },
+       {
+        "k": "para",
+        "text": "The above short history suggest many successes of ISRO one after another. Not to forget '__Mangalyan mission__' in 2013 which made India only 4th country to reach Mars and __first country to reach in its very first attempt__."
+       },
+       {
+        "k": "para",
+        "text": "India also has Chandrayan mission. __Chandrayan 1__, an __orbiter mission__ to moon, in 2007 was a successful mission which confirmed the presence of __water__ on moon. The achievement of ISRO's Chandrayan mission was highlighted by NASA. Now USA is aiming to set up __first colony on moon__ based on study conducted by Chandrayan 1,"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 45383,
+   "inTok": 1699,
+   "outTok": 297,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "This __year in July__, ISRO launched __chandrayan 2__ with __an Orbiter__, a __landor__ and a __rover__. This will be the first attempt by India to do soft landing on moon. If successful, it will make India only __4th country__ to soft land on moon and __first country__ to __land near__ to __south pole of moon__."
+       },
+       {
+        "k": "para",
+        "text": "Having discussed various missions of ISRO let us now analyse its impact in several fields."
+       },
+       {
+        "k": "heading",
+        "text": "__Spin off of Space Technology__"
+       },
+       {
+        "k": "para",
+        "text": "The advancement which India has made in recent decades in space technology has opened the gates for application of it in many other fields."
+       },
+       {
+        "k": "para",
+        "text": "Starting with studying, the impact of climate change. __Remote sensing satellites__ have helped in mapping the __ice cover__, changing __landforms__, __forest cover__, monitoring temperature and humidity, sea level"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 9572,
+   "inTok": 1699,
+   "outTok": 312,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "monitoring etc."
+       },
+       {
+        "k": "para",
+        "text": "Remote sensing satellites have been used to __correctly map__ the total forest __cover__ in India and last year reported that forest __cover__ in India has __increased__ by __1%__."
+       },
+       {
+        "k": "para",
+        "text": "It also help in predicting climate and weather. For a country, like India where __half of the population__ depends on agriculture and __60% of which is rainfed__, it becomes very __essential__ to forecast monsoon accurately. With better technology the __accuracy of forecastes__ have been increasing."
+       },
+       {
+        "k": "para",
+        "text": "communication satellites have helped __in spread of communication__ services like __Television channels__ and also spread of data and __internet connectivity__. This way remotest corner of India be it __Ladakh__ or __Andaman and Nicobar Islands__ all have now access to __internet and communication channels__."
+       },
+       {
+        "k": "para",
+        "text": "This is also used for __military communications__. Different sets of satellites were launched __specifically__ for __secure__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 3635,
+   "inTok": 1699,
+   "outTok": 274,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "and reliable __communication links__ between different departments of military. Recently India has also launched its first spy satellite which will help India in keeping an eye beyond our borders."
+       },
+       {
+        "k": "para",
+        "text": "Moreover in recently India also successfully demonstrated __anti satellite missile__ capability through 'Mission shakti', a joint initiative by ISRO and DRDO. In this mission India successfully shot down its own [?miso] satellite in __low earth orbit__ demonstrating India's capability to __defend itself__ from any space related threats. This made India only the fourth country to possess such capability."
+       },
+       {
+        "k": "para",
+        "text": "The use of space technology in defence is emmence. __Space warfare__ is considered as __fourth dimension__ of next generation of warfare. Also APJ Abdul Kalam a __space scientist__, helped India in developing indegeneous missiles including __ICBM (Inter continental Ballistic Missiles)__."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 13769,
+   "inTok": 1699,
+   "outTok": 277,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The rise of India in space technology can be seen also in diplomacy, termed as __'space diplomacy'__. Recent years, India has successfully restrengthened its it ties with countries like __Russia__, __South Asian countries__, __African countries__ etc by collaborating in space technology. For example India launched __'SAARC' satellite__ few years back."
+       },
+       {
+        "k": "para",
+        "text": "The prospects of space technology are many. It has also made India truely __independent__ for example during __Kargil war__ India requested USA for help in knowing the __positions of Pakistan army__, to which USA refussed to share __GPS details__. Fast forward to now, India has its __own navigation system__ (__NavIC__) where system of __IRNSS__ satellites are used."
+       },
+       {
+        "k": "para",
+        "text": "Further in space because of near zero gravity, and atmospheric conditions it allow for several research and experiments which can easily be conducted"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 13255,
+   "inTok": 1699,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "in space."
+       },
+       {
+        "k": "para",
+        "text": "ISRO and government through many programmes and schemes are trying to develop __innovative spirits__ among young minds. Recently ISRO arranged for 1 month long training camp for students from class 9 from different states of India."
+       },
+       {
+        "k": "para",
+        "text": "Moreover by exploiting the technology for __launch of satellites__ of other countries and of private companies, India's space program is __self sufficient__ and does not require budgetary support for its normal functioning."
+       },
+       {
+        "k": "para",
+        "text": "The technology learned here, can be shared with __private companies__ which can further use it for many applications in different field."
+       },
+       {
+        "k": "para",
+        "text": "But all these prospects have also allowed for some criticism from certain sections of society."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 9982,
+   "inTok": 1699,
+   "outTok": 261,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Few people argue that India which is home to over __350 million people__ living below poverty line, should focus more on __socio-economic development__. Moreover the money spent for different missions can be utilized for improving health and education which can benefit the masses."
+       },
+       {
+        "k": "para",
+        "text": "Also recent '__Mission shakti__' has invited few criticism like from NASA which accused India for destabilizing world peace."
+       },
+       {
+        "k": "para",
+        "text": "To counter these concerns, many argue that money spent is too little for space technology and more over the benefits are huge and ISRO is now earning from its satellite launches."
+       },
+       {
+        "k": "para",
+        "text": "Moreover India clarified after __Mission shakti__ that it has not violated any international law such as __United Nation convention on Peaceful use of Space (UNCOPUIS)__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 17893,
+   "inTok": 1699,
+   "outTok": 312,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "What future holds?"
+       },
+       {
+        "k": "para",
+        "text": "ISRO has planned many future missions like __Gaganyan__, Aditya L1 mission __Sukrayan__ etc. Recently ISRO chief has announced that India will have its own __space station__ in coming years"
+       },
+       {
+        "k": "para",
+        "text": "This shows how a small initiative has led to such a grand success and the aspirations of India in space is not decreasing."
+       },
+       {
+        "k": "para",
+        "text": "This has helped India not only gain critical technologies but also improved India's stature at __global level__. If India wants to achieve its __rightful place__ as __global power__, space __technology__ is one area where India __has to lead__."
+       },
+       {
+        "k": "para",
+        "text": "Let us hope that India achieve what our forefathers have dreamt of."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 51205,
+   "inTok": 1699,
+   "outTok": 245,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "women is a __full circle__. The concept of __'Naari Shakti'__ has existed in Indian society from __time immemorial__. __Maa Durga__ is worship in different parts of India with different names like __Bhagwati__ in Kerala, __Parvati and Durga__ in north. All this symbolises one thing - the __power and strength of women__."
+       },
+       {
+        "k": "para",
+        "text": "But in reality, what is being preached by religious epics and what is being practiced is different. women has fight even to take birth in this world. She faces __discrimination__ right from childhood. In economic front also many areas are reserved for 'men. She faces hardship to get access to better __education__, __health__, __jobs__ and what not."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 15988,
+   "inTok": 1699,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 26919,
+   "inTok": 1699,
+   "outTok": 239,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "True Equality will only exist when women have full access to their rights"
+       },
+       {
+        "k": "para",
+        "text": "Women is a full circle. The concept of '__Naari shakti__' has existed in Indian society from time immemorial. Maa __Durga__ is worshiped in different parts of India with different names like __Bhagwati__ in south, __parvati & Durga__ in north . All this symbolises one thing - the __power and strength of women__."
+       },
+       {
+        "k": "para",
+        "text": "But in reality, what is being preached by religious texts and epics and what is being practiced is different. Women have to fight even to take birth in this world. She faces __discrimination__ right from"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 12451,
+   "inTok": 1699,
+   "outTok": 308,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "childhood. At __economic front__, she is not allowed to take up jobs which she desires. She faces __hardship__ to get access to better __education__, __helth__, __jobs__ and what not."
+       },
+       {
+        "k": "para",
+        "text": "However the situation of __women is improving__. The recent decades saw women __achieving same success__ as men in every field. Even after that it is far from __true equality__. In __21st century__ also women is considered __subservient__ to men."
+       },
+       {
+        "k": "para",
+        "text": "In this __essay__, we will analyse the __current situation of women__. What are the issues which __deny women their rights__ ? How bridging the gap and __achieving true equality__ between men & women will lead to a just society ?"
+       },
+       {
+        "k": "para",
+        "text": "In ancient times women were treated at par with men. The remains, & artifacts from __Indus Valley Civilization__ suggest women were given __equal status__ if not more, when compared to men."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 15137,
+   "inTok": 1699,
+   "outTok": 308,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "for example __dancing girl__ from __Mohanjo__-daro suggest the freedom which girl enjoyed. Likewise terracota images of __goddess__ has been found."
+       },
+       {
+        "k": "para",
+        "text": "The discrimination started in from __later Vedic period__. The rise of __Brahmanism__ also detoriated the status of women. At times it did improved with rise of __Buddhism & Jainism__. But later with coming of __Islam__ and re spread of __Hinduism__, the position of women in society deterioted."
+       },
+       {
+        "k": "para",
+        "text": "During freedom struggle in $19^{th}$ and $20^{th}$ century, we saw many movements to improve the situation of women. For example Raja Ram Mohan Roy helped in __erradicating__ __sati__ from society. Similary efforts of later leaders like __Nehru__, __Gandhi__, __Bose__ led to not only actively participating of women in freedom struggle but also leading it such as __Sarojini Naidu__, __Bikaji Kama__ etc"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 7965,
+   "inTok": 1699,
+   "outTok": 243,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Post independence, government through many programmes tried to improve the condition of women to bring them at equal footing with men."
+       },
+       {
+        "k": "para",
+        "text": "The rights of women in different fields were recognised. This is essential to achieve equality."
+       },
+       {
+        "k": "heading",
+        "text": "Relationship between women rights and equality"
+       },
+       {
+        "k": "para",
+        "text": "Constitution of India through different Articles like Art 15, 16, 17 etc provide for equal opportunity. EQUALITY is also find its place in __preamble__."
+       },
+       {
+        "k": "para",
+        "text": "Equality can be defined as having equal opportunities and treatment in every field. To provide equality it is __essential__ to protect rights of women."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 11267,
+   "inTok": 1699,
+   "outTok": 293,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In __social__ economic domain, it is important to give equal status to women. In India __sex ratio is 947__ which suggest even to take birth, women / girl child faces discrimination."
+       },
+       {
+        "k": "para",
+        "text": "To ensure this right, government has announced schemes like __Beti Bachao Beti Padhao__, __Sukanya Samridhi Yojana__ etc to improve the status of girl child."
+       },
+       {
+        "k": "para",
+        "text": "When girl child wants to have education she faces discrimination. Although the gap in primary education has been bridged, there exist __gender gap in access to higher education__."
+       },
+       {
+        "k": "para",
+        "text": "For this government has provided __post metric sholarships__, __residential school for girls__, __reservation in IITs__ etc to improve __gross enrollment rate__ for women which is at meagre __23%__."
+       },
+       {
+        "k": "para",
+        "text": "Also when girl reaches puberty, she faces lot many challenges."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 9027,
+   "inTok": 1699,
+   "outTok": 267,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Because of social taboo and not access to cheap and affordable sanitary pads, many girls drop out of secondary schools. __Lack of separate toilets for girls__ also forces girls to stay at home."
+       },
+       {
+        "k": "para",
+        "text": "In recent years, government and even NGOs have tried to tackle this problem. Krishi kalyan kendras have been used to distribute sanitary pads and spread awareness. Movies like '__Padman__' help in spreading good hygiene practices and in removing social taboos."
+       },
+       {
+        "k": "para",
+        "text": "In India, early marriages is also a problem. NCRB data suggest more than __30%__ of all the married girls are married below __18 years__. This leads to many problems including health and __psychological stress__."
+       },
+       {
+        "k": "para",
+        "text": "Government has increased the marriage age to 18 for girls. Also"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 15112,
+   "inTok": 1699,
+   "outTok": 277,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "schemes like __Matru Vandana Yojana__, __institutionalised delivery__, support from __Anganwadi workers__ & __Auxillary Nurse Midwifes__ help in improving health coverage."
+       },
+       {
+        "k": "para",
+        "text": "Government is also trying to improve the health of women through PDS & National Nutrition mission."
+       },
+       {
+        "k": "para",
+        "text": "In old age women faces problem is loneliness and hardships [?eco] because of economic problems. Government has announced __old age pension__."
+       },
+       {
+        "k": "para",
+        "text": "Moreover in economic front, women is not allowed to work in every field. their exist a __glass cieling__ in jobs for women, above which she can't be promoted or given jobs."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 16831,
+   "inTok": 1699,
+   "outTok": 269,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "This has been reflected in very low (27-30%) percentage of female in labour force. Also concept of '__pink coloured__' jobs discri- -minate women."
+       },
+       {
+        "k": "para",
+        "text": "In political sphere the representation of women is very low In recent lok sabha election only 14.% of M.Ps are women. Government although has brought 33% reservation for women in __Panchayat elections__, but didn't do the same for state & national level elections."
+       },
+       {
+        "k": "para",
+        "text": "To improve the situation of women at work place many Acts have been brought like Prevention of __sexual Harassment at__ __workplace 2013__, __Equal remuneration Act__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 15818,
+   "inTok": 1699,
+   "outTok": 233,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Supreme court also through various judgements tried to improve and provide rights to women such as __vishakha guidelines__, __sabrimala__ __judgements__ etc."
+       },
+       {
+        "k": "para",
+        "text": "Women faces discrimination at every stage of life and in every dimension be it socially, economically, politically etc."
+       },
+       {
+        "k": "para",
+        "text": "Recent trends suggest though they have progressed in every field but they have not got freedom to take own decisions. Also they, now face the problem of __'Double__ __burden'__ where after office work they have to look after household chores."
+       },
+       {
+        "k": "para",
+        "text": "__Amartya Sen__ has said that the greatest violence against"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 15788,
+   "inTok": 1699,
+   "outTok": 219,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "women is not providing her equal opportunity to grow."
+       },
+       {
+        "k": "para",
+        "text": "let us now try to improve the mindset of society. Everyone need to try from there side so that equal opportunities to women are provided."
+       },
+       {
+        "k": "para",
+        "text": "Swami Vivekananda once said '__as bird cannot fly with only on wing so nation cannot progress with only half of the population__'."
+       },
+       {
+        "k": "para",
+        "text": "We need to imbrace this fact and need to work towards it in swift way. It's time that India bridges this gap and achieve its rightful claim as global power in times to come."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 17673,
+   "inTok": 1699,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 11679,
+   "inTok": 1699,
+   "outTok": 25,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 16256,
+   "inTok": 1699,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 17684,
+   "inTok": 1699,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}
