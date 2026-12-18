@@ -1,0 +1,892 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "24m0crhcey",
+ "pages": {
+  "4": {
+   "ms": 44042,
+   "inTok": 1683,
+   "outTok": 563,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Given equation is __solvable for p__"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow 9p^2 = \\frac{4(3-y)}{(2-y)^2}$"
+       },
+       {
+        "k": "para",
+        "text": "$p = \\pm \\frac{2}{3} \\sqrt{\\frac{3-y}{(2-y)^2}} = \\frac{\\pm 2\\sqrt{3-y}}{3(2-y)}$"
+       },
+       {
+        "k": "para",
+        "text": "$(p [illegible] \\frac{2\\sqrt{3-y}}{3(2-y)}) (p - \\frac{2\\sqrt{3-y}}{3(2-y)}) = 0$"
+       },
+       {
+        "k": "para",
+        "text": "$9p^2(2-y)^2 - 4(3-y) = 0$"
+       },
+       {
+        "k": "para",
+        "text": "for singular solution"
+       },
+       {
+        "k": "para",
+        "text": "$D = B^2 - 4AC = 0$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow 0^2 - 4 (9)(2-y)^2 (3-y) [?1] = 0$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow (2-y)^2 (3-y) = 0$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow y = 2, 3$."
+       },
+       {
+        "k": "para",
+        "text": "$y = 2$ not satisfy and $y = 3$"
+       },
+       {
+        "k": "para",
+        "text": "satisfy given equation"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 10730,
+   "inTok": 1716,
+   "outTok": 87,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\\therefore y = 3 is required singular solution"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 53052,
+   "inTok": 1744,
+   "outTok": 475,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1 (b)",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Formula used"
+       },
+       {
+        "k": "para",
+        "text": "L(y'(t)) = sy(s) - y(0)"
+       },
+       {
+        "k": "para",
+        "text": "L(y''(t)) = s²y(s) - sy(0) - y'(0)"
+       },
+       {
+        "k": "para",
+        "text": "L(\\frac{y}{t}) = \\int\\limits_{s}^{\\infty} y(s) ds"
+       },
+       {
+        "k": "para",
+        "text": "L(t y) = -\\frac{d}{ds} y(s)"
+       },
+       {
+        "k": "para",
+        "text": "ty'' + 2ty' + 2y = 2"
+       },
+       {
+        "k": "para",
+        "text": "y'' + 2y' + \\frac{2y}{t} = \\frac{2}{t}"
+       },
+       {
+        "k": "para",
+        "text": "Taking Laplace transform both sides"
+       },
+       {
+        "k": "para",
+        "text": "~s^{2}y(s) - sy(0) - y'(0) + 2sy(s) - 2y(0)~"
+       },
+       {
+        "k": "para",
+        "text": "~+ 2 \\int\\limits_{s}^{\\infty} y(s)ds = \\frac{2}{s}~"
+       },
+       {
+        "k": "para",
+        "text": "-\\frac{d}{ds} (s^{2}y(s) - sy(0) - y'(0)) + 2 \\frac{d}{ds}[s^{2}y(s) - y(0)]"
+       },
+       {
+        "k": "para",
+        "text": "+ 2y(s) = \\frac{2}{s}"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 49319,
+   "inTok": 1737,
+   "outTok": 641,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "-2sy(s) __-s^2y'(0)__ -2sy'(0) + y(0) - 2y(s) + 2y(s) = \\frac{2}{s}"
+       },
+       {
+        "k": "para",
+        "text": "-y'(0)[s^2+2s] - 2sy(s) + 1 = \\frac{2}{s}"
+       },
+       {
+        "k": "para",
+        "text": "2sy(s) = 1 - \\frac{2}{s} = \\frac{s-2}{s}"
+       },
+       {
+        "k": "para",
+        "text": "2y(s) = \\frac{s-2}{s^2} = \\frac{1}{s} - \\frac{2}{s^2}"
+       },
+       {
+        "k": "para",
+        "text": "Taking __inverse laplace transform__"
+       },
+       {
+        "k": "para",
+        "text": "2y(t) = 1 - \\frac{1}{t} \\quad [illegible]"
+       },
+       {
+        "k": "para",
+        "text": "y'(s) + \\frac{2y(s)}{s+2} = \\frac{s-2}{s^2(s+2)}"
+       },
+       {
+        "k": "para",
+        "text": "Integrating factor = e^{\\int \\frac{2}{s+2} ds} = (s+2)^2"
+       },
+       {
+        "k": "para",
+        "text": "[y(s)][s+2]^2 = \\int \\frac{(s-2)(s+2)}{s^2} ds"
+       },
+       {
+        "k": "para",
+        "text": "= \\int 1 - \\frac{4}{s^2} ds = s + \\frac{4}{s} + c_1"
+       },
+       {
+        "k": "para",
+        "text": "y(s) = \\frac{s}{(s+2)^2} + \\frac{4}{s(s+2)^2} + \\frac{c_1}{(s+2)^2} = \\frac{1}{s} + \\frac{c_1-4}{(s+2)^2}"
+       },
+       {
+        "k": "para",
+        "text": "y(t) = 1 + (c_1-4) t e^{-2t}. \\quad y(0)=1 \\Rightarrow c_1 \\in \\mathbb{R}"
+       },
+       {
+        "k": "para",
+        "text": "c_1 is __any real constant__. Nonunique soln."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 15585,
+   "inTok": 1764,
+   "outTok": 383,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\int Mdx + Ndy$"
+       },
+       {
+        "k": "para",
+        "text": "$M = 10x^4 - 2xy^3$ ; $N = -3x^2y^2$"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{\\partial M}{\\partial y} = -6xy^2$ ; $\\frac{\\partial N}{\\partial x} = -6xy^2$"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x} \\Rightarrow$ given equation is exact"
+       },
+       {
+        "k": "para",
+        "text": "$\\therefore$ Integration is path independent"
+       },
+       {
+        "k": "para",
+        "text": "$\\int Mdx + Ndy = \\int \\underbrace{Mdx}_{y \\text{ constant}} + \\int \\underbrace{Ndy}_{\\text{term not}}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\left(2x^5 - x^2y^3\\right) + 0 \\Big]_{(0,0)}^{(2,1)}$"
+       },
+       {
+        "k": "para",
+        "text": "$2^6 - 2^2 = 2^2(2^4 - 1) = 60$"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 2322,
+   "inTok": 1757,
+   "outTok": 197,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1 (d)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Radius of curvature = $\\frac{\\left[1+\\left(\\frac{dy}{dx}\\right)^2\\right]^{3/2}}{\\left(\\frac{d^2y}{dx^2}\\right)}$"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       245,
+       198,
+       311,
+       485
+      ],
+      "kind": "diagram",
+      "caption": "A hanging cord with tension T",
+      "labels": [
+       "T"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/4bd62b931dbc9da9d0d9.png",
+       "w": 279,
+       "h": 103,
+       "bytes": 836
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 9300,
+   "inTok": 1763,
+   "outTok": 460,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1 (e)",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "tan θ = 1/n"
+       },
+       {
+        "k": "para",
+        "text": "Mf = F - Mgsin θ"
+       },
+       {
+        "k": "para",
+        "text": "__Power__ = F(vt)"
+       },
+       {
+        "k": "para",
+        "text": "Power = Work / t = Fv"
+       },
+       {
+        "k": "para",
+        "text": "F = Mgsin θ + f)"
+       },
+       {
+        "k": "para",
+        "text": "= M(g \\sqrt{1 - cos² θ} + f)"
+       },
+       {
+        "k": "para",
+        "text": "= M(g \\sqrt{1 - \\frac{1}{sec² θ}} + f)"
+       },
+       {
+        "k": "para",
+        "text": "= M(g \\sqrt{1 - \\frac{1}{1 + tan² θ}} + f)"
+       },
+       {
+        "k": "para",
+        "text": "= M(g \\sqrt{1 - \\frac{1}{1 + \\frac{1}{n²}}} + f)"
+       },
+       {
+        "k": "para",
+        "text": "= M(g \\sqrt{\\frac{\\frac{1}{n²}}{1 + \\frac{1}{n²}}} + f)"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       95,
+       290,
+       230,
+       582
+      ],
+      "kind": "diagram",
+      "caption": "A train ascending a smooth incline of 1 in n",
+      "labels": [
+       "f m/s²",
+       "v",
+       "θ",
+       "1",
+       "n",
+       "tan θ = 1/n"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/37309eeac12995e36422.png",
+       "w": 284,
+       "h": 191,
+       "bytes": 1578
+      }
+     }
+    ]
+   }
+  },
+  "11": {
+   "ms": 6097,
+   "inTok": 1742,
+   "outTok": 146,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$F = M \\left( g \\sqrt{\\frac{1}{1+n^2}} + f \\right)$"
+       },
+       {
+        "k": "para",
+        "text": "$P = F v = Mv \\left( f + g \\sqrt{\\frac{1}{1+n^2}} \\right)$"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 10008,
+   "inTok": 1786,
+   "outTok": 446,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Given (4x + 3y + 1)dx + (3x + 2y + 1)dy = 0"
+       },
+       {
+        "k": "para",
+        "text": "can be written as"
+       },
+       {
+        "k": "para",
+        "text": "M dx + N dy = 0"
+       },
+       {
+        "k": "para",
+        "text": "\\u2202M/\\u2202y = 3 ; \\u2202N/\\u2202x = 3"
+       },
+       {
+        "k": "para",
+        "text": "=> It is exact differential equation as \\u2202M/\\u2202y = \\u2202N/\\u2202x."
+       },
+       {
+        "k": "para",
+        "text": "\\u2234 \\u222b M dx + \\u222b N dy = C\n   y constant   terms not involving of x"
+       },
+       {
+        "k": "para",
+        "text": "\\u222b 4x + 3y + 1 + \\u222b 2y + 1 dy = C\n   y constant"
+       },
+       {
+        "k": "para",
+        "text": "2x\\u00b2 + x(3y + 1) + y\\u00b2 + y = C"
+       },
+       {
+        "k": "para",
+        "text": "x(2x + y + 1) + y(2x + y + 1) = C"
+       },
+       {
+        "k": "para",
+        "text": "(2x + y + 1)(x + y) = C."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 19056,
+   "inTok": 1753,
+   "outTok": 293,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Now"
+       },
+       {
+        "k": "para",
+        "text": "2x² + y² + 3xy + x + y = c"
+       },
+       {
+        "k": "para",
+        "text": "ax² + by² + 2hxy + ux + vy = c"
+       },
+       {
+        "k": "para",
+        "text": "h² - ab = (3/2)² - 2 [illegible] 1/8 > 0"
+       },
+       {
+        "k": "para",
+        "text": "⇒ It represents hyperbola"
+       },
+       {
+        "k": "para",
+        "text": "Also (2x + y + 1)(x + y) = c"
+       },
+       {
+        "k": "para",
+        "text": "∴ 2x + y + 1 = 0 and"
+       },
+       {
+        "k": "para",
+        "text": "x + y = 0 [?esp] are"
+       },
+       {
+        "k": "para",
+        "text": "its asymptotes."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 14218,
+   "inTok": 1790,
+   "outTok": 465,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\nabla f = \\frac{\\partial f}{\\partial x} (\\hat{i}) + \\frac{\\partial f}{\\partial y} \\hat{j} + \\frac{\\partial f}{\\partial z} \\hat{k}$"
+       },
+       {
+        "k": "para",
+        "text": "$= (ay^2 + 2cxz^2) \\hat{i} + (2axy + bz + \\underline{2cx^2y}) \\hat{j} + (by + 2cx^2z) \\hat{k}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\nabla f (1,-1,1) = (a + 2c) \\hat{i} + (-2a + b \\underline{+ 2c}) \\hat{j} + (-b + 2c) \\hat{k}$"
+       },
+       {
+        "k": "para",
+        "text": "$|\\nabla f|_{(1,-1,1)} = 6$"
+       },
+       {
+        "k": "para",
+        "text": "Also direction is given as $\\hat{j}$"
+       },
+       {
+        "k": "para",
+        "text": "We know __directional derivative__ is __maximum__ in direction of $\\frac{\\nabla f}{|\\nabla f|}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\therefore \\frac{\\nabla f}{|\\nabla f|} (1,-1,1) = [?a] \\hat{j}$"
+       },
+       {
+        "k": "para",
+        "text": "Comparing\n$a + 2c = 0 = 2c - b \\Rightarrow b = -a$\n$\\frac{-2a + b}{|\\nabla f|} = 1$"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 13564,
+   "inTok": 1746,
+   "outTok": 220,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\frac{-3a}{|\\nabla f|} = 1$"
+       },
+       {
+        "k": "para",
+        "text": "Given $|\\nabla f| = 6$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow a = -2$"
+       },
+       {
+        "k": "para",
+        "text": "$b = -a = 2$"
+       },
+       {
+        "k": "para",
+        "text": "$2c + a = 0$\n$\\Rightarrow c = 1$"
+       },
+       {
+        "k": "para",
+        "text": "Ans  $a = -2$\n$b = 2$\n$c = 1$"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "17": {
+   "ms": 17239,
+   "inTok": 1790,
+   "outTok": 485,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "x³ \\frac{d²y}{dx²} - (x² + 3x) \\frac{dy}{dx} + 6y = 0"
+       },
+       {
+        "k": "para",
+        "text": "\\frac{d²y}{dx²} - (\\frac{1}{x} + \\frac{3}{x²}) \\frac{dy}{dx} + \\frac{6y}{x³} = 0"
+       },
+       {
+        "k": "para",
+        "text": "let y = uv is solution of given differential equation"
+       },
+       {
+        "k": "para",
+        "text": "Then we know that"
+       },
+       {
+        "k": "para",
+        "text": "\\frac{d²y}{dx²} + P \\frac{dy}{dx} + Qy = R"
+       },
+       {
+        "k": "para",
+        "text": "\\frac{d²v}{dx²} + (P + \\frac{2}{u} \\frac{du}{dx}) \\frac{dv}{dx} = \\frac{R}{u}"
+       },
+       {
+        "k": "para",
+        "text": "where u is a solution of"
+       },
+       {
+        "k": "para",
+        "text": "\\frac{d²y}{dx²} + P \\frac{dy}{dx} + Qy = 0"
+       },
+       {
+        "k": "para",
+        "text": "Here P = -(\\frac{1}{x} + \\frac{3}{x²})"
+       },
+       {
+        "k": "para",
+        "text": "Q = \\frac{6}{x³}"
+       },
+       {
+        "k": "para",
+        "text": "\\frac{d²v}{dx²} + (-\\frac{1}{x} - \\frac{3}{x²} + \\frac{2}{x²}(2x)) \\frac{dv}{dx} = 0"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 21072,
+   "inTok": 1749,
+   "outTok": 648,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\\frac{d^{2}v}{dx^{2}} + 3 \\left(\\frac{1}{x} - \\frac{1}{x^{2}}\\right) \\frac{dv}{dx} = 0"
+       },
+       {
+        "k": "para",
+        "text": "let \\frac{dv}{dx} = t"
+       },
+       {
+        "k": "para",
+        "text": "\\frac{dt}{dx} + 3 \\left(\\frac{1}{x} - \\frac{1}{x^{2}}\\right) t = 0"
+       },
+       {
+        "k": "para",
+        "text": "\\frac{dt}{t} = 3\\left(\\frac{1}{x^{2}} - \\frac{1}{x}\\right) dx"
+       },
+       {
+        "k": "para",
+        "text": "Integrating"
+       },
+       {
+        "k": "para",
+        "text": "\\log t c_{1} = 3 \\left[ \\frac{-1}{x} - \\log x \\right]"
+       },
+       {
+        "k": "para",
+        "text": "t c_{1} = e^{-3 \\left(\\frac{1}{x} + \\log x\\right)} = e^{-3/x} \\cdot e^{\\log x^{-3}}"
+       },
+       {
+        "k": "para",
+        "text": "c_{1} \\frac{dv}{dx} = \\frac{e^{-3/x}}{x^{3}}"
+       },
+       {
+        "k": "para",
+        "text": "c_{1} dv = dx \\frac{e^{-3/x}}{x^{3}}"
+       },
+       {
+        "k": "para",
+        "text": "c_{1} \\int dv \\Rightarrow \\int \\frac{e^{-3/x}}{x^{3}} dx"
+       },
+       {
+        "k": "para",
+        "text": "\\frac{1}{x} = \\alpha"
+       },
+       {
+        "k": "para",
+        "text": "-\\frac{1}{x^{2}} dx = d\\alpha"
+       },
+       {
+        "k": "para",
+        "text": "c_{1} \\int dv = -\\int \\alpha e^{-3\\alpha} d\\alpha"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 21861,
+   "inTok": 1749,
+   "outTok": 568,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$c_1 \\int dv = - \\int x e^{-3x} dx$"
+       },
+       {
+        "k": "para",
+        "text": "$c_1 v + c_2 = - \\left[ \\frac{e^{-3x}}{(-3)} x - \\int \\frac{e^{-3x}}{(-3)} \\right]$"
+       },
+       {
+        "k": "para",
+        "text": "$= - \\left[ \\frac{e^{-3x} x}{(-3)} - \\frac{e^{-3x}}{9} \\right]$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\frac{e^{-3x}}{3} \\left[ x - \\frac{1}{3} \\right]$"
+       },
+       {
+        "k": "para",
+        "text": "$c_1 v + c_2 = \\frac{e^{-3/x}}{3} \\left[ \\frac{1}{x} - \\frac{1}{3} \\right]$"
+       },
+       {
+        "k": "para",
+        "text": "$v = c_3 \\left[ \\frac{e^{-3/x}}{3} \\left( \\frac{1}{x} - \\frac{1}{3} \\right) - c_2 \\right]$ where $c_3 = \\frac{1}{c_1}$"
+       },
+       {
+        "k": "heading",
+        "text": "NOW"
+       },
+       {
+        "k": "para",
+        "text": "$y = uv = c_3 \\left[ \\frac{e^{-3/x}}{3} \\left( x - \\frac{x^2}{3} \\right) - c_2 x^2 \\right]$"
+       },
+       {
+        "k": "para",
+        "text": "$c_3, c_2$ are arbritary constant"
+       },
+       {
+        "k": "para",
+        "text": "$y = c_3 \\frac{e^{-3/x}}{3} \\left( x - \\frac{x^2}{3} \\right) + c_4 x^2$"
+       },
+       {
+        "k": "para",
+        "text": "where $c_4 = - c_2 c_3$"
+       },
+       {
+        "k": "para",
+        "text": "an arbritary constant"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

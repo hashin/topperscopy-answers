@@ -10,8 +10,7 @@
  "pages": 52,
  "unreadPages": [
   27,
-  29,
-  30
+  29
  ],
  "answers": [
   {
@@ -913,7 +912,8 @@
    "limit": null,
    "startPage": 27,
    "pages": [
-    28
+    28,
+    30
    ],
    "blocks": [
     {
@@ -935,12 +935,27 @@
       "__Dependency theory__ (Andre Gunder Frank) shows unequal international relations"
      ],
      "p": 28
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Religion affects interaction between countries which affects trade. E_g_ → __Islamic__ Gulf Cooperation Council",
+      "Religion can lead to __conflicts__, __disunity__. This further brings __violence, riots perpetuating poverty__",
+      "Marx claimed religion as 'opium' of masses which distracts them from objective exploitative reality. Even today people believe in paradise, suffer exploitation.",
+      "Religion is itself has emerged as a business enterprise due to rise of media & technology. E_g_ → fees for cults & sects, e-Darshan etc."
+     ],
+     "p": 30
+    },
+    {
+     "k": "para",
+     "text": "Religion remains a __force to reckon with__ in modern economies.",
+     "p": 30
     }
    ],
    "figs": [],
    "link": "gap",
    "conclusion": true,
-   "words": 67,
+   "words": 150,
    "illegible": 1,
    "unsure": 0,
    "underlined": [
@@ -949,7 +964,12 @@
     "1991",
     "India",
     "role of market, demand & supply",
-    "Dependency theory"
+    "Dependency theory",
+    "Islamic",
+    "conflicts",
+    "disunity",
+    "violence, riots perpetuating poverty",
+    "force to reckon with"
    ]
   },
   {
@@ -958,14 +978,195 @@
    "marks": null,
    "limit": null,
    "startPage": 31,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Oral history refers to noting detailed history of a person. It is a __similar to case study approach__. It goes beyond confines of the archive. It gives detail, __in depth life history__ where we can __understand impact of structures on [?individual]__ vice versa.",
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "A __longitudinal approach__, capturing evolution of person __in different spatial & temporal contexts__ it gives a __holistic perspective__.",
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "However, since it is a __micro__ approach, it is difficult to __generalise__.",
+     "p": 32
+    },
+    {
+     "k": "para",
+     "text": "__Reliability__ & __validity__ are low as it is __person specific__ & difficult or rather impossible to replicate.",
+     "p": 32
+    },
+    {
+     "k": "para",
+     "text": "One may miss the __latent__ facts behind manifest infromation.",
+     "p": 32
+    },
+    {
+     "k": "para",
+     "text": "__Oral history__ gives a __holistic perspective__.",
+     "p": 32
+    },
+    {
+     "k": "para",
+     "text": "__Marx__ believed in __supremacy of labour__ over capital influenced by economists like __Adam Smith & Ricardo__.",
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "As per Marx, capital & commodities have no __separate value__ of own. Only after labour transforms nature, things become __usable__. What exists in imagination is __objectified by labour__.",
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "Labour is part of one's 'being', is __creative__ & inherent to human nature. However, labour is __commoditised__ in capitalism.",
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "Value of labour generates surplus which is appropriated",
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "by capitalist as __profit__ by paying __less__ wages than labour's worth.",
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "Labour is also necessary for human existence not just because it creates commodities of __use value__ for sustenance but also because it shows the real part of self. One realises & transforms oneself __in__ process of labour.",
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "However, this is perverted as '__alienation__' when labour is __reduced__ to means to earn wages.",
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "This idea is critiqued due to importance of technology & capital as well in generating wealth apart from labour.",
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "Marx's idea of '__being__ &' __labour__ added a human agent to his __theory__.",
+     "p": 34
+    },
+    {
+     "k": "para",
+     "text": "Power is the ability to influence __others in a command action__ even __against the will of others__.",
+     "p": 35
+    },
+    {
+     "k": "para",
+     "text": "__Absolute power__ denotes __no restrictions on one's domination__.",
+     "p": 35
+    },
+    {
+     "k": "para",
+     "text": "On a national level, __it breeds authoritarianism__ (__e.g. Myanmar__ __military rule__) where excesses __are done against agitating crowds__.",
+     "p": 35
+    },
+    {
+     "k": "para",
+     "text": "In a family, __absolute power of patriarch__ denies autonomy __to mother, wife & daughter__.",
+     "p": 35
+    },
+    {
+     "k": "para",
+     "text": "__Germain Greer__ shows this __triple exploitation__ in __family__.",
+     "p": 35
+    },
+    {
+     "k": "para",
+     "text": "Even Democracy is based on the idea of controling this absolute power. Restrictions of __fundamental rights__ in Consititution prevents despotism.",
+     "p": 36
+    },
+    {
+     "k": "para",
+     "text": "Classical scholars like __Montesquieu__ gave concept of __seperation of power__ for this reason.",
+     "p": 36
+    },
+    {
+     "k": "para",
+     "text": "Marx's idea of exploitative Capitalism also denotes absolute power of capitalists __to fire at will__. Today, it is controlled using __labar laws__.",
+     "p": 36
+    },
+    {
+     "k": "para",
+     "text": "__Power can show the latent side of a despot__.",
+     "p": 36
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "uncertain",
+   "qno": "4(c)",
+   "conclusion": true,
+   "words": 391,
    "illegible": 0,
-   "unsure": 0,
-   "underlined": []
+   "unsure": 1,
+   "underlined": [
+    "similar to case study approach",
+    "in depth life history",
+    "understand impact of structures on [?individual]",
+    "longitudinal approach",
+    "in different spatial & temporal contexts",
+    "holistic perspective",
+    "micro",
+    "generalise",
+    "Reliability",
+    "validity",
+    "person specific",
+    "latent",
+    "Oral history",
+    "holistic perspective",
+    "Marx",
+    "supremacy of labour",
+    "Adam Smith & Ricardo",
+    "separate value",
+    "usable",
+    "objectified by labour",
+    "creative",
+    "commoditised",
+    "profit",
+    "less",
+    "use value",
+    "in",
+    "alienation",
+    "reduced",
+    "being",
+    "labour",
+    "theory",
+    "others in a command action",
+    "against the will of others",
+    "Absolute power",
+    "no restrictions on one's domination",
+    "it breeds authoritarianism",
+    "e.g. Myanmar",
+    "military rule",
+    "are done against agitating crowds",
+    "absolute power of patriarch",
+    "to mother, wife & daughter",
+    "Germain Greer",
+    "triple exploitation",
+    "family",
+    "fundamental rights",
+    "Montesquieu",
+    "seperation of power",
+    "to fire at will",
+    "labar laws",
+    "Power can show the latent side of a despot"
+   ]
   },
   {
    "i": 9,
@@ -973,14 +1174,63 @@
    "marks": null,
    "limit": null,
    "startPage": 37,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    37,
+    38
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Sociology of religion understands religion as a __social phenomenon__, its relation with __other institutions__ in the societal context in contrast theology of religion.",
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "Sociology of religion is related to sociology of knowledge because religion gives an understanding of time & space. In __Durkheim's__ Elementary Forms of Religion, Arunta tribesmen understood space as sacred based on totem's presence & time as __euphoric__.",
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "Religion answers questions of life & death, other world & so on adding to storehouse of knowledge.",
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "Further, a sociologist can gain understanding about a society based on its religions. For eg, a __modern society__ is based on __civic religion__ where nation acquires __primacy__. This adds to knowledge base of sociologist.",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "Religion also complements scientific knowledge. As per __Durkheim__ they both __provide collective representations__. In fact, Science evolves asking questions from religion. → eg __creation of universe__",
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "Sociology of knowledge concerned with an epistemological understanding is enriched by __sociology of religion__.",
+     "p": 38
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "ok",
+   "qno": "5(c)",
+   "intro": true,
+   "conclusion": true,
+   "words": 147,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "social phenomenon",
+    "other institutions",
+    "Durkheim's",
+    "euphoric",
+    "modern society",
+    "civic religion",
+    "primacy",
+    "Durkheim",
+    "provide collective representations",
+    "creation of universe",
+    "sociology of religion"
+   ]
   },
   {
    "i": 10,
@@ -988,14 +1238,62 @@
    "marks": null,
    "limit": null,
    "startPage": 39,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    39,
+    40
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Digital parenting refers to both __teating socialising__ child with digital media and parenting using digital avenues.",
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "With __globalisation & digitalisation__, a child needs __digital skills for formal employment__. Even __access to online education__ in education required __digital literacy__.",
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "Parents are now moving in separate states or countries from children for __occupational compulsions__. This requires",
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "increasing interaction via digital media.",
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "However, apart from __digital parenting__, other __bureaucratic structures of welfare state, schools__ etc are also building digital literacy in children.",
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "This confirms __Fletcher's theory of increased role of parents in __modern world__ despite decreasing functions of family__.",
+     "p": 40
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "ok",
+   "qno": "5.(d)",
+   "intro": true,
+   "conclusion": true,
+   "words": 95,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "teating socialising",
+    "globalisation & digitalisation",
+    "digital skills for formal employment",
+    "access to online education",
+    "digital literacy",
+    "occupational compulsions",
+    "digital parenting",
+    "bureaucratic structures of welfare state, schools",
+    "Fletcher's theory of increased role of parents in",
+    "despite decreasing functions of family"
+   ]
   },
   {
    "i": 11,
@@ -1003,14 +1301,67 @@
    "marks": null,
    "limit": null,
    "startPage": 41,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    41,
+    42
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Marx was the __pioneer__ of conflict perspective. It focusses on __divisions__ in society & its institutions.",
+     "p": 41
+    },
+    {
+     "k": "para",
+     "text": "Social theorists have applied this perspective in various structures.",
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Power__ → Gramsci gave the concept of political & civil society in the state. It built on divisions by giving concept of __hegemony of ruling class__. It refined by giving a solution in __counter-hegemony__.",
+      "__Family & kinship__ → Marxists feminists showed conflict in micro perspective. Margaret Benston tells how capitalism gets __unpaid labour of women & reduces bargaining power__ of family."
+     ],
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Dependency theory__ - Andre Gunder Frank, Immanuel Wallerstein extended conflict to a global level. Core (developed) countries exploited raw materials & labour of periphery (developing)",
+      "__Capital__ → __Bourdieu__ developed 4 capitals of social, [?political], economic, symbolic, cultural to show elite reproduction",
+      "In India, __Prof AR Desai__ used this perspective to explain __nationalism__, failure of welfare states & peasant movements."
+     ],
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "Though conflict pespective came under criticism for ignoring __order & integration__, it provided a wider perspective in Sociology.",
+     "p": 42
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "ok",
+   "qno": "5(e)",
+   "intro": true,
+   "conclusion": true,
+   "words": 153,
    "illegible": 0,
-   "unsure": 0,
-   "underlined": []
+   "unsure": 1,
+   "underlined": [
+    "pioneer",
+    "divisions",
+    "Power",
+    "hegemony of ruling class",
+    "counter-hegemony",
+    "Family & kinship",
+    "unpaid labour of women & reduces bargaining power",
+    "Dependency theory",
+    "Capital",
+    "Bourdieu",
+    "Prof AR Desai",
+    "nationalism",
+    "order & integration"
+   ]
   },
   {
    "i": 12,
@@ -1018,14 +1369,121 @@
    "marks": null,
    "limit": null,
    "startPage": 43,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    43,
+    44,
+    45,
+    46
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "WW Rostow __gave the modernisation__ __theory__ based on a linear __evolutionary__ model.",
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "As per him, there are __five stages__ through which all __countries must pass__. Starting __with incipient stage__ where there is __no capital & society is primitive__ with __little division of labour__.",
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "Second stage is __preparatory__ __stage__. Due to __endogenous or__ __exogenous factors, (e.g colonialism)__ __surplus__ starts developing. Division __of labur__ increases building specialisation.",
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "Next stage is __take off__ __stage__. Production increases much",
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "more & prosperity levels are rising. Further push of capitalism, education increases capacity.",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "Next, we move to __road to maturity stage__. Here, __prosperity is extremely high__, there is __sufficient surplus & specialisation__.",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "Finally, __mass production signifies the ultimate stage of mass happiness__. All get __sufficient & have to work minimum__. High levels of technology ease the work for all.",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "For Rostow, all societies are moving on this linear scale at different positions. While ancient societies (hunting gathering) were",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "at incipient stage, developing countries of Asia & Latin America are at __preparatory or take off stage__. USA & Western Europe have reached road to maturity & are en route to reach mass production.",
+     "p": 45
+    },
+    {
+     "k": "para",
+     "text": "This view came under __criticism for being ethnocentric__. Failure of development in Communist ruled Latin American countries led to __Andre Gunder Frank to develop his dependency theory__. As per __Frank__, developing countries were not poor due to own __value__ & institutional failures. They had poverty due to prosperity of __[?west]__ historic colonisers.",
+     "p": 45
+    },
+    {
+     "k": "para",
+     "text": "They created artificial dependency by killing the __native industries__ & prohibiting any technological development.",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "__Wallerstein added with his world system theory__ where __core contries__ have __capital intensive__, skilled production, exploiting raw materials of labour intensive __periphery__.",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "Rostow's growth model has largely been discarded today due to unique trajectory taken by different contries. Eg. $\\rightarrow$ Singapore directly reached road to maturity while different sections in India are at different stages.",
+     "p": 46
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "ok",
+   "qno": "8(a)",
+   "intro": true,
+   "conclusion": true,
+   "words": 299,
    "illegible": 0,
-   "unsure": 0,
-   "underlined": []
+   "unsure": 1,
+   "underlined": [
+    "gave the modernisation",
+    "theory",
+    "evolutionary",
+    "five stages",
+    "countries must pass",
+    "with incipient stage",
+    "no capital & society is primitive",
+    "little division of labour",
+    "preparatory",
+    "stage",
+    "endogenous or",
+    "exogenous factors, (e.g colonialism)",
+    "surplus",
+    "of labur",
+    "take off",
+    "stage",
+    "road to maturity stage",
+    "prosperity is extremely high",
+    "sufficient surplus & specialisation",
+    "mass production signifies the ultimate stage of mass happiness",
+    "sufficient & have to work minimum",
+    "preparatory or take off stage",
+    "criticism for being ethnocentric",
+    "Andre Gunder Frank to develop his dependency theory",
+    "Frank",
+    "value",
+    "[?west]",
+    "native industries",
+    "Wallerstein added with his world system theory",
+    "core contries",
+    "capital intensive",
+    "periphery"
+   ]
   },
   {
    "i": 13,
@@ -1033,14 +1491,131 @@
    "marks": null,
    "limit": null,
    "startPage": 47,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    47,
+    48,
+    49,
+    50
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "__Religion & Science__ have both __reciprocal & dialectical__ relationship.",
+     "p": 47
+    },
+    {
+     "k": "heading",
+     "text": "Inevitably pose obstacles",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "As per classical sociologists like __Comte__, [illegible] Rousseau, society is moving towards complete secularisation. Religion based on __superstitions & myths__ can't presuppose rational & reason based enquiry.",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "Further religion is speculative, faith based, context specific & unchallenged. On the other hand science is __skeptical__, __evidence__ based, universal & constantly challeged & refined.",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "Further, On the other hand, religion can sometimes be conducive to __Science__.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "As per __Durkheim__, both __religion__ & __Science__ add to our __knowledge providing__ __collective__ __representations__.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "It is on the back of religious questions like __origin of universe__, __planets & sun__, __cosmos__ etc.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "that countless scientific theories have been put forward.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "Further, __Bainbridge__ says __monotheistic religions__ exemplify the __idea of a universal law__ which is fundamental to __Science__.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "Weber in Protestant Ethic & __Spirit of Capitalism__ showed how religious spirit led to emegence of __scientific capitalism__ based on rational lines.",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "Even today, __scientists__, doctors believe in God. Religion serves to provide answers which science can't provide.",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "As per __Stephen Jay Gould__, science & religion together satisfy __intellectual__ & peace needs of humans & one is complementary to others.",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "As per __Bainbridge__, today there is a multiplicity of relationship",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "Religion also provides knowlege of time, space, concept.",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "For eg → religious calendars, festivals etc.",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "__Eienstein__ remarked, 'Religion withnot science is blind, Science withnot religion is lame.'",
+     "p": 50
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
-   "illegible": 0,
+   "link": "ok",
+   "qno": "8(b)",
+   "intro": true,
+   "conclusion": true,
+   "words": 214,
+   "illegible": 1,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "Religion & Science",
+    "reciprocal & dialectical",
+    "Comte",
+    "superstitions & myths",
+    "skeptical",
+    "evidence",
+    "Science",
+    "Durkheim",
+    "religion",
+    "Science",
+    "knowledge providing",
+    "collective",
+    "representations",
+    "origin of universe",
+    "planets & sun",
+    "cosmos",
+    "Bainbridge",
+    "monotheistic religions",
+    "idea of a universal law",
+    "Science",
+    "Spirit of Capitalism",
+    "scientific capitalism",
+    "scientists",
+    "Stephen Jay Gould",
+    "intellectual",
+    "Bainbridge",
+    "Eienstein"
+   ]
   },
   {
    "i": 14,
@@ -1048,14 +1623,73 @@
    "marks": null,
    "limit": null,
    "startPage": 51,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    51,
+    52
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Globalisation refers to interconnected world for free flow of ideas, informotion, goods & people, such that change in one part affects the other.",
+     "p": 51
+    },
+    {
+     "k": "heading",
+     "text": "Disproportionatly negatively impacted women:-",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Loss of __traditional home based__ jobs that are mostly done by women. eg __home based textile__",
+      "__Objectification & Commodisaton__ of women in media eg pornography",
+      "Lack of training, burden of household has prevented women from moving into into skilled jobs."
+     ],
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "However, women have also benefitted",
+     "p": 52
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Flexible organisation__ of work $\\rightarrow$ e.g gig economy, work from home increased labour participation",
+      "Flow of __new values__ of __freedom__, __equality__ have reduced __patriarchy__.",
+      "Increasing __income__ has __improved__ __bargaining__ __power__ in family. As per __Göran Therborn__, patriarchy has reduced in family."
+     ],
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "Globalisation has to be applied selectively to protect women.",
+     "p": 52
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "ok",
+   "qno": "8(c)",
+   "intro": true,
+   "conclusion": true,
+   "words": 122,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "traditional home based",
+    "home based textile",
+    "Objectification & Commodisaton",
+    "Flexible organisation",
+    "new values",
+    "freedom",
+    "equality",
+    "patriarchy",
+    "income",
+    "improved",
+    "bargaining",
+    "power",
+    "Göran Therborn"
+   ]
   }
  ]
 }

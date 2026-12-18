@@ -1,0 +1,3183 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "s3kbxahah",
+ "pages": {
+  "3": {
+   "ms": 3694,
+   "inTok": 1676,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Descent__ :- System of pattern of tracing someone's association within a social group. (e-gs Patrilineal, Double descent, Ambilineal etc)"
+       },
+       {
+        "k": "para",
+        "text": "__Double descent__ :- Tracing of association from both __paternal & maternal side__ in __inheritance & social status__. (e-gs Yako of Nigeria, Toda of Tamil-Nadu etc)"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Key"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       619,
+       178,
+       874,
+       829
+      ],
+      "kind": "diagram",
+      "caption": "Diagram showing double descent with maternal and paternal inheritance in a large group",
+      "labels": [
+       "Paternal inheritance",
+       "Maternal Inheritance",
+       "Large group"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/b18d5745de4896bb6b7b.png",
+       "w": 610,
+       "h": 346,
+       "bytes": 10075
+      }
+     }
+    ]
+   }
+  },
+  "4": {
+   "ms": 8178,
+   "inTok": 1709,
+   "outTok": 432,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Yako case study :-"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Although double descent create complex inheritance pattern, this is prevalent in __resource scarce__ areas when economic value is quite important and create a fair distribution by maintaining the mutual relationship."
+       },
+       {
+        "k": "para",
+        "text": " "
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       133,
+       117,
+       269,
+       846
+      ],
+      "kind": "diagram",
+      "caption": "Yako case study double inheritance",
+      "labels": [
+       "Cattle",
+       "from Mother side",
+       "Double Inheritance",
+       "Paternal Land",
+       "from Father side"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/0d52c5f292e3bc00c0ba.png",
+       "w": 681,
+       "h": 193,
+       "bytes": 9950
+      }
+     },
+     {
+      "box": [
+       257,
+       85,
+       521,
+       829
+      ],
+      "kind": "flowchart",
+      "caption": "Key significance of double descent",
+      "labels": [
+       "key Significance of Double Descent",
+       "1",
+       "Alliance with both side",
+       "relation Maintained",
+       "2",
+       "Increased unity of group",
+       "Large group.",
+       "3",
+       "Every kim have share unlike patrilineal or Matrilineal"
+      ],
+      "mermaid": "graph TD\nA[\"key\nSignificance\nof\nDouble\nDescent\"] --> B[\"(1) Alliance with both side\"]\nB --> C[\"↳ relation Maintained\"]\nA --> D[\"(2) Increased unity of group\"]\nD --> E[\"↳ Large group.\"]\nA --> F[\"(3) Every kim have share\nunlike patrilineal or Matrilineal\"]",
+      "file": {
+       "key": "f/a922ee6f27d34f6b9399.png",
+       "w": 694,
+       "h": 358,
+       "bytes": 20603
+      }
+     }
+    ]
+   }
+  },
+  "5": {
+   "ms": 10506,
+   "inTok": 1709,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Fieldwork__: culture of getting first __hand data__ by visiting the site of study itself."
+       },
+       {
+        "k": "para",
+        "text": "(eg kathleen Gough : Nagar study)"
+       },
+       {
+        "k": "heading",
+        "text": "__Evolution of fieldwork__ :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Armchair Anthropologist__ (Tybs, Frazer) __↳__ Used data collected by someone else __or__ __ground officer__ __→__ __very__ __brief__ __time__",
+         "__Extensive__ __fieldwork__ (__Malinowski__, __Boas__) __→__ __Complete__ __Immersion__ __→__ Participate in daily rituals __→__ learning the __language__ as well as __ways__ of living. __→__ __Huge data collection__. __→__ __Culture__ __relativism__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 17861,
+   "inTok": 1709,
+   "outTok": 326,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(e.g $\\rightarrow$ Malinowski __Trobriand Islander Study__ $\\hookrightarrow$ lived 3 years & even learnt their language)"
+       },
+       {
+        "k": "heading",
+        "text": "3 Reflexivity & Symbolic addition $\\rightarrow$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\hookrightarrow$ Understanding __observant biases__",
+         "$\\hookrightarrow$ Hidden \"__Thick description__\""
+        ]
+       },
+       {
+        "k": "para",
+        "text": "(e.g Geertz study of __Balinese culture__"
+       },
+       {
+        "k": "heading",
+        "text": "4 Modern Tradition: $\\rightarrow$ Problem oriented"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "$\\hookrightarrow$ __extensive__ use of __technology__ & software"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "(e.g $\\rightarrow$ __Drone__, Social Media research on __Mexican Migrant fieldwork__)"
+       },
+       {
+        "k": "para",
+        "text": "Thus, Fieldwork haase been evolving continously and will evolve further to tackle the issue of __ethics__ & __privacy__ in modern tradition."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 22662,
+   "inTok": 1709,
+   "outTok": 335,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Anthropology is __holistic study of Hum__ans\" and thus human thinking structure & approach are necessary part of it. $\\Rightarrow$ [illegible],"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Role of __Psychology__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__\"Thoughts drive culture\"__ concept study",
+         "Reflection of thought on social institutions",
+         "Role in __individual personality__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Key contribution to Psychological__ Anthropology"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Culture & Personality__ school $\\to$ Started __psychological__ approach",
+         "__Benedict & Mead__ work on __social construct of Gender__."
+        ]
+       }
+      ],
+      "role_last": null,
+      "role_first": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       342,
+       194,
+       428,
+       563
+      ],
+      "kind": "flowchart",
+      "caption": "Venn diagram showing intersection of Anthropology and Human Psychology",
+      "labels": [
+       "Anthro pology",
+       "Human Psychology"
+      ],
+      "mermaid": "graph TD;\n    A[Anthro pology] --> B[Human Psychology];",
+      "file": {
+       "key": "f/48d98f8e9606182ce6e8.png",
+       "w": 353,
+       "h": 128,
+       "bytes": 3005
+      }
+     }
+    ]
+   }
+  },
+  "8": {
+   "ms": 16319,
+   "inTok": 1709,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Kardiner__: A trained psychiatrist",
+         "established __Basic Personality Structure__ based on human psychology."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Symbolic & Interpretation School__: :-",
+         "Promoted understanding \"deep structure\" in human mind.",
+         "__Role of Turner & Geertz__ highlighted psychological thinking."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Cognitive & Modern study__: :-",
+         "__Deconstruction__ approach to understand human nature with more subjectivity."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, Psychological and Anthropology have much in common as __role of__ __thoughts__ in culture study have highlighted more & more in the upcoming research."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 24069,
+   "inTok": 1709,
+   "outTok": 426,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "d",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Economic anthropology__: Branch of anthropology which focus on way how society organise __production__ & __distribution__ of __resources__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Scope of __Economic Anthropology__ :→"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Tribal economy__ understanding :→\n↳ Help to formulate policy\n↳ How to develop sustainable:-\n(eg→ NEP appro TRIFED approach to __integrate__ __tribal__ __economy__)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       308,
+       67,
+       597,
+       819
+      ],
+      "kind": "flowchart",
+      "caption": "Meaning & focus of economic anthropology",
+      "labels": [
+       "Meaning & focus",
+       "(1) Study way of prodn",
+       "(2) __Organization__ of __Resources__ (eg→ Exchange, redistribution)",
+       "(3) Role with __social__ & __cultural__ __value__ (eg→ __Kula ring__ study & with social importance)"
+      ],
+      "mermaid": "graph TD\n  A[\"Meaning & focus\"] --> B[\"(1) Study way of prodn\"]\n  A --> C[\"(2) __Organization__ of __Resources__ (eg→ Exchange, redistribution)\"]\n  A --> D[\"(3) Role with __social__ & __cultural__ __value__ (eg→ __Kula ring__ study & with social importance)\"]",
+      "file": {
+       "key": "f/9e7bae5e35e41fe26a51.png",
+       "w": 702,
+       "h": 390,
+       "bytes": 21431
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 15314,
+   "inTok": 1709,
+   "outTok": 301,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "② Understanding dynamic impact :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__globalization__",
+         "__Urbanization & Modernization__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "(e.g- Arjun Appadurai study of various flows in tribal economy)"
+       },
+       {
+        "k": "heading",
+        "text": "③ Study evolution of Modern system :-"
+       },
+       {
+        "k": "para",
+        "text": "(eg Barter trade study & __objects__ as a money like __pig__ in polynesian society.)"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Shows evolution of Money."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "④ Study integrated socio-economic system"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Gift economy__ by Marcel Mauss",
+         "Generousity + Ceremonial exchange."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, Economical anthropology has a wide and studious scope than the narrow & resource optimization approach in Modern economics."
+       }
+      ],
+      "role_last": "conclusion",
+      "role_first": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 14325,
+   "inTok": 1709,
+   "outTok": 250,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "e",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Emile Durkheim__ is a pre eminent sociologist with great contribution in study of religion."
+       },
+       {
+        "k": "heading",
+        "text": "Durkheim theory of Religion"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Origin of Religion :__ → Need of supernatural phanomenar explanation & urge to control the activitis.\n↓ lead to\n__Totemism :__ → Worshipping & considering as a special being (Sacred) and source of their identity.\n↓\nLead to __Religion in primitive society.__",
+         "__Concept of Sacred & profane :__ →\n→ With Totem related rituals\n& thing considered [sacred]\n(e-g> Australian aborigins bone tool"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 18432,
+   "inTok": 1709,
+   "outTok": 324,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "& even use blood to paint to show dedication to totem."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Toda tribe__ __sacred dairy__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "-[Profane]: Other things related to daily activities."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Not much strict rules & rituals."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "(eg Toda's other cows & buffalos)"
+       },
+       {
+        "k": "para",
+        "text": "Ed (3) Evolutionary path :-"
+       },
+       {
+        "k": "para",
+        "text": "Totemism $\\rightarrow$ __Polytheism__ $\\rightarrow$ __Monotheism__"
+       },
+       {
+        "k": "para",
+        "text": "(eg Clan with __Snake Totem__ named them as __Nag__ and [?Gao] started worshipping __Snakes god__ as supreme)"
+       },
+       {
+        "k": "para",
+        "text": "Thus, Durkheim approach of religion with evidence of __Murtipuja__ shows the totemism aspect of religion evolution.",
+        "role_last": "conclusion"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 15886,
+   "inTok": 1713,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 12970,
+   "inTok": 1714,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 15718,
+   "inTok": 1714,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 16937,
+   "inTok": 1714,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 15553,
+   "inTok": 1717,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 24226,
+   "inTok": 1713,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 17391,
+   "inTok": 1713,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 16797,
+   "inTok": 1706,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 15812,
+   "inTok": 1703,
+   "outTok": 15,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 13747,
+   "inTok": 1703,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 22479,
+   "inTok": 1694,
+   "outTok": 510,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Study of __religion__ & mainly its __origin__ have remained a quite __mystery__ & multi-explanatory process with different __Approaches__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "① Evolution Approach :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "showed unilinear evolutionary path."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       318,
+       276,
+       617,
+       831
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart of Different Approaches to religion: Evolution, Psychological, Functional",
+      "labels": [
+       "Different Approaches",
+       "① Evolution",
+       "focus on hows it started & evolved",
+       "② Psychological",
+       "Thought of people & Religion",
+       "③ Functional",
+       "Consequences & Role played in society."
+      ],
+      "mermaid": "graph TD\nA[Different Approaches] --> B[① Evolution]:::box\nA --> C[② Psychological]:::box\nA --> D[③ Functional]:::box\nB --> E[focus on hows it started & evolved]\nC --> F[Thought of people & Religion]\nD --> G[Consequences & Role played in society.]",
+      "file": {
+       "key": "f/dfbb5a89ff9c70a6ce3a.png",
+       "w": 523,
+       "h": 403,
+       "bytes": 16496
+      }
+     },
+     {
+      "box": [
+       748,
+       107,
+       915,
+       836
+      ],
+      "kind": "flowchart",
+      "caption": "Evolutionary path of religion through Savagery, Barbarism, Civilization",
+      "labels": [
+       "Savagery",
+       "Raw form (Belief, Ideas)",
+       "Barbarism",
+       "Polytheism (Multi God)",
+       "Civilization",
+       "Monotheism"
+      ],
+      "mermaid": "graph TD\nA[Savagery] --> B[Raw form (Belief, Ideas)]\nC[Barbarism] --> D[Polytheism (Multi God)]\nE[Civilization] --> F[Monotheism]\nA --> C\nC --> E",
+      "file": {
+       "key": "f/65dcbe7937288de59697.png",
+       "w": 681,
+       "h": 233,
+       "bytes": 8600
+      }
+     }
+    ]
+   }
+  },
+  "24": {
+   "ms": 75589,
+   "inTok": 1701,
+   "outTok": 365,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Tylor's Animism__ :->\n↳ Considered __souls__ existence in trees,\nother materialistic things\n↓\nAncestor worship\n(e.g → __Gond__ ancestor worship & ritual)\n→ Animatism as origin -"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Muller's Naturalism__ :-> phenomena\nlike lightening, thunder as gods presence\n↳ started worship\n(e.g → __Garos__ worship of Sun, Moon)"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Totevism origin__ by Durkheim\n↳ worship of Materialistic thing\nas sacred"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Manaism__ → existence of super power\n↳ led to polytheism & Monotheism\n(e.g → Bonga in __Ho__ tribe)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, __evolutionary__ approach focussed on,\nhow they started & evolved."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 25748,
+   "inTok": 1701,
+   "outTok": 460,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Criticism"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① No evidence of explanation",
+         "② No explanation of driving force of change."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "② Psychological Approach :-"
+       },
+       {
+        "k": "para",
+        "text": "↳ Proponent : __Marrett__, Sigmund Freud"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Key approach :- Evolution of brain thinking pattern led to evolution"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Started due to underlying psychological need and reduce __anxiety__ & misfortune. [Sigmund Freud]"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Criticism"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① No evidence as consider thought approach",
+         "② More like theoretical__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       426,
+       116,
+       627,
+       856
+      ],
+      "kind": "flowchart",
+      "caption": "Evolution of thinking pattern from theological to scientific state",
+      "labels": [
+       "Theological state",
+       "Meta physical state",
+       "Scientific state",
+       "Multiple gods & Nature worship",
+       "Abstract form of God i.e [Single God]",
+       "Development of Science & Atheism"
+      ],
+      "mermaid": "graph TD;\nA[\"Theological\\nstate\"] --> B[\"Meta physical\\nstate\"];\nB --> C[\"Scientific\\nstate\"];\nA --> D[\"Multiple gods &\\nNature worship\"];\nB --> E[\"Abstract form\\nof God\\ni.e [Single God]\"];\nC --> F[\"Development\\nof Science\\n&\\nAtheism\"];",
+      "file": {
+       "key": "f/39a60ac62777d8f9356d.png",
+       "w": 691,
+       "h": 276,
+       "bytes": 15515
+      }
+     }
+    ]
+   }
+  },
+  "26": {
+   "ms": 14852,
+   "inTok": 1701,
+   "outTok": 305,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(3) __Functional Approach__ :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "focus on __function__ & role in society."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "key proponent : __Malinowski__, __Radcliffe Brown__"
+       },
+       {
+        "k": "heading",
+        "text": "__Key feature__ :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__fulfilled need__ : Reduce anxiety & maintain social order__",
+         "(__e.g.__ Tobriander Island study of ritual during High sea fishing due to fear of death )",
+         "__Maintain structure__ :- fear of breaking social order",
+         "discipline & following social order."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Criticism__ :- __focused too on present context only__ → __No explanation of change.__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, __diverse approaches__ have been taken to study the religion due to its __multi dimension__ & variety of form across the world."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 22413,
+   "inTok": 1695,
+   "outTok": 380,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Taboo__ : → Ban of specific activity as per social standard & regulations."
+       },
+       {
+        "k": "para",
+        "text": "(e.g → __Incest Taboo__ : Marriage of blood relative)"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Means as a social control__ : →"
+       },
+       {
+        "k": "para",
+        "text": "① __Social Disapproval__ → Reduce the frequency as a caution & belief itself."
+       },
+       {
+        "k": "para",
+        "text": "(e.g → Forceful marriage in __Gond__ Community receive social __disapproval__)"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       317,
+       69,
+       597,
+       808
+      ],
+      "kind": "flowchart",
+      "caption": "Characteristics of Taboo",
+      "labels": [
+       "characteristic of Taboo",
+       "derived from social custom",
+       "Social in Nature",
+       "Socially disapproved yet not punished directly i.e Not part of law",
+       "Generational Transfer : Continuous practice."
+      ],
+      "mermaid": "graph TD\n    A[characteristic of Taboo] --> B[derived from social custom]\n    A --> C[Social in Nature]\n    A --> D[Socially disapproved yet not punished directly i.e Not part of law]\n    A --> E[Generational Transfer : Continuous practice.]",
+      "file": {
+       "key": "f/7dde7a3d5bdd77158532.png",
+       "w": 690,
+       "h": 378,
+       "bytes": 19928
+      }
+     }
+    ]
+   }
+  },
+  "28": {
+   "ms": 57460,
+   "inTok": 1704,
+   "outTok": 139,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Fear of Boycott__ → Lower the __tendency__ __of__ an event.\n[e.g→ Sibling marriage can receive __boycott & shame__]"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 20265,
+   "inTok": 1704,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 6492,
+   "inTok": 1697,
+   "outTok": 274,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Descent__ & __alliance__ theories are two fundamental approaches to the study of __Marriage__ & __kinship__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Descent theories__ :- (__Morgan, Rivers__ etc)\n↳ focus on role of __Consanguine__ & __affinal__ relationship in study of various __social__ cultural elements like __Marriage__ inheritance, patriarchy, Residence etc.",
+         "__Various study__ :-\\ni) __Inheritance study__:- Matriarchal & patriarchal, Double, Bilateral etc\nE.g kathlen Gough study of __Matrilineal__ __Nayar__ community with role of male Tharavad.",
+         "ii) __Kinship Studies__ :- L H Morgan studies of >300 tribes for kinship"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 9660,
+   "inTok": 1703,
+   "outTok": 302,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Classification."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Study Gennational change__",
+         "__kinship studies__ by tracing blood relation. i.e focus on blood relation."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "2. Alliance Theories :- (Levi Strauss)"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "focus on __social value__ than the biological connection in __Descent__ Theory.",
+         "__Levi Strauss__: Mariage as __exchange__ of women to increase the __alliance strength__. i.e Marriage & kinship more social phenomena than biological."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       118,
+       169,
+       362,
+       608
+      ],
+      "kind": "diagram",
+      "caption": "Genealogical Method diagram showing generations",
+      "labels": [
+       "Example",
+       "Approach",
+       "Matrilineal descnt",
+       "Gen 1",
+       "Gen 2",
+       "Gen 3",
+       "key feature"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/a24b81dd23efbe36c129.png",
+       "w": 417,
+       "h": 332,
+       "bytes": 7320
+      }
+     }
+    ]
+   }
+  },
+  "32": {
+   "ms": 11022,
+   "inTok": 1703,
+   "outTok": 286,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Alliances Type:-"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "explained __exogamy__ rules (eg → __Toda__ exogamy, __Gotra__ exogamy)",
+         "focus on __alliance__",
+         "Role of __political__ & __economic__ strength",
+         "explain __exogamy__",
+         "__Mar Marriage payment__ explanation"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, both approach theories differ in key focus area to explain various cultural phenomenon like __inheritance__ & __political alliance__ __formation:-__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       110,
+       114,
+       401,
+       856
+      ],
+      "kind": "diagram",
+      "caption": "Alliance types: Reciprocal and Asymmetrical",
+      "labels": [
+       "Not allowed",
+       "(Reciprocal)",
+       "Large group formed due to exogamy",
+       "(Asymmetrical)"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/1fef8046290b3d4367e6.png",
+       "w": 693,
+       "h": 392,
+       "bytes": 20963
+      }
+     }
+    ]
+   }
+  },
+  "33": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "34": {
+   "ms": 10774,
+   "inTok": 1708,
+   "outTok": 384,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Kardiner & Dubois__: __\"Basic personality structure\"__ concept"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "__e.g__ → __Alorese study__: Disciplined approach led to __fear & anxiety among__ the individuals [illegible] as well as __obedience__ → create __Disciplined culture__."
+       },
+       {
+        "k": "heading",
+        "text": "__Role of Ruth Bennedict__ :→"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__\"Culture pattern\"__: few norms in culture which are widely available in personality.",
+         "__Case study__: → \n ① __Zuni Tribe__ :→ __Generosity & co-operation__ prevalence in society"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       193,
+       172,
+       313,
+       853
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing Kardiner and Dubois Basic personality structure concept",
+      "labels": [
+       "Primary Institution (family, child rearing)",
+       "Impact",
+       "Secandary (Idea, Belief)"
+      ],
+      "mermaid": "graph TD;\nA[\"Primary Institution <br>(family, child <br>rearing)\"] -->|Impact| B[\"Secandary <br>(Idea, Belief)\"];",
+      "file": {
+       "key": "f/774963df46f8c82dd7ed.png",
+       "w": 637,
+       "h": 172,
+       "bytes": 8684
+      }
+     }
+    ]
+   }
+  },
+  "35": {
+   "ms": 11361,
+   "inTok": 1708,
+   "outTok": 265,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Calm & helpful__ personality common"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Kawatiut__:→ __Aggression & Independence__",
+         "Competitive & Fights",
+         "More focus on skill"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Create __Competitive__ __culture__"
+       },
+       {
+        "k": "heading",
+        "text": "__Character studies__:→"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Japan & US__ National Character study:"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Japan__: 'Role of __beauty__ & __aggre__ __ssion__ in Japanese society led to __war behaviours__ of Japan.",
+         "\"The Chrysanthemum & Sword\" Book",
+         "__\"Shame\" & \"Guilt\" culture__",
+         "Japan: __Obedience__ culture created"
+        ]
+       }
+      ],
+      "role_last": "conclusion",
+      "role_first": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 11542,
+   "inTok": 1708,
+   "outTok": 395,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__\"Shame\"__ in public which created __obedient__ culture.\"},\n      {\"k\": \"para\", \"text\": \"US: → Prevalence of Independence led to __\"Guilt\"__ culture when did wrong.\"},\n      {\"k\": \"para\", \"text\": \"Thus, __personality__ impacted cultures & __vice-versa__ with complete loop.\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"para\", \"text\": \"Thus, ~~the~~ __role of personality in culture__ __was__ is quite evident however severat controversial characteristic study overgeneralized the impact of __personality__.\"},\n      {\"k\": \"para\", \"text\": \"\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": [\n   {\"box\": [409, 69, 621, 804],\n    \"kind\": \"flowchart\",\n    \"caption\": \"Criticisms of Ruth Benedict's approach\",\n    \"labels\": [\n      \"Criticism\",\n      \"1 Overgeneralization: Much simplified approach → National Character\",\n      \"2 Ignored personality as an individual feature than of society.\",\n      \"3 Political Motivation during war\"\n    ],\n    \"mermaid\": \"graph TD\\nA[Criticism] --> B[\\\"1 Overgeneralization: Much simplified approach &rarr; National Character\\\"]\\nA --> C[\\\"2 Ignored personality as an individual feature than of society.\\\"]\\nA --> D[\\\"3 Political Motivation during war\\\"]\"\n   }\n ]}\n```"
+  },
+  "37": {
+   "ms": 45931,
+   "inTok": 1708,
+   "outTok": 331,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Functionality is __the__ approach which focuses on the function & role played by social institution."
+       },
+       {
+        "k": "para",
+        "text": "Structure Functionalism → Part of functionalism with focus on structure balance."
+       },
+       {
+        "k": "heading",
+        "text": "Difference b/w Functionalism & Structure functionalism"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       549,
+       102,
+       915,
+       831
+      ],
+      "kind": "table",
+      "caption": "Table showing differences between Functionalism and Structure-Functionalism",
+      "labels": [
+       "Functionalism",
+       "Structure-Functionalism",
+       "Focus: __Individual__",
+       "Structure as a __whole__",
+       "Social Institution fulfill the need of __Individual__",
+       "__Balances__ and maintain the structure of the society.",
+       "__Need theory by Malinowski (3 basic need + 4 derived)__",
+       "i-e fulfill structure need."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f1996cdaaf908684b3c1.png",
+       "w": 681,
+       "h": 489,
+       "bytes": 23499
+      }
+     }
+    ]
+   }
+  },
+  "38": {
+   "ms": 14691,
+   "inTok": 1708,
+   "outTok": 443,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Approach__: Direct & Practical interpretation of function (e.g → __Kula ring__ as social status)",
+         "More focus on __Individual Harmony__ to maintain social cohesion."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Theoretical approach__ like maintaining political system & relation (e.g → Andaman Islands: First fruit ceremony to maintain the __social order__.",
+         "focus on Social Harmony"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Scholar interpretation :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Malinowski__ :-",
+         "e → __Kula Ring__ → __Social Status__ \\n → __Co-operation__ \\n need \\n → fulfill __social need__ of __individual__"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Magic__ → fulfill psychological need."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       560,
+       597,
+       625,
+       780
+      ],
+      "kind": "diagram",
+      "caption": "Trobriand study diagram",
+      "labels": [
+       "Trobriand study",
+       "afterform"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/6f399129de1f12f64f90.png",
+       "w": 184,
+       "h": 102,
+       "bytes": 1718
+      }
+     }
+    ]
+   }
+  },
+  "39": {
+   "ms": 17805,
+   "inTok": 1708,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Radcliffe - Brown__ ⇒ (__Andaman Islander Study__)",
+         "→ __Jural & Joking__ } → Maintain social __Cohesion__ not relationship individual need.",
+         "→ __Bride Service__ → As a sign of social co-operation",
+         "→ Focussed on __Social Harmony__ of by institutions."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "criticism of Both"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Ignored __Historical context__",
+         "(2) Telological approach; consequence focussed",
+         "(3) Too much focus on __Social Harmony__, ignoring __Conflict__ & __changing needs__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, Both approaches differ in __role__ played by __social institution__ in society __however__ explained the present use of __cultural elements__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 14373,
+   "inTok": 1706,
+   "outTok": 247,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "c",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Arjun Appadurai contributed to __globalization study__ & its impact on primitive societies."
+       },
+       {
+        "k": "heading",
+        "text": "__Key concepts__ :→"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Study of various flows__ :→",
+         "__Cultural flow__:- Spread of __culture__ from one place to another",
+         "(__egs__ Mizo tribe wearing __western__ clothes & music)",
+         "__Technology flow__:- Tech & tools",
+         "(__egs__ Modern construction machines from __US__ to __India__)",
+         "__Finance Flow__:- Global trade & economic __co-operation__",
+         "(__egs__ Tribal product in __global__ market)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 3573,
+   "inTok": 1708,
+   "outTok": 367,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Globalization__ is not combining but flow between discrete cultures.",
+         "Rejected \"__global__ village\" concept.",
+         "Transaction b/w different __discrete__ systems of the world rather than shrinking.",
+         "(e.g. __India__ & West have different __culture__ yet many __flows & transfer__)."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Rejected __acculturation__ :-",
+         "No culture will overtake but equilibrium based flow will continue.",
+         "Discrete culture",
+         "Various flows",
+         "No formation of __Global__ community."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       689,
+       149,
+       888,
+       831
+      ],
+      "kind": "flowchart",
+      "caption": "Flow between discrete cultures",
+      "labels": [
+       "1",
+       "2",
+       "3",
+       "Discrete culture",
+       "Various flows",
+       "No formation of Global community."
+      ],
+      "mermaid": "graph TD;\n    1 <--> 2;\n    1 <--> 3;\n    2 --> 1;\n    3 --> 1;\n    2 ==> Discrete_culture;\n    3 ==> Various_flows;\n    3 ==> No_formation_of_Global_community;",
+      "file": {
+       "key": "f/a14ee6952ae41bdbdcbc.png",
+       "w": 638,
+       "h": 274,
+       "bytes": 10473
+      }
+     }
+    ]
+   }
+  },
+  "42": {
+   "ms": 4596,
+   "inTok": 1708,
+   "outTok": 279,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Thus"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, __Arjun Appadurai__ contributed to diverse impact studies related to globalizations and its __future impacts__ on the __Cultural__ & social development in the societies:"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       103,
+       71,
+       381,
+       786
+      ],
+      "kind": "flowchart",
+      "caption": "Key impact study areas",
+      "labels": [
+       "Key impact study",
+       "(1) Economic systems & impact on tribals &c",
+       "(2) Cultural impact on different societies",
+       "(3) Technological impact on various culture."
+      ],
+      "mermaid": "graph TD;\nA[Key impact study] --> B[\"(1) Economic systems & impact on tribals &c\"];\nA --> C[\"(2) Cultural impact on different societies\"];\nA --> D[\"(3) Technological impact on various culture.\"];",
+      "file": {
+       "key": "f/bb1e18518ad1411aaf16.png",
+       "w": 668,
+       "h": 375,
+       "bytes": 19953
+      }
+     }
+    ]
+   }
+  },
+  "43": {
+   "ms": 14179,
+   "inTok": 1707,
+   "outTok": 230,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"5a\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__Potlach ceremony__ is a feast ceremony among the tribals of __Kawakintl__ in __Northern__ America. (US)\"},\n      {\"k\": \"bullets\", \"items\": [\"Documented by: __Franz Boas__ as ethnogra-phy\", \"Studied in deep by: __Marcel Mauss__ in __\"The Gift\"__ study.\"]},\n      {\"k\": \"heading\", \"text\": \"What is potlach?\"},\n      {\"k\": \"bullets\", \"items\": [\"A __method__ of redistribution & des-troying food, __expensive things__ in celebration during the event.\", \"Much more than __entertainment__ event. like __Social status__ etc.\"]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": []}\n```"
+  },
+  "44": {
+   "ms": 19120,
+   "inTok": 1709,
+   "outTok": 392,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "→ __Marcel Mauss__ interpreted it as a __redistribution Method__ of resources through the ceremony while __Cultural__ & personality __school__ like __Ralph Linton__ as __Social status & prestige__."
+       },
+       {
+        "k": "para",
+        "text": "Thus, Potlach have study various approach from __ecomaric__, Cult __Personality__ & Symbolic __approach__ to interpret the significance of event."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       98,
+       72,
+       362,
+       856
+      ],
+      "kind": "mindmap",
+      "caption": "Significance of Potlach",
+      "labels": [
+       "Significance of Potlach",
+       "Economic showoff by destroying",
+       "Shows excess resources",
+       "Social status -> High Praise & more honour",
+       "Informal authority",
+       "Generous redistribution -> Availability of resources to every one. (eg. Poor people collect & eat good & luxury things)"
+      ],
+      "mermaid": "graph TD\n    A[\"Significance of Potlach\"] --> B[\"Economic showoff by destroying\"]\n    B --> C[\"Shows excess resources\"]\n    A --> D[\"[illegible]\"]\n    A --> E[\"Social status -> High Praise & more honour\"]\n    A --> F[\"Informal authority\"]\n    A --> G[\"Generous redistribution -> Availability of resources to every one. (eg. Poor people collect & eat good & luxury things)\"]\n",
+      "file": {
+       "key": "f/48e57e77ebbdf11770c1.png",
+       "w": 731,
+       "h": 358,
+       "bytes": 22001
+      }
+     }
+    ]
+   }
+  },
+  "45": {
+   "ms": 17114,
+   "inTok": 1709,
+   "outTok": 274,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Post Modernism__ is a loosely collected approach of various new narratives to give a new way to anthropological studies:-"
+       },
+       {
+        "k": "heading",
+        "text": "Prominent Narratives :->"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Self-Reflexivity__ -> Highlighted by __James Clifford__ & others in 1980s.",
+         "Aware of self Biasness in study.",
+         "Observant power dynamics.",
+         "E.g-> Interview question biasness in designing etc"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Deconstruction__ -> Based on \"__Jacques Derrida__\" works",
+         "Challenge fundamental like __West/Non-west__, __Binary opposite__ & all the structure => Reduce objectivity",
+         "__Comple Raw study__ -> reduce objectivity & framework."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 18627,
+   "inTok": 1709,
+   "outTok": 389,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Cultural Relativism__ → Although started early, Now [illegible] deployed with much wider objective.",
+         "Everything consider as __unique__ & __emic perspective__ (Eg Clifford Geutz approach)",
+         "__Discourse & No Broad framework__ → \n↳ focus on __subjective details__ only \n↳ Broad framework Not possible."
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Feminist & Gender approach__ → \n↳ focus on women perspective \n& __'Lula Abbot Lugod'__ contribution."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, __Post Modernism__ have pushed anthropological studies from theory formation to self-introspection & raw approach."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       623,
+       44,
+       755,
+       750
+      ],
+      "kind": "flowchart",
+      "caption": "Key affects of post Modern ideology",
+      "labels": [
+       "Key affects of post Modern ideology",
+       "1 Less biasness",
+       "2 No broad framework like Alliance theory etc",
+       "3 focus on subjectivity."
+      ],
+      "mermaid": "graph TD;\nA[\"Key affects of post Modern ideology\"] --> B(\"1 Less biasness\");\nA --> C(\"2 No broad framework like Alliance theory etc\");\nA --> D(\"3 focus on subjectivity.\");",
+      "file": {
+       "key": "f/17224bf838a4dbbea607.png",
+       "w": 660,
+       "h": 188,
+       "bytes": 11401
+      }
+     }
+    ]
+   }
+  },
+  "47": {
+   "ms": 27918,
+   "inTok": 1709,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "c",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Magic__ is the performance of various tricks & influence to control the environment & others activities. (e.g. Haiti __Voodoo__ dolls to [?revenge] the enemy)"
+       },
+       {
+        "k": "para",
+        "text": "Types:"
+       },
+       {
+        "k": "para",
+        "text": "__Science__ $\\rightarrow$ Study & development based on law of sciences to __control__ or solve the problem. [(e.g) Magnetic field to move motor]."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "__Science__",
+          "Magic"
+         ],
+         [
+          "$\\rightarrow$ focus on __logical solution__ of problem",
+          "$\\rightarrow$ focus on __super-natural solution__ of problem"
+         ],
+         [
+          "$\\rightarrow$ Very less __psychological impact__",
+          "$\\rightarrow$ __More__ psychological __impact__. (__Frazer__ study of Magic)"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 20225,
+   "inTok": 1709,
+   "outTok": 396,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Based on natural science & laws (e.g. Gravity, Pascal law etc)",
+         "Rational in approach"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Based on divine & black magic powers (e.g. Evans pritchard Witchcraft study)",
+         "Ambiguous in nature (e.g. Spells, worship etc)"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "James Frazer study : (__Golden Bough__)"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "__Thus__, Science is advanced stage of development of practices to solve the problems due to surrounding & environments to reduce the __uncertainity in life__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       421,
+       107,
+       638,
+       835
+      ],
+      "kind": "flowchart",
+      "caption": "Evolution of Magic, Religion and Science",
+      "labels": [
+       "Magic",
+       "Religion",
+       "Science",
+       "Control by practices like spell etc",
+       "failure",
+       "Believe in Supernatural power",
+       "development of Physics & science",
+       "Rational approach"
+      ],
+      "mermaid": "graph TD;\n  A[Magic] -->|Control by practices like spell etc| B[failure];\n  B --> C[Believe in Supernatural power];\n  A --> D[Religion];\n  D --> E[Science];\n  E --> F[development of Physics & science];\n  F --> G[Rational approach];",
+      "file": {
+       "key": "f/d6af551d94aa62f75a0f.png",
+       "w": 680,
+       "h": 297,
+       "bytes": 17707
+      }
+     }
+    ]
+   }
+  },
+  "49": {
+   "ms": 30861,
+   "inTok": 1709,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__New Ethnography__ refers to modern trend of ethnography studies."
+       },
+       {
+        "k": "para",
+        "text": "__Ethnography__ :- Intense & __immersive__ study of a culture or subject to study the subject in depth."
+       },
+       {
+        "k": "para",
+        "text": "__New Ethnography__ :→"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Geospatial Tech__:- e.g., GIS, GPS usage.",
+         "Social Media analysis :- (__e.g.,__ __Twitter__ to study the voting trend).",
+         "__Remote sensing Tech__:- (__e.g.__ → __phone usage in data collection__)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 7903,
+   "inTok": 1709,
+   "outTok": 371,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Use of Software tools__ (eg MaxQDA, NVIVO etc)",
+         "__Video call Interview__ (eg- zoom, facebook)"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, new ethnography represent the modern __needs__ of dynamics of anthropolgical research in __contemporary__ situations."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       399,
+       72,
+       609,
+       720
+      ],
+      "kind": "flowchart",
+      "caption": "Key features of new ethnography",
+      "labels": [
+       "key feature",
+       "1 Problem oriented",
+       "2 Multi-geography based",
+       "3 Interdisciplinary",
+       "4 More intense data collection"
+      ],
+      "mermaid": "graph TD;\nA[\"key feature\"] --> B[\"1 Problem oriented\"];\nA --> C[\"2 Multi-geography based\"];\nA --> D[\"3 Interdisciplinary\"];\nA --> E[\"4 More intense data collection\"];",
+      "file": {
+       "key": "f/a57ed9a9d15a97e3e395.png",
+       "w": 607,
+       "h": 288,
+       "bytes": 15434
+      }
+     }
+    ]
+   }
+  },
+  "51": {
+   "ms": 68686,
+   "inTok": 1709,
+   "outTok": 321,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Rituals__ refers to various processes in social setup carried out to perform a task."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "[e.g] Worship of tree before hunting etc",
+         "→ __First fruit__ to ancestors etc"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Ritual & Social Drama (Victor Turner):"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ __Social Drama__ refers to the event carried out for social & belief purpose"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "([e.g] __Toda__ dairy purification)_"
+       },
+       {
+        "k": "heading",
+        "text": "Key symbols: Objects"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ Main __parts__ of social __rituals__ physically present which often __symbolize__ the purpose of ritual."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "([e.g] Mudiya tree as a key symbol in __puberty ritual__ in Notember rituals)"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ Act as a __symbolic element__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 18152,
+   "inTok": 1709,
+   "outTok": 499,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "with hidden meaning."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Like __phoneme__ in language, key symbol are text of the ritual."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Case study of Ndumbu :→"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Young girls are __seperated__ from the house to common place ⇒ All become part of ritual (__Liminitly__: State of ritual)",
+         "Group Singing, dancing & Common activity ⇒ feeling of oneness (__Communitas__)",
+         "Back to home after completed ritual."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Understanding of change__ (e.g. Pubuty awareness)",
+         "(2) __Maintain social order__ (e.g. __Toda__ dairy purification)",
+         "(3) Shows __cultural values__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, __rituals__ are symbolic representation of __cultural values__ & which need to be interpreted to understand."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       623,
+       56,
+       775,
+       545
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing Role of Ritual",
+      "labels": [
+       "Role of Ritual",
+       "(1) Understanding of change",
+       "(e.g. Pubuty awareness)",
+       "(2) Maintain social order",
+       "(e.g. Toda dairy purification)",
+       "(3) Shows cultural values"
+      ],
+      "mermaid": "graph TD;\n    A[Role of Ritual] --> B[\"(1) Understanding of change <br>(e.g. Pubuty awareness)\"];\n    A --> C[\"(2) Maintain social order <br>(e.g. Toda dairy purification)\"];\n    A --> D[\"(3) Shows cultural values\"];",
+      "file": {
+       "key": "f/f49937abda7d8a9d56f1.png",
+       "w": 463,
+       "h": 213,
+       "bytes": 10963
+      }
+     }
+    ]
+   }
+  },
+  "53": {
+   "ms": 6432,
+   "inTok": 1709,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 3970,
+   "inTok": 1710,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "55": {
+   "ms": 7997,
+   "inTok": 1710,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "56": {
+   "ms": 11290,
+   "inTok": 1710,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "57": {
+   "ms": 18294,
+   "inTok": 1706,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "58": {
+   "ms": 19179,
+   "inTok": 1706,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "59": {
+   "ms": 15041,
+   "inTok": 1706,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "60": {
+   "ms": 17114,
+   "inTok": 1714,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "61": {
+   "ms": 40988,
+   "inTok": 1718,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "62": {
+   "ms": 18358,
+   "inTok": 1718,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "63": {
+   "ms": 46987,
+   "inTok": 1710,
+   "outTok": 358,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Diffusionism__ :- Approach in __anthropology__ which deals with fusion of cultural elements from one society to another."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "American diffusionism :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Contributed by __Wissler__ & __Kroeber__.",
+         "Started after __British school__ which focussed more on __Egypt__ as a culture centre and origin."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       270,
+       67,
+       631,
+       829
+      ],
+      "kind": "flowchart",
+      "caption": "Diffusionism features",
+      "labels": [
+       "Diffusionism features",
+       "1 focus on spread of cultural elements to others.",
+       "2 Flow of elements",
+       "3 Focus on culture centre from where origin of element happened.",
+       "4 Consider diffusion as major way of culture development."
+      ],
+      "mermaid": "graph TD\n    A[Diffusionism features] --> B[1 focus on spread of cultural elements to others.]\n    A --> C[2 Flow of elements]\n    A --> D[3 Focus on culture centre from where origin of element happened.]\n    A --> E[4 Consider diffusion as major way of culture development.]",
+      "file": {
+       "key": "f/7b981360ddfd51706049.png",
+       "w": 711,
+       "h": 483,
+       "bytes": 25530
+      }
+     }
+    ]
+   }
+  },
+  "64": {
+   "ms": 16887,
+   "inTok": 1702,
+   "outTok": 330,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of all cultures (__Rivers__, __Perry__, __Smith__)_"
+       },
+       {
+        "k": "heading",
+        "text": "__Key studies__ :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1) __Wissler__ :- Started the concept of \"__Culture Area__\" [illegible] \\u2192 Shared cultural elements like language, food etc.",
+         "\\u2192 Mostly __geographical__ based.",
+         "e.g \\u2192 US tribal areas in 10 __Culture__ areas based on __desert__, plain, Hill etc"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "\\u2192 Started from the __culture centre__ & diffused radially __outward__.",
+         "\\u2192 Boundaries represented the spread of an __element__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       571,
+       159,
+       715,
+       829
+      ],
+      "kind": "diagram",
+      "caption": "Culture area and culture centre diagram",
+      "labels": [
+       "Culture area",
+       "Culture centre",
+       "Study these areas differently & analyze the similarity & difference"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/c199dd71de4201345ce0.png",
+       "w": 627,
+       "h": 203,
+       "bytes": 13606
+      }
+     }
+    ]
+   }
+  },
+  "65": {
+   "ms": 35900,
+   "inTok": 1702,
+   "outTok": 285,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Key Issue $\\rightarrow$ Ignored environment impact & Basic need",
+         "Few __culture elements__ more developed than other (e.g. NY __tribe__ has __developed__ paintings yet culture is not that much]"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "2. __Kroeber__ $\\rightarrow$ Modified __Wissler's__ culture areas approach",
+         "First study culture as a whole & then remap the areas based on cultural spread",
+         "__Ignored geographical mapping__"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Culture Areas __redrawn map__ of __US tribes__."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       684,
+       137,
+       856,
+       492
+      ],
+      "kind": "map",
+      "caption": "Culture Areas redrawn Map of US tribes showing Culture Area and Culture Climax",
+      "labels": [
+       "Culture Area",
+       "Culture Climax"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f37b915a857b9b9f8934.png",
+       "w": 341,
+       "h": 239,
+       "bytes": 5287
+      }
+     }
+    ]
+   }
+  },
+  "66": {
+   "ms": 65852,
+   "inTok": 1702,
+   "outTok": 410,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Culture Climax__ :- Location where culture developed much more than others."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "developed culture pattern (e.g. developed economic & agriculture system etc)",
+         "__May or May not be origin due to environmental factor__.",
+         "__Criticism of diffusionism__"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, American diffusionism highlighted the study of & spread of cultural element as well as __mapping of them__ to study properly through culture area & culture climax concepts."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       421,
+       51,
+       622,
+       824
+      ],
+      "kind": "flowchart",
+      "caption": "Criticism of diffusionism",
+      "labels": [
+       "Criticism of diffusionism",
+       "1 Overfocus on diffusion",
+       "Distance too much to spread",
+       "2 Ignored __Historical context of origin of elements__",
+       "3 Evolution ignored",
+       "Self innovation not focussed."
+      ],
+      "mermaid": "graph TD\n    A[Criticism of diffusionism] --> B[1 Overfocus on diffusion]\n    B --> C[Distance too much to spread]\n    A --> D[2 Ignored __Historical context of origin of elements__]\n    A --> E[3 Evolution ignored]\n    E --> F[Self innovation not focussed.]",
+      "file": {
+       "key": "f/94811227104eb72b74f2.png",
+       "w": 721,
+       "h": 276,
+       "bytes": 17441
+      }
+     }
+    ]
+   }
+  },
+  "67": {
+   "ms": 10587,
+   "inTok": 1701,
+   "outTok": 366,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Karl Polanyi__ in his book \"The Great Trans formation\" started a big debate on study of economic systems of primitive societies:-"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Cardinal Features__ :-"
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       358,
+       77,
+       471,
+       822
+      ],
+      "kind": "flowchart",
+      "caption": "Debate Base on application of modern economics in tribal study",
+      "labels": [
+       "Debate Base",
+       "Application of Modern economics in tribal study"
+      ],
+      "mermaid": "graph TD\n    A[Debate Base] --> B[Application of Modern economics in tribal study]",
+      "file": {
+       "key": "f/308b12339056fe66dd4b.png",
+       "w": 695,
+       "h": 164,
+       "bytes": 8443
+      }
+     },
+     {
+      "box": [
+       486,
+       73,
+       915,
+       826
+      ],
+      "kind": "table",
+      "caption": "Comparison between Substantivist and Formalist approaches",
+      "labels": [
+       "Substantivist (Karl Polanyi, Dalton)",
+       "Formalist (Raymond Firth, Schneider, Eric Wolf)",
+       "Neoclassical economics not directly applicable",
+       "Can be applied directly",
+       "Resource optimization as well as utility",
+       "Max use of resources & Utility Maximum",
+       "Social - economic integration",
+       "Everyone thinks rationally"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/67ee077cbd8fa967663f.png",
+       "w": 703,
+       "h": 570,
+       "bytes": 28412
+      }
+     }
+    ]
+   }
+  },
+  "68": {
+   "ms": 6652,
+   "inTok": 1709,
+   "outTok": 306,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(4) __Need of perspective study__",
+         "(5) __Different means of Prodⁿ & approach__ (e.g. Gender division, [illegible] luxury prodn)",
+         "(6) __Value of social Relations__ : → (e.g. Generous gifts, redistribution like __Potlach__ not as per economics)",
+         "(7) __Role of social status & prestige__ as well as political control (e.g. Polynesian __Big__ __Man__)"
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "→ Part of global system (Eric Wolf: Global systems theory)",
+         "(5) __Maximize profit__ based on available technology",
+         "(6) __Values__ judges based on economic values (e.g. __Gift__ worthless valuable than the social relationship in production)",
+         "(7) __Based__ on economic gain & wealth due to control."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "69": {
+   "ms": 9946,
+   "inTok": 1709,
+   "outTok": 231,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Key explanation :-"
+       },
+       {
+        "k": "para",
+        "text": "(1) __Substantivist__ :- Modern principle of __specialized labour__ & profit maximization need changed approach (e.g→ __Hunter-Gatherer__ spend most time in __relax__ than hunting)"
+       },
+       {
+        "k": "para",
+        "text": "(2) Neoista __Formalist__ :- Principles of economics are universal as __value of time__ & __social relations__ contributed to the economic [?economic] judgement of tribals."
+       },
+       {
+        "k": "para",
+        "text": "Thus, this debate got faded out with time due to different approaches like __symbolic__ and globalization impacted the further study of indegeneous economic system :-"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "70": {
+   "ms": 76370,
+   "inTok": 1726,
+   "outTok": 296,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Social Institutions__ $\\to$ __Set of norms__, __rules__, __customs__ which carry out the function of various aspects of __society__ like __marriage__, __kinship__ __etc.__"
+       },
+       {
+        "k": "para",
+        "text": "Malinowski"
+       },
+       {
+        "k": "heading",
+        "text": "__Roles of Social Institutions__ $\\to$"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Functional approach__ $\\to$ fulfill the __needs__ of __individuals__.\n(e-g $\\to$ __Marriage__ $\\to$ __Production & Maintenance of children__\n$\\hookrightarrow$ __Emotional support__)\n$\\hookrightarrow$ __Economic support__",
+         "__Maintain Social order__ $\\to$ __Control__\n$\\hookrightarrow$ __Balance the__ __structure__ __of__ __society__. (__Radcliffe Brown__)\n(e-g $\\to$ __Marriage__ __rules__ to maintain"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "71": {
+   "ms": 13018,
+   "inTok": 1727,
+   "outTok": 255,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__marriage institution__ & __kinship structure__\n↓\nMaintain __peace__ & __stability__ in\n__individual life__)"
+       },
+       {
+        "k": "para",
+        "text": "(3) __Personality Impact__ :-\nPS → Studied by __Kardiner__ & __Du-Bois__\n→ __Basic Personality structure__ defined\nby __Marriage__, childhood institution"
+       },
+       {
+        "k": "para",
+        "text": "(__Eg__ → More __disciplined__ society\nmakes more __anxious__ & fearful\npersonality)"
+       },
+       {
+        "k": "para",
+        "text": "(4) __Flexibility in life__ :-\n↳ Rigid structure reduce freedom\nof __individual__ & independence\n[?egs] Support for __democracy__ due to\n__freedom__)"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "72": {
+   "ms": 35506,
+   "inTok": 1727,
+   "outTok": 273,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Social life & __co-operation__ ⇒"
+       },
+       {
+        "k": "para",
+        "text": "↳ create __social order__, friendship & __Gossip__ → co-operation"
+       },
+       {
+        "k": "para",
+        "text": "(eg Bushmen tribe common hunting __practice__)"
+       },
+       {
+        "k": "heading",
+        "text": "Various types based on functions ⇒"
+       },
+       {
+        "k": "para",
+        "text": "↳ __Total Institutions__ by Goffman:"
+       },
+       {
+        "k": "para",
+        "text": "(eg Disabled person (Natural separation), - __Religious__, __prison__ etc)"
+       },
+       {
+        "k": "para",
+        "text": "Thus, __social institution__ plays a key role in development of individual from __personality__ & __social point__ of view to shape the __life__ as per __social order__."
+       },
+       {
+        "k": "heading",
+        "text": ""
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "73": {
+   "ms": 30528,
+   "inTok": 1723,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "74": {
+   "ms": 8040,
+   "inTok": 1706,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "75": {
+   "ms": 6214,
+   "inTok": 1706,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "76": {
+   "ms": 13408,
+   "inTok": 1706,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "77": {
+   "ms": 14995,
+   "inTok": 1705,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "78": {
+   "ms": 27609,
+   "inTok": 1709,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "79": {
+   "ms": 15877,
+   "inTok": 1709,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "80": {
+   "ms": 14614,
+   "inTok": 1708,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "81": {
+   "ms": 5525,
+   "inTok": 1709,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "82": {
+   "ms": 12891,
+   "inTok": 1709,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "83": {
+   "ms": 8723,
+   "inTok": 1709,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "84": {
+   "ms": 12440,
+   "inTok": 1709,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

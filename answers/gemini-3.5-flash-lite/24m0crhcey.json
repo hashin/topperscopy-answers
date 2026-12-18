@@ -1,0 +1,1058 @@
+{
+ "cid": "24m0crhcey",
+ "url": "https://cdnstatic.nextias.com/newuploads/Nextias/2025/6/MATHS-T3-KANISHAK-AGGARWAL-R279-1750231020838.pdf",
+ "topper": "Kanishak Aggarwal",
+ "air": 72,
+ "year": 2025,
+ "paper": "Mathematics",
+ "source": "NextIAS",
+ "model": "gemini-3.5-flash-lite",
+ "pages": 43,
+ "unreadPages": [
+  16
+ ],
+ "answers": [
+  {
+   "i": 0,
+   "q": "Find the singular solution of the differential equation 9p²(2-y)² = 4(3-y).",
+   "marks": 10,
+   "limit": null,
+   "startPage": 4,
+   "pages": [
+    4,
+    5
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Given equation is __solvable for p__",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow 9p^2 = \\frac{4(3-y)}{(2-y)^2}$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$p = \\pm \\frac{2}{3} \\sqrt{\\frac{3-y}{(2-y)^2}} = \\frac{\\pm 2\\sqrt{3-y}}{3(2-y)}$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$(p [illegible] \\frac{2\\sqrt{3-y}}{3(2-y)}) (p - \\frac{2\\sqrt{3-y}}{3(2-y)}) = 0$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$9p^2(2-y)^2 - 4(3-y) = 0$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "for singular solution",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$D = B^2 - 4AC = 0$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow 0^2 - 4 (9)(2-y)^2 (3-y) [?1] = 0$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow (2-y)^2 (3-y) = 0$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow y = 2, 3$.",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$y = 2$ not satisfy and $y = 3$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "satisfy given equation",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "\\therefore y = 3 is required singular solution",
+     "p": 5
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1(a)",
+   "conclusion": true,
+   "words": 113,
+   "illegible": 1,
+   "unsure": 1,
+   "underlined": [
+    "solvable for p"
+   ]
+  },
+  {
+   "i": 1,
+   "q": "Using Laplace Transform, solve the IVP ty'' + 2ty' + 2y = 2; y(0) = 1 and y'(0) is arbitrary. Does this problem has a unique solution.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 6,
+   "pages": [
+    6,
+    7
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "Formula used",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "L(y'(t)) = sy(s) - y(0)",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "L(y''(t)) = s²y(s) - sy(0) - y'(0)",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "L(\\frac{y}{t}) = \\int\\limits_{s}^{\\infty} y(s) ds",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "L(t y) = -\\frac{d}{ds} y(s)",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "ty'' + 2ty' + 2y = 2",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "y'' + 2y' + \\frac{2y}{t} = \\frac{2}{t}",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "Taking Laplace transform both sides",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "~s^{2}y(s) - sy(0) - y'(0) + 2sy(s) - 2y(0)~",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "~+ 2 \\int\\limits_{s}^{\\infty} y(s)ds = \\frac{2}{s}~",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "-\\frac{d}{ds} (s^{2}y(s) - sy(0) - y'(0)) + 2 \\frac{d}{ds}[s^{2}y(s) - y(0)]",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "+ 2y(s) = \\frac{2}{s}",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "-2sy(s) __-s^2y'(0)__ -2sy'(0) + y(0) - 2y(s) + 2y(s) = \\frac{2}{s}",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "-y'(0)[s^2+2s] - 2sy(s) + 1 = \\frac{2}{s}",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "2sy(s) = 1 - \\frac{2}{s} = \\frac{s-2}{s}",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "2y(s) = \\frac{s-2}{s^2} = \\frac{1}{s} - \\frac{2}{s^2}",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "Taking __inverse laplace transform__",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "2y(t) = 1 - \\frac{1}{t} \\quad [illegible]",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "y'(s) + \\frac{2y(s)}{s+2} = \\frac{s-2}{s^2(s+2)}",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "Integrating factor = e^{\\int \\frac{2}{s+2} ds} = (s+2)^2",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "[y(s)][s+2]^2 = \\int \\frac{(s-2)(s+2)}{s^2} ds",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "= \\int 1 - \\frac{4}{s^2} ds = s + \\frac{4}{s} + c_1",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "y(s) = \\frac{s}{(s+2)^2} + \\frac{4}{s(s+2)^2} + \\frac{c_1}{(s+2)^2} = \\frac{1}{s} + \\frac{c_1-4}{(s+2)^2}",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "y(t) = 1 + (c_1-4) t e^{-2t}. \\quad y(0)=1 \\Rightarrow c_1 \\in \\mathbb{R}",
+     "p": 7
+    },
+    {
+     "k": "para",
+     "text": "c_1 is __any real constant__. Nonunique soln.",
+     "p": 7
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1 (b)",
+   "intro": true,
+   "words": 275,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": [
+    "-s^2y'(0)",
+    "inverse laplace transform",
+    "any real constant"
+   ]
+  },
+  {
+   "i": 2,
+   "q": "Evaluate ∫_(0,0)^(2,1) (10x⁴ - 2xy³)dx - 3x²y²dy along the path x⁴ - 6xy³ = 4y².",
+   "marks": 10,
+   "limit": null,
+   "startPage": 8,
+   "pages": [
+    8
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "$\\int Mdx + Ndy$",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "$M = 10x^4 - 2xy^3$ ; $N = -3x^2y^2$",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "$\\frac{\\partial M}{\\partial y} = -6xy^2$ ; $\\frac{\\partial N}{\\partial x} = -6xy^2$",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "$\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x} \\Rightarrow$ given equation is exact",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "$\\therefore$ Integration is path independent",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "$\\int Mdx + Ndy = \\int \\underbrace{Mdx}_{y \\text{ constant}} + \\int \\underbrace{Ndy}_{\\text{term not}}$",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "$\\left(2x^5 - x^2y^3\\right) + 0 \\Big]_{(0,0)}^{(2,1)}$",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "$2^6 - 2^2 = 2^2(2^4 - 1) = 60$",
+     "p": 8
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1 (c)",
+   "words": 84,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 3,
+   "q": "If mass density at any point of a cord varies as the radius of curvature of the curve in which it hangs freely under gravity, then prove that this curve is the catenary of uniform strength.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 9,
+   "pages": [
+    9
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Radius of curvature = $\\frac{\\left[1+\\left(\\frac{dy}{dx}\\right)^2\\right]^{3/2}}{\\left(\\frac{d^2y}{dx^2}\\right)}$",
+     "p": 9
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 9
+    }
+   ],
+   "figs": [
+    {
+     "page": 9,
+     "kind": "diagram",
+     "caption": "A hanging cord with tension T",
+     "labels": [
+      "T"
+     ],
+     "mermaid": null,
+     "file": "f/4bd62b931dbc9da9d0d9.png",
+     "box": [
+      245,
+      198,
+      311,
+      485
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1 (d)",
+   "words": 22,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 4,
+   "q": "A train of mass M kg is ascending a smooth incline of 1 in n and velocity is v m/s, its acceleration is f m/s². Prove that the effective power of the engine is Mv(nf + g)/n watts.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 10,
+   "pages": [
+    10,
+    11
+   ],
+   "blocks": [
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "tan θ = 1/n",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Mf = F - Mgsin θ",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "__Power__ = F(vt)",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Power = Work / t = Fv",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "F = Mgsin θ + f)",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "= M(g \\sqrt{1 - cos² θ} + f)",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "= M(g \\sqrt{1 - \\frac{1}{sec² θ}} + f)",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "= M(g \\sqrt{1 - \\frac{1}{1 + tan² θ}} + f)",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "= M(g \\sqrt{1 - \\frac{1}{1 + \\frac{1}{n²}}} + f)",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "= M(g \\sqrt{\\frac{\\frac{1}{n²}}{1 + \\frac{1}{n²}}} + f)",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "$F = M \\left( g \\sqrt{\\frac{1}{1+n^2}} + f \\right)$",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "$P = F v = Mv \\left( f + g \\sqrt{\\frac{1}{1+n^2}} \\right)$",
+     "p": 11
+    }
+   ],
+   "figs": [
+    {
+     "page": 10,
+     "kind": "diagram",
+     "caption": "A train ascending a smooth incline of 1 in n",
+     "labels": [
+      "f m/s²",
+      "v",
+      "θ",
+      "1",
+      "n",
+      "tan θ = 1/n"
+     ],
+     "mermaid": null,
+     "file": "f/37309eeac12995e36422.png",
+     "box": [
+      95,
+      290,
+      230,
+      582
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1 (e)",
+   "words": 88,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Power"
+   ]
+  },
+  {
+   "i": 5,
+   "q": "Show that the equation (4x + 3y + 1)dx + (3x + 2y + 1)dy = 0 represents family of hyperbolas having as asymptotes the lines x + y = 0, 2x + y + 1 = 0.",
+   "marks": 15,
+   "limit": null,
+   "startPage": 12,
+   "pages": [
+    12,
+    13
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Given (4x + 3y + 1)dx + (3x + 2y + 1)dy = 0",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "can be written as",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "M dx + N dy = 0",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "\\u2202M/\\u2202y = 3 ; \\u2202N/\\u2202x = 3",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "=> It is exact differential equation as \\u2202M/\\u2202y = \\u2202N/\\u2202x.",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "\\u2234 \\u222b M dx + \\u222b N dy = C\n   y constant   terms not involving of x",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "\\u222b 4x + 3y + 1 + \\u222b 2y + 1 dy = C\n   y constant",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "2x\\u00b2 + x(3y + 1) + y\\u00b2 + y = C",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "x(2x + y + 1) + y(2x + y + 1) = C",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "(2x + y + 1)(x + y) = C.",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "Now",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "2x² + y² + 3xy + x + y = c",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "ax² + by² + 2hxy + ux + vy = c",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "h² - ab = (3/2)² - 2 [illegible] 1/8 > 0",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "⇒ It represents hyperbola",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "Also (2x + y + 1)(x + y) = c",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "∴ 2x + y + 1 = 0 and",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "x + y = 0 [?esp] are",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "its asymptotes.",
+     "p": 13
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "2 (a)",
+   "words": 128,
+   "illegible": 1,
+   "unsure": 1,
+   "underlined": []
+  },
+  {
+   "i": 6,
+   "q": "Find the values of a, b and c such that the maximum value of directional derivative of f = axy² + byz + cx²z² at (1, -1, 1) is in the direction parallel to y axis and has magnitude 6.",
+   "marks": 20,
+   "limit": null,
+   "startPage": 14,
+   "pages": [
+    14,
+    15
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "$\\nabla f = \\frac{\\partial f}{\\partial x} (\\hat{i}) + \\frac{\\partial f}{\\partial y} \\hat{j} + \\frac{\\partial f}{\\partial z} \\hat{k}$",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "$= (ay^2 + 2cxz^2) \\hat{i} + (2axy + bz + \\underline{2cx^2y}) \\hat{j} + (by + 2cx^2z) \\hat{k}$",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "$\\nabla f (1,-1,1) = (a + 2c) \\hat{i} + (-2a + b \\underline{+ 2c}) \\hat{j} + (-b + 2c) \\hat{k}$",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "$|\\nabla f|_{(1,-1,1)} = 6$",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "Also direction is given as $\\hat{j}$",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "We know __directional derivative__ is __maximum__ in direction of $\\frac{\\nabla f}{|\\nabla f|}$",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "$\\therefore \\frac{\\nabla f}{|\\nabla f|} (1,-1,1) = [?a] \\hat{j}$",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "Comparing\n$a + 2c = 0 = 2c - b \\Rightarrow b = -a$\n$\\frac{-2a + b}{|\\nabla f|} = 1$",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "$\\frac{-3a}{|\\nabla f|} = 1$",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "Given $|\\nabla f| = 6$",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow a = -2$",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "$b = -a = 2$",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "$2c + a = 0$\n$\\Rightarrow c = 1$",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "Ans  $a = -2$\n$b = 2$\n$c = 1$",
+     "p": 15
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1",
+   "conclusion": true,
+   "words": 142,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "directional derivative",
+    "maximum"
+   ]
+  },
+  {
+   "i": 7,
+   "q": "Three forces P, Q and R act along the sides BC, CA and AB of Δ ABC in order to keep the system in equilibrium. If the resultant force touches the inscribed circle, then prove that (1 + cosα)/P + ((1 + cosβ))/Q + (1 + cosγ)/R = 0.",
+   "marks": 15,
+   "limit": null,
+   "startPage": 16,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "gap",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 8,
+   "q": "Given that y₁ = x² is a solution of the differential equation, x³ (d² y)/(dx²) - (x² + 3x) dy/dx + 6y = 0, find the other linearly independent solution of the above differential equation and write down the general solution of the differential equation.",
+   "marks": 15,
+   "limit": null,
+   "startPage": 17,
+   "pages": [
+    17,
+    18,
+    19
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "x³ \\frac{d²y}{dx²} - (x² + 3x) \\frac{dy}{dx} + 6y = 0",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "\\frac{d²y}{dx²} - (\\frac{1}{x} + \\frac{3}{x²}) \\frac{dy}{dx} + \\frac{6y}{x³} = 0",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "let y = uv is solution of given differential equation",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "Then we know that",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "\\frac{d²y}{dx²} + P \\frac{dy}{dx} + Qy = R",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "\\frac{d²v}{dx²} + (P + \\frac{2}{u} \\frac{du}{dx}) \\frac{dv}{dx} = \\frac{R}{u}",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "where u is a solution of",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "\\frac{d²y}{dx²} + P \\frac{dy}{dx} + Qy = 0",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "Here P = -(\\frac{1}{x} + \\frac{3}{x²})",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "Q = \\frac{6}{x³}",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "\\frac{d²v}{dx²} + (-\\frac{1}{x} - \\frac{3}{x²} + \\frac{2}{x²}(2x)) \\frac{dv}{dx} = 0",
+     "p": 17
+    },
+    {
+     "k": "para",
+     "text": "\\frac{d^{2}v}{dx^{2}} + 3 \\left(\\frac{1}{x} - \\frac{1}{x^{2}}\\right) \\frac{dv}{dx} = 0",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "let \\frac{dv}{dx} = t",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "\\frac{dt}{dx} + 3 \\left(\\frac{1}{x} - \\frac{1}{x^{2}}\\right) t = 0",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "\\frac{dt}{t} = 3\\left(\\frac{1}{x^{2}} - \\frac{1}{x}\\right) dx",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "Integrating",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "\\log t c_{1} = 3 \\left[ \\frac{-1}{x} - \\log x \\right]",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "t c_{1} = e^{-3 \\left(\\frac{1}{x} + \\log x\\right)} = e^{-3/x} \\cdot e^{\\log x^{-3}}",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "c_{1} \\frac{dv}{dx} = \\frac{e^{-3/x}}{x^{3}}",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "c_{1} dv = dx \\frac{e^{-3/x}}{x^{3}}",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "c_{1} \\int dv \\Rightarrow \\int \\frac{e^{-3/x}}{x^{3}} dx",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "\\frac{1}{x} = \\alpha",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "-\\frac{1}{x^{2}} dx = d\\alpha",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "c_{1} \\int dv = -\\int \\alpha e^{-3\\alpha} d\\alpha",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "$c_1 \\int dv = - \\int x e^{-3x} dx$",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "$c_1 v + c_2 = - \\left[ \\frac{e^{-3x}}{(-3)} x - \\int \\frac{e^{-3x}}{(-3)} \\right]$",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "$= - \\left[ \\frac{e^{-3x} x}{(-3)} - \\frac{e^{-3x}}{9} \\right]$",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "$= \\frac{e^{-3x}}{3} \\left[ x - \\frac{1}{3} \\right]$",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "$c_1 v + c_2 = \\frac{e^{-3/x}}{3} \\left[ \\frac{1}{x} - \\frac{1}{3} \\right]$",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "$v = c_3 \\left[ \\frac{e^{-3/x}}{3} \\left( \\frac{1}{x} - \\frac{1}{3} \\right) - c_2 \\right]$ where $c_3 = \\frac{1}{c_1}$",
+     "p": 19
+    },
+    {
+     "k": "heading",
+     "text": "NOW",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "$y = uv = c_3 \\left[ \\frac{e^{-3/x}}{3} \\left( x - \\frac{x^2}{3} \\right) - c_2 x^2 \\right]$",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "$c_3, c_2$ are arbritary constant",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "$y = c_3 \\frac{e^{-3/x}}{3} \\left( x - \\frac{x^2}{3} \\right) + c_4 x^2$",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "where $c_4 = - c_2 c_3$",
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "an arbritary constant",
+     "p": 19
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "4 (a)",
+   "words": 409,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 9,
+   "q": "Let F = (-xi + x) / (x² + y²). (a) Calculate curl F. (b) Evaluate integral F.dr around any closed path and explain the results.",
+   "marks": 20,
+   "limit": null,
+   "startPage": 20,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 10,
+   "q": "Let F = (-y î + x ĵ)/(x² + y²). (a) Calculate abla × F. (b) Evaluate ∮ F · dr around any closed path and explain the results.",
+   "marks": null,
+   "limit": null,
+   "startPage": 20,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 11,
+   "q": "A particle attached to a fixed peg O by a string of length l, is lifted up with the string horizontal and then let go. Prove that when the string makes an angle theta with the horizontal, the resultant acceleration is g*sqrt(1 + 3sin²(theta)).",
+   "marks": 15,
+   "limit": null,
+   "startPage": 23,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 12,
+   "q": "Solve the initial value problem (2x² + y)dx + (x²y - x)dy = 0, y(1) = 2.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 26,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 13,
+   "q": "If the unit vector t and binormal b makes angle theta and phi respectively with a constant unit vector a, prove that (sin theta d(theta)) / (sin phi d(phi)) = -k/tau.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 27,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 14,
+   "q": "Prove that del x (phi A) = (del phi) x A + phi(del x A).",
+   "marks": 10,
+   "limit": null,
+   "startPage": 29,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 15,
+   "q": "A particle is projected in a direction making an angle alpha with the horizontal. It passes through the two points (x1, y1) and (x2, y2). Prove that tan alpha = (y1 R / (x1(R - x1))) = (x2² y1 - x1² y2) / (x1 x2 (x2 - x1)), where R denotes the horizontal range.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 31,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 16,
+   "q": "A cylinder of radius 'r' whose axis is fixed horizontally, touches a vertical wall along a generating line. A flat beam of length 'l' and weight W rests with its extremities in contact with the wall and the cylinder, making an angle 45° with the vertical. Prove that the reaction of the cylinder is (W√5)/2 and the pressure on the wall is W/2. Also prove that the ratio of radius of the cylinder to the length of the beam is (5 + √5): 4√2.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 33,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 17,
+   "q": "Reduce d²y/dx² + P(dy/dx) + Qy = R, where P, Q, R are functions of x, to normal form. Hence solve d²y/dx² - 4x(dy/dx) + (4x² - 1)y = -3eˣ sin 2x.",
+   "marks": 20,
+   "limit": null,
+   "startPage": 35,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 18,
+   "q": "A particle of mass 5 units moves in a straight line towards a centre of force and the force varies inversely as the cube of distance. Starting from rest at the point A distant 20 units from centre of force O, it reaches a point B distant b from O. Find the time in reaching from A to B and the velocity at B. When will the particle reach at the centre?",
+   "marks": null,
+   "limit": null,
+   "startPage": 39,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 19,
+   "q": "If α and β are the two possible directions to hit a given point (a, b), then show that tan(α+β) = -a/b.",
+   "marks": 15,
+   "limit": null,
+   "startPage": 42,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "empty",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  }
+ ]
+}

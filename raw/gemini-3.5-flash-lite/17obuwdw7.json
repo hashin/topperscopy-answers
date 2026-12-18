@@ -1,0 +1,2612 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "17obuwdw7",
+ "pages": {
+  "3": {
+   "ms": 1563,
+   "inTok": 1677,
+   "outTok": 238,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Various perspectives have analysed the Indian national movement including Nationalist, Colonial, Dalit, Marxist etc."
+       },
+       {
+        "k": "para",
+        "text": "The Marxist historiography regarding the national movement began with Karl Marx himself. Acc to __Karl Marx__, 1857 was a revolt of feudal elements thus contradicting the analysis of VD Savarkar who termed the revolt as \"first war of independence\"."
+       },
+       {
+        "k": "para",
+        "text": "__MN Roy__ (Book: __India in transition__) has called the Indian National Congress a bouggeoise party and Gandhia a bouggeoise."
+       },
+       {
+        "k": "para",
+        "text": "Similar views are expressed by __AR Desai__ (Book: __Social Background__"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 46893,
+   "inTok": 1710,
+   "outTok": 281,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of Indian nationalism) __and RP Dutt (Book: India Today)__. Acc. to them, the national movement was against the masses."
+       },
+       {
+        "k": "para",
+        "text": "__Sumit Sarkar__ (__Book: Modern India__) has criticised this viewpoint as a casual approach of Marxists. Acc. to him, Indian national movement was not against the masses. He also highlighted that Indian people were not sharply divided."
+       },
+       {
+        "k": "para",
+        "text": "__Bipin Chandra__ despite being a Marxist scholar has called the freedom struggle as a national movement. He described it as the most spectacular national movement in the world whose warmth is still felt."
+       },
+       {
+        "k": "para",
+        "text": "Thus we witness divergent strands within Marxist historiography of __Indian nationalism__."
+       }
+      ],
+      "role_last": "conclusion",
+      "role_first": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 18327,
+   "inTok": 1716,
+   "outTok": 229,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Independence of India is regarded as the most spectacular national movements in the world by __Bipin Chandra__."
+       },
+       {
+        "k": "para",
+        "text": "From the phase of constitutionalism to mass satyagraha, the Indian national movement largely remained __peaceful__."
+       },
+       {
+        "k": "para",
+        "text": "However different parts of the world witnessed different ways of attaining independence from the British."
+       },
+       {
+        "k": "heading",
+        "text": "South East Asia"
+       },
+       {
+        "k": "para",
+        "text": "the independence of __Burma (Myanmar)__ and __Malaya peninsula__ came with the war with the Japanese who had captured these territories from British."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 15353,
+   "inTok": 1716,
+   "outTok": 229,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "1(b)",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "East Africa"
+       },
+       {
+        "k": "para",
+        "text": "Here the countries like __Nigeria__, __Gold Coast__ witnessed peaceful road to independence owing to less number of British settlers."
+       },
+       {
+        "k": "heading",
+        "text": "west and central Africa"
+       },
+       {
+        "k": "para",
+        "text": "Here the number of english settlers were high and they were reluctant to peaceful transfer of power. Popular struggle which also involved violence ensued for independence. __Zimbabwe__, __Kenya__, __Zambia__, __Tanzania__ got independence through this struggle."
+       },
+       {
+        "k": "para",
+        "text": "Thus we see both similarities and differences of our freedom struggle with other countries under the British empire."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 19567,
+   "inTok": 1720,
+   "outTok": 221,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Fundamental rights are regarded as the soul of any constitution. These are called fundamental as they help in __self actualisation__ and __full realisation__ of potential of human beings."
+       },
+       {
+        "k": "para",
+        "text": "Fundamental rights are derived from the social and ethical values of different societies such as:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "a) Equality among all",
+         "b) Justice",
+         "c) Freedom of speech & expression",
+         "d) Respect of women",
+         "e) Freedom of religion",
+         "f) Protection of weaker sections (Compassion)"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 8172,
+   "inTok": 1714,
+   "outTok": 280,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "1(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "we can find the above mentioned rights in Part III of our constitution :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "a) __Right to equality__ → __Act 14-18__",
+         "b) __Right to Liberty__ → __Art. 19-22__",
+         "c) __Safeguards to vulnerable__ __Sections__ → Art. 15(3), 15(4), 16(3), 16(4), 29, 30",
+         "d) __Right to religion__ → __Art. 25-28__",
+         "e) __Equality before law__ → __Art 14__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus we can see that fundamental rights are rich embodiment of moral and social values present in different societies."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 10704,
+   "inTok": 1718,
+   "outTok": 208,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1(d)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Fundamental and human rights help the individuals to lead a dignified life along with prospects of full realisation of one's potential."
+       },
+       {
+        "k": "para",
+        "text": "__Right to privacy__ constitute an important part of all fundamental and human rights since right to privacy is an intrinsic part of right to life and liberty (as found in Article 21)."
+       },
+       {
+        "k": "para",
+        "text": "In the __Puttaswamy Judgement__, Supreme Court hailed it as a natural corollary of right to life and liberty. It also highlighted the necessity to safeguard this fundamental right."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 80220,
+   "inTok": 1714,
+   "outTok": 287,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "1(d)",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Importance of right to privacy:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Inherent human tendency__:-\nTo seek solace and peace\nin one's own company.",
+         "Leads to __protection of one's\ndignity__ :-\nPrevents any indecency that can\noutrage a person's modesty.",
+         "__Protection of confidential information__:-\nThat may lead to financial and\nreputational loss."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "owing to the significance\nof maintaining privacy, we have\na __secret ballot system__ in our\nelection system. Thus privacy\nas a pivotal of rights needs to be\nprotected against __state surveillance__\nand __vested private interests__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 18134,
+   "inTok": 1710,
+   "outTok": 259,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1(e)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The union Public Service Commission (UPSC) was established in 1926 __as the __[?principle]__ body for conducting recruitment exams under the centre.__"
+       },
+       {
+        "k": "heading",
+        "text": "Powers of UPSC are:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The __reports__ prepared by UPSC has to be tabled in the parliament by the Government.",
+         "The Government also has to state the actions taken on the report and recommendation by UPSC.",
+         "UPSC has __directory and advisory powers__. Its recommendations are not binding on the government."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Functions of UPSC are:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__lay down principles__, syllabus,"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 18505,
+   "inTok": 1706,
+   "outTok": 208,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "1(e)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "guidelines for recruitment under All India service, central services."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "conduct recruitment exam for such services.",
+         "Assist state govts. and state Public Service commissions in matters related to recruitment.",
+         "Advise the Gov. of India on matters pertaining to recruitment, transfers, postings, promotions, disciplinary matters etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus UPSC holds a significant positions in Indian politico-administrative system. It is rightly regarded as the __\"Watchdog of merit system in India\"__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 8451,
+   "inTok": 1711,
+   "outTok": 260,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Various schools of thoughts namely - colonial, nationalist, socialist, marxist, dalit etc. have put forth their perspectives on the Indian national movement."
+       },
+       {
+        "k": "heading",
+        "text": "__Colonial perspective__:-"
+       },
+       {
+        "k": "para",
+        "text": "Prominent thinkers of this perspective include __V. Chirol__, __Herbert Risley__, __Lord Curzon__, __Anil Seal__."
+       },
+       {
+        "k": "para",
+        "text": "They have contended that India was not a nation but a mere \"geographical expression\". Acc. to them Indian freedom struggle was not based on any __\"grand idea of nationalism\"__ but __was driven by communal interests__."
+       },
+       {
+        "k": "para",
+        "text": "As per the cambridge school, the different communities fought with each other for gaining"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 10881,
+   "inTok": 1715,
+   "outTok": 314,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "2(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "concessions from the colonial state."
+       },
+       {
+        "k": "para",
+        "text": "It was driven by __animal spirit__."
+       },
+       {
+        "k": "para",
+        "text": "This became more evident with partition of India in 1947."
+       },
+       {
+        "k": "heading",
+        "text": "Nationalist perspective :-"
+       },
+       {
+        "k": "para",
+        "text": "This perspective was put forth by __RC Majumdar__, __Tara Chand__ and extremist leaders."
+       },
+       {
+        "k": "para",
+        "text": "Acc. to them, the activities between 1857 to 1947 can be __regarded as nationalist__. The congress did represent the support of all the classes and there was an inherent desire among Indians to __emerge as a nation__."
+       },
+       {
+        "k": "para",
+        "text": "__Sri Aurobindo__ refuted the argument of the colonialists that India was a mere geographical entity. He gave the theory of __cultural nationalism__ and believed that __India was always a nation__ of nationhood was present with it always."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 12444,
+   "inTok": 1715,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "2(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India was always a nation and may be in the past the spirit of India as a nation was dormant yet it is bound to emerge. He was influenced by __German nationalism__ by Herder and __Hegelian dialectics__ by which he proved the inevitability of emergence of India as a nation."
+       },
+       {
+        "k": "para",
+        "text": "Other extremist leaders like Tilak too believed in the historical nationhood of India and thus demanded Swaraj as their birth right."
+       },
+       {
+        "k": "para",
+        "text": "Thus we could see that nationalist scholars gave a befitting critique of the colonial perspective and helped bring \"counter-hegemony\" against British rule."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 12844,
+   "inTok": 1715,
+   "outTok": 25,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 7787,
+   "inTok": 1732,
+   "outTok": 259,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The revolt of 1857 is regarded as the __first war of independence__ [illegible] V.D. Savarkar. However it was the culmination of growing discontent against British policies among various sections of societies."
+       },
+       {
+        "k": "para",
+        "text": "Owing to the setting up of colonial government and new socio-economic policies, many sections like __tribals__, __peasants__, __zamindars__, __religious sects__ faced the brunt of it."
+       },
+       {
+        "k": "heading",
+        "text": "Tribal rebellions:-"
+       },
+       {
+        "k": "para",
+        "text": "The British introduced the new land settlement system, usurped traditional forest lands, caused encroachments and forced evictions."
+       },
+       {
+        "k": "para",
+        "text": "The British also allowed entry of outsiders on tribal lands"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 18901,
+   "inTok": 1727,
+   "outTok": 265,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "and attempted regulation of tribal culture."
+       },
+       {
+        "k": "para",
+        "text": "All this led to resentment and distrust against the British within the tribals. Various uprisings and rebellions took place namely"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Kol uprising__: in Chotanagpur region against high rents & taxes.",
+         "__Ahom__ :- in Assam against attempts of British to control the region.",
+         "__Santhal__: In Jharkhand and Odisha by Sido and Kanhu Murmu. It was against forced evictions, high taxes and entry of outsiders (dikus).",
+         "__Bhil__: In Khandesh region of Maharashtra against usurpation of forest lands."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 39755,
+   "inTok": 1727,
+   "outTok": 306,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Ramosi :- In hilly areas of western Ghats against annexation.",
+         "Khonds :- Hilly region from Bengal to tamil Nadu against encroachment of forest lands"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Peasant rebellions"
+       },
+       {
+        "k": "para",
+        "text": "Due to land settlement system, forced evictions, high revenue, overcrowding of agriculture; peasants' had resentment against the British."
+       },
+       {
+        "k": "para",
+        "text": "Major peasant rebellions were :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Rangpur rebellion__ :- It was against the flaws of Ijaradari system. It led to the permanent settlement system.",
+         "__Indigo revolt__ :- The forced growing of indigo by English caused the indigo planters to revolt against British."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 36075,
+   "inTok": 1727,
+   "outTok": 264,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Religious uprising"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Sanyasi rebellion__ :- It went on for 50 years (1770-1820) against the British policy of stopping Naga sadhus (sanyasis) to religious places. The patronage of sanyasis was also stopped. At last Sanyasis rose in revolt against the British."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "These movements although didn't have __national character__ or a __progressive agenda__ yet they brought out the shortcomings & repressive nature of British policies. This culminated into __popular__ __struggle__ against the British that started from 1857 revolt."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 49054,
+   "inTok": 1733,
+   "outTok": 243,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian national movement is regarded as one of the most __spectacular__ struggles for independence across the world."
+       },
+       {
+        "k": "para",
+        "text": "with the advent of the Gandhian phase (since 1920 onwards) we witness the __broad-basing__ and truly __mass-based__ national movement."
+       },
+       {
+        "k": "para",
+        "text": "The national movement was strengthened by many voices and strands like:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Farmers__ :- with the advent of Kisan Sabha movement, there was mobilisation of farmers in the national movement. The issue of farmers became an important element of freedom struggle .",
+         "__Workers__ :- with influence of"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 15702,
+   "inTok": 1716,
+   "outTok": 194,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "2(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "left movements and Russian revolution, the workers were mobilised into trade unions and became part of the national movement."
+       },
+       {
+        "k": "para",
+        "text": "__Women__:- Gandhiji was a firm supporter of inclusion of women in the national movement. Owing to his mass appeal, women participated in large numbers in Non-cooperation movement, Civil-Disobedience movement and Quit India movement. To brought forth the women issues, All India women conference was established in 1927. It also managed to increase the age of marriage for"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 14711,
+   "inTok": 1716,
+   "outTok": 272,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "2(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "girls by Sarda Act, 1929."
+       },
+       {
+        "k": "heading",
+        "text": "__Socialists:-__"
+       },
+       {
+        "k": "para",
+        "text": "Owing to the spread of socialist ideas, the communists and socialists got associated with the national movement. The Commut-nist Party of India was formed in 1924. The social and economic rights formed the cause of Nehru Report (1928) and 1931 Karachi session of congress. The Congress Socialist Party was formed in 1934."
+       },
+       {
+        "k": "heading",
+        "text": "__Revolutionary:-__"
+       },
+       {
+        "k": "para",
+        "text": "with the formation of Hindustan Socialist Republican Association (HSRA) led by Bhagat Singh and Chandrashekhar Azad, the revolutionary element got added to the national movement. They believed in the ideology of personal sacrifice and use of"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 14552,
+   "inTok": 1716,
+   "outTok": 149,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "2(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "heroic deeds for the cause of [illegible] freedom struggle."
+       },
+       {
+        "k": "para",
+        "text": "Thus we see that the Gandhian phase of national movement comprised of various strands and sections of people. This reflected in the success of __Gandhian movements__- NCM, CDM and QIM."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 7342,
+   "inTok": 1738,
+   "outTok": 255,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __constitution of India is the __lenghtiest__ __written constitution__ of the world."
+       },
+       {
+        "k": "para",
+        "text": "Despite this it took less than 3 years for the constituent assembly to frame it."
+       },
+       {
+        "k": "para",
+        "text": "This could be possible owing to the presence of the Government of India Act, 1935. The GoI Act, 1935 was the __lenghtiest piece of__ __Constitutional legislation__ till our constitution was framed."
+       },
+       {
+        "k": "para",
+        "text": "It contained __321 sections__ and __10 schedules__."
+       },
+       {
+        "k": "para",
+        "text": "Our constitution borrows heavily from the GoI Act, 1935. Many of"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 40798,
+   "inTok": 1732,
+   "outTok": 257,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "the provisions are taken up from the GoI Act, 1935. like:-"
+       },
+       {
+        "k": "heading",
+        "text": "(a) __Formation of federation__:-"
+       },
+       {
+        "k": "para",
+        "text": "The GoI Act, 1935 envisaged a federation of British Indian __state__ provinces and princely states. However the federation never came into being owing to non-joining of the princely states. Our constitution, however fulfilled this provision."
+       },
+       {
+        "k": "heading",
+        "text": "(b) __Division of legislative powers__:-"
+       },
+       {
+        "k": "para",
+        "text": "The legislative functions of the union and state were divided into union list, state list, concurrent and residuary. Our constitution borrowed the same with necessary modifications."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "28": {
+   "ms": 16826,
+   "inTok": 1732,
+   "outTok": 215,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "was continued in our constitution."
+       },
+       {
+        "k": "para",
+        "text": "Thus we could say that GoI Act, 1935 made the task of constitution making easier for the constituent assembly."
+       },
+       {
+        "k": "para",
+        "text": "However our constitution has made many modifications to and added new provisions accordingly to our need as well."
+       },
+       {
+        "k": "para",
+        "text": "__Elaborate scheme of funda-__-__mental rights__ which are __legally enforceable__ were introduced in our constitution - It also made India __a republic__ which was missing in the GoI Act, 1935."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 15132,
+   "inTok": 1760,
+   "outTok": 205,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian culture is based on the philosophy of \"__Vasudhev__ Kutumbakam\" (whole world is a family). with presence of multi ethnicities, cultures and traditions we have gone for a secular state."
+       },
+       {
+        "k": "para",
+        "text": "However Indian secularism differs from the western concept of secularism. West goes for complete separation of religion and politics. In Indian secularism, the state intervention is allowed (Exc. - Hindu code Bill)."
+       },
+       {
+        "k": "para",
+        "text": "According to Rajiv Bhargav Indian Constitution envisages to take a principled"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 8294,
+   "inTok": 1733,
+   "outTok": 277,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "distance with respect to religions rather than equidistant."
+       },
+       {
+        "k": "para",
+        "text": "Various perspectives on secularism are present in the Indian constitution:-"
+       },
+       {
+        "k": "heading",
+        "text": "a) __Freedom of religion__:-"
+       },
+       {
+        "k": "para",
+        "text": "As mentioned in Art. 25-28, constitution provides for freedom of conscience, profess, practice and propagate religion. This is inspired from Gandhian ideals."
+       },
+       {
+        "k": "heading",
+        "text": "b) __Religious neutrality__:-"
+       },
+       {
+        "k": "para",
+        "text": "This is reflected in Article 15 and 16 i.e. complete indifference of state to all religions and hence non-discrimination on religious grounds. This is inspired from Nehruvian perspective."
+       },
+       {
+        "k": "heading",
+        "text": "c) __Special cultural and minority rights__:-"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 6479,
+   "inTok": 1733,
+   "outTok": 355,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Art. 29 and 30 provides for it. It is based on Ambedkar's ideas."
+       },
+       {
+        "k": "heading",
+        "text": "__d) Regulation by state :-__"
+       },
+       {
+        "k": "para",
+        "text": "Constitution provides for putting reasonable restrictions in matters of religion on certain grounds (Art 25(2))"
+       },
+       {
+        "k": "heading",
+        "text": "__e) Spirit of harmony & brotherhood:-__"
+       },
+       {
+        "k": "para",
+        "text": "Art 51(A) provides for inculcating spirit of harmony and brotherhood as a fundamental duty."
+       },
+       {
+        "k": "para",
+        "text": "Thus constitution provides for respect for pluralism and religious tolerance in many of its articles."
+       },
+       {
+        "k": "para",
+        "text": "Similarly judiciary has also gone for its interpretation of secularism. In SR Bommai case (1994), it held that secularism is a basic structure of constitution."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 14683,
+   "inTok": 1733,
+   "outTok": 282,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In __Shirur Math case__ (1954), Supreme court brought in \"Doctrine of __Essentiality__\" i.e. __diff__ restrictions can be imposed on activities/practices which are not essential part of a religion (used in Hijab ban case by Karnataka HC)."
+       },
+       {
+        "k": "para",
+        "text": "In __Shah Bano case__, the Supreme court held that uniform civil code may be formulated. In __Sarla Mudgal__ case, Supreme court held conversion for the purpose of bigamy as unconstitutional."
+       },
+       {
+        "k": "para",
+        "text": "Supreme court also held the practice of Temple Entry as illegal. In __Sabarimala Temple__ case, Supreme court [illegible] allowed the entry of women."
+       },
+       {
+        "k": "para",
+        "text": "Thus we can see that Supreme Court judgements have not only made __secularism__ stronger but also in line with constitutional __morality__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 15766,
+   "inTok": 1746,
+   "outTok": 271,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Part IV of the Indian constitution provides for __Directive Principles of__ __State Policy__. These are inspired from __Irish constitution__ and __instruments of instructions__ mentioned in __Govt of India Act, 1935__."
+       },
+       {
+        "k": "para",
+        "text": "Along with the Fundamental rights these constitute the \"heart and soul\" of the constitution. B.R Ambedkar called DPSPs as \"__novel features__\"."
+       },
+       {
+        "k": "heading",
+        "text": "Some of the DPSPs are:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "a) Minimisation of inequalities.",
+         "b) Equitable distribution of resources.",
+         "c) Equal justice and free legal aid.",
+         "d) Panchayati Raj.",
+         "e) Just and humane working conditions.",
+         "f) Special provisions for vulnerable sections."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 71213,
+   "inTok": 1723,
+   "outTok": 241,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(c)",
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Provision of living wage",
+         "Uniform civil code",
+         "Provision of early childhood care.",
+         "Agriculture and animal husbandry on scientific lines.",
+         "Separation of powers."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Government of India has mixed record with respect with respect to fulfillment of ideals in enshrined in DPSPs."
+       },
+       {
+        "k": "para",
+        "text": "Government has provided for various schemes and laws for the vulnerable sections like Maternity Benefit Act, National Food Security Act, old age pension, Persons with Disabilities Act."
+       },
+       {
+        "k": "para",
+        "text": "NALSA provided for free legal aid to all citizens. 73rd amendment act provided for the"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 76716,
+   "inTok": 1723,
+   "outTok": 238,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Panchayati Raj institutions with constitutional status."
+       },
+       {
+        "k": "para",
+        "text": "Green revolution ushered in scientific agriculture development and led to India attaining food sufficiency. It also led to the emergence of \"Bullock capitalists\" (term coined by Rudolph & Rudolph) in rural areas."
+       },
+       {
+        "k": "para",
+        "text": "Thus we see that GoI has tried to usher in social and economic democracy with its various initiatives."
+       },
+       {
+        "k": "para",
+        "text": "However with the advent of LPG reforms in 1991, we see a roll back of state. During the last 30 years, there has been a phenomenon of"
+       },
+       {
+        "k": "para",
+        "text": "33"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 40509,
+   "inTok": 1723,
+   "outTok": 226,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__jobless growth__ despite GDP rise. As per Oxfam report, __70% of the resources are present with 1% of the population.__"
+       },
+       {
+        "k": "para",
+        "text": "This showcases high inequalities prevalent in India. India fairs poor in health and education outcomes as highlighted in \"__Uncertain Glory__\" by Amartya Sen."
+       },
+       {
+        "k": "para",
+        "text": "India has also fared poor on various __human development__ and __gender indices__."
+       },
+       {
+        "k": "para",
+        "text": "Thus, we could say that the GoI has had a mixed record in so far as fulfilment of the ideals enshrined in the DPSPs."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 5918,
+   "inTok": 1753,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 1327,
+   "inTok": 1736,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 3891,
+   "inTok": 1736,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 4711,
+   "inTok": 1736,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 9588,
+   "inTok": 1750,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 19916,
+   "inTok": 1724,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 15596,
+   "inTok": 1724,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 15490,
+   "inTok": 1724,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 10968,
+   "inTok": 1757,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 18904,
+   "inTok": 1732,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 20635,
+   "inTok": 1732,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 17683,
+   "inTok": 1732,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 19265,
+   "inTok": 1732,
+   "outTok": 286,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "National Human Rights commission is a __statutory body__ established in 1993 __under Protection of Human Rights Act__. The body was established __in pursuance of UDHR's Paris principles__ framed in 1991."
+       },
+       {
+        "k": "para",
+        "text": "NHRC is the watchdog of human rights regime in India. Some of its functions are:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "a) enquire into complaints of __violation of human rights__.",
+         "b) visit to prisons to see the conditions of prisons and inmates.",
+         "c) Recommending compensation to victims of human rights abuse.",
+         "d) Generating awareness on human rights",
+         "e) Promoting Research & Development in __field of human rights__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 17961,
+   "inTok": 1710,
+   "outTok": 241,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "5(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, there are certain __jurisdictional limitations__ in the functioning of NHRC:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Its recommendations are only recommen-datory in nature and Govt. may not be bound to accept them.",
+         "Limited jurisdiction in matters of human rights violations by armed forces.",
+         "NHRC can't __inquire__ into cases of human rights violation after one year of its occurence.",
+         "Dependent upon central and state machinery for its investigations and hence independence remains compromised."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus owing to its __jurisdictional__ limitations, Supreme Court termed the NHRC as \"__toothless tiger__\"."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 17028,
+   "inTok": 1710,
+   "outTok": 224,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Fundamental rights and Duties are __complementary__ to each other. Fulfillment of one leads to fulfillment of the other."
+       },
+       {
+        "k": "heading",
+        "text": "for example:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Fulfilment of the duty of the guardians for __providing opportunities to their wards for education__ would lead to fulfilment of __Right to Education__ guaranteed under __Article 21__.",
+         "Fundamental duty __to abjure violence__ would lead to fulfilment of __Right to life and liberty__ under __Article 21__.",
+         "__Developing__ humanism will"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 29933,
+   "inTok": 1710,
+   "outTok": 241,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "lead to respect for fundamental rights of equality (Article 14) and liberty (Article 19)."
+       },
+       {
+        "k": "para",
+        "text": "⇒ Similarly by guaranteeing right to education (Article 21) will lead to development of __scientific temper and promote excellence in all spheres of life__."
+       },
+       {
+        "k": "para",
+        "text": "⇒ Protection of minorities rights (__Article 29 and 30__) would lead to development of __spirit of harmony and brotherhood__ among the people of the country."
+       },
+       {
+        "k": "para",
+        "text": "Therefore despite different constitutional status i.e. Fundamental rights being legally enforceable and Fundamental duties being not, both of them are mutually reinforcing."
+       },
+       {
+        "k": "para",
+        "text": "."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 18758,
+   "inTok": 1710,
+   "outTok": 222,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ethnicity is __based on__ feeling of collective consciousness based on some identity marker such as - caste, religion, language, shared culture and history."
+       },
+       {
+        "k": "para",
+        "text": "Rudolph and Rudolph has ascribed the [illegible] evolution of ethnicity in Indian politics owing to mixing of __tradition and modernity__. Wherever democracy is introduced in traditional society, ethnicity becomes ground for mobilisation."
+       },
+       {
+        "k": "para",
+        "text": "According to Neera Chandhoke, ethnicity arises owing to efforts to __\"homogenise the people\"__."
+       },
+       {
+        "k": "para",
+        "text": "SD Muni attributes it to"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 14595,
+   "inTok": 1710,
+   "outTok": 244,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "the preference of political parties and elites and not the choice of people."
+       },
+       {
+        "k": "para",
+        "text": "James Manor, however believes that ethnicity is assertion by the \"marginalised section\"."
+       },
+       {
+        "k": "para",
+        "text": "According to Ashutosh Varshney __ethnic democracy__ is the reason behind ethnic politics __and__ as well as also provides solution for it."
+       },
+       {
+        "k": "para",
+        "text": "Thus, ethnicity in politics is somewhat natural in a multi-ethnic society like India. It needs to be, however, tackled cautiously."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "55": {
+   "ms": 18337,
+   "inTok": 1710,
+   "outTok": 178,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5(d)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian socio-political scenario has been dominated by the presence of identity based __groups__ like - religious, caste-based and owing to the __'overdeveloped__ nature of state' in India (By Hamza Alawi). institutional groups like bureaucracy also wielded much significance in interest aggregation."
+       },
+       {
+        "k": "para",
+        "text": "However in the aftermath of 1991 economic reforms, Business groups have now started to dominate the"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "56": {
+   "ms": 55198,
+   "inTok": 1710,
+   "outTok": 292,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian landscape."
+       },
+       {
+        "k": "para",
+        "text": "Groups like CII, FICCI and ASSOCHAM have considerable influence in policy making."
+       },
+       {
+        "k": "para",
+        "text": "The Government invites these groups for formulation of economic policies, budget proposals."
+       },
+       {
+        "k": "para",
+        "text": "The Business groups have played a key role in getting corporate tax rates slashed and Govt's deference of collection of AGR dues from telecom companies."
+       },
+       {
+        "k": "para",
+        "text": "The Business groups are also playing a key role in foreign policy making especially with respect to Africa and Latin America."
+       },
+       {
+        "k": "para",
+        "text": "Thus, Business groups have established a strong presence in India."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "57": {
+   "ms": 11261,
+   "inTok": 1710,
+   "outTok": 245,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5(e)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Article 262__ provides for adjudication of inter-state water disputes."
+       },
+       {
+        "k": "para",
+        "text": "Pursuant to this, the Parliament passed the Inter-State Water Disputes Act, 1956."
+       },
+       {
+        "k": "heading",
+        "text": "Features of ISWDA:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Negotiations between parties based on request from states.",
+         "If negotiation fails, constitution of tribunal to adjudicate on the dispute.",
+         "Tribunal to give award in 3 years (extendable by 2 years).",
+         "Award is legally binding and Supreme court can't modify it.",
+         "Right to appeal to tribunal"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "58": {
+   "ms": 14748,
+   "inTok": 1710,
+   "outTok": 252,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Issues with ISWDA :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Delay__ in constitution of river __tribunal__.",
+         "__Delay__ in __award__ declaration. For Eg It took 17 years for the Kaveri water Tribunal to give final award that too after Supreme Court intervention.",
+         "Parties not adhering to award.",
+         "Ambiguity with respect to __jurisdiction__ of supreme court (__under Art. 136__) against the award."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus the need of the hour is to strengthen the __consultative__ __mechanism__ through River Disputes Act, 1956. The platform of Inter-State Council should also be utilised to resolve water disputes."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "59": {
+   "ms": 16170,
+   "inTok": 1742,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "60": {
+   "ms": 9421,
+   "inTok": 1723,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "61": {
+   "ms": 14169,
+   "inTok": 1723,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "62": {
+   "ms": 8327,
+   "inTok": 1723,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "63": {
+   "ms": 16338,
+   "inTok": 1745,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "64": {
+   "ms": 14907,
+   "inTok": 1733,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "65": {
+   "ms": 11283,
+   "inTok": 1733,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "66": {
+   "ms": 11556,
+   "inTok": 1733,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "67": {
+   "ms": 17849,
+   "inTok": 1741,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "68": {
+   "ms": 14765,
+   "inTok": 1718,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "69": {
+   "ms": 16960,
+   "inTok": 1718,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "70": {
+   "ms": 21143,
+   "inTok": 1718,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "71": {
+   "ms": 37559,
+   "inTok": 1742,
+   "outTok": 203,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Judiciary in India has been envisaged to play an active role in \"social revolution\" of the country. Thus by constitutional design, judicial independence has been insured in India. Delhi High Court in 2010 commented that judiciary of impeccable and unquestionable integrity is the \"bedrock of the constitution\"."
+       },
+       {
+        "k": "para",
+        "text": "In this context, the appointment of right persons as judges of the Supreme Court and High courts assumes great significance. __Article 124 and__ __Article 217__ of the Constitution deals with appointment of"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "72": {
+   "ms": 23029,
+   "inTok": 1732,
+   "outTok": 277,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "7(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "judges in Supreme court and High court."
+       },
+       {
+        "k": "heading",
+        "text": "__Constitutional provision:-__"
+       },
+       {
+        "k": "para",
+        "text": "Constitution provides for appointment of judges by Prusident __on in consultation with Chief Justice of India.__"
+       },
+       {
+        "k": "para",
+        "text": "The word consultation has been a matter of concern."
+       },
+       {
+        "k": "heading",
+        "text": "First judges case :-"
+       },
+       {
+        "k": "para",
+        "text": "In the 1st judges case, Supreme court held that the world consultation doesn't mean concurrence and hence President is not bound by advice of the Chief Justice."
+       },
+       {
+        "k": "heading",
+        "text": "Second judges case :-"
+       },
+       {
+        "k": "para",
+        "text": "In the 2nd judges case, Supreme court modified its stand and held that consultation means concurrence."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "73": {
+   "ms": 18507,
+   "inTok": 1732,
+   "outTok": 280,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "7(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However chief Justice has to consult two senior most judges of the Supreme court before recommending the President."
+       },
+       {
+        "k": "para",
+        "text": "This led to beginning of the __colligium system__."
+       },
+       {
+        "k": "heading",
+        "text": "Third judges case:"
+       },
+       {
+        "k": "para",
+        "text": "The __colligium__ was expanded to 4 senior most judges."
+       },
+       {
+        "k": "para",
+        "text": "Therefore India presents a unique example of \"__Judges appointing the judges__.\" Not even in the powerful supreme courts like the __US__, the __judges get primacy to appoint the judges__."
+       },
+       {
+        "k": "para",
+        "text": "Ouing to bring transperancy in the appointment process of the judges, the [illegible] parliament passed the National judicial Appointment commission (NJAC) Act in 2014. This provided for"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "74": {
+   "ms": 91039,
+   "inTok": 1732,
+   "outTok": 300,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "7(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "say to the __go__ executive in the judicial appointments."
+       },
+       {
+        "k": "para",
+        "text": "However the supreme Court had __struck down__ the NJAC Act and declared it as __\"unconstitutional\"__."
+       },
+       {
+        "k": "para",
+        "text": "Acc. to supreme court, the NJAC could lead to __compromising__ of __judicial independence__."
+       },
+       {
+        "k": "para",
+        "text": "This move by the Supreme court was criticised by noted jurists like [Fali S Nariman] on grounds of judicial overreach. The then law minister [Sh. Arun jaitley] criticised is as __\"tyranny of minority\"__."
+       },
+       {
+        "k": "para",
+        "text": "Thus the appointment procedure at present remains [illegible] controversial with its concerns. __Supremas__ There have also been delays in appointment process. As advised by supreme court, the need of the hour is to adopt a __new memorandum of procedure__ for a fair & transparent judicial appointments."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "75": {
+   "ms": 11679,
+   "inTok": 1755,
+   "outTok": 266,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": "```json\n{\n \"kind\": \"answer\",\n \"segments\": [\n   {\n    \"starts\": true,\n    \"qno\": \"7(b)\",\n    \"blocks\": [\n     {\n      \"k\": \"para\",\n      \"text\": \"The Constitution of India envisages the formation of a federal country. Article 1 states that __India shall be a union of states__.\"\n     },\n     {\n      \"k\": \"heading\",\n      \"text\": \"Basis of Indian Federation:\"\n     },\n     {\n      \"k\": \"bullets\",\n      - \"items\": [\n       \"written constitution\",\n       \"Demarcation of powers and responsibilities among various tiers of government.\",\n       \"Independent judiciary.\"\n      ]\n     },\n     {\n      \"k\": \"para\",\n      \"text\": \"However despite clear demarcation of legislative, administra- -tive and financial functions, the federalism of India has come under questions. So much so that KC Wheare has termed it __\\\"Quasi-Federal\\\"__.\"\n     }\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+  },
+  "76": {
+   "ms": 12624,
+   "inTok": 1730,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "7(b)",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Issues in the legislative domain__ :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The union list provides for 101 subjects (originally 97) and state list has 61 subjects (originally 66).",
+         "The primacy of central laws in concurrent list",
+         "The residuary power lying with the state.",
+         "The reservation of bills by governor for the assent by President.",
+         "Power of parliament to legislate upon state subjects (Art. 249, 252, 253, 352 & 356)."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The predominance of union over legislative domain has been a cause of debate. The Sarkaria Commission recommended for consultation with states in matters concerning State list."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "77": {
+   "ms": 60767,
+   "inTok": 1730,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "7(b)",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Administrative domain :-"
+       },
+       {
+        "k": "para",
+        "text": "In administrative domain, the union can issue instructions to states for implementation of its laws (Art 257) and __maintenance of highways of national importance (Art. 258)__. The instructions come with __penal actions (Art. 365,356) in case of non-compliance__."
+       },
+       {
+        "k": "heading",
+        "text": "Financial domain :-"
+       },
+       {
+        "k": "para",
+        "text": "The more remunerative taxes (Corporate, Income tax) are with the centre. Implementation of GST and recent issues with __late payment of state dues & compensation__ has been viewed by states as __\"usurpation of state financial independence\"__."
+       },
+       {
+        "k": "para",
+        "text": "Thus we see that __despite clear constitutional provisions, certain issues have emerged among federal units__ owing to __\"the unitary bias\" of the constitution__. This calls for"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "78": {
+   "ms": 56833,
+   "inTok": 1730,
+   "outTok": 208,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "7(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "greater utilisation of constitutional provisions like Inter State council (Art. 263) to amicably resolve disputes."
+       },
+       {
+        "k": "para",
+        "text": "Article 356's usage has also considerably reduced over_time owing to the __judicial activism__ (S.R Bommai case), __presidential activism__ (KR Narayanan), __rise of coalition politics and__ \"__regionalisation of Indian polity__\"."
+       },
+       {
+        "k": "para",
+        "text": "Federalism is a dynamic concept and it is still evolving with features of \"__competition and cooperation__\" in India"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "79": {
+   "ms": 15110,
+   "inTok": 1732,
+   "outTok": 246,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Comptroller and [illegible] Auditor General of India (CAG) has been regarded as the most important officer by Dr BR Ambedkar. He is also called as the \"protector of the public purse\"."
+       },
+       {
+        "k": "para",
+        "text": "Article 148 provides for the appointment of CAG by the President."
+       },
+       {
+        "k": "heading",
+        "text": "Functions of CAG :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "To audit the accounts of centre and the state governments.",
+         "To audit accounts of the Public sector undertakings.",
+         "To prepare reports on - Finance, Appropriation and PSU accounts.",
+         "To act as friend, philosopher and guide to the Public Accounts Committee."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "80": {
+   "ms": 39106,
+   "inTok": 1712,
+   "outTok": 238,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "7(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "c) to undertake the __Performance__ __audit__, i.e. not [illegible] just the financial audit but looking into the efficiency of implementation, checking any wasteful expenditure and also the impact of the expenditure."
+       },
+       {
+        "k": "para",
+        "text": "Thus CAG has wide powers and functions. CAG has played a key role in fulfilling its constitutional function:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__It__ __has__ __helped__ __unearthed__ __scams__:- like 2G scam, coal block scam, common wealth games irregularity.",
+         "__checking__ __corruption__:- the [illegible] inquiry into the functioning of private discoms was carried out and it was found"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "81": {
+   "ms": 19498,
+   "inTok": 1712,
+   "outTok": 259,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "7(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "that they had made financial irregularities of nearly Rs. 8000. crore."
+       },
+       {
+        "k": "heading",
+        "text": "__c) support to PAC:__"
+       },
+       {
+        "k": "para",
+        "text": "PAC has responsibility to hold Government accountable. CAG has helped PAC play this role effectively."
+       },
+       {
+        "k": "para",
+        "text": "However despite this there have been certain concerns with respect to functioning of CAG."
+       },
+       {
+        "k": "heading",
+        "text": "__(a)__ __Independence of CAG:__"
+       },
+       {
+        "k": "para",
+        "text": "Since Government appoints CAG, it becomes a conflict of interest for the CAG since they have audit the accounts of the same government."
+       },
+       {
+        "k": "para",
+        "text": "In this connection, 2nd ARC"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "82": {
+   "ms": 20261,
+   "inTok": 1712,
+   "outTok": 254,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "7(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "recommended for involvement of leader of opposition along with Prime Minister and Law Minister in selection of CAG."
+       },
+       {
+        "k": "para",
+        "text": "2nd __ARC__ also recommended for consultation with PAC."
+       },
+       {
+        "k": "para",
+        "text": "(b) __Quality of audit__ :- INSTAI conducted review of audits done by CAG of India (in 2013). It found that 50% of audit lacked substantial evidence."
+       },
+       {
+        "k": "para",
+        "text": "(c) __More focus on financial audit__ __than performance audit__."
+       },
+       {
+        "k": "para",
+        "text": "Thus, we need to strengthen the appointment mechanism along with capacity building, so that CAG plays its envisaged role."
+       },
+       {
+        "k": "para",
+        "text": ""
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "83": {
+   "ms": 24973,
+   "inTok": 1725,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "84": {
+   "ms": 11838,
+   "inTok": 1723,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "85": {
+   "ms": 6979,
+   "inTok": 1723,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "86": {
+   "ms": 10576,
+   "inTok": 1723,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "87": {
+   "ms": 12671,
+   "inTok": 1746,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "88": {
+   "ms": 17414,
+   "inTok": 1733,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "89": {
+   "ms": 18677,
+   "inTok": 1733,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "90": {
+   "ms": 24733,
+   "inTok": 1733,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "91": {
+   "ms": 17297,
+   "inTok": 1742,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "92": {
+   "ms": 15354,
+   "inTok": 1719,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "93": {
+   "ms": 19614,
+   "inTok": 1719,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "94": {
+   "ms": 17489,
+   "inTok": 1719,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "95": {
+   "ms": 18957,
+   "inTok": 1719,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "96": {
+   "ms": 16681,
+   "inTok": 1719,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "97": {
+   "ms": 16052,
+   "inTok": 1719,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "98": {
+   "ms": 16081,
+   "inTok": 1719,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

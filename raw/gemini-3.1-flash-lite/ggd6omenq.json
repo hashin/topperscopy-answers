@@ -1,0 +1,1283 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "ggd6omenq",
+ "pages": {
+  "3": {
+   "ms": 2381,
+   "inTok": 1727,
+   "outTok": 184,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "One Cannot change the world alone but can Cast a stone across water to create many ripples"
+       },
+       {
+        "k": "para",
+        "text": "It was the year 2018, in Sweden it was the time of festival of democracy i.e. elections, when a young 15 years old girl started __individual satyagraha__ for __climate change__ infront of Parliament. She continued her efforts even after elections, started a new movement \"__SCHOOL STRIKE__\" by skipping the schools an"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 6439,
+   "inTok": 1705,
+   "outTok": 318,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Fridays for protesting against climate change. Soon after, she was joined by numerous people which __created ripples__ and a global student movement \"FRIDAY FOR FUTURE\" emerged. (Greta Thunberg)"
+       },
+       {
+        "k": "para",
+        "text": "The above story indicates how the efforts of an individual can create ripples around the society for change as -"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "In this essay we will try to explore how one can take efforts (cast a stone) for bringing change in himself, society, nation and globally also like efforts of Thunberg, along with how sometimes ripples can transform into the __cyclones of disaster__ and what efforts needs to done for prevention of it."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       447,
+       267,
+       552,
+       766
+      ],
+      "kind": "other",
+      "caption": "A quote box",
+      "labels": [
+       "When whole world is silent even one voice becomes powerful - Malala"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f79dd9bdc2673576394d.png",
+       "w": 472,
+       "h": 153,
+       "bytes": 8972
+      }
+     }
+    ]
+   }
+  },
+  "5": {
+   "ms": 11999,
+   "inTok": 1705,
+   "outTok": 254,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Turning into the pages of __history__, we see a myraid of incidents sheding light how one man, idea can change the society. like __Raja Ram Mohan Roy__ initated a step for banning of sati and this created a __social reform movement__ for the liberation of women."
+       },
+       {
+        "k": "para",
+        "text": "Similarly, the efforts of various freedom fighters like __Bhagat Singh__, __Chandrashekhar Azad__, __Mangal Pandey__ casted a stone by raising voices against mighty British which culminated a __ripple of national consciousness__ leading to Indias independence."
+       },
+       {
+        "k": "para",
+        "text": "Likewise we can also see the invention of spinning wheel and the __Steam Engine__ by __James Watt__ led to the emergence of __Industrial Revolution__ which transformed the whole socio-economic landscape of society"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 14945,
+   "inTok": 1705,
+   "outTok": 265,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The spilling aver effects on the __economic aruna__ were widespread leading to new forms of Capitalism and generation of __mew ideas__ in the saciety. For Example - __Norman Borlaug__ and __M.S. Swominathan's__ idea generated ripples in the field of agriculture i.e. \"__GREEN REVOLUTION__\"."
+       },
+       {
+        "k": "para",
+        "text": "Similarly, __Verghese Kyrien__ casted a stone by starting a milk cooperative in India named '__AMUL__', which rippled itself into a silent revolution called __White Revolution__ helping the growth of the economy as well as agriculture."
+       },
+       {
+        "k": "para",
+        "text": "White Revolution also impacted the __social sphere__ leading to women empowerment, poverty reduction. Another story of exellence is of the \"__Piplantri village__\" which transformed itself"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 18725,
+   "inTok": 1705,
+   "outTok": 308,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "into from a backward region to a well developed __model village__ for the society"
+       },
+       {
+        "k": "para",
+        "text": "A familiar tale is of the Mountain man of India i.e. __Dasrath Manjhi__ who with his great determination and efforts created a road by cutting the mountain single handedly."
+       },
+       {
+        "k": "para",
+        "text": "On the other hand, a young girl was shot in head by the terrorist for her __dedication for education__, but she refused to give up and fought for injustice and rewarded with __Nobel Peace Prize__ she was __Malala Yousafzai__, she says -"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       730,
+       235,
+       835,
+       775
+      ],
+      "kind": "other",
+      "caption": "A quote by Malala Yousafzai",
+      "labels": [
+       "One book, one pen, one child One teacher can change the world"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/2ffc3502f6ed9372cf5f.png",
+       "w": 510,
+       "h": 153,
+       "bytes": 8286
+      }
+     }
+    ]
+   }
+  },
+  "8": {
+   "ms": 16231,
+   "inTok": 1705,
+   "outTok": 229,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The ripples got boomeranged into the __political__ arena, where we can see, how few intellectuals of Independent India in Constituent Assembly gave to us a document 'CONSTITUTION OF INDIA' which casted India's destiny for its tryst with Democracy."
+       },
+       {
+        "k": "para",
+        "text": "It generated an __oceanic circle__ transforming the whole spectrum of society, like the passage of __Right to Information Act 2005__ by the sustained struggle of MKSS leading to era of transparency and accountability."
+       },
+       {
+        "k": "para",
+        "text": "Similarly, the actions of Rosa Park after the famous bus incident led to the emergence of Civil Rights Movement for equality in the American society."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 15543,
+   "inTok": 1705,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In the __domain of Governance and administration__ we see civil servants like __Armstrong Pane__ known as __Miracle Man__ made a road with public support. Another officer __Prashant Nair's__ efforts like __Neeki ki Deewar__ (Wall of kindness), __Compassionate Kozhikode__ for fighting hunger & Malnutrition generating ripples of humanity."
+       },
+       {
+        "k": "para",
+        "text": "In the __area of environment__, we witness exemplary personalities like __Jadav Payeng__ - Forest Man of India who created several forests, also Padma Shree - __Tulsi Gowda's__ love for Mother Earth spreading in the society."
+       },
+       {
+        "k": "para",
+        "text": "In the __field of Science and Technology__, the innovative ideas of __Elon Musk__ from __Electric Vehicle__, __Reusable launch vehicles__, space exploration are"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 16340,
+   "inTok": 1705,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "generating the ripples of __curiosity__ among the scientific community."
+       },
+       {
+        "k": "para",
+        "text": "Rabindranath Tagore in his poem Ekla Chalo Re captured the essance of how an individual can act as a lamp in dark room -"
+       },
+       {
+        "k": "para",
+        "text": "\" Jab Kaali Ghata Chaye\nOre o Andhera Sach ko Nigal jaye\nJab Duniya Sari Dar ke agge sor jhukaye\nTu Shola banja, Wo shola banja\nJo khud jal ke jahan rashan karde\nEkla Chalo Re .........\""
+       },
+       {
+        "k": "para",
+        "text": "A small step for a man, a big leap for mankind, like __Buddha__ and __Mahavira__ walked on the path of __Non-violence__ __Tolerance__ and __Compassion__ transforming thir inner self through __Nirvana__ but also lighting the candles of humanity in the society."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 15256,
+   "inTok": 1705,
+   "outTok": 248,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, as Kabir has said \"Roheman iss Sonsaar Mein Bhanti-Bhanti kelog\" (Diff kinds of people live in socidy), there are few casts of a stone converting ripples into a cyclonic disaster."
+       },
+       {
+        "k": "para",
+        "text": "In history, the actions of __Hitler__, General Dyre (Jallianwalah Bagh) highlighted the negative consequences of the individuals __'lave for power'__ over the __'power of lave'__."
+       },
+       {
+        "k": "para",
+        "text": "The rising incidences of economic scams, __corruption__, __Non-performing assets__ etc are the economic cyclones of misery for the society by the acts of individuals which can even lead to larger economic crisis as abserved in __Srilanka__, Turkey etc."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 18949,
+   "inTok": 1705,
+   "outTok": 303,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Russia attacking the sovereignty of Ukraine, USA interfering into the matters of smaller nations with power of military like Afghanistan are the manifestation of lack of ethics in action. As said"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Similarly, in the age of __Digitalisation and Social Media__, we see how one spark of __Fake News__ has the power to disrupt the social harmony of society by creating ripples of __intolerance__, __communalism__, hatred."
+       },
+       {
+        "k": "para",
+        "text": "Thus, the society have moral responsibility to check that the ripples do not get transformed into the cyclones which can be done through"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       365,
+       233,
+       475,
+       775
+      ],
+      "kind": "other",
+      "caption": "A quote about nuclear giants and ethical infants",
+      "labels": [
+       "We are a world of Nuclear gaints and society of ethical infants"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/837224465d8ccc94823e.png",
+       "w": 511,
+       "h": 159,
+       "bytes": 11097
+      }
+     }
+    ]
+   }
+  },
+  "13": {
+   "ms": 17683,
+   "inTok": 1705,
+   "outTok": 239,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "the __socialisation of a man with value education__, building a strong moral character likewise - 'A man of virtue and not a man of words'."
+       },
+       {
+        "k": "para",
+        "text": "The __role of family plays crucial role to contral the nature of the formation of dangerous ripples and making a person humane and not just human__."
+       },
+       {
+        "k": "para",
+        "text": "Individuals must be driven by ideals of Gandhiji like __Sarvodaya__, __Antyodaya__, __Talisman__, __Stewardship__ to pass the __test of conscience__ of their actions and not just moving with flow of river, but casting a stone to create a ripple of humanity, rationality Empathy to spread fragrance of love."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 18197,
+   "inTok": 1705,
+   "outTok": 400,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "As famaus saint Kabir said in his Dohas -"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "(When you were born, everyone smiled and you cried, You must do actions such that when you will die, the whole world should feel the void)"
+       },
+       {
+        "k": "para",
+        "text": "Likewise the actions of __serveral__ human as discussed in the essay including Greta Thunberg are symbalising the above doha which led to their actions a creating ripples for social change."
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       115,
+       265,
+       423,
+       695
+      ],
+      "kind": "diagram",
+      "caption": "A quote by Saint Kabir in Hindi and its English translation",
+      "labels": [
+       "Oo kabeera...",
+       "Jab Tu Aaya Jagat Mein,",
+       "Log Hase, tu Roye",
+       "Aisi Karni Kari jag mein,",
+       "Panche hase Sab kaye,",
+       "Oo kabeera...."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/cbb25727854208e64f69.png",
+       "w": 409,
+       "h": 414,
+       "bytes": 22568
+      }
+     },
+     {
+      "box": [
+       835,
+       302,
+       925,
+       795
+      ],
+      "kind": "diagram",
+      "caption": "A quote by Thomas Jefferson",
+      "labels": [
+       "In matter of style, swim with current",
+       "In matters of principle, stand like Rock",
+       "- Thomas Jefferson"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/4432ca36137d36ef7cdc.png",
+       "w": 466,
+       "h": 133,
+       "bytes": 6301
+      }
+     }
+    ]
+   }
+  },
+  "15": {
+   "ms": 17816,
+   "inTok": 1705,
+   "outTok": 400,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Intro → Greta Thunberg → How dare you? FRIDAY FOR FUTURE"
+       },
+       {
+        "k": "para",
+        "text": "As one stone cast a Ripple of waves of CC"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       105,
+       105,
+       425,
+       895
+      ],
+      "kind": "table",
+      "caption": "A table outlining various categories and examples for an essay",
+      "labels": [
+       "Hist",
+       "Nambi Narayanan",
+       "S&T",
+       "Sport",
+       "Gov",
+       "Way Ahead",
+       "RRMR",
+       "Elon Musk",
+       "Dhoni",
+       "Armstrong",
+       "Value Educt",
+       "Gandhi, Mandela",
+       "Kalam/Satish Dhawan",
+       "Neeraj",
+       "Neeki Dewar",
+       "Team Work",
+       "Sarabhai",
+       "Milkha",
+       "Athics",
+       "IR",
+       "Polity",
+       "Society",
+       "Ripple → Cyclone",
+       "Gujral",
+       "Rosa Park",
+       "Manjhi",
+       "SBA app",
+       "Hitler",
+       "St crisis",
+       "JP Narayan",
+       "Malala",
+       "Anna Hazare",
+       "Dyes",
+       "Fake News",
+       "Linclon",
+       "Seva Cafe",
+       "Nuclear War",
+       "Russia",
+       "Eco",
+       "Env",
+       "Eco Scams",
+       "GR WR",
+       "Forest Man",
+       "ADL",
+       "Tata",
+       "Aarey profit",
+       "Kaden",
+       "Rajendra Singh",
+       "Rv",
+       "Piplantri"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/399d5b7643e90dc08b5c.png",
+       "w": 737,
+       "h": 430,
+       "bytes": 36395
+      }
+     }
+    ]
+   }
+  },
+  "16": {
+   "ms": 16689,
+   "inTok": 1705,
+   "outTok": 177,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "FEMINISM IS NOT JUST EQUALITY BUT FULL HUMANITY OF WOMEN"
+       },
+       {
+        "k": "para",
+        "text": "\"Well..... This is about 14 years ago, It was around 8.00pm, I recieved a call from the CEO of the company that, from tomorrow You will be the __President of Board of Directors__. CONGRATULATIONS!!"
+       },
+       {
+        "k": "para",
+        "text": "I was overwhelmed by listening to the news and wondered"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 15741,
+   "inTok": 1705,
+   "outTok": 298,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "from where have I reached to this pasition. I quickly went to my home around 9.30pm, my mother was waiting at the garage and soan told me - __\"Will you please get same milk to your husband\"__ as he is hungry."
+       },
+       {
+        "k": "para",
+        "text": "I said, have a news to share, she replied - News can wait, first get milk. I went to the house saw my husband watching the __Cricket Match__, I asked when did you come, he replied 8.30pm."
+       },
+       {
+        "k": "para",
+        "text": "After serving milk, I told mom that I will be the __President__ of the company she said which shocked me - __\"PRESIDENT HOGI OFFICE MEIN, GHAR MEIN EK BETI, BAHU, BIWI AUR MAA HO\"__"
+       },
+       {
+        "k": "para",
+        "text": "(you may be President, but at hame you are only mother, daughter wife and daughter in law)"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 15514,
+   "inTok": 1705,
+   "outTok": 274,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "This except is from the interview of CEO of PepsiCo - __INDRA NOOYI__"
+       },
+       {
+        "k": "para",
+        "text": "The purpose here is not to tell the story but how a human being born with \"XX Chromosome\" - female sex is transformed into a __Woman__ by society through the archives of __PATRIARCHY__."
+       },
+       {
+        "k": "para",
+        "text": "It is the patriarchy which is the enemy of __FEMINISM__, but wait let us first discuss what actually feminism is."
+       },
+       {
+        "k": "heading",
+        "text": "EXPLORING FEMINISM"
+       },
+       {
+        "k": "para",
+        "text": "Feminism is the __ideology__ which belief that women should be allowed __same rights, power and opportunities__ as men and treated in same way."
+       },
+       {
+        "k": "para",
+        "text": "The idea of feminism born out of the cocoon of patriarchal"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 15506,
+   "inTok": 1705,
+   "outTok": 274,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "injustice in __WAVES OF FEMINISM__"
+       },
+       {
+        "k": "para",
+        "text": "In the __first wave__, it was about equality of women in the quantitative aspect of Economic, Political and Social sense. Like demands for __equal pay for equal work__, __universal adult franchise__ etc."
+       },
+       {
+        "k": "para",
+        "text": "Later waves demanded from society much more than equality which is the __full circle of humanity of women__. It means not only equality but more __freedom__, __justice__, __empowerment__, __opportunities__ and __ocean of wisdom__."
+       },
+       {
+        "k": "heading",
+        "text": "__TURNING THE PAGES OF WOMEN'S POSITION__"
+       },
+       {
+        "k": "para",
+        "text": "Since the [ancient] times, women in Indian society were respected as the identity of person was associated with mother like __Trishlanandan Mahavir__, __Gautmiputra Satkarni__."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 15461,
+   "inTok": 1705,
+   "outTok": 283,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "They were also considered Goddess like __Lakshmi__, __Durga__, __Shakti__, __Parvati__ etc"
+       },
+       {
+        "k": "para",
+        "text": "In modern history we have evidences of __Sarojini Naidu__, __Rani Gaidinliu__ __Kadambani Ganguly__ who showed valor to fight against the brutal force of British Empire with the powerful weapon of __Non-violence__ given by Gandhiji."
+       },
+       {
+        "k": "para",
+        "text": "Later we see the reminants of history in the [political arena] with participation of women in politics gradually increasing. But as __Kate Millets__ in her book \"__Sexual Politics__\" argue they suffer from __Double Blind__ which means women can't be a good leader as well as good house maker."
+       },
+       {
+        "k": "para",
+        "text": "The political outcomes get boomranged into the [economic] sphere where women faces DEVIL OF PATRIARCHY"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 21717,
+   "inTok": 1705,
+   "outTok": 284,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "to suffer from __Dual Burden__ of work (as faced by Nooyi) and also a phenomenon of __Glass ceiling__ where a the woman can reach upto certain height and not at Top!!"
+       },
+       {
+        "k": "para",
+        "text": "Then spilling over to the [Society] woman suffers discrimination from the __WOMB TO TOMB__ like female infanticide, child marriage, non accessibility to education, __sexual abuse to domestic violence__ as manifested in 'Thappad' movie."
+       },
+       {
+        "k": "para",
+        "text": "Looking into the [entertainment] and media we witness that new thorns like __Commodification of Women__ rises where women looked upon as abjects of pleasure. As we see in the __lyrics of the songs__ in name of 'COOL CULTURE'"
+       },
+       {
+        "k": "para",
+        "text": "Dwelling into the [sports] where women are prisoners of patriarchy and don't get equal apportunity as considered"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 17816,
+   "inTok": 1705,
+   "outTok": 377,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "biologically weaker and not suited for it, rather for __Chauka-Chulah__"
+       },
+       {
+        "k": "heading",
+        "text": "SUCCESS OF FEMINISM - SILVER LINING"
+       },
+       {
+        "k": "para",
+        "text": "Recent newspaper headlines of english daily read - \"It's first __NYKAA__ in the world of NAYAKS....\" when Falguni Nayar became India's richest self made billionare."
+       },
+       {
+        "k": "para",
+        "text": "Similarly the success stories of several women Self Help Groups like __Lijjat Papad__, __SEWA__, __Kudumshree__ which not only provided equality but a full humanity, phrased as '__NAARI SHAKTI__'"
+       },
+       {
+        "k": "para",
+        "text": "In words of B.R. Ambedkar"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "We have seen the fruits"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       705,
+       175,
+       835,
+       815
+      ],
+      "kind": "other",
+      "caption": "Quote by B.R. Ambedkar",
+      "labels": [
+       "I will measure the progress of nation, by the progress the women would have made"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/56782af04627cef3b1fa.png",
+       "w": 601,
+       "h": 186,
+       "bytes": 12003
+      }
+     }
+    ]
+   }
+  },
+  "23": {
+   "ms": 35319,
+   "inTok": 1705,
+   "outTok": 301,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of feminism where in __Mahabharata__ Draupadi faced poverty of humanity in her espisode of __Vastraharan__ to now when __DRAUPADI MURMU__ will be the __head of India as only first tribal woman__."
+       },
+       {
+        "k": "para",
+        "text": "Now __Naari__ is transforming into __Narayni__ like P.V. Sindhu, Meerabai Chahnu, __SAKSHI MALIK__, __MITHALI RAJ__ and many more are cheered as Bharat ki Beti, Bharat ki Shaan and showing leadership skills to the world"
+       },
+       {
+        "k": "para",
+        "text": "Let us now explore a new dawn of feminism, a new wave transforming our __Sky into the Shades of Pink__"
+       },
+       {
+        "k": "heading",
+        "text": "__EVOLVING FEMINISM__"
+       },
+       {
+        "k": "para",
+        "text": "__Tulsi Gowda__, __Rahibai Popere__ recieved __Padma Awards__ for their contribution"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 33477,
+   "inTok": 1705,
+   "outTok": 248,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "known as __ECO-FEMINISM__ which means Mother's love for __Mother nature__. Another example is idea of __Green Family__ in Rajasthan where women adapt trees as family member."
+       },
+       {
+        "k": "para",
+        "text": "We are now moving away from the binary of sexes and traversing into a new world of __'RAINBOW FEMINISM'__ which sheds light on true nature of __emancipation__ and __humanity__ beyond equality"
+       },
+       {
+        "k": "para",
+        "text": "The another evolving trend in basket of feminism is the __BUBBLE-GUM__ feminism or pseudo feminism where the women gets partial freedom and movement captured by its __elitism__ and nature of __Patriarchal Bargain__, where women themselves serving the __Cocktail of Patriarchy__."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 25164,
+   "inTok": 1705,
+   "outTok": 284,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "FEMINISM MARCH : HALF BAKED TRUTH"
+       },
+       {
+        "k": "para",
+        "text": "After visualizing the colours of feminism and their __contribution__ in the prepration of the __broken wing__ as Vivekananda said -"
+       },
+       {
+        "k": "para",
+        "text": "\"NO BIRD CAN FLY WITH BROKEN WING, NO NATION CAN FLY WITHOUT WOMEN\""
+       },
+       {
+        "k": "para",
+        "text": "Now we will look how it __camaflouged the DEVIL OF PATRIARCHY__ in the male chauvinistic society."
+       },
+       {
+        "k": "para",
+        "text": "Whenever a girl goes out, the parents can't sleep, why so?? It is because of fear that __Will She Return Safe or not?__ Either she is __Nirbhaya__, __Diksha__, __Sandhaya__ or any other they are the victims of classic __'DEVI-DAASI'__ dichotomy and are not experiencing fruits of feminism."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 24300,
+   "inTok": 1705,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"Ladki Hai kya hi karlegi...!!\n__Ladki Ho Ladki jaise Raho__....\nThese are the households dictums of society which every girl hears but only few have the courage to strike with the odds."
+       },
+       {
+        "k": "para",
+        "text": "Have you heard '__Sarpanchpati__' \nSurely you would have, It is present in rural India where women sarpanch is overpowered by her husband, as witnessed in '__Panchayat__' web series."
+       },
+       {
+        "k": "para",
+        "text": "These half baked truth help us realise that the road has not been traversed yet and we have to take steps to help feminism truly empowering women."
+       },
+       {
+        "k": "heading",
+        "text": "THE ROAD TO BE TRAVERSED"
+       },
+       {
+        "k": "para",
+        "text": "Feminism has given wings to"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 2400,
+   "inTok": 1705,
+   "outTok": 344,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "the dream of women, but wait - Who is preparing MEN for these __empowered Women??__"
+       },
+       {
+        "k": "para",
+        "text": "It should be remembered that women are already strong, we need to accept it and let them show their strength and men should dispose __'MALE EGO'__ like Raja Ram Mohan Roy and should contribute in __providing fire to the wings of women to fly high onto the space__."
+       },
+       {
+        "k": "para",
+        "text": "The government also taking their part through schemes like __Beti Bachao Beti Padhao__, __Laadli lakshmi Yojana__, __Laado Panchayat__, __UJJAWALA__, __JAN Dhan yojana__, __SABLA NARI__, __STAND UP INDIA__ and many more to realise [50:50 by 2030] for achieving gender equality (SDG 5)."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       795,
+       275,
+       833,
+       578
+      ],
+      "kind": "other",
+      "caption": "box around text",
+      "labels": [
+       "50:50 by 2030"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/40ddbfce467b1995922d.png",
+       "w": 294,
+       "h": 67,
+       "bytes": 2549
+      }
+     }
+    ]
+   }
+  },
+  "28": {
+   "ms": 4236,
+   "inTok": 1705,
+   "outTok": 293,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Let us all take a __pledge for inclusive and equitable society__ -"
+       },
+       {
+        "k": "para",
+        "text": "\" Together we will . . . ."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Protect girls human rights",
+         "foster girls capabalities",
+         "make girls voice heard",
+         "promote girls leadership",
+         "ensure girls full potential is relised generation to generation\""
+        ]
+       },
+       {
+        "k": "para",
+        "text": "After taking the Plege for Equal society we can see the true calours of feminism and women like __Indra Nooyi__ can shine with glory without the Devil of __Patriarchy__ as rightly said -"
+       },
+       {
+        "k": "para",
+        "text": "\" Yatra Narayani Pujyate Romante Tatra devta\"."
+       },
+       {
+        "k": "para",
+        "text": "(Where Women are honaured Divinity blossoms there)"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 8674,
+   "inTok": 1705,
+   "outTok": 425,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Feminism Humanity of Women"
+       },
+       {
+        "k": "para",
+        "text": "This shows how human born in as chromosome face the wald in thorn of patria from womb to tomb"
+       },
+       {
+        "k": "para",
+        "text": "Feminism tries to provide alternati & soi'to it. Wait, first lets discus what fem is."
+       },
+       {
+        "k": "para",
+        "text": "Fen Evolved in Waves. Equality → — — —"
+       },
+       {
+        "k": "para",
+        "text": "This essay will explore TURNING PAGES OF FEM. FROM HISTORY"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(H) → mothers Name but later patrichy",
+         "Modum → Participated in freedom",
+         "In pol area → bomerang into eco",
+         "glass ceiling",
+         "Har @ workplace",
+         "Dual Burden"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Why Eq NOT Enough!"
+       },
+       {
+        "k": "para",
+        "text": "Eg: Half baked Truth"
+       },
+       {
+        "k": "para",
+        "text": "Despite Eq they are diff pol equal Not socio-eq"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Social",
+         "Infanticide, FCONT CM, DV, phy assault (Nirbhaya)",
+         "Bubble gum feminis OR pseudo fem",
+         "Not true eman elite capture",
+         "Post Feminism"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "How To do gies only posp of what abt MEN"
+       },
+       {
+        "k": "para",
+        "text": "Sensitivity Social"
+       },
+       {
+        "k": "para",
+        "text": "Govt Steps"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

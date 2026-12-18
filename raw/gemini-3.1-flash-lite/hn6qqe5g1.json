@@ -1,0 +1,1402 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "hn6qqe5g1",
+ "pages": {
+  "3": {
+   "ms": 3948,
+   "inTok": 1723,
+   "outTok": 233,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "In Haryana lived wrestler __Mahavir Singh Phogat__. He wanted his daughter to win a __wrestling__ medal for the country. Society always condemned him saying __women have no future in wrestling__, they are meant for household work. Even his family tried to stop him from training his daughters. He vowed to give his all before giving up on his dream."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       211,
+       517,
+       696
+      ],
+      "kind": "other",
+      "caption": "Boxed text of the essay topic",
+      "labels": [
+       "Only Impossible journey is one you never begin"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d8940771f8f1bd20aa2a.png",
+       "w": 459,
+       "h": 72,
+       "bytes": 2478
+      }
+     }
+    ]
+   }
+  },
+  "4": {
+   "ms": 7457,
+   "inTok": 1736,
+   "outTok": 235,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "He __fought with society, family, financial condition__ to help his daughter win first wrestling medal in Commonwealth games. His efforts led to a revolution with India winning many __World Championship, Asian Games__ and an __olympic bronze__ in the near future. Its hard to imagine where India's wrestling would have been without efforts of __Mahavir singh Phogat's initiative.__"
+       },
+       {
+        "k": "para",
+        "text": "This story of Shri Phogat is a testament to how taking a __first bold step__ is critical to a __revolutionary success.__ This essay explores the the subjects - \"__Taking first step__\" \"How __Nothing is impossible__\" \"__What resists initiative__\" \"__What should we do make impossible possible__\""
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 11687,
+   "inTok": 1706,
+   "outTok": 237,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Taking first steps - Initiative"
+       },
+       {
+        "k": "para",
+        "text": "First step towards execution of any task and __accomplishment__ is __ambition__."
+       },
+       {
+        "k": "para",
+        "text": "Developing the __right mindset__ and __aiming__ is __sina qua non__ for right actions. It provides strong purpose to our actions, help us tide over difficult circumstances and also helps to influence others. Great people with great actions always had great ambitions and took the initiative. Mahatama Gandhi __aim for 'Swaraj'__ was seemingly __impossible early in 1900s__, __Galileo scientific ideas appeared unrealistic__ to people and People laughed at __Kapil Dev's claim of India winning 1983 world cup__."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 15340,
+   "inTok": 1706,
+   "outTok": 268,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "At the ad these __people were able__ to __achieve there ambitions__ and bring a revolutionary change to nation, world. Hence __developing ambition__ and __taking first__ initiative are critical to success."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Once begin and aided with hardwork, pessivarance, work-ethic, evolution its inevitable at the most times that success is just a formality. This may appear big mouthed but can be observed in various spheres of life"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       423,
+       125,
+       468,
+       703
+      ],
+      "kind": "other",
+      "caption": "A box containing the phrase 'Nothing is impossible Once you Begin'",
+      "labels": [
+       "Nothing is impossible Once you Begin"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/922e539f6d6ff1df7463.png",
+       "w": 543,
+       "h": 76,
+       "bytes": 3063
+      }
+     }
+    ]
+   }
+  },
+  "7": {
+   "ms": 15856,
+   "inTok": 1706,
+   "outTok": 260,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "across time and space. Let us start with religion and spirituality."
+       },
+       {
+        "k": "para",
+        "text": "Puranas, Epics of Mahabharata have numerous stories of accomplishment of seemingly impossible talk. In __Ramayana__, in search of Sita, Lord Hanuman came after big ocean and was hopeless. When inspired by Jamwant he took the initiative and reached Lanka countering various difficulties."
+       },
+       {
+        "k": "para",
+        "text": "Also, In Bhagwata Purana there is story of Dhruva who left his home at age of mere child to get a bigger kingdom. He engaged in severe austerity, There was danger of animals, people tried to discourage him but he was steadfast and achieved his dream of witnessing God and seeking his blessing."
+       },
+       {
+        "k": "para",
+        "text": "Let us examine the competitive sphere of present domain politics."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 17285,
+   "inTok": 1706,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Politics is considered a harsh field with wealth, influence, connections critical to success. However hardwork, ambition and persistence has given rise to great stories. Abraham Lincoln despite humble background and repeated failure never gave up and became President of United States. Present PM of India Sh Narendra Modi was a tea seller but he aspired high and engaged in public service to become the President of India - let us turn our focus to the Scientific Domain."
+       },
+       {
+        "k": "para",
+        "text": "Science has __rationality__ as its basis. Many things which appear irrational often end up becoming a reality with __effort, ambition, initiative__. India after independence was a poor country. There was opposition to India's focus on space research."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 15404,
+   "inTok": 1694,
+   "outTok": 233,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "It was considered impossible tusk for India. From __launching rocket__ to __satellite__ and now becoming __first country to land on moon's south pole__ appears unreal. More and more example can be seen from past. __Nicholas Copernicus__ undertook the seemingly __life threatening voyage__ which established __Heliocentric Theory__ and shape of Earth. Some of biggest discovery and inventions __appeared irrational__ and __impossible__."
+       },
+       {
+        "k": "heading",
+        "text": "What stops us from beginning."
+       },
+       {
+        "k": "para",
+        "text": "There are several instances from our life and those of others whereas taking the first steps appear difficult. This prevents the gateway to big achievements for future. This results from various causes."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 17257,
+   "inTok": 1697,
+   "outTok": 259,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "First is __lack of belief__ in ourselves. We do not trust __our abilities__ and those of others surrounding us. We have an __inferiority complex__ towards ourself. A great example is attitude of Indian leaders and Population before Nationalist struggle during British Rule. It was __considered impossible__ to challenge British until leaders like Tilak, Gandhi arrived."
+       },
+       {
+        "k": "para",
+        "text": "Another reason is __fear of failure__. We do tend to think of consequences of failure - __social insult__, __waste of efforts__, __what others will say__. This prevents from taking the first step. A great example is __English Cricket Team__. For long their approach was __cautionary__ and full of susceptibility but under __Coach Mccullum__ they transformed their cricket to suit their aggressive style without worrying about result. This has resulted in great success over last year."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 17920,
+   "inTok": 1697,
+   "outTok": 236,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Last but not least cause is __averness to hardwork__ and __difficulties__. Most people are unwilling to go through __difficulties of prouss__ and wish to remain in __comfort zone__. This has led to them pushing way from difficult task. A great example is present day youth who do not __want to go through difficulties__ and want shortut to success. This results in their inability to fulfil their potential."
+       },
+       {
+        "k": "heading",
+        "text": "Beginning and Navigating the journey"
+       },
+       {
+        "k": "para",
+        "text": "It is said \"__Well Begin is only half done__\". Taking Initiative and having ambition is not enough. It needs to backed by several other qualities of one wants to reach destination within time."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 15383,
+   "inTok": 1697,
+   "outTok": 313,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "First is __hardwork__ and __ethic__. They are essential to __gradual improvement__ and __difference making effort__."
+       },
+       {
+        "k": "para",
+        "text": "__Virat Kohli__ was a very talented kid but his exponential growth took when in 2012 he decide to take his __work-ethic and lifestyle__ to a __new level__."
+       },
+       {
+        "k": "para",
+        "text": "Without workethic many potential success are hamperd Another individual exemplifying this is __Cricketer Vinod Kambli__. Despite immense talent his potential got wasted."
+       },
+       {
+        "k": "para",
+        "text": "Another quality is __perseverance__. It is important to __keep believing__ in the process. It is important to remain confident when faced with setbacks. __Abraham Lincoln__ did not give up because of repeated losses,"
+       },
+       {
+        "k": "para",
+        "text": "__Mahatma Gandhi__ __neur bowed down__ before British despite arrest, violence and exploitation. To make impossible possible it is important to __hold onto fort__ our during the storm."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 17254,
+   "inTok": 1697,
+   "outTok": 253,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "One needs to __keep learning__ from his __experience__ and those of others to __keep evolving__. This improves one's effort day by day & ultimately leads to largescale impact. __APJ Abdul Kalam was__ dejected by Air Force but he __kept learning__ & __improving__ and ultimately became __\"Missile Man\"__ -"
+       },
+       {
+        "k": "para",
+        "text": "It is rightly said \"Impossible is the word found in the dictionary of fools\". We should never resign to any difficult task. With strong desire and enthusiasm we should take the initiative. We should drive away self doubt, fear of failure. Our initiative needs to be followed by hardwork and dedication. Today's world is replete with issues of Climate Change, Resource crunch, conflicts. These appear unsurmountable task. Today's youth need to imbibe"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 17500,
+   "inTok": 1697,
+   "outTok": 108,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "the spirit of these essay and begin surmounting these towering challenges. It is sure that with cooperation, determination and coordinated action we can make the impossible possible."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 14198,
+   "inTok": 1697,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 16232,
+   "inTok": 1737,
+   "outTok": 159,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Science applied is engine of humanity."
+       },
+       {
+        "k": "para",
+        "text": "__Science has the vehicle for the monumental__\n__changes in this world.__ __Scientific Indust Study__\nand their application have led to\n__Industrial Revolutions__, __Economic Boom__ and\n__upside changes in the lives of ordinary men's__\nWhat is essential to understand that"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 46573,
+   "inTok": 1740,
+   "outTok": 231,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Science __itself has no tangible success__ but when __applied in right direction__ and form it can help achieve __big results__. This essay discusses implications of __Applied Science__ on humanity touching questions of \"What is applied Science\" \"__How Applied Science powers humanity__\" \"__How Applied Science endangers Humanity__\" \"__How to best use applied Science?__\""
+       },
+       {
+        "k": "heading",
+        "text": "What is applied Science"
+       },
+       {
+        "k": "para",
+        "text": "Science __itself__ study of __physics__, __Chemistry__, __biology__ and related __Intricate__ concepts. __Applied Science__ is when __theoretical__ knowledge is applied to __produce a tangible__"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 42627,
+   "inTok": 1740,
+   "outTok": 231,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "result in present day world. Knowing \"Electric Charges\" is __Physics__ but using it to light a bulb is __Applied Science__. Knowing __Human Cell__ is science but using it to create stem cells is applied science. Many more examples can add to understanding of applied science. It is essential to understand how Science has powered humanity over course of time."
+       },
+       {
+        "k": "heading",
+        "text": "Applied Science powering Humanity."
+       },
+       {
+        "k": "para",
+        "text": "Applied Science has the power to __manipulate__ the __resource__ of nature and its __processes__ to advantage of __humans__. It utilises __understanding__ of various processes to __build devices__ to help the humans improve various dimensions of their life."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 41054,
+   "inTok": 1740,
+   "outTok": 250,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Let us start with mechanical energy. Knowledge of __convesion of mechanical to chemical to mechanical energy__ has led to __transportation__ revolution aiding __trade__, __connectivity__ and __economic growth__. Advent of aeroplane, helicopter has helped in large scale disaster management and __emergency crisis__ such as operation __Devishakti__ in __Russia-Ukraine War__.\n\nGanga\n\nWave energy and __radiation__ __transportation__ __beam__ has led to development __Information & Communication Technology__ Sector. First __Mobile Phones__ arrived and then __Intrnet__ has completely changed face of world. Phones help us __commenicately urgently__ with any part of world. Intnet has __revolutionalized__ sectors of __education__ __health__ and __governance__. __NPTEL__, __SWAYAM__ have"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 36516,
+   "inTok": 1740,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "democratized access to quality education. __Direct Benefit Transfer__, __Online RTI__, __Grievance redressal__ have transformed __governance__ framewok in India reducing menace of corruption."
+       },
+       {
+        "k": "para",
+        "text": "Also, Biology enables study of __Human body__. Its applied form in __biotech__ has led to advent of new dimension to medical world. It has enabled development of vaccine such as __COVISHIELD__, __COVAXIN__ to protect us from dealy diseases. __Gene editing__ has helped in __Stem Cell therapy__, __CAR-T-Cell Therapy__ overcoming diseases like __Cancer__. There are numerous ongoing research with immense potential."
+       },
+       {
+        "k": "para",
+        "text": "In recent years, use of __modelling__ and __simulation__ to develop Artificial intelligence has completely transformed world. It has __enabled__ Machines to __replicate__ human function to a limited"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 2013,
+   "inTok": 1740,
+   "outTok": 246,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "level - __Chat GPT__, __E-commerce__, __Doing Redundant Task__ are all application of AI. Potential of AI is unlimited with many possible positive implications. However, science in applied form can also prove disastrous to humanity."
+       },
+       {
+        "k": "heading",
+        "text": "Science in applied as a disaster to humanity"
+       },
+       {
+        "k": "para",
+        "text": "Science is like a __knife__. When applied incorrectly it can even __commit a murder__. In addition to its positive impact, its misuse has also resulted in various __negative__ implications on the world across time and space."
+       },
+       {
+        "k": "para",
+        "text": "Firstly, __Nuclear Energy__ opened the door to large scale __automation__ and __electrification__. However its weaponisation resulted in those bomb"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 4927,
+   "inTok": 1740,
+   "outTok": 247,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "attacks of __Hiroshima__ and __Nagasaki__ killing crores of people. Till date It is used as a __threat during bilateral conflict endangering lives of countless people__."
+       },
+       {
+        "k": "para",
+        "text": "Use of science to create transportation communication /power infra has led to severe __Environmental Impacts__. __Deforestation__, __GHG Emissions__ have led to warming of Earth by 1.02\\u00b0C as per IPCC. This has led to __increase in extreme events__ and __large scale disasters__ for world. Also it has interfered with __habitat of plants and animals__ denying Nature with __crucial ecosystem services__."
+       },
+       {
+        "k": "para",
+        "text": "Internet intended to connect people has been also utilised as __dividing__ medium."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 103073,
+   "inTok": 1740,
+   "outTok": 244,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Cyber-bullying, child poronography, __ransomware attacks__ are possible via intrent. Today Dark web is utilised to __radicalise people__ and produce __deepfakes__ to spread __hate propaganda__. Rather than being an engine to connect humanity, it has ended up being __an instrument to divide and destroy it__ in above cases."
+       },
+       {
+        "k": "heading",
+        "text": "Rightly Applying the Science."
+       },
+       {
+        "k": "para",
+        "text": "Having seen the both aspects of science, It is essential to understand how to apply science in the correct way. There is need to provide the correct direction to scientific application."
+       },
+       {
+        "k": "para",
+        "text": "First of all we need to use the science within the limit that benefits the"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 12317,
+   "inTok": 1740,
+   "outTok": 239,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "envisonment. Any technology that is not sustainable is not valid. We need to move on from fossil fuel to solar, wind energy to achieve the goals of COP-26 Agreement."
+       },
+       {
+        "k": "para",
+        "text": "We need to __restrict__ availability of technology to __responsible__ country and institutions We need to __prevent__ latest technology from falling in hands of __terrorist__, __criminals__. As a structural change we need to ensure a __crime free population__ by __education__ and __efficient law and order__ system."
+       },
+       {
+        "k": "para",
+        "text": "We need to ensure __global collaboration__ in the field of technology to ensure equitable acuss and responsible use. There needs to be __enforceable rules and regulation__ to"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 17438,
+   "inTok": 1740,
+   "outTok": 252,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "prevent misuse of technology. __Nuclear Non-proliferation Treaty__ needs to be __strengthened__, __UNFCC agreements__ need to __enforceable__. For emerging technologies __RAISE__ (Responsible AI for All) is a good initiative. We need to Imbibe the principle of \"__One Earth, One Family, One Future__\"."
+       },
+       {
+        "k": "para",
+        "text": "At the same time, we need to __continue promoting and supporting Scientific Research__. We need to build ecosystem for producing quality scientists. We need to appreciate Missions like __Chandrayaan-III__, __Artemis__ aimed at __global welfare__. We need to commit __funds__ and __institutional Support__ for a __flourishing Scientific Community__. Our positive support will enable __right development and utilisation of applied Science__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 16789,
+   "inTok": 1740,
+   "outTok": 184,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Science when applied __can be a boon to humanity__. Till now what we have seen is just __tip of iceberg__. There is a lot unthinkable that is possible. However, __misuse and over-use__ can lead it to __become bane__.\n\nThere is a need of __global cooperation, regulation__ to allow science as a vehicle for __benefit of humanity__ and not for its __harm__. As an individual we need to ensure scientific culture promoting its positive utilisation and helping the capable to achieve the same."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 12382,
+   "inTok": 1740,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 12048,
+   "inTok": 1740,
+   "outTok": 12,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": []
+   }
+  },
+  "29": {
+   "ms": 14449,
+   "inTok": 1740,
+   "outTok": 1422,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "figure",
+        "fig": 2
+       },
+       {
+        "k": "figure",
+        "fig": 3
+       },
+       {
+        "k": "figure",
+        "fig": 4
+       },
+       {
+        "k": "figure",
+        "fig": 5
+       },
+       {
+        "k": "figure",
+        "fig": 6
+       },
+       {
+        "k": "figure",
+        "fig": 7
+       },
+       {
+        "k": "figure",
+        "fig": 8
+       },
+       {
+        "k": "figure",
+        "fig": 9
+       },
+       {
+        "k": "figure",
+        "fig": 10
+       },
+       {
+        "k": "figure",
+        "fig": 11
+       },
+       {
+        "k": "figure",
+        "fig": 12
+       },
+       {
+        "k": "figure",
+        "fig": 13
+       },
+       {
+        "k": "figure",
+        "fig": 14
+       },
+       {
+        "k": "para",
+        "text": "The only impossible journey is one you never begin"
+       },
+       {
+        "k": "para",
+        "text": "Ambition and Initiative \\u2192 Sucess"
+       },
+       {
+        "k": "para",
+        "text": "World/Nation: Collective welfare \\u2192 Scientific Temper,"
+       },
+       {
+        "k": "para",
+        "text": "Nothing is Impossible"
+       },
+       {
+        "k": "para",
+        "text": "Copernicus: Heliocentric Theory"
+       },
+       {
+        "k": "para",
+        "text": "Dasrath Manjhi: Mountain \\u2192 Road to Hospital"
+       },
+       {
+        "k": "para",
+        "text": "Difficult area. Wealth; Influence, malpractice. Abraham Lincoln son of poor farmer despite repeated failure. Narendra Modi - Tea seller"
+       },
+       {
+        "k": "para",
+        "text": "Dhruv: Austerity: Large Kingdom. Pandavas defeat Kauravas. Hanuman: Large sea to cross lanka roof. Janum Inspire."
+       },
+       {
+        "k": "para",
+        "text": "Copernicus. India foray into space sector: 2st conty - South Pole. SpaceX: Reusable Rockets. Elon Musk: Entire wealth, gave up jobs Successful"
+       },
+       {
+        "k": "para",
+        "text": "\\u2192 India success at 1983 world cup Yuvraj Singh Cancer \\u2192 Michael Phelps \\u2192 Mark Spitz Record"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       10,
+       147,
+       65,
+       432
+      ],
+      "kind": "diagram",
+      "caption": "How to have right mindset",
+      "labels": [
+       "Optimistic",
+       "enthusiastic",
+       "Hard work",
+       "capability",
+       "by what others say",
+       "Process"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f89a3204147f6593fe31.png",
+       "w": 277,
+       "h": 89,
+       "bytes": 1525
+      }
+     },
+     {
+      "box": [
+       10,
+       468,
+       65,
+       622
+      ],
+      "kind": "diagram",
+      "caption": "Impossible",
+      "labels": [
+       "Time"
+      ],
+      "mermaid": null,
+      "file": null
+     },
+     {
+      "box": [
+       10,
+       760,
+       100,
+       955
+      ],
+      "kind": "diagram",
+      "caption": "Without Ambition and Initiative",
+      "labels": [
+       "Small Task unsuitable"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/53dd09590ca0aec85aa5.png",
+       "w": 195,
+       "h": 133,
+       "bytes": 2010
+      }
+     },
+     {
+      "box": [
+       105,
+       705,
+       195,
+       915
+      ],
+      "kind": "diagram",
+      "caption": "history",
+      "labels": [
+       "Ambhi",
+       "Alexander",
+       "Invasion",
+       "gave up"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/1b2b49fc182cce5d8a74.png",
+       "w": 209,
+       "h": 133,
+       "bytes": 2003
+      }
+     },
+     {
+      "box": [
+       175,
+       135,
+       295,
+       385
+      ],
+      "kind": "diagram",
+      "caption": "Parents and school",
+      "labels": [
+       "Great People",
+       "fear narrow",
+       "Inferiority complex",
+       "Eusse",
+       "in great action heroic",
+       "experience"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d51dd330335ea0871788.png",
+       "w": 245,
+       "h": 172,
+       "bytes": 4012
+      }
+     },
+     {
+      "box": [
+       215,
+       705,
+       275,
+       940
+      ],
+      "kind": "diagram",
+      "caption": "Indian freedom struggle",
+      "labels": [
+       "until Gandhi",
+       "Swadeshi"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/067701762c903afac20e.png",
+       "w": 232,
+       "h": 95,
+       "bytes": 2977
+      }
+     },
+     {
+      "box": [
+       275,
+       705,
+       305,
+       835
+      ],
+      "kind": "diagram",
+      "caption": "Politics",
+      "labels": [
+       "Politics"
+      ],
+      "mermaid": null,
+      "file": null
+     },
+     {
+      "box": [
+       270,
+       845,
+       315,
+       975
+      ],
+      "kind": "diagram",
+      "caption": "Wome in Sports",
+      "labels": [
+       "Wome in Sports"
+      ],
+      "mermaid": null,
+      "file": null
+     },
+     {
+      "box": [
+       315,
+       705,
+       375,
+       920
+      ],
+      "kind": "diagram",
+      "caption": "Win on away soil",
+      "labels": [
+       "Win on away soil"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/4d302a063287f74d8c31.png",
+       "w": 213,
+       "h": 95,
+       "bytes": 2959
+      }
+     },
+     {
+      "box": [
+       380,
+       725,
+       420,
+       915
+      ],
+      "kind": "diagram",
+      "caption": "Phogat Sisters",
+      "labels": [
+       "Phogat Sisters",
+       "Wrestling"
+      ],
+      "mermaid": null,
+      "file": null
+     },
+     {
+      "box": [
+       470,
+       220,
+       535,
+       480
+      ],
+      "kind": "diagram",
+      "caption": "Copernicus",
+      "labels": [
+       "Copernicus",
+       "Heliocentric Theory"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/fd16e9d3ceb59ad74c71.png",
+       "w": 254,
+       "h": 102,
+       "bytes": 1596
+      }
+     },
+     {
+      "box": [
+       610,
+       220,
+       685,
+       405
+      ],
+      "kind": "diagram",
+      "caption": "Politicals",
+      "labels": [
+       "Politicals"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/510faaf658e7ea58ef1b.png",
+       "w": 186,
+       "h": 114,
+       "bytes": 2049
+      }
+     },
+     {
+      "box": [
+       705,
+       250,
+       780,
+       415
+      ],
+      "kind": "diagram",
+      "caption": "Spirituality",
+      "labels": [
+       "Spirituality"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/40af15c031ddf991112c.png",
+       "w": 168,
+       "h": 114,
+       "bytes": 1395
+      }
+     },
+     {
+      "box": [
+       810,
+       270,
+       885,
+       415
+      ],
+      "kind": "diagram",
+      "caption": "Science",
+      "labels": [
+       "Science"
+      ],
+      "mermaid": null,
+      "file": null
+     },
+     {
+      "box": [
+       900,
+       280,
+       960,
+       420
+      ],
+      "kind": "diagram",
+      "caption": "Sports",
+      "labels": [
+       "Sports"
+      ],
+      "mermaid": null,
+      "file": null
+     }
+    ]
+   }
+  },
+  "30": {
+   "ms": 15295,
+   "inTok": 1740,
+   "outTok": 623,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Science applied is engine of humanity"
+       },
+       {
+        "k": "para",
+        "text": "Modelling and Interpolation\nAI. efficiency, redundant work. Education, Health"
+       },
+       {
+        "k": "heading",
+        "text": "applied Science"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Biology and Tech \\u2192 Biotech\nVaccines, Medice Stem Cell\nCovid Shield, Covaxin"
+       },
+       {
+        "k": "heading",
+        "text": "Engine of Humanity"
+       },
+       {
+        "k": "para",
+        "text": "Chemical\nElectrical \\u2192 Mechanical \\u2192 Aeroplane, Trane. Trade.\nRescue from Afghanistan, Ukraine. Enables delivery of medicines, relif during disaster."
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Radiation Waves \\u2192 Communication, Intnet data exch\nand communication. Education, Telemedicine. Enabled\\ne-governance - DBT, Complaint, Dissemination of info"
+       },
+       {
+        "k": "figure",
+        "fig": 2
+       },
+       {
+        "k": "figure",
+        "fig": 3
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       315,
+       95,
+       455,
+       385
+      ],
+      "kind": "diagram",
+      "caption": "Applied science impacts",
+      "labels": [
+       "Transport",
+       "Economic growth",
+       "Connectivity, Trade",
+       "Power",
+       "Machines, light for study",
+       "Basic amenities",
+       "Farm, Food"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/17f1150731f585ee40fc.png",
+       "w": 282,
+       "h": 198,
+       "bytes": 4108
+      }
+     },
+     {
+      "box": [
+       515,
+       625,
+       675,
+       895
+      ],
+      "kind": "diagram",
+      "caption": "Dangers to humanity",
+      "labels": [
+       "Daser to Humty",
+       "Environment Damage",
+       "Dester Nuclear, chemical",
+       "Bio. Cyber - Bussy, Realist",
+       "Porno",
+       "Attak"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/cac2ca2a8ef380205cde.png",
+       "w": 263,
+       "h": 224,
+       "bytes": 4488
+      }
+     },
+     {
+      "box": [
+       675,
+       695,
+       735,
+       895
+      ],
+      "kind": "diagram",
+      "caption": "AI impact",
+      "labels": [
+       "Pandora box",
+       "AI : Complexly",
+       "ment"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/a60f152a8fb71763eb19.png",
+       "w": 199,
+       "h": 95,
+       "bytes": 1221
+      }
+     },
+     {
+      "box": [
+       745,
+       695,
+       805,
+       895
+      ],
+      "kind": "diagram",
+      "caption": "Balance",
+      "labels": [
+       "Balance",
+       "Ethical + Sustainability"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/25f8eecb517adbf22a23.png",
+       "w": 199,
+       "h": 95,
+       "bytes": 1496
+      }
+     }
+    ]
+   }
+  },
+  "31": {
+   "ms": 13250,
+   "inTok": 1740,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 65142,
+   "inTok": 1740,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

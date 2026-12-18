@@ -1,0 +1,1544 @@
+{
+ "cid": "znal8v9wp",
+ "url": "https://next-ias-appsquadz.s3.ap-south-1.amazonaws.com/file_library/pdf/original/05e79e85886db31c562f8e2fb26b6867/3/eco-3_-ayush-agrawal_.pdf",
+ "topper": "Ayush Agrawal",
+ "air": 341,
+ "year": 2023,
+ "paper": "Economics",
+ "source": "NextIAS",
+ "model": "gemini-3.5-flash-lite",
+ "pages": 68,
+ "unreadPages": [
+  57
+ ],
+ "answers": [
+  {
+   "i": 0,
+   "q": "What is endogenous money multiplier? Examine its impact on transmission mechanism.",
+   "marks": null,
+   "limit": null,
+   "startPage": 14,
+   "pages": [
+    14,
+    15,
+    16
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Endogenous Money Multiplier is the money multiplier of an economy in which __currency-to-deposit ratio__ and __Extra reserved-to-deposit ratio__ are __highly interest rate sensitive__. As a result, __money multiplier increases with interest rates__, making __transmission mechanism weak__.",
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "ENDOGENOUS MONEY SUPPLY",
+     "p": 14
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "where r = Required reserve ratio.",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "$\\frac{CU}{D}$ = Currency - Deposit ratio",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "$\\frac{ER}{D}$ = Extra Reserves - Deposit Ratio",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "When CU/D is interest rate sensitive, it __decreases with increase in prevailing interest rates__ as holding cash has higher opportunity cost.",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "Similarly, __$ER/_D$ also decreases with an increase in interest rates__ as banks will rather lend the money.",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "Therefore, endogenous money multiplier increases with rise in interest rates.",
+     "p": 15
+    },
+    {
+     "k": "heading",
+     "text": "__LM SCHEDULE__",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "In this case $M^s$ (money supply) is __upward sloping__.",
+     "p": 15
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "It is clear that under endogenous money supply, __LM schedule is flatter__ than under exogenous money supply. This is mainly because an increase in interest rate results in an",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "increase in money supply also.",
+     "p": 16
+    },
+    {
+     "k": "heading",
+     "text": "TRANSMISSION MECHANISM",
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "It refers to the mechanism by which a change in money supply leads to change in real output (Y).",
+     "p": 16
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "Because an expansion in monetary base under endogenous supply leads to smaller rightward shift in LM to LM'(Endo).",
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "Also as excess money supply results, more bonds are demanded, raising their prices and __lowering yields__. This increases speculative demand for money. However, money supply declines as interest rates fall and resultant __increase in investment__ is less and Output grows to only $Y_2$ not $Y_3$.",
+     "p": 16
+    }
+   ],
+   "figs": [
+    {
+     "page": 14,
+     "kind": "graph",
+     "caption": "Mathematical formula for money multiplier m",
+     "labels": [
+      "m = (1 + CU/D) / (r + ER/D + CU/D)",
+      "where r = Required reserve ratio",
+      "CU/D = Currency-Deposit ratio",
+      "ER/D = Extra Reserves - Deposit Ratio"
+     ],
+     "mermaid": null,
+     "file": "f/b51aae44d730029b9c87.png",
+     "box": [
+      588,
+      260,
+      696,
+      869
+     ]
+    },
+    {
+     "page": 15,
+     "kind": "graph",
+     "caption": "LM schedule with endogenous money supply",
+     "labels": [
+      "Interest Rate",
+      "r_1",
+      "r_2",
+      "r_3",
+      "M^s(Exo)",
+      "Ms(Endo Rate)",
+      "Md(Y_2)",
+      "Md(Y_1)",
+      "M_1",
+      "M_2",
+      "Money",
+      "LM(Exo)",
+      "LM(Endo)",
+      "Y_1",
+      "Y_2",
+      "Output (Y)"
+     ],
+     "mermaid": null,
+     "file": "f/a4e531a11fc05399abc9.png",
+     "box": [
+      505,
+      116,
+      762,
+      876
+     ]
+    },
+    {
+     "page": 16,
+     "kind": "graph",
+     "caption": "IS-LM model showing impact of endogenous money multiplier on transmission mechanism",
+     "labels": [
+      "Interest Rate (i)",
+      "Real Output (Y)",
+      "IS",
+      "LM (Exo)",
+      "LM (Endo)",
+      "LM'(Endo)",
+      "LM'(Exo)",
+      "i1",
+      "i2",
+      "i3",
+      "Y1",
+      "Y2",
+      "Y3"
+     ],
+     "mermaid": null,
+     "file": "f/31d35fdc8dacff55433a.png",
+     "box": [
+      332,
+      115,
+      532,
+      597
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "2(a)",
+   "intro": true,
+   "conclusion": true,
+   "words": 244,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "currency-to-deposit ratio",
+    "Extra reserved-to-deposit ratio",
+    "highly interest rate sensitive",
+    "money multiplier increases with interest rates",
+    "transmission mechanism weak",
+    "decreases with increase in prevailing interest rates",
+    "as banks will rather lend the money. Therefore, endogenous money multiplier increases with rise in interest rates.",
+    "In this case $M^s$ (money supply) is",
+    ".  It is clear that under endogenous money supply,",
+    "than under exogenous money supply. This is mainly because an increase in interest rate results in an increase in money supply also. TRANSMISSION MECHANISM It refers to the mechanism by which a change in money supply leads to change in real output (Y).  Because an expansion in monetary base under endogenous supply leads to smaller rightward shift in LM to LM'(Endo). Also as excess money supply results, more bonds are demanded, raising their prices and",
+    ". This increases speculative demand for money. However, money supply declines as interest rates fall and resultant"
+   ]
+  },
+  {
+   "i": 1,
+   "q": "Critically examine how Keynesian speculative demand for money is different from Cambridge incorporation of k ?",
+   "marks": null,
+   "limit": null,
+   "startPage": 18,
+   "pages": [
+    18,
+    19
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Whereas, Cambridge equation of money demand __did not__ consider speculative demand for money, Keynesian speculative demand was mainly about it.",
+     "p": 18
+    },
+    {
+     "k": "heading",
+     "text": "DIFFERENCES",
+     "p": 18
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 18
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(4) It __linked__ the product and the money markets in Keynesian Model.",
+      "(4) It only explained the Demand Side and could be used by policy makers to decide money supply.",
+      "(5) Friedman used it to rigorously explain 'k' and make it an Output Equation."
+     ],
+     "p": 19
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 19
+    },
+    {
+     "k": "heading",
+     "text": "SIMILARITIES",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) Both Keynesian & Cambridge recognised the transactions demand for money.",
+      "(2) None recognised the precautionary demand for money.",
+      "(3) Both were volatile, making __money demand unstable__."
+     ],
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "While Cambridge money demand 'k' depended on __payment habits__, Keynesian money demand did not.",
+     "p": 19
+    }
+   ],
+   "figs": [
+    {
+     "page": 18,
+     "kind": "table",
+     "caption": "Comparison between Keynesian speculative demand and Cambridge 'k' incorporation",
+     "labels": [
+      "KEYNESIAN SPECULATIVE DEMAND",
+      "CAMBRIDGE 'k' INCORPORATION",
+      "1 It used individual's expectation of normal interest rates.",
+      "1 Interest rates had __no__ impact on it",
+      "2 Below normal interest rates, investor will hold money rather than bond in expectations of future rise in interest and capital losses in bonds.",
+      "2 M^d = k PY where 'k' showed the proportion of nominal income that an individual will hold for TRANSACTIONS only.",
+      "3 It varies __inversely__ with interest rates",
+      "3 'k' was volatile and not rigorously explained."
+     ],
+     "mermaid": null,
+     "file": "f/e2e30c29445cb38f11ed.png",
+     "box": [
+      426,
+      175,
+      996,
+      874
+     ]
+    },
+    {
+     "page": 19,
+     "kind": "graph",
+     "caption": "Interest rate vs Md curve",
+     "labels": [
+      "Interest rate",
+      "Md"
+     ],
+     "mermaid": null,
+     "file": "f/0b87cea1e2ad752a5a6c.png",
+     "box": [
+      232,
+      203,
+      408,
+      439
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1",
+   "conclusion": true,
+   "words": 106,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "did not",
+    "linked",
+    "money demand unstable",
+    "payment habits"
+   ]
+  },
+  {
+   "i": 2,
+   "q": "What is the role of behavioral coefficients in money multiplier?",
+   "marks": null,
+   "limit": null,
+   "startPage": 21,
+   "pages": [
+    21,
+    22
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Behavioural coefficients in money multiplier are __currency to deposit (CU/D) ratio__ which depends on __non-bank public behaviour__ and __Excess reserves to Deposit (ER/D) ratio__, which depends on __banks' behaviour__.",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "Together they make money multiplier __not perfectly controlled by monetary authorities__.",
+     "p": 21
+    },
+    {
+     "k": "heading",
+     "text": "MONEY MULTIPLIER",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "Money Multiplier (m) = $\\frac{1 + CU/D}{r + ER/D + CU/D}$ where r = Required reserve ratio",
+     "p": 21
+    },
+    {
+     "k": "heading",
+     "text": "Role of CU/D",
+     "p": 21
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "As CU/D rise, people are willing to hold more currency. This __reduces the credit - creation in each round__. Thus multiplier reduces."
+     ],
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "(2) If people hold less currency, Eg, on __demonelisation__, more credit can be created and the multiplier rises.",
+     "p": 22
+    },
+    {
+     "k": "heading",
+     "text": "Role of ER/D",
+     "p": 22
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "As banks fear __more defaults__, they increase ER/D and 'm' __falls__.",
+      "During Demonelisation, excess reserves rose sharply as banks were flooded with deposits ⇒ 'm' fell",
+      "ER/D also depends on prevailing interest rates and Reverse Repo Rate. ER/D falls as former rise and latter falls."
+     ],
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "Monetary Authorities, thus have to factor in this behaviour and raise Monetary Base by larger amount during depression, like Fed, did during Global Financial Crisis.",
+     "p": 22
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 182,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "currency to deposit (CU/D) ratio",
+    "non-bank public behaviour",
+    "Excess reserves to Deposit (ER/D) ratio",
+    "banks' behaviour",
+    "not perfectly controlled by monetary authorities",
+    "reduces the credit - creation in each round",
+    "demonelisation",
+    "more defaults",
+    "falls"
+   ]
+  },
+  {
+   "i": 3,
+   "q": "Explain the logic of pricing of club goods? Do you apply the same provision on merit goods?",
+   "marks": null,
+   "limit": null,
+   "startPage": 24,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "uncertain",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 4,
+   "q": "How is pricing of public goods different from private goods? Are public utilities priced in same manner?",
+   "marks": null,
+   "limit": null,
+   "startPage": 27,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "uncertain",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 5,
+   "q": "How is efficiency achieved when property rights are defined and externalities have quasi linear preferences?",
+   "marks": null,
+   "limit": null,
+   "startPage": 31,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "uncertain",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 6,
+   "q": "Critically examine the functional utility of Pigouvian tax.",
+   "marks": null,
+   "limit": null,
+   "startPage": 34,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "uncertain",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 7,
+   "q": "Examine the distribution of burden of indirect tax between buyers and sellers.",
+   "marks": null,
+   "limit": null,
+   "startPage": 37,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "uncertain",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 8,
+   "q": "What is the impact of proportional tax on wage? Explain the burden offset.",
+   "marks": null,
+   "limit": null,
+   "startPage": 41,
+   "pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "At Independence, Indian economy was __structurally__ weak, but had good __private industry houses__ with __good savings__. Thus India chose a __Mixed Economy__ model.",
+     "p": 44
+    },
+    {
+     "k": "heading",
+     "text": "REASONS FOR MIXED ECONOMY",
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Lack of entrepreneurial skills in the masses led state to take a larger role in investment from 2nd FYP.",
+      "People were not trained in Capitalist system an therefore socialist model was prefered which meant state would have __COMMANDING HEIGHTS__",
+      "Low __Taxable Potential__ meant private sector resources could not be ignored."
+     ],
+     "p": 44
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "India had good __consumer goods__ industry of sugar, cotton and jute which formed 63% of __Value Added__ of Industry output.",
+      "Lack of Key, Basic & Heavy industry meant government need to invest big in these sectors. 90% of Capital goods were imported at independence.",
+      "Private sector __efficiency__ and its technical know-how was important.",
+      "Agriculture was backward with __6% GCA__ using chemical fertilisers. Thus Industry - Agriculture linkages were must."
+     ],
+     "p": 45
+    },
+    {
+     "k": "para",
+     "text": "The mixed economic structure worked well for India with __Private sector investment__ remaining at around __50%__ on an average from 1947-90.",
+     "p": 45
+    },
+    {
+     "k": "para",
+     "text": "At Independence, Agriculture was very backward, with only __17% GCA__ with assured irrigation and only __11% GCA__ using modern seeds, that also for __cash crops__ not food grains.",
+     "p": 46
+    },
+    {
+     "k": "heading",
+     "text": "__STEPS BEFORE 1966__",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "Besides 1st Five Year Plan, Agriculture was __largely neglected__ by Policy Makers.",
+     "p": 46
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "14% of ₹ 1900 cr planned expenditure of 1st Five Year Plan was in Agriculture. This fell to just __5%__ in 2nd FYP",
+      "Public Investments was largely in __large dams__, canals, rural electrification and transportation.",
+      "__LAND REFORMS__ : The GoI set out with 4 types of land reforms:\n(A) __Abolition of Intermediaries Act__: However only __13 states__ passed it till 1954."
+     ],
+     "p": 46
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Tenancy Reforms__ : Max rent of __25%__ was fixed. However states changed this limit and also introduced __Personal Cultivation clause__.",
+      "__Ceiling__ : 12 acres/person was imposed. Only __3%__ of overall land was brought under it.",
+      "__Consolidation__ : Only 1/3rd of the consolidable land was consolidated."
+     ],
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "In the absence of strong policy support and the failure of land reforms owing to __lack of political will__, Agriculture development faltered with per capita food production growing a __meagre 0.06% p.a.__ It finally led to PL-480 type tied aid impinging on our sovereignty.",
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "C) __Vakil & Brahmananda__ developed __Wage-Goods__ model as an alternative to __Mahalanobis's__ Heavy Industrialisation led growth model.",
+     "p": 48
+    },
+    {
+     "k": "heading",
+     "text": "MODEL",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "There are 2 types of Capital:",
+     "p": 48
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1) __PUTTY CAPITAL__ : It is liquid in nature and has wide applications mainly in wage goods industry.",
+      "2) __CLAY CAPITAL__: Capital that has very specific uses, like heavy machineries."
+     ],
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "Wage goods gap refers to the excess demand for necessary commodities like food, furniture, cloth, etc.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "Vakil said, that as wage goods gap is filled and more and more __labour is employed__, incomes will grow and surplus will be generated.",
+     "p": 48
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 49
+    },
+    {
+     "k": "heading",
+     "text": "__RELEVANCE FOR INDIA__",
+     "p": 49
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Wage goods are __Labour Intensive__ and thus create employment in a capital scarce India.",
+      "Wage goods have high export demand and can help __bridge DUAL GAP__.",
+      "It needs less skilled labour. India had 16% literacy in 1951.",
+      "The surplus created could be used __for Capital Goods Industry__."
+     ],
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "However, the model ignored the __fact that India was food scarce__, did not have even less capital and absence of __Capital goods industry__ could perpetuate __DEPENDENCE__.",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "DR GADGIL was an important figure in Indian economics pre-liberalisation. Besides, his contribution in __Centre - state financial devolution__ he also expressed views on Industrial Development.",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "He was a critic of planned Industrial Growth especially __Mehalanobis's__ model:",
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "High rural unemployment was failure of Planning",
+      "Agriculture was starved of Capital",
+      "further aggravated Income-Inequality as Industries were financed through private savings."
+     ],
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "He suggested:",
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Agriculture & countryside should be prioritised",
+      "Plans must be followed by LAws for resource utilisation"
+     ],
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(3) Co-__operatives__ must be encouraged. GoI even reserved sugar licenses for co-operative sector.",
+      "__INDUSTRY-LABOUR__",
+      "He observed that:",
+      "(A) Wage differentials owing to factors like caste, etc..",
+      "(B) Large wage differentials between management and workers."
+     ],
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "Gadgil, was therefore in favour of __decentralised planning__ and industrial growth to ensure trickle down.",
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "Industrial Policy Resolution 1980 was a package of __Pro-Business__ reforms to break the shackles of IPR-1956.",
+     "p": 52
+    },
+    {
+     "k": "heading",
+     "text": "PROVISIONS OF IPR 1980",
+     "p": 52
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "MRTP, 1969 was significantly relaxed:\n(A) Monopoly investment limits made __strm__ [?stricter]\n(B) Upto 130% and upto 80% of licensed capacity can be produced",
+      "28 __commodities were exempted from__ licensing requirements.",
+      "Significant increase in limits for licensing to be mandatory.",
+      "FERA was relaxed and exporters were allowed 3 weeks to repatriate earnings.",
+      "FERA now also allowed higher equity partnership from foreign firms."
+     ],
+     "p": 52
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "⑥ Monopolies no more needed to take permission of MRTP commission for __operational decisions__.",
+      "⑦ Import Duties were rationalised which were __250%__ on Avg in 1970.",
+      "⑧ Personal & corporate Income Tax which was as high as __97%__ was rationalised.",
+      "⑨ Indirect taxes, slabs were reduced"
+     ],
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "Overall, IPR 1980 created a pro-business environment, where existing industrial houses benefited by expanding. This led to __7%__ pa growth of industries in 1980-90.",
+     "p": 53
+    }
+   ],
+   "figs": [
+    {
+     "page": 49,
+     "kind": "flowchart",
+     "caption": "Flowchart showing Surplus generating wage goods and capital goods leading to employment",
+     "labels": [
+      "Surplus",
+      "WAGE GOODS",
+      "CAPITAL GOODS",
+      "Employment"
+     ],
+     "mermaid": "graph TD\n    Surplus --> WAGE_GOODS\n    Surplus --> CAPITAL_GOODS\n    WAGE_GOODS --> Employment\n    CAPITAL_GOODS --> Employment",
+     "file": "f/d325c27e30b9bd089852.png",
+     "box": [
+      62,
+      289,
+      237,
+      843
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "5(a)",
+   "intro": true,
+   "conclusion": true,
+   "words": 808,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "structurally",
+    "private industry houses",
+    "good savings",
+    "Mixed Economy",
+    "COMMANDING HEIGHTS",
+    "Taxable Potential",
+    "consumer goods",
+    "Value Added",
+    "efficiency",
+    "6% GCA",
+    "Private sector investment",
+    "50%",
+    "17% GCA",
+    "11% GCA",
+    "cash crops",
+    "STEPS BEFORE 1966",
+    "largely neglected",
+    "5%",
+    "large dams",
+    "LAND REFORMS",
+    "Abolition of Intermediaries Act",
+    "13 states",
+    "Tenancy Reforms",
+    "25%",
+    "Personal Cultivation clause",
+    "Ceiling",
+    "3%",
+    "Consolidation",
+    "lack of political will",
+    "meagre 0.06% p.a.",
+    "Vakil & Brahmananda",
+    "Wage-Goods",
+    "Mahalanobis's",
+    "PUTTY CAPITAL",
+    "CLAY CAPITAL",
+    "labour is employed",
+    "RELEVANCE FOR INDIA",
+    "Labour Intensive",
+    "bridge DUAL GAP",
+    "for Capital Goods Industry",
+    "fact that India was food scarce",
+    "Capital goods industry",
+    "DEPENDENCE",
+    "Centre - state financial devolution",
+    "Mehalanobis's",
+    "operatives",
+    "INDUSTRY-LABOUR",
+    "decentralised planning",
+    "Pro-Business",
+    "strm",
+    "commodities were exempted from",
+    "operational decisions",
+    "250%",
+    "97%",
+    "7%"
+   ]
+  },
+  {
+   "i": 9,
+   "q": "Explain the steps taken for improvement of small scale industries till 1991.",
+   "marks": null,
+   "limit": null,
+   "startPage": 54,
+   "pages": [
+    54,
+    55,
+    56
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Small scale industries (__SSI's__) have been an important component of India's pre-independence growth story where __their contribution in manufacturing sector grew from 9% in 1967 to 35% in 1991.__",
+     "p": 54
+    },
+    {
+     "k": "heading",
+     "text": "Evolution of SSI'S",
+     "p": 54
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "In 1948 Industrial policy resolution, Cottage industry board was setup.",
+      "In 1949 six different boards, __VIZ__, KUIB, Hand loom and handy crafts boards (Traditional Sector) and goir, silk etc (Modern Sector) were established for supervision.",
+      "In 1954 national SSI board was setup to manage overall policy matters.",
+      "In 1955 SSI development Organisation (SSSDO) was formed to provide machine on lease or purchase."
+     ],
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "(5) Owing to inaccessibility of formal finances to SSI's, Small industry development bank of India (SIDBI) was established in 1989.",
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "(6) In industrial policy resolution 1956, several commodities were reserved exclusively for SSI to save them from large industry competition.",
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "This led to [?perverse] perverse incentives to not use economy of scale by SSI's and finally these reservations were removed post 1991.",
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "(7) In 1966 Gadgil committee was the first time defined SSI as firm with fixed investments worth less than 75 lakhs and ancillary industry as firm with investment less than __Rs 60 lakhs__.",
+     "p": 55
+    },
+    {
+     "k": "heading",
+     "text": "Role of SSI'S",
+     "p": 55
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "They provided complete use of local resources and creating employment in"
+     ],
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "remote and rural area.",
+     "p": 56
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "They contributed seriously [?significantly] to export as 40% of total exports are by SSI'S.",
+      "It promoted traditional Indian products as well as created income & augmentation opportunities."
+     ],
+     "p": 56
+    },
+    {
+     "k": "heading",
+     "text": "Challenges.",
+     "p": 56
+    },
+    {
+     "k": "para",
+     "text": "However SSI'S faced several challenges.",
+     "p": 56
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Medium Sized Industries, was not recognised till 2006, leading to low efficiency & employment.",
+      "Poor access to finance along with remote location reduced market access.",
+      "They lack technological driven dynamism and used only 7-15% of capital comparable to large industries."
+     ],
+     "p": 56
+    },
+    {
+     "k": "para",
+     "text": "These challenges were progressively resolved post 1991 and even via Atmanirbhar Bharat reforms.",
+     "p": 56
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "6(a)",
+   "intro": true,
+   "words": 293,
+   "illegible": 0,
+   "unsure": 2,
+   "underlined": [
+    "SSI's",
+    "their contribution in manufacturing sector grew from 9% in 1967 to 35% in 1991.",
+    "VIZ",
+    "Rs 60 lakhs"
+   ]
+  },
+  {
+   "i": 10,
+   "q": "Examine the evolution of poverty measures in India till 1991.",
+   "marks": null,
+   "limit": null,
+   "startPage": 57,
+   "pages": [
+    58,
+    59,
+    60,
+    61
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "nationally of __which 44% in urban areas__ & __50% in rural areas__.",
+     "p": 58
+    },
+    {
+     "k": "para",
+     "text": "④ In __1982__ the poverty was estimated at just 18% using Alagh method. This led to setting up of Lakadwala committee.",
+     "p": 58
+    },
+    {
+     "k": "para",
+     "text": "⑤ Lakadwala committee gave the following recomendation",
+     "p": 58
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "a) Use of common national basket for poverty line instead of state specific baskets",
+      "b) Use of price deflators based on state level prices rather than national.",
+      "c) Assigning weights to food, clothing (wholesale prices) & shelter (rental cost in states) & well as minimum expenses on health & education."
+     ],
+     "p": 58
+    },
+    {
+     "k": "para",
+     "text": "Therefore it included more than just calories to include health & education.",
+     "p": 58
+    },
+    {
+     "k": "para",
+     "text": "⑥ In 1993-94 poverty was estimated at __36% nationally__ with __32%__ in urban",
+     "p": 58
+    },
+    {
+     "k": "para",
+     "text": "areas & __30%__ in rural areas.",
+     "p": 59
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Tendulkar committee estimates for 1993-94 were higher at __45%__ nationally, __32%__ for urban and __50%__ for rural."
+     ],
+     "p": 59
+    },
+    {
+     "k": "heading",
+     "text": "Reasons Of Controversies.",
+     "p": 59
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Poverty is __very subjective__ measure with no clear cut definition.",
+      "__Lack of proper data collection__ and genration make estimation unreliable."
+     ],
+     "p": 59
+    },
+    {
+     "k": "heading",
+     "text": "Poverty & ALLEVIATION Measures.",
+     "p": 59
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "In 5th five year plan, poverty removal became a goal and many employment generation Schemes were launched like RLEGP & JAwahar Rozgar yogna (JRY).\nPoverty was such a large use that JRY Spent 2600 crore rupees & Generated 870 million wordays in 1991."
+     ],
+     "p": 59
+    },
+    {
+     "k": "para",
+     "text": "Monopolistic trade & restrictive Practices Act (MRTPC) in 1969 was enacted to avoid concentration of economic power with few private Sector [?layers]. But it resulted in choking industrial growth.",
+     "p": 60
+    },
+    {
+     "k": "heading",
+     "text": "Provision of MRTPC 1969",
+     "p": 60
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Recognised __national monopolies__ as firms with investment greater than Rs 20 crore and product monopolies as those with investm[illegible] > Rs [illegible] crore along with market share > 25%.",
+      "Established MRTP commission, whose permission was required [illegible] by [illegible] above monopolies for operational decisions like price, quality & quantity.",
+      "A firm could produce not more than __120%__ of its licensed capacity & not less than [illegible] 94%."
+     ],
+     "p": 60
+    },
+    {
+     "k": "para",
+     "text": "These restriction led to lack of compitition & misreporting along with rent seeking.",
+     "p": 60
+    },
+    {
+     "k": "heading",
+     "text": "Issues with MRTPAL.",
+     "p": 61
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "It restricted economies of scale which led to high cost production.",
+      "Lack of compitition rather than large sized of a firm led to restrictive trade practices & poor quality of the goods produced.",
+      "The industrial growth sharply __declined to 4% p.a b/w 1967 & 1980__."
+     ],
+     "p": 61
+    },
+    {
+     "k": "heading",
+     "text": "Measures Taken :",
+     "p": 61
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "In 1980 IPR, MRTPAL was significantly relaxed with monopoly investment limit made __5 times__.",
+      "IPR 1980 also allowed to __150%__ of licensed capacity production.",
+      "MRTPAL was repealed post 1991 and competition act was enacted which setup CCI in 2007.\nMRTPAL though reducing competitive ness of indian industries also hoped to reduced concentration of economic power."
+     ],
+     "p": 61
+    }
+   ],
+   "figs": [],
+   "link": "uncertain",
+   "conclusion": true,
+   "qno": "c",
+   "words": 406,
+   "illegible": 5,
+   "unsure": 1,
+   "underlined": [
+    "which 44% in urban areas",
+    "50% in rural areas",
+    "1982",
+    "36% nationally",
+    "32%",
+    "30%",
+    "45%",
+    "32%",
+    "50%",
+    "very subjective",
+    "Lack of proper data collection",
+    "national monopolies",
+    "120%",
+    "declined to 4% p.a b/w 1967 & 1980",
+    "5 times",
+    "150%"
+   ]
+  },
+  {
+   "i": 11,
+   "q": "Elaborate on trends of GDP growth in India from independence till 1991.",
+   "marks": null,
+   "limit": null,
+   "startPage": 62,
+   "pages": [
+    62,
+    63
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "GDP growth in pre liberalisation era India was full of up's & down's with a good start and a good end -",
+     "p": 62
+    },
+    {
+     "k": "heading",
+     "text": "Phases Of Growth",
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "The period can be divided into 3 phases",
+     "p": 62
+    },
+    {
+     "k": "heading",
+     "text": "1) Nehruvian Era (1947-1967).",
+     "p": 62
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Five Year Plan",
+       "Growth Rate",
+       "Expected Growth Rate"
+      ],
+      [
+       "1st 1951-56",
+       "4.6% pa",
+       "2.1% pa"
+      ],
+      [
+       "2nd 1956-60",
+       "4.5% pa",
+       "4.6% pa"
+      ],
+      [
+       "3rd 1960-1966",
+       "3.3% pa",
+       "5% pa."
+      ]
+     ],
+     "p": 62
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "The GDP growth was very high first (FYP) owing to pent-up demand and higher __public investments in agriculture__.",
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "From Seond (FYP) Mahalanobis model of public sector led heavy industrialisation was followed which increased growth Industry to around 7% pa.",
+     "p": 62
+    },
+    {
+     "k": "heading",
+     "text": "__2) Structural Retrogression (1967-80)__.",
+     "p": 63
+    },
+    {
+     "k": "para",
+     "text": "Owing to external sector shocks like wars BoP crises and restrictive policies like MRTPPA, FERA industrial growth faulted along __with agricułture growth__. GDP growth was thus 3.5% p.a.",
+     "p": 63
+    },
+    {
+     "k": "heading",
+     "text": "__3) Revival Phase (1981-90)__.",
+     "p": 63
+    },
+    {
+     "k": "para",
+     "text": "The sixth FYP was consumption lead growth where GDP grew 5.3% p.a. as excess capacity of fifth FYP lowered invest_ ment rates to 21.3%.",
+     "p": 63
+    },
+    {
+     "k": "para",
+     "text": "Seventh FYP was investment lead growth phase, boosted by deficit finance government investment which increased investment to 26% Q, __GDP growth to 6.2% p.a.__",
+     "p": 63
+    },
+    {
+     "k": "para",
+     "text": "Agriculture grew at 4% p.a. during this period.",
+     "p": 63
+    },
+    {
+     "k": "para",
+     "text": "__However__, high inflation, gulf wars & __high__ __fiscal deficit (12%)__ (12% GDP) __lead to a__ __BoP crisis in 1991__ .",
+     "p": 63
+    }
+   ],
+   "figs": [
+    {
+     "page": 62,
+     "kind": "table",
+     "caption": "Table showing Five Year Plan growth rates and expected growth rates",
+     "labels": [
+      "Five Year Plan",
+      "Growth Rate",
+      "Expected Growth Rate",
+      "1st 1951-56",
+      "4.6% pa",
+      "2.1% pa",
+      "2nd 1956-60",
+      "4.5% pa",
+      "4.6% pa",
+      "3rd 1960-1966",
+      "3.3% pa",
+      "5% pa."
+     ],
+     "mermaid": null,
+     "file": "f/0a33a4dfb9aa38d5db7a.png",
+     "box": [
+      390,
+      261,
+      563,
+      689
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "7(a)",
+   "intro": true,
+   "conclusion": true,
+   "words": 231,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "public investments in agriculture",
+    "2) Structural Retrogression (1967-80)",
+    "with agricułture growth",
+    "3) Revival Phase (1981-90)",
+    "GDP growth to 6.2% p.a.",
+    "However",
+    "high",
+    "fiscal deficit (12%)",
+    "lead to a",
+    "BoP crisis in 1991"
+   ]
+  },
+  {
+   "i": 12,
+   "q": "Examine the trends of savings and investment growth with India's policy response regarding them till 1991.",
+   "marks": null,
+   "limit": null,
+   "startPage": 64,
+   "pages": [
+    64,
+    65,
+    66
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "India embarked on a investment lead __unbalanced growth__ model from $2^{\\text{nd}}$ FYP and have increased saving substantially from __9% in 1947 to 22% in 1991__. The",
+     "p": 64
+    },
+    {
+     "k": "para",
+     "text": "investment grew __from 11% to 26%__.",
+     "p": 64
+    },
+    {
+     "k": "heading",
+     "text": "__Phases of __Savings-Investment__.",
+     "p": 64
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Slow growth phase ( 1951 - 1966 )."
+     ],
+     "p": 64
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 64
+    },
+    {
+     "k": "heading",
+     "text": "Reason for slow growth were",
+     "p": 64
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "i) lack of excess to bank branches",
+      "ii) high marginal propensity to consume due to very low per capita income.",
+      "iii) low taxable capacity",
+      "iv) high pent-up demand."
+     ],
+     "p": 64
+    },
+    {
+     "k": "heading",
+     "text": "2) __High Growth Phase (1967-80)__",
+     "p": 65
+    },
+    {
+     "k": "para",
+     "text": "The __saving phase__ grew from 14% to 22% while __investment rate__ grew from 16% to 24%.",
+     "p": 65
+    },
+    {
+     "k": "heading",
+     "text": "__Reasons for high Growth__.",
+     "p": 65
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Bank Nationalisation & Spread of Regional Rural banks helped mobilised savings.",
+      "Green Revolution increased incomes.",
+      "high public expenditure increased disposable income."
+     ],
+     "p": 65
+    },
+    {
+     "k": "heading",
+     "text": "3) __Fall and revival Phase (1981-90)__",
+     "p": 65
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Five Year Plan",
+       "Saving Rate",
+       "Investment Rate"
+      ],
+      [
+       "6th (1981-85)",
+       "19%",
+       "21-3%"
+      ],
+      [
+       "7th (1986-90)",
+       "22%",
+       "26%"
+      ]
+     ],
+     "p": 65
+    },
+    {
+     "k": "para",
+     "text": "The Consumption led sixth FYP led to fall in savings & investment also easy access of credit & equity capital.",
+     "p": 65
+    },
+    {
+     "k": "para",
+     "text": "The investment lead 7th FYP created revenues for stock market participation.",
+     "p": 65
+    },
+    {
+     "k": "para",
+     "text": "and thus increased saving. The end of excess capacity increased; investmuts rates.",
+     "p": 66
+    },
+    {
+     "k": "heading",
+     "text": "Features of S-I trends..",
+     "p": 66
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Most of the [illegible] investments were __financed__ financed from domestic savings. Only 2% were from foreign aid.",
+      "Both public & private sector played __important__ imp role in investmt. From 80% in 1947, public sector share fell to 35% in 1970's, to finally settle at __53% in 1991__.",
+      "Inflation was mostly kept under control by administered prices.",
+      "Incremental Capital Output ratio (ICOR) was __4__ for India due to very __low__ K/L ration rather than high efficiency."
+     ],
+     "p": 66
+    },
+    {
+     "k": "para",
+     "text": "Unlike other developing countries, India could increase its savings & investmt ratios significantly but the poor quality of investmt lead to poor growth.",
+     "p": 66
+    }
+   ],
+   "figs": [
+    {
+     "page": 64,
+     "kind": "table",
+     "caption": "Table of Five Year Plan, Savings Rate, and Investment Rate",
+     "labels": [
+      "Five Year Plan",
+      "Savings Rate",
+      "Investment Rate",
+      "1st 1951-1956",
+      "11%",
+      "13%",
+      "2nd 1956-1960",
+      "13%",
+      "16%",
+      "3rd 1961-1966",
+      "14%",
+      "18%"
+     ],
+     "mermaid": null,
+     "file": "f/be86c94a1b94b42a46c7.png",
+     "box": [
+      471,
+      303,
+      642,
+      715
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 290,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": [
+    "unbalanced growth",
+    "9% in 1947 to 22% in 1991",
+    "from 11% to 26%",
+    "Phases of",
+    ". Slow growth phase ( 1951 - 1966 ).  Reason for slow growth were i) lack of excess to bank branches ii) high marginal propensity to consume due to very low per capita income. iii) low taxable capacity iv) high pent-up demand. 2)",
+    "The",
+    "grew from 14% to 22% while",
+    "grew from 16% to 24%.",
+    ". Bank Nationalisation & Spread of Regional Rural banks helped mobilised savings. Green Revolution increased incomes. high public expenditure increased disposable income. 3)",
+    "Five Year Plan Saving Rate Investment Rate 6th (1981-85) 19% 21-3% 7th (1986-90) 22% 26% The Consumption led sixth FYP led to fall in savings & investment also easy access of credit & equity capital. The investment lead 7th FYP created revenues for stock market participation. and thus increased saving. The end of excess capacity increased; investmuts rates. Features of S-I trends.. Most of the [illegible] investments were",
+    "financed from domestic savings. Only 2% were from foreign aid. Both public & private sector played",
+    "imp role in investmt. From 80% in 1947, public sector share fell to 35% in 1970's, to finally settle at",
+    ". Inflation was mostly kept under control by administered prices. Incremental Capital Output ratio (ICOR) was",
+    "for India due to very"
+   ]
+  },
+  {
+   "i": 13,
+   "q": "Explain how yellow revolution emerged from the throes of green revolution but they were not identical.",
+   "marks": null,
+   "limit": null,
+   "startPage": 67,
+   "pages": [
+    67,
+    68
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Yellow Revolution & Green Revolution were __technological__ revolution that took place in pre-liberlization India & forever roou revolutionind Indian Agriculture.",
+     "p": 67
+    },
+    {
+     "k": "heading",
+     "text": "Featre Features of Yellow Revolution :",
+     "p": 67
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Using seeds that suited [illegible] local condition.",
+      "9 oilseeds were focused in Gujrat, Maharastra, Rajasthan & M.P etc.",
+      "Using Chemical fatilisers & pesticides",
+      "Using National Boards like National Dairy dairyng to spread info about high value return."
+     ],
+     "p": 67
+    },
+    {
+     "k": "heading",
+     "text": "Need of Yellow Revolution",
+     "p": 67
+    },
+    {
+     "k": "para",
+     "text": "Oil seeds became an industrial raw material & domestic __demand__ soared after Hydrogenation of oil became common.",
+     "p": 67
+    },
+    {
+     "k": "heading",
+     "text": "__IMPACT__",
+     "p": 67
+    },
+    {
+     "k": "para",
+     "text": "Oil seed production grew from 9MMT in 1979 to 12 MMT in 1984 & further to",
+     "p": 67
+    },
+    {
+     "k": "para",
+     "text": "24 MMT in 1994 and Plateaud thereafter.",
+     "p": 68
+    },
+    {
+     "k": "heading",
+     "text": "GREEN Revolution V/s Yellow Revolution",
+     "p": 68
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Whereas former used high yielding varieties (HYV) of seeds. The latter did not.",
+      "The industry-agriculture linkages developed during green revolution helped provide chemical inputs to yellow revolution.",
+      "Whereas former was mainly concentrated in well irrigated areas of N-W INDIA Latter was mainly in dry lands.",
+      "While min. support prices were setup for wheat & rice they were dysfunctional for oil seeds",
+      "While green revolution made india self-sufficient in food grain. India still import 60% of its edible oil demand currently."
+     ],
+     "p": 68
+    },
+    {
+     "k": "para",
+     "text": "Therefore yellow revolution was much less successfull than green revolution.",
+     "p": 68
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "c",
+   "intro": true,
+   "conclusion": true,
+   "words": 200,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": [
+    "technological",
+    "demand",
+    "IMPACT"
+   ]
+  }
+ ]
+}

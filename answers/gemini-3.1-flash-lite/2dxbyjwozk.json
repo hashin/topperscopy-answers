@@ -9,10 +9,7 @@
  "model": "gemini-3.1-flash-lite",
  "pages": 57,
  "unreadPages": [
-  14,
-  15,
-  16,
-  17
+  14
  ],
  "answers": [
   {
@@ -539,14 +536,151 @@
    "marks": 10,
    "limit": 150,
    "startPage": 15,
-   "pages": [],
-   "blocks": [],
-   "figs": [],
-   "link": "gap",
-   "words": 0,
+   "pages": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Civil servants have the responsibility to serve people. This also includes __persuading them to a better decision and attitude change__ in the society.",
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "Civil servants must have the aptitude of good communication skill and art of persuasion. This empowers them to __deliver their duties in effective manner__.",
+     "p": 15
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 15
+    },
+    {
+     "k": "para",
+     "text": "This can be seen in following illustration",
+     "p": 16
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Setting Example - __eg DM of Gopalganj ate the food cooked by Dalit Bhojanmata of Mid Day Meal Scheme to remove the apprehension of pollution among villagers__",
+      "Attitude towards Government institutions - __eg IAS of Jharkhand Kiran Kumar delivered baby in a government hospital__.",
+      "Behavioural change - __eg Vadodara IAS started Varsha Kal Nidhi for rainwater harvesting in water-scarce district__.",
+      "Empowering local institutions - __eg by sending one's child to government school, persuading others to do the same__."
+     ],
+     "p": 16
+    },
+    {
+     "k": "para",
+     "text": "The art of persuasion shows the proactiveness of civil servant in line with __Kartavya - Kaal of Amrit Kaal__.",
+     "p": 16
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Conscientiousness",
+       "Conscience"
+      ],
+      [
+       "1) It shows the discriminative knowledge of individual to decide between right or wrong.",
+       "1) It is the inner voice that compass demanding an action in certain situation."
+      ],
+      [
+       "2. It is used in all times in face of situation.",
+       "2. It need arises in times of conflict of values"
+      ],
+      [
+       "3. eg: Use of __Kent's Categorical Imperative__, Buddha's Madhyam Marga",
+       "3. eg: use of Gandhi's Talisman"
+      ]
+     ],
+     "p": 17
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "ii) __Gratitude__",
+       "__Gratification__"
+      ],
+      [
+       "1. It is the __sense of thankfulness__ to someone",
+       "It is the __sense of fulfillment in the present resources__"
+      ],
+      [
+       "2. It is __expressed to someone or to God__.",
+       "It is an __emotion felt by an individual__."
+      ],
+      [
+       "3. It shows one's __acknowledgement__ to other's help, action.",
+       "It is the __acknowledgement of one's satisfaction__."
+      ],
+      [
+       "4. eg. __sense of gratitude__ to teacher who __inspired__ one in his life.",
+       "eg. __gratification__ with the __financial resources__ one has."
+      ]
+     ],
+     "p": 18
+    }
+   ],
+   "figs": [
+    {
+     "page": 15,
+     "kind": "flowchart",
+     "caption": "Flowchart showing the role of persuasion by civil servants in society",
+     "labels": [
+      "Persuasion",
+      "Civil Servant",
+      "Society",
+      "Attitude change",
+      "Prejudices removed",
+      "agent of social change",
+      "girl education",
+      "ODF status to villages"
+     ],
+     "mermaid": "graph TD; A[Civil Servant] -->|Persuasion| B(Society); B --> C[Attitude change]; B --> D[Prejudices removed]; A -.-> E[agent of social change]; E --> F[girl education]; E --> G[ODF status to villages];",
+     "file": "f/f6520c0754cb3d07b75a.png",
+     "box": [
+      705,
+      85,
+      960,
+      765
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "4",
+   "intro": true,
+   "conclusion": true,
+   "words": 290,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "persuading them to a better decision and attitude change",
+    "deliver their duties in effective manner",
+    "eg DM of Gopalganj ate the food cooked by Dalit Bhojanmata of Mid Day Meal Scheme to remove the apprehension of pollution among villagers",
+    "eg IAS of Jharkhand Kiran Kumar delivered baby in a government hospital",
+    "eg Vadodara IAS started Varsha Kal Nidhi for rainwater harvesting in water-scarce district",
+    "eg by sending one's child to government school, persuading others to do the same",
+    "Kartavya - Kaal of Amrit Kaal",
+    "Kent's Categorical Imperative",
+    "Gratitude",
+    "Gratification",
+    "sense of thankfulness",
+    "sense of fulfillment in the present resources",
+    "expressed to someone or to God",
+    "emotion felt by an individual",
+    "acknowledgement",
+    "acknowledgement of one's satisfaction",
+    "sense of gratitude",
+    "inspired",
+    "gratification",
+    "financial resources"
+   ]
   },
   {
    "i": 7,
@@ -554,14 +688,159 @@
    "marks": 10,
    "limit": 150,
    "startPage": 19,
-   "pages": [],
-   "blocks": [],
-   "figs": [],
-   "link": "empty",
-   "words": 0,
+   "pages": [
+    19,
+    20
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "corruption is the misuse of power for one's own benefit. From grand ones to petty ones, corruption touches each person's lives.",
+     "p": 19
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 19
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "In my opinion, corruption seems to oil the gears of development because:-",
+     "p": 20
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Competitive corruption__ - [?a] bidder feels compelled to pay bribe for tender",
+      "__Bureaucratic complexities__ - it fastens the procedure",
+      "Corruption seen as '__convenience fees__'"
+     ],
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "However, corruption not only corrodes the gears of development because:-",
+     "p": 20
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "There is trust deficit between people and government.",
+     "p": 20
+    },
+    {
+     "k": "figure",
+     "fig": 3,
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "Corruption is the result of moral __mulleness__ of society. Thus, society must __proactively fight corruption__",
+     "p": 20
+    }
+   ],
+   "figs": [
+    {
+     "page": 19,
+     "kind": "diagram",
+     "caption": "Multifaceted implications of corruption",
+     "labels": [
+      "Multifaceted implications of corruption",
+      "economic damage",
+      "trust deficit between public and government",
+      "burden on poor",
+      "moral corruption of society"
+     ],
+     "mermaid": null,
+     "file": "f/337af6ec840a8a0b5f5e.png",
+     "box": [
+      400,
+      65,
+      575,
+      625
+     ]
+    },
+    {
+     "page": 19,
+     "kind": "diagram",
+     "caption": "Two views on corruption",
+     "labels": [
+      "2 views on corruption",
+      "Undeniable vice",
+      "zero tolerance policy towards corruption",
+      "unavoidable necessity",
+      "it oils the administration, thus a necessity"
+     ],
+     "mermaid": "graph TD\n    A[2 views on corruption] --> B[Undeniable vice]\n    A --> C[unavoidable necessity]\n    B --> D[zero tolerance policy towards corruption]\n    C --> E[it oils the administration, thus a necessity]",
+     "file": "f/29951fbf0178e0703634.png",
+     "box": [
+      605,
+      100,
+      855,
+      815
+     ]
+    },
+    {
+     "page": 20,
+     "kind": "flowchart",
+     "caption": "Negative impacts of corruption",
+     "labels": [
+      "It leads to black money",
+      "It breeds bureaucratic lethargy",
+      "It puts burden on poor"
+     ],
+     "mermaid": "graph TD\nA[Corruption] --> B[It leads to black money]\nA --> C[It breeds bureaucratic lethargy]\nA --> D[It puts burden on poor]",
+     "file": "f/24c47f79cb7683dd6cd6.png",
+     "box": [
+      415,
+      165,
+      635,
+      775
+     ]
+    },
+    {
+     "page": 20,
+     "kind": "flowchart",
+     "caption": "Measures to check corruption",
+     "labels": [
+      "e-governance",
+      "zero-tolerance policy to corruption",
+      "social audit",
+      "performance-based appraisal"
+     ],
+     "mermaid": "graph TD\nA[Measures to check corruption] --> B[e-governance]\nA --> C[zero-tolerance policy to corruption]\nA --> D[social audit]\nA --> E[performance-based appraisal]",
+     "file": "f/5697115da380598c6f0e.png",
+     "box": [
+      715,
+      150,
+      835,
+      935
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "5",
+   "intro": true,
+   "conclusion": true,
+   "words": 88,
    "illegible": 0,
-   "unsure": 0,
-   "underlined": []
+   "unsure": 1,
+   "underlined": [
+    "Competitive corruption",
+    "Bureaucratic complexities",
+    "convenience fees",
+    "mulleness",
+    "proactively fight corruption"
+   ]
   },
   {
    "i": 8,
@@ -569,14 +848,97 @@
    "marks": 10,
    "limit": 150,
    "startPage": 21,
-   "pages": [],
-   "blocks": [],
-   "figs": [],
-   "link": "empty",
-   "words": 0,
+   "pages": [
+    21,
+    22
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Hacking is the practice of breaking into other's system to gain information without the owner's consent. It is of two types - ethical and melicious",
+     "p": 21
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 21
+    },
+    {
+     "k": "heading",
+     "text": "__Principles that differentiate ethical hacking and malicious hacking__:",
+     "p": 22
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Ethical Hacking",
+       "Malicious Hacking"
+      ],
+      [
+       "1. It works on __moral principles__ and within institutional framework",
+       "It is driven by individual __malicious intent__"
+      ],
+      [
+       "2. It is in consonance with Kant's categorical imperative",
+       "It believes in individual interest over __societal interest__"
+      ],
+      [
+       "3. Means is justified by institutional backing of govern-ment agencies",
+       "__Unjust means__ for __unjust ends__."
+      ]
+     ],
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "Thus, it is imperative on __government__ to distinguish these two practices and promote __ethical hacking__ for __robust cyber security__ and predictive policing.",
+     "p": 22
+    }
+   ],
+   "figs": [
+    {
+     "page": 21,
+     "kind": "table",
+     "caption": "Comparison between ethical and malicious hacking",
+     "labels": [
+      "Ethical Hacking",
+      "Melicious Hacking",
+      "Intention",
+      "For good intention such as helping cyber security cell ensuring national security",
+      "To have access to critical information for ransomeware, blackmailing, etc",
+      "Consequence",
+      "welfare and security of larger section of society",
+      "Individual interest thus punishable."
+     ],
+     "mermaid": null,
+     "file": "f/b1da37743d0d138e525b.png",
+     "box": [
+      475,
+      54,
+      958,
+      845
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "b",
+   "intro": true,
+   "conclusion": true,
+   "words": 108,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "Principles that differentiate ethical hacking and malicious hacking",
+    "moral principles",
+    "malicious intent",
+    "societal interest",
+    "Unjust means",
+    "unjust ends",
+    "government",
+    "ethical hacking",
+    "robust cyber security"
+   ]
   },
   {
    "i": 9,
@@ -584,14 +946,394 @@
    "marks": 10,
    "limit": 150,
    "startPage": 23,
-   "pages": [],
-   "blocks": [],
-   "figs": [],
-   "link": "empty",
-   "words": 0,
+   "pages": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "\"Be the change you want to see in the world\" ~ Gandhi.",
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "It is in man's nature to undergo __change__, and when collectively the change happens in positive direction, world automatically __changes for better__.",
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "Gandhi himself was the epitome of this __example__. He worked against the __currents of imperialism, colonialism__, __racial superiority__ solely with the power of his ideas of __Truth__ and __non-violence__.",
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "As is said, \"A weak men is hard on others, a strong men is hard on himself\".",
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "Similarly, a __men of high stature__ change himself and leads the world by example, rather than forcing change on others.",
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "This can be seen in case of ISRO, recent achievement of Chandrayaan 3. With its __humble beginnings since 1969__, instead of complaining of the __resource crunch__, it __underwent changes under forces of perseverance and determination__ and achieved the __latest feat__.",
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "Similarly, when one himself __stops the practice of caste-discrimination, dowry__, etc., the such efforts at __collective level__ will lead to __eradication of evil social evils__.",
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "Thus, to be change the world, we must change ourselves first.",
+     "p": 24
+    },
+    {
+     "k": "para",
+     "text": "The __above quote points out to the ignorance of people towards the consequences of their actions__, people seem to have figured out the why's and how's of their action, but __don't know the consequences of such actions__.",
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "This can be seen when one decides career based on family's pressure, peer pressure, without __paying heed to one's aptitude and interest__.",
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "This has __life time impact on individual's mental health__ and his __efficiency__.",
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "Similarly, when one __practices dowry system__ then the family too has to __give heavy amount__ when their",
+     "p": 25
+    },
+    {
+     "k": "para",
+     "text": "own daughter gets married.",
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "As is said, \"__What goes around, comes around__\".",
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "So, one must be __mindful of the consequences__ of one's actions.",
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "This can be seen in case of :-",
+     "p": 26
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 26
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "Thus, apart from figuring what to do and how to do, one must also __analyze the consequences__ of what they do.",
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "\"To find yourself, you must lose yourself to the service of others\" - Gandhi",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "The above quote by Tagore points to __the contentment one gets in the service of others__.",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "It is advocated that __Humanity is the biggest religion__ unifying all of us. __The suffering of even one person ought to bother the rest__.",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "It was in this line that Gandhi gave his __Talisman__, i.e., to remember the most poor and weak men to decide whether your action is justified or not.",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "The __joy of life is found in the service of others__ because:-",
+     "p": 27
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __Inner conscience__ - It guides us to act for welfare of all.",
+      "2. __Example of leaders__ - Eg Gandhi, Nelson Mandela, Martin Luther King, all acted for the upliftment of downtrodden and discriminated groups.",
+      "3. __Complete Happiness__ - It is achieved only when it is ensured to everyone. Eg guilt-consciousness of a resident of modern-gated community which lies in proximity of slum areas.",
+      "4. __Meaning to life__ - Service to others gives meaning to life. Eg Super 30's Ananda teaching poor students for free."
+     ],
+     "p": 28
+    },
+    {
+     "k": "para",
+     "text": "As said by RK Paramhansa - __'service to humanity is service to God'__, so weel should serve the society as per one's capability.",
+     "p": 28
+    },
+    {
+     "k": "para",
+     "text": "Women have been the worst victims of conflicts as same has happened in Ranipur incident as well.",
+     "p": 29
+    },
+    {
+     "k": "figure",
+     "fig": 2,
+     "p": 29
+    },
+    {
+     "k": "para",
+     "text": "Ans a) /- Being a DM of the district __Khairei__, following recommendations would be given to ensure __safe environment for women__, so that no such incident take place in future.",
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Strict action on the __perpetrators__ after due __investigation__ \n\\u21b3 ensuring justice to victim and fairness to accused.",
+      "Appeal to both the __tribal and non-tribal sections__ to refrain from such __gender-based crime__.",
+      "Issuing __helpline numbers__, for women in danger, publishing it on __sig boards at public places__.",
+      "Installing __security cameras__ at place"
+     ],
+     "p": 30
+    },
+    {
+     "k": "para",
+     "text": "to ensure women safety.",
+     "p": 31
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "5. __Help from local leaders__ to appeal for peace.",
+      "↳ Using __social influence of popular images like celebrities__ of that place.",
+      "6. Role of NGOs be considered to help spread __sensitivity among people__.",
+      "7. Encourage other women to come out to __complaint against any abuse__.",
+      "8. Setting a __separate committee__ to investigate __gender-based violence__.",
+      "9. __Patrolling forces__ for women-centric safety.",
+      "10. Action on __police forces found passive__ in the video."
+     ],
+     "p": 31
+    },
+    {
+     "k": "para",
+     "text": "As __highlighted by feminist__ __Simon de Beauvoire__ in her __book__ __'The Second Sex'__, women have __historically seen subjugated__ in the __power structure__ of society.",
+     "p": 32
+    },
+    {
+     "k": "para",
+     "text": "Especially during conflict, there is __victimization of women__ because:",
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Idea of property__ - women are seen as __property of men__.",
+      "__Idea of purity__ - women 's body is __seen as temple__, which __enemy__ __community intends to target__.",
+      "__Weaker section__ - __Patriarchy has led__ to the __marginalisation of women__ __leading to easy exploitation__."
+     ],
+     "p": 32
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "4. __Reluctance to fight__ - harder for women to file complaint, thus, leading to more exploitation.",
+      "These factors can be addressed through",
+      "1. __Political empowerment__ - eg 33% reservation in PRIs",
+      "2. __Education__ - to aware them and struggle them to fight patriarchy.",
+      "3. __Financial empowerment__ - eg Property rights to women",
+      "4. __Gender sensitisation__ - at grass root level, eg. linking gender-sensitivity in __GoAL__ initiative"
+     ],
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "on line with __SDG 5__, gender equality is a necessary element of a peaceful society, in all scenarios including in conflicts to uphold women's fundamental rights A-14.",
+     "p": 33
+    }
+   ],
+   "figs": [
+    {
+     "page": 26,
+     "kind": "flowchart",
+     "caption": "Flowchart showing the impact of being mindful or not mindful of consequences in society",
+     "labels": [
+      "society",
+      "mindful of consequences",
+      "inclusive",
+      "pluralistic",
+      "harmony",
+      "not mindful of consequence",
+      "closed society",
+      "parochial thinking",
+      "disturbed peace",
+      "eg mob lynching"
+     ],
+     "mermaid": "graph TD; A[society] --> B[mindful of consequences]; A --> C[not mindful of consequence]; B --> D[inclusive]; B --> E[pluralistic]; D & E --> F[harmony]; C --> G[closed society]; G --> H[parochial thinking]; G --> I[disturbed peace]; I --> J[eg mob lynching];",
+     "file": "f/9ef0424ebc357e711332.png",
+     "box": [
+      285,
+      195,
+      535,
+      908
+     ]
+    },
+    {
+     "page": 26,
+     "kind": "flowchart",
+     "caption": "Flowchart showing the impact of being mindful or not mindful of consequences in a nation",
+     "labels": [
+      "Nation",
+      "mindful of the consequence",
+      "help to others",
+      "eg Vaccine maitri",
+      "Operation Dost",
+      "not mindful of consequences",
+      "selfish interest",
+      "eg China's low status",
+      "cheque book diplomacy",
+      "Global south's concern"
+     ],
+     "mermaid": "graph TD; A[Nation] --> B[mindful of the consequence]; A --> C[not mindful of consequences]; B --> D[help to others]; D --> E[eg Vaccine maitri]; D --> F[Operation Dost]; C --> G[selfish interest]; G --> H[eg China's low status]; G --> I[cheque book diplomacy]; I --> J[Global south's concern];",
+     "file": "f/4a761b501d0511bc2bef.png",
+     "box": [
+      545,
+      155,
+      795,
+      765
+     ]
+    },
+    {
+     "page": 29,
+     "kind": "flowchart",
+     "caption": "Stakeholders involved in the conflict",
+     "labels": [
+      "Women (victims)",
+      "Police, Army",
+      "Tribal & Non-tribal perpetrators",
+      "Society",
+      "Stakeholders",
+      "Political leadership",
+      "Bureaucrats"
+     ],
+     "mermaid": "graph TD\nStakeholders --> Women(victims)\nStakeholders --> Police_Army[Police, Army]\nStakeholders --> Perpetrators[Tribal & Non-tribal perpetrators]\nStakeholders --> Society\nStakeholders --> Political_leadership[Political leadership]\nStakeholders --> Bureaucrats",
+     "file": "f/e3758235b5deda0b89da.png",
+     "box": [
+      678,
+      193,
+      861,
+      853
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "1a",
+   "intro": true,
+   "conclusion": true,
+   "words": 852,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "change",
+    "changes for better",
+    "example",
+    "currents of imperialism, colonialism",
+    "racial superiority",
+    "Truth",
+    "non-violence",
+    "men of high stature",
+    "humble beginnings since 1969",
+    "resource crunch",
+    "underwent changes under forces of perseverance and determination",
+    "latest feat",
+    "stops the practice of caste-discrimination, dowry",
+    "collective level",
+    "eradication of evil social evils",
+    "above quote points out to the ignorance of people towards the consequences of their actions",
+    "don't know the consequences of such actions",
+    "paying heed to one's aptitude and interest",
+    "life time impact on individual's mental health",
+    "efficiency",
+    "practices dowry system",
+    "give heavy amount",
+    "What goes around, comes around",
+    "mindful of the consequences",
+    "analyze the consequences",
+    "the contentment one gets in the service of others",
+    "Humanity is the biggest religion",
+    "The suffering of even one person ought to bother the rest",
+    "Talisman",
+    "joy of life is found in the service of others",
+    "Inner conscience",
+    "Example of leaders",
+    "Complete Happiness",
+    "Meaning to life",
+    "'service to humanity is service to God'",
+    "Khairei",
+    "safe environment for women",
+    "perpetrators",
+    "investigation",
+    "tribal and non-tribal sections",
+    "gender-based crime",
+    "helpline numbers",
+    "sig boards at public places",
+    "security cameras",
+    "Help from local leaders",
+    "social influence of popular images like celebrities",
+    "sensitivity among people",
+    "complaint against any abuse",
+    "separate committee",
+    "gender-based violence",
+    "Patrolling forces",
+    "police forces found passive",
+    "highlighted by feminist",
+    "Simon de Beauvoire",
+    "book",
+    "'The Second Sex'",
+    "historically seen subjugated",
+    "power structure",
+    "victimization of women",
+    "Idea of property",
+    "property of men",
+    "Idea of purity",
+    "seen as temple",
+    "enemy",
+    "community intends to target",
+    "Weaker section",
+    "Patriarchy has led",
+    "marginalisation of women",
+    "leading to easy exploitation",
+    "Reluctance to fight",
+    "Political empowerment",
+    "Education",
+    "Financial empowerment",
+    "Gender sensitisation",
+    "GoAL",
+    "SDG 5"
+   ]
   },
   {
    "i": 10,
@@ -599,11 +1341,21 @@
    "marks": 20,
    "limit": 250,
    "startPage": 34,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    34
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The above case study highlights the undue parents' expectations which put burden on child's life and forced him to take such extreme step of suicide.",
+     "p": 34
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "uncertain",
+   "qno": "c",
+   "intro": true,
+   "words": 25,
    "illegible": 0,
    "unsure": 0,
    "underlined": []
@@ -617,7 +1369,7 @@
    "pages": [],
    "blocks": [],
    "figs": [],
-   "link": "empty",
+   "link": "uncertain",
    "words": 0,
    "illegible": 0,
    "unsure": 0,
@@ -629,14 +1381,153 @@
    "marks": null,
    "limit": null,
    "startPage": 34,
-   "pages": [],
-   "blocks": [],
-   "figs": [],
-   "link": "empty",
-   "words": 0,
+   "pages": [
+    35,
+    36,
+    37,
+    38
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "It is a __common scene__ found in case of students committing __suicide__ cases of __career pressure__, and highly tight __routine of grind__ in coaching hubs like Kota.",
+     "p": 35
+    },
+    {
+     "k": "para",
+     "text": "Parents are the __potter__ and child is like a clay. They have the __responsibility of moulding__ their child's life.",
+     "p": 35
+    },
+    {
+     "k": "para",
+     "text": "Manoj's parents __lacked following qualities__:-",
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Lack of empathy__ for their child who struggled with science stream",
+      "__Lack of understanding__ of child's dreams and aptitude. is Manoj's __inclination__ towards arts and music"
+     ],
+     "p": 35
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "3. __Putting excess burden on child__\nnot giving him __freedom of choice__",
+      "4. __Imposing own's choice__ in the\nname of __societal pressure__\nin reference of cousin getting well\npaid job",
+      "5. __Lack of sensitivity__ to understand\nthe hardship one's own child\nis going through",
+      "6. __Lack of emotional intelligence__, for they\ncould not handle their emotion\non knowing Manoj's result."
+     ],
+     "p": 36
+    },
+    {
+     "k": "para",
+     "text": "Following qualities can prevent\na person from taking extreme\nsteps like suicide :-",
+     "p": 36
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __Emotional Intelligence__ - to handle one's emotions in times of distress.",
+      "2. __Positive Attitude__ - to face the challenges and find opportunity in them.\n\"When winds of change blows some build walls some build windmills\".",
+      "3. __Adversity Quotient__ - to face adversity with courage.",
+      "4. __Strong determination__ - to find inovation in times of crisis.",
+      "5. __Adaptability__ - to changing times and needs."
+     ],
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "__Alongside these__, __society and family__ too needs to provide emotional support to the individual.",
+     "p": 37
+    },
+    {
+     "k": "para",
+     "text": "Ans c) The above case study highlights the ethical issues in education system :-",
+     "p": 38
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Too much emphasis on __rote learning__ focus on __marks__",
+      "2. Focus on __competitive exams__ with lakhs of students appearing and only few getting selected.",
+      "3. __Job prospect__ in __science streams__ only",
+      "4. Lack of attention on __student-centric__ ability."
+     ],
+     "p": 38
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 38
+    },
+    {
+     "k": "para",
+     "text": "Education is the __character-making process__ of individual. Its __undue burden__ must not force a student to take extreme steps ie. suicide.",
+     "p": 38
+    }
+   ],
+   "figs": [
+    {
+     "page": 38,
+     "kind": "flowchart",
+     "caption": "Ways to address issues in education",
+     "labels": [
+      "Vocational education",
+      "cross-discipline study",
+      "credit based system",
+      "counselling of both students and parents"
+     ],
+     "mermaid": "graph TD\n  A[These can be addressed by] --> B[Vocational education]\n  A --> C[cross-discipline study]\n  A --> D[credit based system]\n  A --> E[counselling of both students and parents]",
+     "file": "f/44e6e6762c3c50b68774.png",
+     "box": [
+      595,
+      235,
+      755,
+      775
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "a)",
+   "conclusion": true,
+   "words": 297,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "common scene",
+    "suicide",
+    "career pressure",
+    "routine of grind",
+    "potter",
+    "responsibility of moulding",
+    "lacked following qualities",
+    "Lack of empathy",
+    "Lack of understanding",
+    "inclination",
+    "Putting excess burden on child",
+    "freedom of choice",
+    "Imposing own's choice",
+    "societal pressure",
+    "Lack of sensitivity",
+    "Lack of emotional intelligence",
+    "Emotional Intelligence",
+    "Positive Attitude",
+    "Adversity Quotient",
+    "Strong determination",
+    "Adaptability",
+    "Alongside these",
+    "society and family",
+    "rote learning",
+    "marks",
+    "competitive exams",
+    "Job prospect",
+    "science streams",
+    "student-centric",
+    "character-making process",
+    "undue burden"
+   ]
   },
   {
    "i": 13,
@@ -644,14 +1535,703 @@
    "marks": 20,
    "limit": 250,
    "startPage": 39,
-   "pages": [],
-   "blocks": [],
-   "figs": [],
-   "link": "empty",
-   "words": 0,
+   "pages": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The above case study highlights the __bureaucratic political negligence__ leading to fatal rail accident and costing lives of many.",
+     "p": 39
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 39
+    },
+    {
+     "k": "para",
+     "text": "Ans a) - __Ethical concerns__ here are :-",
+     "p": 40
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Political apathy__ by political leaders",
+      "__Bureaucratic apathy__ as seniors did not address the demand of staff shortage on time",
+      "Loss of innocent lives because of negligence of bureaucrats",
+      "__Pressure on Rajendra__ to remove the clause 're shortage of staff'.",
+      "__Undue work pressure on Railway staff__ who are given critical responsibility, without due breaks, because of being __short staffed__.",
+      "__Moral corruption of seniors__ to not acknowledge their fault and blame Rajendra."
+     ],
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "b) __Rajendra has following Option:__",
+     "p": 41
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Accept the unions demands and remove the clause of __'shortage of adequate staff'__",
+      {
+       "k": "table",
+       "rows": [
+        [
+         "Merits",
+         "Demerits"
+        ],
+        [
+         "His career will be saved",
+         "Injustice to lost lives"
+        ],
+        [
+         "Railways' image will be intact",
+         "__Against conscience__"
+        ],
+        [
+         "",
+         "__Against code of ethics__"
+        ]
+       ]
+      },
+      "2. Not accepting unions' demand and submitting true report",
+      {
+       "k": "table",
+       "rows": [
+        [
+         "Merits",
+         "Demerits"
+        ],
+        [
+         "In accordance with __integrity__, honesty.",
+         "career progression would be stalled"
+        ],
+        [
+         "Would lead to address the real issue",
+         "People's ignominy against Railways"
+        ]
+       ]
+      }
+     ],
+     "p": 41
+    },
+    {
+     "k": "heading",
+     "text": "3. Appraising the information to whistle blower",
+     "p": 42
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Merits",
+       "Demerits"
+      ],
+      [
+       "→ Real picture of cause of accident would be exposed",
+       "→ Over-sensationalisation of issue"
+      ],
+      [
+       "→ The career would also be saved",
+       "→ Media trials"
+      ],
+      [
+       null,
+       "→ Image of railways harmed"
+      ]
+     ],
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "Given the above options Rajendra should opt for second option i.e, He should submit the report without morphing it",
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "The reasons for following it are :-",
+     "p": 42
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "It is in consonance with __code of ethics and code of conduct__",
+      "It would ensure due"
+     ],
+     "p": 42
+    },
+    {
+     "k": "para",
+     "text": "justice to the victims of their accident.",
+     "p": 43
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "it would __prevent future such accidents__.",
+      "it would lead to __investigation on careless officers, setting right precedent__.",
+      "it is conscience and moral values of integrity, empathy, objectivity."
+     ],
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "There must be __procedures to address the issues of staff-shortage and other petty minor issues, to ensure safety__ of public.",
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "Accidents like the one at __Balasore, Odisha__ should be the __learning experience for all__.",
+     "p": 43
+    },
+    {
+     "k": "para",
+     "text": "The __above case study__ highlights the __dichotomy__ between __development__ and __environment__ __sustainability__, especially given the __strategic importance__ of the given area.",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "By a)) Key ethical concerns here involved are :-",
+     "p": 45
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Environmental destruction - loss of biodiversity of island.",
+      "Loss of livelihood and threat of extinction of PVTGs.",
+      "Conflict between government's visions of climate goals and strategic needs.",
+      "Government's need to secure prominence in the area.",
+      "Economy and tourism would flourish in the area, but at the cost of displacement of tribals.",
+      "It is importance to check piracy in the region to ensure supply chain resilience."
+     ],
+     "p": 45
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "7. __India's commitment at international__ fora to prioritize climate goals; e.g. __Glasgow summit__ COP-26, ICRI etc",
+      "8. __DPSP of A-48A__ mandates government to focus on environment but __Article 38__ asks for economic development."
+     ],
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "Ans b) The __twin objectives__ between __development__ and __conservation__ often coincide.",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "It can be argued that __development__ should be given priority over __conservation__ because:-",
+     "p": 46
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. Development creates __economic growth__",
+      "2. __Tourism prospects__ increases, leading to increase in __forex reserve__."
+     ],
+     "p": 46
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "3. __Standard of living__ can be improved",
+      "4. State's __welfarist capacity__ increased in accordace with A-38",
+      "5. __Rehabilitation__ of displaced people can be ensured through economic resources generated.",
+      "6. __Stretgic interests__ are also served."
+     ],
+     "p": 47
+    },
+    {
+     "k": "para",
+     "text": "However according to me, it is __conservation__ which should take priority because :-",
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "1. __Climate change__ is the fact and a __concerted effort__ is needed to __mitigate it__.",
+      "2. __Conservation__ of flora, fauna, coral reefs should be seen as __necessity__ for human __survival__."
+     ],
+     "p": 47
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "increased frequency of cyclones in Bay of Bengal and Arabian Sea because of climate change.",
+      "Rights of locals is recognized under __FRA and PESA acts__.",
+      "__Supreme court judgements__ and __Committee__ like __Gadgil committee on Western ghats__ have emphasized on __conservation__."
+     ],
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "Thus, there is a need to __balance conservation__ as well as __economic needs__ but former must be seen relevant in economic term as well. __By corals__ acts as first boundary to __mitigate__ effects of __cyclone tsunamis__.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "Thus, as is said '__ecology is the permanent economy__'.",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "The above case study highlights the __ethical__ __dilemma__ of deciding the beneficiary who",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "is eligible for the organ implantation.",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "Ans a) Following __ethical concerns__ are found in the above case study:",
+     "p": 50
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Deciding the __eligible beneficiary__ as both are in need of urgent transplantation.",
+      "Sunil's case is genuine for his family is dependent on him.",
+      "Chief Minister, being the __representative of people__ also holds relevance, thus need to be saved at __priority__.",
+      "Renuka's __conflicting situation__ as to whether to abide by __SOP__ or to be __persuaded by the advancements of seniors__.",
+      "The issue lies whether to save"
+     ],
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "individual's life and ensure __happiness of his family__ and save CM's life and ensure __steady governance__ of the state.",
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "Following options are available to Renuke :-",
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "1. She decides to authorize lives for CM",
+     "p": 51
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Merits",
+       "Demerits"
+      ],
+      [
+       "State's interest is served.",
+       "against SOP"
+      ],
+      [
+       "Her career progression is ensured",
+       "not in consonance with Gandhi's Talisman"
+      ],
+      [
+       "State's exchequer is saved from new election",
+       "injustice to Sunil and his family"
+      ]
+     ],
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "2. She decides to save Sunil's life",
+     "p": 51
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Merits",
+       "Demerits"
+      ],
+      [
+       "in accordance with SOP",
+       "danger to CM's life"
+      ],
+      [
+       "Individual morality",
+       "State governance"
+      ]
+     ],
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "might come at halt",
+      "burden on public exchequer",
+      "__career is danger__"
+     ],
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "3. To recuse myself from the post in the given case stating crisis of conscience.",
+     "p": 52
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Merit",
+       "Demerit"
+      ],
+      [
+       "__No guilt consciousness__ to be carried.",
+       "Might lead to ire from seniors. Justice not ensured to needy."
+      ]
+     ],
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "Ans c) If I were at the Renuka's place, I would choose option 2 i.e. would decide in __favour of Sunil__ alongwith __ensure steady availability of dana for CM__, from other states.",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "The reasons for choosing above course of action are :-",
+     "p": 53
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "It upholds __categorical imperative__, so that everyone follows SOP without discriminatory practice.",
+      "Doing otherwise would amount to __injustice to Sunil__",
+      "Given CM's mandate of serving people also directs to serve Sunil.",
+      "__Availability of CM for CM__ would be ensured as soon as possible with contact with various donor agencies again",
+      "It is in accordance with my __moral values__"
+     ],
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "The given case study also highlights the need of __proper regulation and revelling__ of various organ donor agencies to avoid __situation of scarcity__.",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "The above situation highlights the issue of __negative attitude__ towards certain religion existing in __society__, especially among __elders__ for whom it is __difficult__ to accept the new ideas and come out of their __parochial thoughts__ which is inbred over many years.",
+     "p": 54
+    },
+    {
+     "k": "heading",
+     "text": "Ans a) -",
+     "p": 54
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 54
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Mr X's relation with his __friend__ is at stake because of his __grandfather's__ behavior.",
+      "__Difficulty__ for __elderlies__ to __unlearn__ the __biases__ against certain caste, religion, etc.",
+      "__Inability__ of X's father to __calm down__ his __grandfather__, leading to __submission__"
+     ],
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "of X also to grandfather's behavior.",
+     "p": 55
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Elderlies must be respected__, but thereby one can't be harsh on them.",
+      "The __stubbornness and long bearing of biased beliefs__ would take time to overcome, but present situation too needs to be controlled.",
+      "__Social prejudices__ would be carried forward in face of acceptance.",
+      "No other option for other __restaurnts__, leaving family helpless in given situation."
+     ],
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "Ans b) Mr X. has following options :-",
+     "p": 55
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "He passively submits to his grandfather's behavior and leaves __restaurnts__"
+     ],
+     "p": 55
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Merit",
+       "Demerit"
+      ],
+      [
+       "The grandfather is __respected__ and his __opinion__ valued",
+       "→ Prejudice is supported\n→ Friendship at stake\n→ No other option of eatery in nearby"
+      ]
+     ],
+     "p": 56
+    },
+    {
+     "k": "para",
+     "text": "2. Leaving grandfather unaddressed and continue eating at the place",
+     "p": 56
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Merit",
+       "Demerit"
+      ],
+      [
+       "Family's __food needs__ met\nFriendship is __upheld__\n__Prejudice__ is not accepted",
+       "Disrespect to grandfather.\n__Quality-time__ of family would be ruined"
+      ]
+     ],
+     "p": 56
+    },
+    {
+     "k": "para",
+     "text": "3. __Persuading grandfather__ on his __health concern__ and later addressing the __prejudice__ he had been holding.",
+     "p": 56
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "Merit",
+       "Demerit"
+      ],
+      [
+       "Family spends __time__ happily",
+       "Grandfather's might not get convinced"
+      ]
+     ],
+     "p": 56
+    },
+    {
+     "k": "para",
+     "text": "The __most suitable course of action__ is the third one i.e.",
+     "p": 57
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "I would convince __grandfathers__ on __health grounds__, to act timely.",
+      "Would __address his prejudice__ later after the trip ends.",
+      "He can be given references of __stories of Ramayan/Mahabharata__, about how his __own tradition__ __teaches to believe in equality of all__.",
+      "This would __ensure his respect__, his __health needs__ as well as __family trip__ too would be __a joyous one__."
+     ],
+     "p": 57
+    },
+    {
+     "k": "para",
+     "text": "__Grandparents__ too are __like children only__, and need __patience__ to be __handled__. At the same time, __prejudices__ too must be __removed__ from __everyone's mind__ and __behaviour__.",
+     "p": 57
+    }
+   ],
+   "figs": [
+    {
+     "page": 39,
+     "kind": "flowchart",
+     "caption": "Stakeholders involved in the case study",
+     "labels": [
+      "General Manager",
+      "Political leaders",
+      "Stakeholders",
+      "Administrative Staff",
+      "Innocent people (victims)",
+      "Railway Staffs"
+     ],
+     "mermaid": "graph TD; A[Stakeholders] --> B[General Manager]; A --> C[Political leaders]; A --> D[Administrative Staff]; A --> E[Innocent people (victims)]; A --> F[Railway Staffs];",
+     "file": "f/ad32a313349e66653b17.png",
+     "box": [
+      635,
+      115,
+      815,
+      885
+     ]
+    },
+    {
+     "page": 54,
+     "kind": "diagram",
+     "caption": "A box containing the text 'Various ethical issues involved in this situation are :-'",
+     "labels": [
+      "Various ethical issues involved in this situation are :-"
+     ],
+     "mermaid": null,
+     "file": "f/f27d777b3daa2cd889c6.png",
+     "box": [
+      462,
+      242,
+      525,
+      775
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "intro": true,
+   "qno": "b",
+   "conclusion": true,
+   "words": 1292,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "bureaucratic political negligence",
+    "Ethical concerns",
+    "Political apathy",
+    "Bureaucratic apathy",
+    "Pressure on Rajendra",
+    "Undue work pressure on Railway staff",
+    "short staffed",
+    "Moral corruption of seniors",
+    "Rajendra has following Option:",
+    "'shortage of adequate staff'",
+    "code of ethics and code of conduct",
+    "prevent future such accidents",
+    "investigation on careless officers, setting right precedent",
+    "procedures to address the issues of staff-shortage and other petty minor issues, to ensure safety",
+    "Balasore, Odisha",
+    "learning experience for all",
+    "above case study",
+    "dichotomy",
+    "development",
+    "environment",
+    "sustainability",
+    "strategic importance",
+    "India's commitment at international",
+    "Glasgow summit",
+    "DPSP of A-48A",
+    "Article 38",
+    "twin objectives",
+    "development",
+    "conservation",
+    "development",
+    "conservation",
+    "economic growth",
+    "Tourism prospects",
+    "forex reserve",
+    "Standard of living",
+    "welfarist capacity",
+    "Rehabilitation",
+    "Stretgic interests",
+    "conservation",
+    "Climate change",
+    "concerted effort",
+    "mitigate it",
+    "Conservation",
+    "necessity",
+    "survival",
+    "FRA and PESA acts",
+    "Supreme court judgements",
+    "Committee",
+    "Gadgil committee on Western ghats",
+    "conservation",
+    "balance conservation",
+    "economic needs",
+    "By corals",
+    "mitigate",
+    "cyclone tsunamis",
+    "ecology is the permanent economy",
+    "ethical",
+    "dilemma",
+    "ethical concerns",
+    "eligible beneficiary",
+    "representative of people",
+    "priority",
+    "conflicting situation",
+    "SOP",
+    "persuaded by the advancements of seniors",
+    "happiness of his family",
+    "steady governance",
+    "career is danger",
+    "No guilt consciousness",
+    "favour of Sunil",
+    "ensure steady availability of dana for CM",
+    "categorical imperative",
+    "injustice to Sunil",
+    "Availability of CM for CM",
+    "moral values",
+    "proper regulation and revelling",
+    "situation of scarcity",
+    "negative attitude",
+    "society",
+    "elders",
+    "difficult",
+    "parochial thoughts",
+    "friend",
+    "grandfather's",
+    "Difficulty",
+    "elderlies",
+    "unlearn",
+    "biases",
+    "Inability",
+    "calm down",
+    "grandfather",
+    "submission",
+    "Elderlies must be respected",
+    "stubbornness and long bearing of biased beliefs",
+    "Social prejudices",
+    "restaurnts",
+    "restaurnts",
+    "respected",
+    "opinion",
+    "food needs",
+    "upheld",
+    "Prejudice",
+    "Quality-time",
+    "Persuading grandfather",
+    "health concern",
+    "prejudice",
+    "time",
+    "most suitable course of action",
+    "grandfathers",
+    "health grounds",
+    "address his prejudice",
+    "stories of Ramayan/Mahabharata",
+    "own tradition",
+    "teaches to believe in equality of all",
+    "ensure his respect",
+    "health needs",
+    "family trip",
+    "a joyous one",
+    "Grandparents",
+    "like children only",
+    "patience",
+    "handled",
+    "prejudices",
+    "removed",
+    "everyone's mind",
+    "behaviour"
+   ]
   }
  ]
 }

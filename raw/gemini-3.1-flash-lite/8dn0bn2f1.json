@@ -1,0 +1,771 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "8dn0bn2f1",
+ "pages": {
+  "3": {
+   "ms": 2453,
+   "inTok": 1731,
+   "outTok": 172,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "There is nothing in this world as the gospel truth'."
+       },
+       {
+        "k": "para",
+        "text": "'Reality is not absolute but always relative'. This philosophy as also mentioned in Anekantvada | Syadvada in Jainism holds much relevance to percieve the world around us."
+       },
+       {
+        "k": "para",
+        "text": "Man is a social animal who created culture and institutions to fulfill its needs for survival."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 7203,
+   "inTok": 1705,
+   "outTok": 212,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "While culture was created universally by all societies around the world, every culture developed its own uniqueness owing to geographic, climatic, spacio-temporal conditions"
+       },
+       {
+        "k": "para",
+        "text": "Every culture has institutions that 'act as containers to shape our values' - 2nd ARC"
+       },
+       {
+        "k": "para",
+        "text": "These institutions can be politico-religio-social, economic and others. All these when acted upon differently in different conditions creates __diversity that must be cherished__."
+       },
+       {
+        "k": "para",
+        "text": "The biggest mistake of mankind in the past was not understanding"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 12145,
+   "inTok": 1705,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "this. Mistakes from the past - __Racism__, slavery, __colonialism__ and __imperialism__, wrong sense of __superiority__ and __white man's burden__ can be some of the case to be highlighted."
+       },
+       {
+        "k": "para",
+        "text": "It took years for __anthropologists__, __sociologists__, social thinkers and reform-ers to teach this to the world. One of the biggest names in this would be 'Fraz Boas' - an American anthropologist who gave the concept of 'culture relativism through historicular particularism'."
+       },
+       {
+        "k": "para",
+        "text": "It means 'not to judge any culture, values from your own perspective"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 14327,
+   "inTok": 1705,
+   "outTok": 232,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "but understanding them through their __institutions and values__."
+       },
+       {
+        "k": "para",
+        "text": "If one draws a parallel between 'Materialism versus welfarism' as part of two different economic institutions governing different societies."
+       },
+       {
+        "k": "para",
+        "text": "A person viewing it from western thought might feel the other to be useless. Citing cold war and proxy wars all around the world from period 1950's - 1990's is a case in point."
+       },
+       {
+        "k": "para",
+        "text": "But, if one delves deeply into it, would they realise that __no one is better than other and both are equally required__."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 16324,
+   "inTok": 1705,
+   "outTok": 197,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "If __materialism__ were to be eliminated, then all __progress__ which makes human life easy - technological, enhanced choices would not be possible. And if, it were to be true for __welfarism__, then society would break because of inequality, poverty, hunger etc."
+       },
+       {
+        "k": "para",
+        "text": "Therefore, selecting only one and eliminating the other would be more __perishable__ than being __productive__."
+       },
+       {
+        "k": "para",
+        "text": "Taking examples from the present, religions that believe __vegetarianism__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 15585,
+   "inTok": 1705,
+   "outTok": 190,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "as being __sacred or pure like Hinduism__, Jainism would think eating non-vegetarian as immoral. But, mere if one takes example of societies like __North Eastern__ or where __non-vegetarian eating habits developed due to lack of food availability and choices__, then one would think it not to be immoral."
+       },
+       {
+        "k": "para",
+        "text": "__Overloaded electric circuit__ - Today, the world is menaced with the __problems of Terrorism, jingoism and religious fundamentalism__, __human rights violations, intolerance and others__."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 15212,
+   "inTok": 1705,
+   "outTok": 211,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "But, if one has to crudely narrow it down, then one would understand that they are problems created by 'ethnocentrism' and viewing world through just our own prism."
+       },
+       {
+        "k": "para",
+        "text": "The wars for religion (Christianity), the resurgence of 'Ghar Wapsi' by Hindus against 'converts', America asserting its hegemony over world by imposing its values as universal will only lead to social tensions, civil wars and unrest."
+       },
+       {
+        "k": "para",
+        "text": "To quote an example, __believing that simple societies are savage and they need to be integrated in__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 16900,
+   "inTok": 1705,
+   "outTok": 212,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "the modern world set up is entirely wrong. Simple societies are __more egalitarian, gender sensitive, uphold values of compassion, humanity more__ than the others."
+       },
+       {
+        "k": "para",
+        "text": "Humanity versus Reletivism - Having said so, this belief that every culture should be viewed to its own set of institutional values is also not the gospel truth'."
+       },
+       {
+        "k": "para",
+        "text": "This can be seen in another set of problems posed by reletivism. The case of Uighur Muslims in China, female genital mutilation in __Arab States__, right to education not being __recognised__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 16992,
+   "inTok": 1705,
+   "outTok": 195,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "for women in African societies are some issues. Just because the world today __feels more conscious of getting into__ some nations' personal affairs have caused human rights violations."
+       },
+       {
+        "k": "para",
+        "text": "UN while preparing draft for Universal Declaration on Human Rights was well aware with this. To make it more acceptable, it __tried to balance the two perspective__."
+       },
+       {
+        "k": "para",
+        "text": "Another way of achieving it could be the __'harm test principle'__. It believes when people from different cultures are brought together,"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 17135,
+   "inTok": 1705,
+   "outTok": 173,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "and collectively decide that some particular action can inflict pain, trauma not only physical but mental should be universally declared immoral ."
+       },
+       {
+        "k": "para",
+        "text": "Skating on thin ice- while these solutions look very positive, are highly difficult to achieve . But, it does not mean that they are impossible ."
+       },
+       {
+        "k": "para",
+        "text": "Every culture definitely is embedded in its own socio-cultural matrix shaped by"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 16788,
+   "inTok": 1705,
+   "outTok": 209,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "its __institutions__ like __child rearing__ activities, work culture, society around To respect it will be cherishing the __diversity created by God__. If one looks biologically also, even though all humans are 'Homo sapiens' i.e. same specie but yet every human differs genetically, __phenotypically, behaviourally__ etc."
+       },
+       {
+        "k": "para",
+        "text": "__Balancing rope__ - __Diversity__ must be respected while keeping __humanity__ as the ultimate goal of it."
+       },
+       {
+        "k": "para",
+        "text": "Anything done should only promote values of __compassion__,"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 16860,
+   "inTok": 1705,
+   "outTok": 134,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__being dutiful__ to __achieve happiness__ and peace."
+       },
+       {
+        "k": "para",
+        "text": "In the end, the values of moral pluralism, openness, acceptance, value neutrality, freedom can be the only possible solutions to balance this hed act."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 18340,
+   "inTok": 1733,
+   "outTok": 151,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "A society is happy only when no one falls through the cracks'. But, this is an __idea of a idealistic utopian__ world."
+       },
+       {
+        "k": "para",
+        "text": "Societies around the work through time and space have __had various challenges__. These are the __social evils__ that block the __artries of the society__"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 16789,
+   "inTok": 1701,
+   "outTok": 209,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Social evils are burden a society__ carries of discrimination against others as part of members of a group usually based on colour, race, gender, caste among others."
+       },
+       {
+        "k": "para",
+        "text": "__Universality of evils__ - As humans have society as universal, so are the social evils. Some universal evils are problems created due to greed, and want of acquisition (Purushartha calls it 'Artha' its wrong use), immorality (corruption of conscience), treating other people __as means to an end__."
+       },
+       {
+        "k": "para",
+        "text": "__Social evils mutate__ - While all these"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 26487,
+   "inTok": 1701,
+   "outTok": 204,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "could be universal, they manifest differently with changing and evolving itself with __changing requirements__."
+       },
+       {
+        "k": "para",
+        "text": "To quote a few, __robbery__ and theft has changed itself to become issues of __cyber theft__, __phishing__, __online frauds__ etc. Similarly, __crime against women__ in the past were __female foeticide__, __child marriage__, __sati__, __purdah system__ (in Indian context), not allowing them access to education have transformed itself to __rapes__, __increasing cases of acid attacks__, __glass ceiling in jobs__ among few."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 45939,
+   "inTok": 1701,
+   "outTok": 189,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The probable reason as to why these social evils keep changing and evolving could be __understood as some theories like 'the one given by 'George Orwell' in his book 'Animal Farm'. He says 'while all animals are equal but some are more equal than others' and a book written by 'Louis Duomont' named 'Homo Hieraricheus' believes that humans by its nature create stratification, discriminating amongst each other based on notions of superiority and inferiority.__"
+       },
+       {
+        "k": "para",
+        "text": "Even George Orwell talks about"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 22302,
+   "inTok": 1701,
+   "outTok": 226,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__unequal power relations__ that stem from the fact that __societies develop inequalities__ as they evolve."
+       },
+       {
+        "k": "para",
+        "text": "Even biology teaches a similar fact that its __only the fittest who rules__ while others are __subjected to discrimination__."
+       },
+       {
+        "k": "para",
+        "text": "Having said so, __these could be probable reasons as to why social evils keep changing__, but __nowhere it should be believed that it is inevitable__."
+       },
+       {
+        "k": "para",
+        "text": "One __must understand and learn__ from the past that when these __social evils__ create havoc, there is __chaos, disintegration, breakdown__,"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 16511,
+   "inTok": 1701,
+   "outTok": 201,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "and result is __always conflicts and wars__. One such case in point could be."
+       },
+       {
+        "k": "para",
+        "text": "The Evil of Science - History taught us that when Industrialisation Revo-lution happened, though it created material ease for man but carried with it the burden of 'have's and have not's', world pressing challenges of __climate change and it affecting__ mostly the small island nations and __most vulnerable sections of society__."
+       },
+       {
+        "k": "para",
+        "text": "While the burden of this has been completely not overcome, new"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 80906,
+   "inTok": 1701,
+   "outTok": 222,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "problem of nuclear weapons, issues with __cyberwarfare__, __AI__ have arrived."
+       },
+       {
+        "k": "para",
+        "text": "It could be said that '__Science is creating knowledge faster than society is creating wisdom__'"
+       },
+       {
+        "k": "para",
+        "text": "__Digital divide__ have affected again the __poor__, __women__, __physically disabled__, __children__ (being always at the receiving end of discrimination) being the most affected."
+       },
+       {
+        "k": "para",
+        "text": "But, the escape that societies often give for this is '__collateral damage__'. No society is perfect, so if one pin points the other, the easiest"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 8965,
+   "inTok": 1701,
+   "outTok": 195,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "way is to blame back."
+       },
+       {
+        "k": "para",
+        "text": "The usual reaction is __sinners judging sinners for sinning differently__. But this pictures a very __'Kafkasque world'__ which definitely __is not true__."
+       },
+       {
+        "k": "para",
+        "text": "__A ray of hope__ - One must always realise that __all these evils have been self created__. Before it becomes a __Frankestiens monster__ and engulfs the whole humanity, the way to __redemption must be adopted__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 9693,
+   "inTok": 1701,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "And the way to redemption is to __not feel oneself as superior__, __devote oneself to the service of others__, __be compassionate and cognizant of the fact that one can also be at the receiving end of it__."
+       },
+       {
+        "k": "para",
+        "text": "In the words of Mahatma Gandhi, '__To gain happiness is to lose yourself to the service of mankind__'. As only this __could lead to a utopian world__."
+       },
+       {
+        "k": "para",
+        "text": "To achieve this, one can __follow the path of 'Dharma', being dutiful__ as also mentioned in our scriptures."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 9518,
+   "inTok": 1701,
+   "outTok": 230,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Dharma is to do one's duty__, __not to do any ill upon others__, and __share the fruits of it__."
+       },
+       {
+        "k": "para",
+        "text": "'Atmani Pratikulani Paresham na samachary' - Don't do unto others as you dont want to be __done__."
+       },
+       {
+        "k": "para",
+        "text": "When __everyone will think of the last man standing in the row__, and __doing for him only then__ a __society of love, compassion and equality could be built__."
+       },
+       {
+        "k": "para",
+        "text": "Man has __innate ability to tame many obstacles__. So, __evils like__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 59841,
+   "inTok": 1701,
+   "outTok": 185,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "these that __obstruct a healthy functioning of a society__ are load that it carries upon itself which __must be shed off__."
+       },
+       {
+        "k": "para",
+        "text": "To win over them, one must remember\n“If all my pain and tears,\nand all that I have done\nthroughout these years,\ncould lift a fallen head,\ncould lighten a darken mind,\nthen I would think, not\nin vein was my service to\nMANKIND”."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 105248,
+   "inTok": 1701,
+   "outTok": 32764,
+   "thinkTok": 0,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": "{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\",\n       \"text\": \"The [illegible] of the [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] [illegible] ["
+  }
+ }
+}

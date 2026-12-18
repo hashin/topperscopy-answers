@@ -1,0 +1,1170 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "2f3z7sfo4p",
+ "pages": {
+  "14": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "15": {
+   "ms": 91746,
+   "inTok": 1711,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "achieve true freedom."
+       },
+       {
+        "k": "para",
+        "text": "They give importance to __freedom over liberty__. For them, __freedom from necessity__ is more important than political liberty. Thus in socialist state, people have __socio-economic rights and not political rights__."
+       },
+       {
+        "k": "para",
+        "text": "Various schools of socialism have emerged with time. __Early socialist__ like __St Simon, Charles Fourier__ stood for __appealing to conscience of capitalist__ to bring about a change in society."
+       },
+       {
+        "k": "para",
+        "text": "In contract, [illegible] called __early socialist__ as idealist and his own __ideas as scientific (praxis)__. His __theory of Communism stand for abolition__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "17": {
+   "ms": 93895,
+   "inTok": 1711,
+   "outTok": 271,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "socialism which stood for __functional__ __representation__ + various professions in parliament."
+       },
+       {
+        "k": "para",
+        "text": "William Ebenstein in __Erfurt__ __programme__ gave revisionary socialism. He argued that middle class has expanded and condition of workers improved, thus advocating for __democratic mode of socialism__."
+       },
+       {
+        "k": "para",
+        "text": "__Gramsci__ through __theory of__ __superstructure__ argues that __challenging__ __the hegemony of capitalist ideas__ through organic intellectuals, thus __war of position__ has to precede __war of movement__."
+       },
+       {
+        "k": "para",
+        "text": "Givern this __multiple strands__, C[FM] Joad __rightly argues that__ __socialism is a like a hat that__ __has lost its shape__."
+       },
+       {
+        "k": "para",
+        "text": "has lost its shape__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 12906,
+   "inTok": 1711,
+   "outTok": 232,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Michel Foucault in his theory of __power said__ - power flows through system, like capillaries of our body."
+       },
+       {
+        "k": "para",
+        "text": "Foucault through this statement is challenging the __static/__ __institutional notion of power__. __Institutional notion__ in power is __exercised by state__ on __individual__ through its __coercive apparatus__."
+       },
+       {
+        "k": "para",
+        "text": "Foucault in contrast, gives __micro__ __and organic view of power__. In this he held, power is exercised __not just by__ __state but by all individuals__. Power is manifested in __our everyday relations__ __between teacher and student, doctor__ __and patient__ ."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 9946,
+   "inTok": 1711,
+   "outTok": 206,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Using __Foucault-Nietzche theory of__ __knowledge-power connection__, Foucault held that power is exercised by __building discourses__. This represent post-modernist perspective. Discourses are __subjective realities presented as__ __objective truth__."
+       },
+       {
+        "k": "para",
+        "text": "Discourses discipline us. In his book 'punishment and discipline', Foucault held that __nature of power has__ __changed from coercive punishment__ __to more subtle discipline__. Discipline is built through discourses. Discourses are built not just by state but by __social institutions like__ schools, family and hospitals."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 7700,
+   "inTok": 1711,
+   "outTok": 226,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "He gave the concept of __biopower__ to __explain__ how control is built on men through __statistical surveys__."
+       },
+       {
+        "k": "para",
+        "text": "Through __governmentality__, he explains, discourses and __biopower__ cultivate __self-discipline__ so that a person governs himself."
+       },
+       {
+        "k": "para",
+        "text": "For Foucault, power is not just __coercive__ but also __productive__. Since people also __exercise__ power it creates the scope of __resistance__ by challenging __convential norms__ and __discourses__. Thus __Foucault__ theory is not just __explanatory__ but also __emenupatory__ in nature."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 6883,
+   "inTok": 1715,
+   "outTok": 276,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "M.N Roy was a __Marxist Revolutionary__ __thinker__ of __20th century__. His __Radical__ __humanism__ emerged as a critique of __conventional theories__ like, __liberalism__, __Fascism__ and __Marxism__."
+       },
+       {
+        "k": "para",
+        "text": "M.N Roy __criticise__ __Liberalism__ for sacrificing __community__ for __individual__ and __Fascism__ for subsuming individual __in__ __community__. eg. Though Marxist, __he__ __is__ __also__ __critical__ of __economic__ __determin__ __-ism__ __of__ __Marx__."
+       },
+       {
+        "k": "para",
+        "text": "For Roy, the __basic__ __structure__ is __not__ __economic__ __but__ __ideological__. To change society, an __ideological__ __struggle__ is"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 32135,
+   "inTok": 1714,
+   "outTok": 239,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "needed through spread of scientific ideas + cultivate rationalism among masses."
+       },
+       {
+        "k": "para",
+        "text": "His Radical Humanism is a __critique__ __of_state__. He favour decentralisation with governance in hands of __enlightened__ __people's__ __committee__. This conception comes __close__ __to__ __Gandhian__ __gram__ __swaraj__."
+       },
+       {
+        "k": "para",
+        "text": "However Radical Humanism has been criticised for its __impracticality__. In __large__ __complex__ __societies__, __decentralised__ __model__ __of__ __governance__ with power in people's hands sounds impractical necessitating __representative__ __model__ __of__ __democracy__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 7678,
+   "inTok": 1714,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "M.N Ray's focus on __ideological factors__ has been appreciated by __critical Marxist__, however they argue that __scientific ideas will make man 'one dimensional'__ (Hubert Marcuse)."
+       },
+       {
+        "k": "para",
+        "text": "It challenges __capitalism__, __revolutionary consciousness__ and not merely __scientific ideas__ are needed."
+       },
+       {
+        "k": "para",
+        "text": "Despite criticism, __M.N Roy's__ __philosophy provides__ a __moral and__ __ethical framework__ based on __people's__ __participation and education__ thereby checking the __excesses of both__ __liberalism__ and __Communism__."
+       },
+       {
+        "k": "para",
+        "text": "."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "25": {
+   "ms": 7093,
+   "inTok": 1714,
+   "outTok": 239,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Plato, __statecraft is soulcraft__. The men who possess virtue only has the right to rule. Thus he give theory of philosophic king. __Kautilya__ in contrast held statecraft is about __Artha__ or __economic benefit__. The duty of king is to __fulfill the material aspira-tion of his people__."
+       },
+       {
+        "k": "para",
+        "text": "For __Plato the king is above __law__ since no law is mightier than knowledge, for __Kautilya__ the king is __below Dharma__. He has to be guided by __Raj dharma__, thus his powers are __not supreme__."
+       },
+       {
+        "k": "para",
+        "text": "For __Plato and Aristotle__, __Justice__ is every person performing the"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 40470,
+   "inTok": 1714,
+   "outTok": 217,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "duty they __all__ meant to perform based on myth of metal, likewise for Kautilya, justice is performance of __varna based dharma__."
+       },
+       {
+        "k": "para",
+        "text": "Both tradition emphasise on __checking corruption in governance__. If Plato gives __theory of__ __communism__ for __ruling class__, Aristotle give 'private ownership but common use'. Kautilya recommend __strict punishment__, __network of spies and regular transfer to check corruption__."
+       },
+       {
+        "k": "para",
+        "text": "__Dr for__ Plato and Aristotle __all__ concerned more with internal affairs of state and neglect foreign affairs. Kautilya in contrast through"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 37239,
+   "inTok": 1714,
+   "outTok": 215,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Mandal siddhanta and Shadgunya __Niti__ gives due __emphesis__ on __diplomacy__ and __theory of warfare__."
+       },
+       {
+        "k": "para",
+        "text": "While we find similarities in __ideas__ of __Plato__ and __Kautilya__ with their __emphesis__ on __monarchy__, Aristotle gives polity as __best practicable__ which is __rule by middle classes__."
+       },
+       {
+        "k": "para",
+        "text": "Thus both __Oriental__ and __Occiden-tal thought__ find __similarities__ and __differences__ deepening our __understanding of political thought__ ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 3788,
+   "inTok": 1713,
+   "outTok": 209,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4 (b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Base and Superstructure__ theory was given by Karl Marx in Communist Manifesto. In his theory of __historical materialism__, Marx held that __mode of production__ form the basic structure of society. History changes when mode of production changes."
+       },
+       {
+        "k": "para",
+        "text": "For Marx, __economy__ form the basic structure. All __other institutions__ like, __state and civil society__ are part of __superstructure__. __Superstructure__ is a reflection of base, whosoever will control the __mode of production (base)__ will control __state and civil society (superstructure).__"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "30": {
+   "ms": 6574,
+   "inTok": 1709,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "4 (b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "state. __Gramsci__ held that not just base influence the superstructure but __superstructure also influence the base__. He attribute failure of Marxism to __neglect of cultural/ideological factors__ and overemphasis of economic factors."
+       },
+       {
+        "k": "para",
+        "text": "Gramsci highlight role of civil society in making the __hegemony of bourgeois ideas__. Proletariat have to create __counter hegemony__ through __organic intellectuals__ and __go for war of position__ before __war of movement__."
+       },
+       {
+        "k": "para",
+        "text": "Base and superstructure help us __understanding continued economic exploitation__ in world and provide provide scope for resistance."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 57001,
+   "inTok": 1711,
+   "outTok": 224,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__System analysis__ in political science emerged with __behaviouralism__. It was inspired by __social system analysis__ of __Talcott parsons__ and general systems theory."
+       },
+       {
+        "k": "para",
+        "text": "The __input-output approach__ in systems analysis was given by __David Easton__. He held that 'system is a set of elements in a state of patterned interactions'. The role of social system is __systemic analysis allocation of values__."
+       },
+       {
+        "k": "para",
+        "text": "__Input-output system functions__ like a __machine__ when the __inputs__ (support) gets converted into output (__policy and decisions__). There is a"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 40590,
+   "inTok": 1712,
+   "outTok": 246,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__feedback mechanism__ which further act as __input__ and help in __system's stability__. All those elements which affect the system are included in __environment__."
+       },
+       {
+        "k": "para",
+        "text": "The __support__ is in form of __participat-ation in government programmes__. __Decision__ is single, whereas __policy__ is __multiple decisions__."
+       },
+       {
+        "k": "para",
+        "text": "__Input-output__ brings __scientific rigour__ in political analysis but has also been __criticised__. __Traditionalists__ criticise it as __mere political jargons__ with __no real value__ in understanding __complex political phenomenon__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 10678,
+   "inTok": 1712,
+   "outTok": 240,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "4(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Marxist criticise it for its over-emphasis on __system maintenance__. They argue it does not represent __failures in system like revolutions and protests__."
+       },
+       {
+        "k": "para",
+        "text": "Post-colonial scholars call systems analysis as __Eurocentric__ as it treats __Western political system__ as __ideal__. It is also criticised for giving a __macro__ view rather than __micro__ view."
+       },
+       {
+        "k": "para",
+        "text": "__Input-output__ system of Easton was further refined by __Almond__ and __Powell__ who gave __structural functional__ model giving a more micro view, however it too suffers from __Euro-centricism__ and __status quoism__ with __emphasis on systems maintenance__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "35": {
+   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
+   "runs": 1
+  },
+  "36": {
+   "ms": 32480,
+   "inTok": 1712,
+   "outTok": 241,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5 (b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Moderate and extremist nationalism__ were two strands that emerged in early __20th Century__ within the Congress."
+       },
+       {
+        "k": "para",
+        "text": "Moderates represented by __leaders__ like __Pherozshah Mehta, Gopal Krishna Gokhla__ and __Dadabhai Naoraji__ believed in __British sense of justice and favored prayer and petition__ to convince British for reforms."
+       },
+       {
+        "k": "para",
+        "text": "__Extremist leaders like Lal-Bal-Pal__ in contrast had no faith in British sense of justice and __favoured passive resistance over prayer and petitions__."
+       },
+       {
+        "k": "para",
+        "text": "__Moderates did not trust the masses__ whereas __Extremist__ believed"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 5094,
+   "inTok": 1712,
+   "outTok": 267,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "4 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "mass participation is pre-requisite for fight __British Raj__. Moderates __belived__ in constitutional methods whereas Extremist went for extra-constitutional methods like __Swadeshi__ and __Boycott__."
+       },
+       {
+        "k": "para",
+        "text": "Moderates did not want to remove __British Raj__ since they saw their rule as progressive whereas Extremist raised the __slogan of Swaraj__."
+       },
+       {
+        "k": "para",
+        "text": "The demand of Moderates included __greater representation__, __civil liberties__, __separation of judiciary and executive__, Extremists demands __Dominion status__."
+       },
+       {
+        "k": "para",
+        "text": "The __rift between moderate and Extremist__ led to __Surat Split in 1907__. As nationalist consciousness grew, Extremist leaders took the __lead__ and Moderates had to adjust to changing realities."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 15367,
+   "inTok": 1705,
+   "outTok": 270,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Non-Cooperation and Civil Disobedience __Movement__ were two mass movement __led by Mahatma Gandhi__."
+       },
+       {
+        "k": "para",
+        "text": "Non-Cooperation emerged in __context__ of __Khilafat wrongs__ and __Jallianwalabagh__ __massacre__. It was first experiment by __Mahatma Gandhi__. The demands were __correction of Khilafat wrongs__ and probe into __Jallianwalabagh__ __massacre__."
+       },
+       {
+        "k": "para",
+        "text": "The Non-cooperation movement used methods like __boycott__, __swadeshi__, __satyagraha__ etc. It witnessed mass participation of __women__, __peasants__ and __students__. Prominent __leader__ like __Pt Nehru__, __Rajendra Prasad__ and __Sardar patel__ gave up their legal __practise__."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 2939,
+   "inTok": 1703,
+   "outTok": 249,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The movement ended in 1922 after violence in Chauri-Chaura frustrating many leaders like Bhagat Singh and Subhash Bose."
+       },
+       {
+        "k": "para",
+        "text": "__Civil Disobedience Movement__ started after Congress ultimatum of 1 year given in Lahore resolution ended in 1930. Here the demand was clearly put forward as __purna swaraj__. Mahatma Gandhi used salt tax as a tool of injustice to unite the masses."
+       },
+       {
+        "k": "para",
+        "text": "Civil Disobedience was not just non-cooperation with British but active violation of laws like taxation, non-participation in Courts etc. Thus it was __more militant in form__. The movement ended in __Gandhi-Irwin pact__ which became basis of Congress participation in Round table conference."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 28662,
+   "inTok": 1698,
+   "outTok": 279,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5 (d)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian National Movement has been interpreted in multiple ways. One prominent __perspective__ is __Marxist__."
+       },
+       {
+        "k": "para",
+        "text": "__Marxist__ __contest__ the __meta__ narrative__ that freedom struggle was a mass movement for __liberation of__ __Indians__. R.P Dutt in '__India__ __Today__' called __Gandhi__ as \"__mascot of__ __Bourgeois__\"."
+       },
+       {
+        "k": "para",
+        "text": "For __Marxist__, Congress was a __bourgeois__ party. It was protecting __class__ interest. __A.R Desai__ held that __Gandhi__ didnot wanted the __masses__ to __acquire__ power and thus acted as a \"__counter__ __revolutionary__ __force__\" by withdrew__ng__ the movement at __critical__ __junctions__ __like__ __after__ __Chauri__ __Chaura__."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 36639,
+   "inTok": 1705,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "For Marxist, the __real interest__ are __economic__. Congress through its __nationalist ideology__ was spreading '__false consciousness__' to check the __ensuing class struggle__."
+       },
+       {
+        "k": "para",
+        "text": "However, this view is contested by __Marxist scholars like Bipin Chandra__ and __Sumit Sarkar__ who called __freedom struggle as biggest mass movement__ __witnessed in history__. As per them, Congress programme __did help bourgeoisie__ but it was not __intentional__."
+       },
+       {
+        "k": "para",
+        "text": "Marxist perspective saw its __reflection__ in __CPI boycott of elections__ after 1947 when it said '__real freedom__ __is yet to achieved__. Marxist perspective though __one-sided__ provided an __alternative view__ to __challenge the hegemony__ of __nationalist discourse__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 34310,
+   "inTok": 1705,
+   "outTok": 247,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5(e)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Fundamental Rights and DPSP__ are called __Conscience of the Constitution__ by __Granville Austin__."
+       },
+       {
+        "k": "para",
+        "text": "Though __complementary__, both have __been at loggerheads with each other__ since independence. __Fundamental rights__ promote __civil rights__ & whereas __DPSP__ promote __social and __[?politic]__ economic right__ creating disputes."
+       },
+       {
+        "k": "para",
+        "text": "Whether Fundamental Rights or DPSP have priority in policy making has been subject to __judicial scrutiny__. In __Champakam Dorairajan__ and __Shankari Prasad__ case, S.C held that __Fundamental Right has priority over DPSP__ but __it can be__ complement F.R can be amended."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 115064,
+   "inTok": 1705,
+   "outTok": 224,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In Golaknath case (1967), S.C took an extreme position when it held that __Fundamental Rights__ cannot be amended for DPSP implementation. This lead to __24th and 25th amendments (1971)__ which provided for DPSP __implementation__."
+       },
+       {
+        "k": "para",
+        "text": "Further through __42nd amendment__, the __DPSP was given a prior position over fundamental rights__ to realise the vision of __socio-economic justice__. S.C __struck down__ 42nd amendment in __Minerva Mills__ and held balance between __F.R and DPSP__ as __part of basic structure__ ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 14474,
+   "inTok": 1734,
+   "outTok": 202,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Indian party system between 1950-67 is often described as __Congress system__ (__Rajni Kothari__). Congress was an umbrella organisation with various ideological strands within it."
+       },
+       {
+        "k": "para",
+        "text": "Though there were small parties like CPI, Republican party, etc but party system is only shaped by parties (G. Sartori) having __systemic relevance__ and Congress was system defining party."
+       },
+       {
+        "k": "para",
+        "text": "__Congress hegemony__ received its first major setback in 1967 elections"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 3809,
+   "inTok": 1737,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "when its __seat and vote share__ declined sharply. In many state assembly elections also, Congress lost its power in 1967 ."
+       },
+       {
+        "k": "para",
+        "text": "This was due to emergence of regional and non-Congress parties like __Jan Sangh__. Emergence of these parties led to India's second party system (1967-89) which saw __bipolar__ contest between __Congress__ and __Janata party__."
+       },
+       {
+        "k": "para",
+        "text": "Further emergence of regional parties like __Shiv Sena__, __JD(U)__, __RJD__, __BSP__ in 1980s and 1990s lead to India's third party system which was __multipolar__ in nature. Coalition govern-ments under __United Front__ and __National Front__ were formed."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 94957,
+   "inTok": 1737,
+   "outTok": 226,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Decline of Congress and rise of regional parties have often been associated with __deepening of democracy in India__ (Yogendra Yadav)."
+       },
+       {
+        "k": "para",
+        "text": "__Regional parties__ gave voice and representation to __non-brahmin castes__. This caused __first democratic upsurge__ with rise of __OBC parties like JDU and RJD__ and second __democratic upsurge__ with rise of __Dalit parties like BSP__."
+       },
+       {
+        "k": "para",
+        "text": "__Non-Congress and regional parties__ also __strengthened the federal axis__ over __parliamentary axis__ (Prof MP Singh). Thus regional parties like TMC got"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 158295,
+   "inTok": 1737,
+   "outTok": 259,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "a say in national policies like Teesta dispute with Bangladesh."
+       },
+       {
+        "k": "para",
+        "text": "Coalition are also tempered the __misuse__ of powers like __President's rule__ against opposition ruled states creating __checks and balance__."
+       },
+       {
+        "k": "para",
+        "text": "Through __high political competition__, the __accountability__ of parties [?was also] towards people increased leading to __answerability__ in governance. It also strengthened institutions like Judiciary, election commission who could assert their __autonomy__ amid high political competition."
+       },
+       {
+        "k": "para",
+        "text": "Since 2014, India is witnessing __rise of fourth party system__ (Suhas Palshikar) with __rise of BJP__ thereby fundamentally altering the __dynamic of Congress system__ and embarking __BJP system__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 89685,
+   "inTok": 1757,
+   "outTok": 231,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Freedom of speech given in Ar 19 of Constitution is based on __Lockean__ __notion of natural right to__ __life, liberty__ __and property__.."
+       },
+       {
+        "k": "para",
+        "text": "Ar 19(1) provid. for freedom of speech and expression while putting __reasonable restrictions__ on grounds of __public order, security of state, friendly__ __relations, morality, contempt of court__ , __defamation__ in __Ar 19(2)__."
+       },
+       {
+        "k": "para",
+        "text": "These restriction try to balance __individual rights__ with __public order__ __and social stability__. Thus, freedom of"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 12066,
+   "inTok": 1726,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "speech __is not absolute and can be__ __constrained__. Further, Art 359 provides for suspension of rights under Art 19 during __national emergency__ on grounds of __war__ and __external aggression__."
+       },
+       {
+        "k": "para",
+        "text": "That freedom of speech is not absolute has also been repeatedly upheld by S.C in cases like - Lipika Paul v/s State of Tripura, __shreya singhal v/s GoI__ etc."
+       },
+       {
+        "k": "para",
+        "text": "__However, these excessive __limitations__ has also__ __been__ __criticised__ for narrowing the scope of __liberty__ and giving excessive powers __to state__. __Jaspat__ __Roy Kapoor__ in __constititent assembly__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 14839,
+   "inTok": 1726,
+   "outTok": 232,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "held that chapter on __fundamental__ __rights__ should be renamed __limitations__ __on__ __fundamental__ __rights__."
+       },
+       {
+        "k": "para",
+        "text": "Scholars like __Granville__ __Austin__ criticise __excessive__ __limitations__ for violating individual liberty and vesting a '__big__ __brother__ __state__'."
+       },
+       {
+        "k": "para",
+        "text": "Though Constitution also provide for __remedies__ like __Art__ __32__ to check __violation__ of __fundamental__ __rights__, its __unequal__ __access__ remains a __matter__ __of__ __concern__ (__Pratap__ __Bhanu__ __Mehta__)."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 13314,
+   "inTok": 1740,
+   "outTok": 238,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"Federalism is a system of division of power in which centre and state are simultaneously in a sphere of independence and cooperation.\" - Granville Austin."
+       },
+       {
+        "k": "para",
+        "text": "Indian __federalism__ is described as __quasi-federal__ by __K.C Wheare__. As per him, India is a 'unitary state with subsidiary federal features rather than federal state with subsidiary unitary features'."
+       },
+       {
+        "k": "para",
+        "text": "provisions like __destructable states__ (Article 3), __Emergency powers__ (352-360), __office of Governor__ (Ar 155), __more subjects__ in __Union list__ (Ar 246), __unified__"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 62193,
+   "inTok": 1724,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "judiciary and All India service are presented as evidence of its more __unitary nature__."
+       },
+       {
+        "k": "para",
+        "text": "However, this understanding is narrow and textual. It is based on comparing Indian model with that of __USA__, which is __truly federal__."
+       },
+       {
+        "k": "para",
+        "text": "Indian model needs to be understood based on its own merit. It's a __sui generis__ model based on __unique__ characteristic of Indian polity."
+       },
+       {
+        "k": "para",
+        "text": "In reality, provisions like __independent judiciary__, __written constitution__, __independent institutions__, __representation of states in Rajya Sabha__ make Indian"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 11530,
+   "inTok": 1724,
+   "outTok": 239,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "more __federal__ than __unitary__."
+       },
+       {
+        "k": "para",
+        "text": "__Indian Model__ can be described as __cooperative federalism__ (__Granville Austin__) where Centre and state __cooperate__ through institutions like GST Council, Inter state Council, Zonal Council while maintaining their autonomy in their own spheres."
+       },
+       {
+        "k": "para",
+        "text": "__Federal axis__ has further strength-ened with rise of __coalition era__ since 1990s where __state parties__ enjoy greater say in __national policies__ than even countries like USA making __Indian federalism__ more stronger and sui-generis."
+       }
+      ],
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

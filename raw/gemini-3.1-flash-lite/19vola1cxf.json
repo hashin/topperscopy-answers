@@ -1,0 +1,781 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "19vola1cxf",
+ "pages": {
+  "3": {
+   "ms": 4973,
+   "inTok": 1746,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "__Arjuna__, one of the greatest warriors in __Mahabharata__ was in state of intense emotional turmoil before starting of war. He was confused whether to fight the war or not as he had to face his brothers Kauravas, grandfather Bhishma, guru"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       403,
+       75,
+       483,
+       755
+      ],
+      "kind": "diagram",
+      "caption": "The essay topic written in a box",
+      "labels": [
+       "He who has a 'why' to live for, can bear almost any 'how'"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/10cf29fa68de934523c9.png",
+       "w": 559,
+       "h": 114,
+       "bytes": 4116
+      }
+     }
+    ]
+   }
+  },
+  "4": {
+   "ms": 6974,
+   "inTok": 1713,
+   "outTok": 214,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Dronacharya and other family members in the war."
+       },
+       {
+        "k": "para",
+        "text": "His charioteer driver Lord Krishna guided Arjuna and gave the philosophy of __Nishkam Karma__ as well as purpose of life that is to uphold __'Dharma'__. Once Arjuna knew purpose of battle, he won over his mind and facing wre vaton adversities like wrath of warriors like Bhishma, death of his son Abhimanyu, killing his grandfather etc."
+       },
+       {
+        "k": "para",
+        "text": "Above incident show the message of the statement 'He who has why to live for can face almost any how' which means"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 10242,
+   "inTok": 1705,
+   "outTok": 197,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Knowing the purpose of one's life and giving one's best to achieve the purpose facing even when hardships and obstructions. In this essay we will interpret the statements and analyse it holistically."
+       },
+       {
+        "k": "para",
+        "text": "Knowing the purpose of life or why to live for is question that act as premise for the religions and various philosophies. In Western philosophy Socrates inquired what is good life and considered 'unexamined life is not worth living'."
+       },
+       {
+        "k": "para",
+        "text": "Similarly in Indian philosophy Vedanta Sutra is inspired by"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 14417,
+   "inTok": 1693,
+   "outTok": 196,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "line 'Athato Brahma Jigyasa' which means curiosity to know supreme. Buddhism and Jainism also the purpose of life is discussed and they consider salvation is ultimate purpose of human life. Besides it, love, compassion, faith, fighting for justice, sacrifice are also values to achieve goal propounded by nearly all religions."
+       },
+       {
+        "k": "para",
+        "text": "When one knows the 'why' he can face any circumstances. As knowing worth and target of one's life inspires one to continiously endeavour for it. for examples, Raja Rammohan Roy once making"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 13922,
+   "inTok": 1713,
+   "outTok": 200,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "upliftment of women and eradicating Sati as goal of life was able to face the wrath of orthodox sections."
+       },
+       {
+        "k": "para",
+        "text": "knowing the purpose of one's existence prevent one to focus on distractions as it is rightly said\n\"when you turn your face to the sunshine, you will not see shadow\"."
+       },
+       {
+        "k": "para",
+        "text": "for instance, Rani Lakshmibai was not perturbed by preconceived notions in the society that women can't lead in war. Her valour even affected Britishers' spirit."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 16559,
+   "inTok": 1669,
+   "outTok": 195,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In similar manner, __Mahatma Gandhi__ while leading Indian freedom struggle was with goal of Indian Independence or __Swaraj__, faced went jail many times, performed hunger strike, denounced leisures, faced anger of orthodoxy and Britishers."
+       },
+       {
+        "k": "para",
+        "text": "Furthermore, renowned Mathematician of India __Ramanujan__ was a Mathematics enthusiast since childhood. His love for mathematics made him to devote his life for discipline. He went to London for where he faced hardships like diseases, lack of vegetarian food. but his work in mathematics never stopped."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 16502,
+   "inTok": 1720,
+   "outTok": 204,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Same spirit is also reflected in India's space program __ISRO__ which made target of making India a space power. wo ISRO scientists performed da these role with discipline, ingenuity, resilience. ISRO faced challenges like ban in 1992, failure of SLV, IRNSS, Chandrayan 2 but now it is achieving milestones in space, recent being landing on moon by Chandrayaan 3."
+       },
+       {
+        "k": "para",
+        "text": "Similarly in sports field knowing why that is playing for India was instrumental for cricketer Sachin Tendulkar to lead achieve the succe milestones. Circum"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 16526,
+   "inTok": 1688,
+   "outTok": 187,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "stances like short height, various injuries, doubt on his capabilities never frambled him from his goal of"
+       },
+       {
+        "k": "para",
+        "text": "Sometimes merely knowing the why to live for do not suffice it also needs an external push in form of teacher. For example, Hanuman knew why to live for that is to fight for Dharma and serving Lord Ram but he needed Jambwant to know his worth."
+       },
+       {
+        "k": "para",
+        "text": "Similarly, Indian economists know the target that is to increase"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 16906,
+   "inTok": 1705,
+   "outTok": 191,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "growth of Indian economy but despite knowing they can't achieve it. It only faced choppy waters when it was pushed by LPG reforms in 1993."
+       },
+       {
+        "k": "para",
+        "text": "Knowing 'why' should also be authorised and pure should be voice of internal process not decided by external environment. for example, pushing lakhs of children to go for engineering and medical ignoring there interests have resulted in large number of suicides in youth."
+       },
+       {
+        "k": "para",
+        "text": "Artificial goals will not help one"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 16800,
+   "inTok": 1713,
+   "outTok": 206,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "to face difficult situations due to lack of courage of conviction. Now the question is how to search the purpose of life."
+       },
+       {
+        "k": "para",
+        "text": "Knowing and deciding one's goal should be based on __analyzing one's aptitude__. Aptitude is innate potential which is inborn. Emotional intelligence which is to analyze one's emotions can help in it. For example, Lata Mangeshkar decided to make career in singing after analyzing her potential."
+       },
+       {
+        "k": "para",
+        "text": "One can take help Now once knowing the objectives of one's life there should"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 17227,
+   "inTok": 1705,
+   "outTok": 215,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "be belief in one's capabilities having courage of conviction. One should face adversities with bravery and confidence. As Swami Vivekananda said"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Self belief and courage to are two important traits required to achieve goal__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "It is also said in Indian philosophy that '__Veer Bhogya Vasundhara__' ('Braves cherish the luxuries on this earth')"
+       },
+       {
+        "k": "para",
+        "text": "Therefore learning from same character with which we introduced the essay, __Arjuna__ while shooting a bird's eye when asked"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 16357,
+   "inTok": 1688,
+   "outTok": 118,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "by Dronacharya that what is he seeing to which he replied that only bird's eye and nothing else. Hence one should clearly focus on goal and which is first step to face challenges to achieve it."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 17396,
+   "inTok": 1735,
+   "outTok": 129,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Culture can unite what history and geography has divided."
+       },
+       {
+        "k": "para",
+        "text": "After second world war, Germany became new playground of rivalry between two superpowers USSR and USA supported by west. This rivalry resulted into separation of Germany into East and"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 16099,
+   "inTok": 1689,
+   "outTok": 209,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "West Germany. Not only on map but on ground also Berlin wall was established by USSR called 'Iron curtain'."
+       },
+       {
+        "k": "para",
+        "text": "This disrupted contact between citizens sharing same language, festivals, customs and traditions. They revolted again the USSR's by act. Illegally crossing of the wall became irritant for the offocers. Finally __fall of Berlin wall__ took place in 1990 uniting Germany."
+       },
+       {
+        "k": "para",
+        "text": "Above incident reflects the power of culture as a tool of unity which can transcend time and space. In this essay"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 16271,
+   "inTok": 1732,
+   "outTok": 196,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "we will see that how __culture can unite what history and geography has divided__ by analysing various aspects of the statement."
+       },
+       {
+        "k": "para",
+        "text": "Culture is set of common beliefs, ideas, principles developed over a period of time in particular area. Manifestation of culture is language, food, festivals, customs, traditions etc. Culture is symbol of identity for a human being."
+       },
+       {
+        "k": "para",
+        "text": "furthermore, culture is tool for building social capital. Recognition of society can be is inherited in its culture."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 17361,
+   "inTok": 1706,
+   "outTok": 198,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "for example, Indian society is considered to have culture of collectivism, pluralism, tolerance, joint family etc."
+       },
+       {
+        "k": "para",
+        "text": "As culture is intangible asset it can't be restricted by geography though geography is instrumental in shaping of a culture. for example, food habits of Arab countries like dry fruits, non vegetarian is due to ag geographical prospects. Japan as an island is famous for seafood."
+       },
+       {
+        "k": "para",
+        "text": "But, culture has transcended the geography geographical barriers over the ages. for instance, presence"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 16008,
+   "inTok": 1706,
+   "outTok": 211,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of Himalayas have not prevented the spreading of __Buddhist__ culture. Even __Buddhism__ has reached to South east Asia and upto Japan."
+       },
+       {
+        "k": "para",
+        "text": "Similarly, beliefs of Hinduism can be commonly found in traditions and customs of South East Asian countries like Ramleela in Indonesia, Phnom phe temple in Cambodia, presence of Hindu Goddes on there currencies etc."
+       },
+       {
+        "k": "para",
+        "text": "further, when interface of culture and geography is discussed, role of __diaspora__ can't be ignored. Diaspora in foreign countries are still pratising different professions and living in"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 16638,
+   "inTok": 1689,
+   "outTok": 183,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "different areas unite due to common culture. for example, Diwali and Holi meetings of Indian diaspora in USA, celebration of Yoga day in European countries. Navroj new year celebrated by Parsi community etc."
+       },
+       {
+        "k": "para",
+        "text": "Similarly historical circumstances act as dividing force between the communities, societies and nations. for example, __partition of India__ in 1947, __disintegration of USSR__ in 1991, conflict between Jews and Muslims in middle east etc."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 17345,
+   "inTok": 1689,
+   "outTok": 194,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Here also culture can act as __uniting force__. for example, Urdu language, food like Biriyani, Cricket, Bollywood act as __common ground__ ofor India and Pakistan which are inte rivals ove in every field. Opening of __Kartarpur corridor__ and visit of Pakistani Muslims to __Azmer sharif__ reflects role of religion in uniting two nations."
+       },
+       {
+        "k": "para",
+        "text": "In similar manner __African countries__ which are divided into nation states due to colonial history which is imported concept for them also share same culture. Tribes in"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 16822,
+   "inTok": 1689,
+   "outTok": 201,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Africa like Kala Bushmen, Badagas, Hottentots despite living in different countries have common practices."
+       },
+       {
+        "k": "para",
+        "text": "In era of globalization when the world has become global village as called by Mcluhan and borderless by Giddens, culture's permeation has been more fast and flexible. for"
+       },
+       {
+        "k": "para",
+        "text": "for example, Western culture like Jeans, Pop Music, Hollywood acting as uniting force among youth. Social media has acted as convenient tool of percolating different cultures. there is trend of"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 16384,
+   "inTok": 1689,
+   "outTok": 198,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "learning different languages and taying cuisines of different countries. for example, chinese cuisine popularity in India, Indian food in Europe etc."
+       },
+       {
+        "k": "para",
+        "text": "Therefore the people find themselves more familiar and convenient in communicating to each other due to it. But on other hand as everything coin has its two sides, culture can also act as premise for disputes."
+       },
+       {
+        "k": "para",
+        "text": "In fact, Samuel P Huntington said in that his theory of 'clash of civilisation' said that future wars will be wars of identity. Increased"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 18365,
+   "inTok": 1694,
+   "outTok": 197,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "globalization has consolidated identities and hence people can be mobilised for political and ideological purposes. for examples ISIS radicalism, Islamophobia, ethnic and racial attacks on Indians in Australia etc."
+       },
+       {
+        "k": "para",
+        "text": "Similarly, culture is now being perceived by nations as tool in foreign policy called soft power for hegemony. for example, US using western culture for hegemony, Chinese through confucius Institutes."
+       },
+       {
+        "k": "para",
+        "text": "In domestic politics too the manifestation of culture like language, dress, food, festivals are used for mobilization"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 16814,
+   "inTok": 1689,
+   "outTok": 223,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "for example, Hindi language issue in India, Urdu language domination caused disintegration of Pakistan etc."
+       },
+       {
+        "k": "para",
+        "text": "Solution to the above problem is tolerance among people and respecting diversity of cultural values. Ideas like __multiculturalism__, __value pluralism__ and __cultural relativism__ by __frenzy Boas__ can act as medicine to the __narrow thinking__. frenzy Boas said - __No culture is superior to another culture every culture's uniqueness should be respected.__"
+       },
+       {
+        "k": "para",
+        "text": "As __Mark Twain__ considered __India__ as __mother of culture, grandmother of legend__ one needs to turn to Indian texts"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 16798,
+   "inTok": 1714,
+   "outTok": 115,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "to maintain culture as unifying force. Ponnundruganar, Tamil author said 3000 years ago - \nWe belong to earth and whole earth belongs to us."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

@@ -563,16 +563,2166 @@
    "runs": 2
   },
   "15": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 2339,
+   "inTok": 1760,
+   "outTok": 330,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Civil servants have the responsibility to serve people. This also includes __persuading them to a better decision and attitude change__ in the society."
+       },
+       {
+        "k": "para",
+        "text": "Civil servants must have the aptitude of good communication skill and art of persuasion. This empowers them to __deliver their duties in effective manner__."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       705,
+       85,
+       960,
+       765
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the role of persuasion by civil servants in society",
+      "labels": [
+       "Persuasion",
+       "Civil Servant",
+       "Society",
+       "Attitude change",
+       "Prejudices removed",
+       "agent of social change",
+       "girl education",
+       "ODF status to villages"
+      ],
+      "mermaid": "graph TD; A[Civil Servant] -->|Persuasion| B(Society); B --> C[Attitude change]; B --> D[Prejudices removed]; A -.-> E[agent of social change]; E --> F[girl education]; E --> G[ODF status to villages];",
+      "file": {
+       "key": "f/f6520c0754cb3d07b75a.png",
+       "w": 637,
+       "h": 346,
+       "bytes": 12660
+      }
+     }
+    ]
+   }
   },
   "16": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 6116,
+   "inTok": 1727,
+   "outTok": 264,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "This can be seen in following illustration"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Setting Example - __eg DM of Gopalganj ate the food cooked by Dalit Bhojanmata of Mid Day Meal Scheme to remove the apprehension of pollution among villagers__",
+         "Attitude towards Government institutions - __eg IAS of Jharkhand Kiran Kumar delivered baby in a government hospital__.",
+         "Behavioural change - __eg Vadodara IAS started Varsha Kal Nidhi for rainwater harvesting in water-scarce district__.",
+         "Empowering local institutions - __eg by sending one's child to government school, persuading others to do the same__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The art of persuasion shows the proactiveness of civil servant in line with __Kartavya - Kaal of Amrit Kaal__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "17": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 10406,
+   "inTok": 1727,
+   "outTok": 196,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Conscientiousness",
+          "Conscience"
+         ],
+         [
+          "1) It shows the discriminative knowledge of individual to decide between right or wrong.",
+          "1) It is the inner voice that compass demanding an action in certain situation."
+         ],
+         [
+          "2. It is used in all times in face of situation.",
+          "2. It need arises in times of conflict of values"
+         ],
+         [
+          "3. eg: Use of __Kent's Categorical Imperative__, Buddha's Madhyam Marga",
+          "3. eg: use of Gandhi's Talisman"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 14913,
+   "inTok": 1727,
+   "outTok": 227,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "ii) __Gratitude__",
+          "__Gratification__"
+         ],
+         [
+          "1. It is the __sense of thankfulness__ to someone",
+          "It is the __sense of fulfillment in the present resources__"
+         ],
+         [
+          "2. It is __expressed to someone or to God__.",
+          "It is an __emotion felt by an individual__."
+         ],
+         [
+          "3. It shows one's __acknowledgement__ to other's help, action.",
+          "It is the __acknowledgement of one's satisfaction__."
+         ],
+         [
+          "4. eg. __sense of gratitude__ to teacher who __inspired__ one in his life.",
+          "eg. __gratification__ with the __financial resources__ one has."
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 18388,
+   "inTok": 1766,
+   "outTok": 370,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "corruption is the misuse of power for one's own benefit. From grand ones to petty ones, corruption touches each person's lives."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       400,
+       65,
+       575,
+       625
+      ],
+      "kind": "diagram",
+      "caption": "Multifaceted implications of corruption",
+      "labels": [
+       "Multifaceted implications of corruption",
+       "economic damage",
+       "trust deficit between public and government",
+       "burden on poor",
+       "moral corruption of society"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/337af6ec840a8a0b5f5e.png",
+       "w": 527,
+       "h": 243,
+       "bytes": 11433
+      }
+     },
+     {
+      "box": [
+       605,
+       100,
+       855,
+       815
+      ],
+      "kind": "diagram",
+      "caption": "Two views on corruption",
+      "labels": [
+       "2 views on corruption",
+       "Undeniable vice",
+       "zero tolerance policy towards corruption",
+       "unavoidable necessity",
+       "it oils the administration, thus a necessity"
+      ],
+      "mermaid": "graph TD\n    A[2 views on corruption] --> B[Undeniable vice]\n    A --> C[unavoidable necessity]\n    B --> D[zero tolerance policy towards corruption]\n    C --> E[it oils the administration, thus a necessity]",
+      "file": {
+       "key": "f/29951fbf0178e0703634.png",
+       "w": 668,
+       "h": 340,
+       "bytes": 12847
+      }
+     }
+    ]
+   }
+  },
+  "20": {
+   "ms": 17445,
+   "inTok": 1724,
+   "outTok": 513,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In my opinion, corruption seems to oil the gears of development because:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Competitive corruption__ - [?a] bidder feels compelled to pay bribe for tender",
+         "__Bureaucratic complexities__ - it fastens the procedure",
+         "Corruption seen as '__convenience fees__'"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, corruption not only corrodes the gears of development because:-"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "There is trust deficit between people and government."
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Corruption is the result of moral __mulleness__ of society. Thus, society must __proactively fight corruption__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       415,
+       165,
+       635,
+       775
+      ],
+      "kind": "flowchart",
+      "caption": "Negative impacts of corruption",
+      "labels": [
+       "It leads to black money",
+       "It breeds bureaucratic lethargy",
+       "It puts burden on poor"
+      ],
+      "mermaid": "graph TD\nA[Corruption] --> B[It leads to black money]\nA --> C[It breeds bureaucratic lethargy]\nA --> D[It puts burden on poor]",
+      "file": {
+       "key": "f/24c47f79cb7683dd6cd6.png",
+       "w": 573,
+       "h": 301,
+       "bytes": 13739
+      }
+     },
+     {
+      "box": [
+       715,
+       150,
+       835,
+       935
+      ],
+      "kind": "flowchart",
+      "caption": "Measures to check corruption",
+      "labels": [
+       "e-governance",
+       "zero-tolerance policy to corruption",
+       "social audit",
+       "performance-based appraisal"
+      ],
+      "mermaid": "graph TD\nA[Measures to check corruption] --> B[e-governance]\nA --> C[zero-tolerance policy to corruption]\nA --> D[social audit]\nA --> E[performance-based appraisal]",
+      "file": {
+       "key": "f/5697115da380598c6f0e.png",
+       "w": 732,
+       "h": 172,
+       "bytes": 8696
+      }
+     }
+    ]
+   }
+  },
+  "21": {
+   "ms": 17036,
+   "inTok": 1752,
+   "outTok": 248,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Hacking is the practice of breaking into other's system to gain information without the owner's consent. It is of two types - ethical and melicious"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       475,
+       54,
+       958,
+       845
+      ],
+      "kind": "table",
+      "caption": "Comparison between ethical and malicious hacking",
+      "labels": [
+       "Ethical Hacking",
+       "Melicious Hacking",
+       "Intention",
+       "For good intention such as helping cyber security cell ensuring national security",
+       "To have access to critical information for ransomeware, blackmailing, etc",
+       "Consequence",
+       "welfare and security of larger section of society",
+       "Individual interest thus punishable."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/b1da37743d0d138e525b.png",
+       "w": 737,
+       "h": 639,
+       "bytes": 31738
+      }
+     }
+    ]
+   }
+  },
+  "22": {
+   "ms": 16205,
+   "inTok": 1722,
+   "outTok": 245,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Principles that differentiate ethical hacking and malicious hacking__:"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Ethical Hacking",
+          "Malicious Hacking"
+         ],
+         [
+          "1. It works on __moral principles__ and within institutional framework",
+          "It is driven by individual __malicious intent__"
+         ],
+         [
+          "2. It is in consonance with Kant's categorical imperative",
+          "It believes in individual interest over __societal interest__"
+         ],
+         [
+          "3. Means is justified by institutional backing of govern-ment agencies",
+          "__Unjust means__ for __unjust ends__."
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, it is imperative on __government__ to distinguish these two practices and promote __ethical hacking__ for __robust cyber security__ and predictive policing."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 14947,
+   "inTok": 1749,
+   "outTok": 231,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1a",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"Be the change you want to see in the world\" ~ Gandhi."
+       },
+       {
+        "k": "para",
+        "text": "It is in man's nature to undergo __change__, and when collectively the change happens in positive direction, world automatically __changes for better__."
+       },
+       {
+        "k": "para",
+        "text": "Gandhi himself was the epitome of this __example__. He worked against the __currents of imperialism, colonialism__, __racial superiority__ solely with the power of his ideas of __Truth__ and __non-violence__."
+       },
+       {
+        "k": "para",
+        "text": "As is said, \"A weak men is hard on others, a strong men is hard on himself\"."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 17603,
+   "inTok": 1737,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Similarly, a __men of high stature__ change himself and leads the world by example, rather than forcing change on others."
+       },
+       {
+        "k": "para",
+        "text": "This can be seen in case of ISRO, recent achievement of Chandrayaan 3. With its __humble beginnings since 1969__, instead of complaining of the __resource crunch__, it __underwent changes under forces of perseverance and determination__ and achieved the __latest feat__."
+       },
+       {
+        "k": "para",
+        "text": "Similarly, when one himself __stops the practice of caste-discrimination, dowry__, etc., the such efforts at __collective level__ will lead to __eradication of evil social evils__."
+       },
+       {
+        "k": "para",
+        "text": "Thus, to be change the world, we must change ourselves first."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 16268,
+   "inTok": 1737,
+   "outTok": 241,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __above quote points out to the ignorance of people towards the consequences of their actions__, people seem to have figured out the why's and how's of their action, but __don't know the consequences of such actions__."
+       },
+       {
+        "k": "para",
+        "text": "This can be seen when one decides career based on family's pressure, peer pressure, without __paying heed to one's aptitude and interest__."
+       },
+       {
+        "k": "para",
+        "text": "This has __life time impact on individual's mental health__ and his __efficiency__."
+       },
+       {
+        "k": "para",
+        "text": "Similarly, when one __practices dowry system__ then the family too has to __give heavy amount__ when their"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 18688,
+   "inTok": 1737,
+   "outTok": 637,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "own daughter gets married."
+       },
+       {
+        "k": "para",
+        "text": "As is said, \"__What goes around, comes around__\"."
+       },
+       {
+        "k": "para",
+        "text": "So, one must be __mindful of the consequences__ of one's actions."
+       },
+       {
+        "k": "para",
+        "text": "This can be seen in case of :-"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Thus, apart from figuring what to do and how to do, one must also __analyze the consequences__ of what they do."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       285,
+       195,
+       535,
+       908
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the impact of being mindful or not mindful of consequences in society",
+      "labels": [
+       "society",
+       "mindful of consequences",
+       "inclusive",
+       "pluralistic",
+       "harmony",
+       "not mindful of consequence",
+       "closed society",
+       "parochial thinking",
+       "disturbed peace",
+       "eg mob lynching"
+      ],
+      "mermaid": "graph TD; A[society] --> B[mindful of consequences]; A --> C[not mindful of consequence]; B --> D[inclusive]; B --> E[pluralistic]; D & E --> F[harmony]; C --> G[closed society]; G --> H[parochial thinking]; G --> I[disturbed peace]; I --> J[eg mob lynching];",
+      "file": {
+       "key": "f/9ef0424ebc357e711332.png",
+       "w": 667,
+       "h": 340,
+       "bytes": 19184
+      }
+     },
+     {
+      "box": [
+       545,
+       155,
+       795,
+       765
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing the impact of being mindful or not mindful of consequences in a nation",
+      "labels": [
+       "Nation",
+       "mindful of the consequence",
+       "help to others",
+       "eg Vaccine maitri",
+       "Operation Dost",
+       "not mindful of consequences",
+       "selfish interest",
+       "eg China's low status",
+       "cheque book diplomacy",
+       "Global south's concern"
+      ],
+      "mermaid": "graph TD; A[Nation] --> B[mindful of the consequence]; A --> C[not mindful of consequences]; B --> D[help to others]; D --> E[eg Vaccine maitri]; D --> F[Operation Dost]; C --> G[selfish interest]; G --> H[eg China's low status]; G --> I[cheque book diplomacy]; I --> J[Global south's concern];",
+      "file": {
+       "key": "f/4a761b501d0511bc2bef.png",
+       "w": 573,
+       "h": 340,
+       "bytes": 16181
+      }
+     }
+    ]
+   }
+  },
+  "27": {
+   "ms": 20334,
+   "inTok": 1737,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "c",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"To find yourself, you must lose yourself to the service of others\" - Gandhi"
+       },
+       {
+        "k": "para",
+        "text": "The above quote by Tagore points to __the contentment one gets in the service of others__."
+       },
+       {
+        "k": "para",
+        "text": "It is advocated that __Humanity is the biggest religion__ unifying all of us. __The suffering of even one person ought to bother the rest__."
+       },
+       {
+        "k": "para",
+        "text": "It was in this line that Gandhi gave his __Talisman__, i.e., to remember the most poor and weak men to decide whether your action is justified or not."
+       },
+       {
+        "k": "para",
+        "text": "The __joy of life is found in the service of others__ because:-"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 15896,
+   "inTok": 1737,
+   "outTok": 261,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "1. __Inner conscience__ - It guides us to act for welfare of all.",
+         "2. __Example of leaders__ - Eg Gandhi, Nelson Mandela, Martin Luther King, all acted for the upliftment of downtrodden and discriminated groups.",
+         "3. __Complete Happiness__ - It is achieved only when it is ensured to everyone. Eg guilt-consciousness of a resident of modern-gated community which lies in proximity of slum areas.",
+         "4. __Meaning to life__ - Service to others gives meaning to life. Eg Super 30's Ananda teaching poor students for free."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "As said by RK Paramhansa - __'service to humanity is service to God'__, so weel should serve the society as per one's capability."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 18841,
+   "inTok": 1737,
+   "outTok": 266,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Women have been the worst victims of conflicts as same has happened in Ranipur incident as well."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       678,
+       193,
+       861,
+       853
+      ],
+      "kind": "flowchart",
+      "caption": "Stakeholders involved in the conflict",
+      "labels": [
+       "Women (victims)",
+       "Police, Army",
+       "Tribal & Non-tribal perpetrators",
+       "Society",
+       "Stakeholders",
+       "Political leadership",
+       "Bureaucrats"
+      ],
+      "mermaid": "graph TD\nStakeholders --> Women(victims)\nStakeholders --> Police_Army[Police, Army]\nStakeholders --> Perpetrators[Tribal & Non-tribal perpetrators]\nStakeholders --> Society\nStakeholders --> Political_leadership[Political leadership]\nStakeholders --> Bureaucrats",
+      "file": {
+       "key": "f/e3758235b5deda0b89da.png",
+       "w": 618,
+       "h": 254,
+       "bytes": 8309
+      }
+     }
+    ]
+   }
+  },
+  "30": {
+   "ms": 15120,
+   "inTok": 1737,
+   "outTok": 232,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans a) /- Being a DM of the district __Khairei__, following recommendations would be given to ensure __safe environment for women__, so that no such incident take place in future."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Strict action on the __perpetrators__ after due __investigation__ \n\\u21b3 ensuring justice to victim and fairness to accused.",
+         "Appeal to both the __tribal and non-tribal sections__ to refrain from such __gender-based crime__.",
+         "Issuing __helpline numbers__, for women in danger, publishing it on __sig boards at public places__.",
+         "Installing __security cameras__ at place"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 13031,
+   "inTok": 1737,
+   "outTok": 218,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "to ensure women safety."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "5. __Help from local leaders__ to appeal for peace.",
+         "↳ Using __social influence of popular images like celebrities__ of that place.",
+         "6. Role of NGOs be considered to help spread __sensitivity among people__.",
+         "7. Encourage other women to come out to __complaint against any abuse__.",
+         "8. Setting a __separate committee__ to investigate __gender-based violence__.",
+         "9. __Patrolling forces__ for women-centric safety.",
+         "10. Action on __police forces found passive__ in the video."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 16244,
+   "inTok": 1737,
+   "outTok": 245,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "As __highlighted by feminist__ __Simon de Beauvoire__ in her __book__ __'The Second Sex'__, women have __historically seen subjugated__ in the __power structure__ of society."
+       },
+       {
+        "k": "para",
+        "text": "Especially during conflict, there is __victimization of women__ because:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Idea of property__ - women are seen as __property of men__.",
+         "__Idea of purity__ - women 's body is __seen as temple__, which __enemy__ __community intends to target__.",
+         "__Weaker section__ - __Patriarchy has led__ to the __marginalisation of women__ __leading to easy exploitation__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 15156,
+   "inTok": 1737,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4. __Reluctance to fight__ - harder for women to file complaint, thus, leading to more exploitation.",
+         "These factors can be addressed through",
+         "1. __Political empowerment__ - eg 33% reservation in PRIs",
+         "2. __Education__ - to aware them and struggle them to fight patriarchy.",
+         "3. __Financial empowerment__ - eg Property rights to women",
+         "4. __Gender sensitisation__ - at grass root level, eg. linking gender-sensitivity in __GoAL__ initiative"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "on line with __SDG 5__, gender equality is a necessary element of a peaceful society, in all scenarios including in conflicts to uphold women's fundamental rights A-14."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 16474,
+   "inTok": 1778,
+   "outTok": 107,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "c",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above case study highlights the undue parents' expectations which put burden on child's life and forced him to take such extreme step of suicide."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 17546,
+   "inTok": 1705,
+   "outTok": 288,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "It is a __common scene__ found in case of students committing __suicide__ cases of __career pressure__, and highly tight __routine of grind__ in coaching hubs like Kota."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": true,
+      "qno": "a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Parents are the __potter__ and child is like a clay. They have the __responsibility of moulding__ their child's life."
+       },
+       {
+        "k": "para",
+        "text": "Manoj's parents __lacked following qualities__:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Lack of empathy__ for their child who struggled with science stream",
+         "__Lack of understanding__ of child's dreams and aptitude. is Manoj's __inclination__ towards arts and music"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 19902,
+   "inTok": 1705,
+   "outTok": 265,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3. __Putting excess burden on child__\nnot giving him __freedom of choice__",
+         "4. __Imposing own's choice__ in the\nname of __societal pressure__\nin reference of cousin getting well\npaid job",
+         "5. __Lack of sensitivity__ to understand\nthe hardship one's own child\nis going through",
+         "6. __Lack of emotional intelligence__, for they\ncould not handle their emotion\non knowing Manoj's result."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": true,
+      "qno": "b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Following qualities can prevent\na person from taking extreme\nsteps like suicide :-"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 17396,
+   "inTok": 1705,
+   "outTok": 221,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "1. __Emotional Intelligence__ - to handle one's emotions in times of distress.",
+         "2. __Positive Attitude__ - to face the challenges and find opportunity in them.\n\"When winds of change blows some build walls some build windmills\".",
+         "3. __Adversity Quotient__ - to face adversity with courage.",
+         "4. __Strong determination__ - to find inovation in times of crisis.",
+         "5. __Adaptability__ - to changing times and needs."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Alongside these__, __society and family__ too needs to provide emotional support to the individual."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 17309,
+   "inTok": 1705,
+   "outTok": 379,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans c) The above case study highlights the ethical issues in education system :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Too much emphasis on __rote learning__ focus on __marks__",
+         "2. Focus on __competitive exams__ with lakhs of students appearing and only few getting selected.",
+         "3. __Job prospect__ in __science streams__ only",
+         "4. Lack of attention on __student-centric__ ability."
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Education is the __character-making process__ of individual. Its __undue burden__ must not force a student to take extreme steps ie. suicide."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       595,
+       235,
+       755,
+       775
+      ],
+      "kind": "flowchart",
+      "caption": "Ways to address issues in education",
+      "labels": [
+       "Vocational education",
+       "cross-discipline study",
+       "credit based system",
+       "counselling of both students and parents"
+      ],
+      "mermaid": "graph TD\n  A[These can be addressed by] --> B[Vocational education]\n  A --> C[cross-discipline study]\n  A --> D[credit based system]\n  A --> E[counselling of both students and parents]",
+      "file": {
+       "key": "f/44e6e6762c3c50b68774.png",
+       "w": 509,
+       "h": 224,
+       "bytes": 8708
+      }
+     }
+    ]
+   }
+  },
+  "39": {
+   "ms": 15834,
+   "inTok": 1740,
+   "outTok": 257,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above case study highlights the __bureaucratic political negligence__ leading to fatal rail accident and costing lives of many."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       635,
+       115,
+       815,
+       885
+      ],
+      "kind": "flowchart",
+      "caption": "Stakeholders involved in the case study",
+      "labels": [
+       "General Manager",
+       "Political leaders",
+       "Stakeholders",
+       "Administrative Staff",
+       "Innocent people (victims)",
+       "Railway Staffs"
+      ],
+      "mermaid": "graph TD; A[Stakeholders] --> B[General Manager]; A --> C[Political leaders]; A --> D[Administrative Staff]; A --> E[Innocent people (victims)]; A --> F[Railway Staffs];",
+      "file": {
+       "key": "f/ad32a313349e66653b17.png",
+       "w": 718,
+       "h": 249,
+       "bytes": 10546
+      }
+     }
+    ]
+   }
+  },
+  "40": {
+   "ms": 13850,
+   "inTok": 1738,
+   "outTok": 217,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans a) - __Ethical concerns__ here are :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Political apathy__ by political leaders",
+         "__Bureaucratic apathy__ as seniors did not address the demand of staff shortage on time",
+         "Loss of innocent lives because of negligence of bureaucrats",
+         "__Pressure on Rajendra__ to remove the clause 're shortage of staff'.",
+         "__Undue work pressure on Railway staff__ who are given critical responsibility, without due breaks, because of being __short staffed__.",
+         "__Moral corruption of seniors__ to not acknowledge their fault and blame Rajendra."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 16460,
+   "inTok": 1738,
+   "outTok": 474,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "b) __Rajendra has following Option:__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Accept the unions demands and remove the clause of __'shortage of adequate staff'__",
+         {
+          "k": "table",
+          "rows": [
+           [
+            "Merits",
+            "Demerits"
+           ],
+           [
+            "His career will be saved",
+            "Injustice to lost lives"
+           ],
+           [
+            "Railways' image will be intact",
+            "__Against conscience__"
+           ],
+           [
+            "",
+            "__Against code of ethics__"
+           ]
+          ]
+         },
+         "2. Not accepting unions' demand and submitting true report",
+         {
+          "k": "table",
+          "rows": [
+           [
+            "Merits",
+            "Demerits"
+           ],
+           [
+            "In accordance with __integrity__, honesty.",
+            "career progression would be stalled"
+           ],
+           [
+            "Would lead to address the real issue",
+            "People's ignominy against Railways"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       333,
+       165,
+       575,
+       875
+      ],
+      "kind": "table",
+      "caption": "Merits and demerits of accepting union demands",
+      "labels": [
+       "Merits",
+       "Demerits",
+       "His career will be saved",
+       "Injustice to lost lives",
+       "Railways' image will be intact",
+       "Against conscience",
+       "Against code of ethics"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f22ba52d158c1bb628fb.png",
+       "w": 664,
+       "h": 329,
+       "bytes": 14154
+      }
+     },
+     {
+      "box": [
+       615,
+       165,
+       925,
+       905
+      ],
+      "kind": "table",
+      "caption": "Merits and demerits of submitting true report",
+      "labels": [
+       "Merits",
+       "Demerits",
+       "In accordance with integrity, honesty.",
+       "career progression would be stalled",
+       "Would lead to address the real issue",
+       "People's ignominy against Railways"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/a6a519dc800b922ef598.png",
+       "w": 691,
+       "h": 417,
+       "bytes": 16768
+      }
+     }
+    ]
+   }
+  },
+  "42": {
+   "ms": 16845,
+   "inTok": 1738,
+   "outTok": 303,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "3. Appraising the information to whistle blower"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "→ Real picture of cause of accident would be exposed",
+          "→ Over-sensationalisation of issue"
+         ],
+         [
+          "→ The career would also be saved",
+          "→ Media trials"
+         ],
+         [
+          null,
+          "→ Image of railways harmed"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": "c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Given the above options Rajendra should opt for second option i.e, He should submit the report without morphing it"
+       },
+       {
+        "k": "para",
+        "text": "The reasons for following it are :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It is in consonance with __code of ethics and code of conduct__",
+         "It would ensure due"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 17248,
+   "inTok": 1738,
+   "outTok": 224,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "justice to the victims of their accident."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "it would __prevent future such accidents__.",
+         "it would lead to __investigation on careless officers, setting right precedent__.",
+         "it is conscience and moral values of integrity, empathy, objectivity."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "There must be __procedures to address the issues of staff-shortage and other petty minor issues, to ensure safety__ of public."
+       },
+       {
+        "k": "para",
+        "text": "Accidents like the one at __Balasore, Odisha__ should be the __learning experience for all__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 16716,
+   "inTok": 1738,
+   "outTok": 115,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "a",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __above case study__ highlights the __dichotomy__ between __development__ and __environment__ __sustainability__, especially given the __strategic importance__ of the given area."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 16080,
+   "inTok": 1738,
+   "outTok": 198,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "By a)) Key ethical concerns here involved are :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Environmental destruction - loss of biodiversity of island.",
+         "Loss of livelihood and threat of extinction of PVTGs.",
+         "Conflict between government's visions of climate goals and strategic needs.",
+         "Government's need to secure prominence in the area.",
+         "Economy and tourism would flourish in the area, but at the cost of displacement of tribals.",
+         "It is importance to check piracy in the region to ensure supply chain resilience."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 16523,
+   "inTok": 1738,
+   "outTok": 305,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "7. __India's commitment at international__ fora to prioritize climate goals; e.g. __Glasgow summit__ COP-26, ICRI etc",
+         "8. __DPSP of A-48A__ mandates government to focus on environment but __Article 38__ asks for economic development."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": true,
+      "qno": "b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans b) The __twin objectives__ between __development__ and __conservation__ often coincide."
+       },
+       {
+        "k": "para",
+        "text": "It can be argued that __development__ should be given priority over __conservation__ because:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. Development creates __economic growth__",
+         "2. __Tourism prospects__ increases, leading to increase in __forex reserve__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 29300,
+   "inTok": 1738,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "3. __Standard of living__ can be improved",
+         "4. State's __welfarist capacity__ increased in accordace with A-38",
+         "5. __Rehabilitation__ of displaced people can be ensured through economic resources generated.",
+         "6. __Stretgic interests__ are also served."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However according to me, it is __conservation__ which should take priority because :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __Climate change__ is the fact and a __concerted effort__ is needed to __mitigate it__.",
+         "2. __Conservation__ of flora, fauna, coral reefs should be seen as __necessity__ for human __survival__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 17148,
+   "inTok": 1738,
+   "outTok": 238,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "increased frequency of cyclones in Bay of Bengal and Arabian Sea because of climate change.",
+         "Rights of locals is recognized under __FRA and PESA acts__.",
+         "__Supreme court judgements__ and __Committee__ like __Gadgil committee on Western ghats__ have emphasized on __conservation__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, there is a need to __balance conservation__ as well as __economic needs__ but former must be seen relevant in economic term as well. __By corals__ acts as first boundary to __mitigate__ effects of __cyclone tsunamis__."
+       },
+       {
+        "k": "para",
+        "text": "Thus, as is said '__ecology is the permanent economy__'."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 17075,
+   "inTok": 1738,
+   "outTok": 96,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above case study highlights the __ethical__ __dilemma__ of deciding the beneficiary who"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 16785,
+   "inTok": 1738,
+   "outTok": 285,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "is eligible for the organ implantation."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": true,
+      "qno": "a",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans a) Following __ethical concerns__ are found in the above case study:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Deciding the __eligible beneficiary__ as both are in need of urgent transplantation.",
+         "Sunil's case is genuine for his family is dependent on him.",
+         "Chief Minister, being the __representative of people__ also holds relevance, thus need to be saved at __priority__.",
+         "Renuka's __conflicting situation__ as to whether to abide by __SOP__ or to be __persuaded by the advancements of seniors__.",
+         "The issue lies whether to save"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 12262,
+   "inTok": 1738,
+   "outTok": 359,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "individual's life and ensure __happiness of his family__ and save CM's life and ensure __steady governance__ of the state."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": true,
+      "qno": "b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Following options are available to Renuke :-"
+       },
+       {
+        "k": "para",
+        "text": "1. She decides to authorize lives for CM"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "State's interest is served.",
+          "against SOP"
+         ],
+         [
+          "Her career progression is ensured",
+          "not in consonance with Gandhi's Talisman"
+         ],
+         [
+          "State's exchequer is saved from new election",
+          "injustice to Sunil and his family"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "2. She decides to save Sunil's life"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merits",
+          "Demerits"
+         ],
+         [
+          "in accordance with SOP",
+          "danger to CM's life"
+         ],
+         [
+          "Individual morality",
+          "State governance"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 25581,
+   "inTok": 1738,
+   "outTok": 253,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "might come at halt",
+         "burden on public exchequer",
+         "__career is danger__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "3. To recuse myself from the post in the given case stating crisis of conscience."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demerit"
+         ],
+         [
+          "__No guilt consciousness__ to be carried.",
+          "Might lead to ire from seniors. Justice not ensured to needy."
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Ans c) If I were at the Renuka's place, I would choose option 2 i.e. would decide in __favour of Sunil__ alongwith __ensure steady availability of dana for CM__, from other states."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 21602,
+   "inTok": 1738,
+   "outTok": 241,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The reasons for choosing above course of action are :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It upholds __categorical imperative__, so that everyone follows SOP without discriminatory practice.",
+         "Doing otherwise would amount to __injustice to Sunil__",
+         "Given CM's mandate of serving people also directs to serve Sunil.",
+         "__Availability of CM for CM__ would be ensured as soon as possible with contact with various donor agencies again",
+         "It is in accordance with my __moral values__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The given case study also highlights the need of __proper regulation and revelling__ of various organ donor agencies to avoid __situation of scarcity__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 21845,
+   "inTok": 1738,
+   "outTok": 345,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The above situation highlights the issue of __negative attitude__ towards certain religion existing in __society__, especially among __elders__ for whom it is __difficult__ to accept the new ideas and come out of their __parochial thoughts__ which is inbred over many years."
+       },
+       {
+        "k": "heading",
+        "text": "Ans a) -"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Mr X's relation with his __friend__ is at stake because of his __grandfather's__ behavior.",
+         "__Difficulty__ for __elderlies__ to __unlearn__ the __biases__ against certain caste, religion, etc.",
+         "__Inability__ of X's father to __calm down__ his __grandfather__, leading to __submission__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       462,
+       242,
+       525,
+       775
+      ],
+      "kind": "diagram",
+      "caption": "A box containing the text 'Various ethical issues involved in this situation are :-'",
+      "labels": [
+       "Various ethical issues involved in this situation are :-"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f27d777b3daa2cd889c6.png",
+       "w": 502,
+       "h": 99,
+       "bytes": 4370
+      }
+     }
+    ]
+   }
+  },
+  "55": {
+   "ms": 17160,
+   "inTok": 1738,
+   "outTok": 289,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of X also to grandfather's behavior."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Elderlies must be respected__, but thereby one can't be harsh on them.",
+         "The __stubbornness and long bearing of biased beliefs__ would take time to overcome, but present situation too needs to be controlled.",
+         "__Social prejudices__ would be carried forward in face of acceptance.",
+         "No other option for other __restaurnts__, leaving family helpless in given situation."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": true,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ans b) Mr X. has following options :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "He passively submits to his grandfather's behavior and leaves __restaurnts__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "56": {
+   "ms": 3947,
+   "inTok": 1738,
+   "outTok": 316,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demerit"
+         ],
+         [
+          "The grandfather is __respected__ and his __opinion__ valued",
+          "→ Prejudice is supported\n→ Friendship at stake\n→ No other option of eatery in nearby"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "2. Leaving grandfather unaddressed and continue eating at the place"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demerit"
+         ],
+         [
+          "Family's __food needs__ met\nFriendship is __upheld__\n__Prejudice__ is not accepted",
+          "Disrespect to grandfather.\n__Quality-time__ of family would be ruined"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "3. __Persuading grandfather__ on his __health concern__ and later addressing the __prejudice__ he had been holding."
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Merit",
+          "Demerit"
+         ],
+         [
+          "Family spends __time__ happily",
+          "Grandfather's might not get convinced"
+         ]
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "57": {
+   "ms": 8013,
+   "inTok": 1738,
+   "outTok": 278,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __most suitable course of action__ is the third one i.e."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "I would convince __grandfathers__ on __health grounds__, to act timely.",
+         "Would __address his prejudice__ later after the trip ends.",
+         "He can be given references of __stories of Ramayan/Mahabharata__, about how his __own tradition__ __teaches to believe in equality of all__.",
+         "This would __ensure his respect__, his __health needs__ as well as __family trip__ too would be __a joyous one__."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Grandparents__ too are __like children only__, and need __patience__ to be __handled__. At the same time, __prejudices__ too must be __removed__ from __everyone's mind__ and __behaviour__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   }
  }
 }

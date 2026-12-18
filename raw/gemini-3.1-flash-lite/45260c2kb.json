@@ -1,0 +1,424 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "45260c2kb",
+ "pages": {
+  "15": {
+   "ms": 2300,
+   "inTok": 1713,
+   "outTok": 146,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "The rise of populism in democratic societies is a threat to the rule of Law and constitutionalism."
+       },
+       {
+        "k": "para",
+        "text": "Populism in democratic politics refers to basing policy and decisions on popular demand/pressure. It can also be seen as a system that aims to please the populace. An example would be when Ancient"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 5921,
+   "inTok": 1711,
+   "outTok": 217,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Roman emperors/Caesars used to throw Games involving __animal and gladiator fights__ to please the crowds. The real reason was to __generally distract__ the people from more pertinent issues."
+       },
+       {
+        "k": "para",
+        "text": "The rise of such populism in modern democratic societies is due to __a variety of reasons__ such as the __lack of ideology or lack of difference__ in ideology of parties. This leads to them trying to __undercut__ each other and gain advantage through such populist methods"
+       },
+       {
+        "k": "para",
+        "text": "Another important reason is the nature of population. A large __proportion of illiterate members__"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 122188,
+   "inTok": 1711,
+   "outTok": 190,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "can make a society much more susceptible to populism. Such as the case is with __India__, where large number of voters do not judge administrations on __objective reasons__ but rather the amount of freebies that have been given."
+       },
+       {
+        "k": "para",
+        "text": "__Poverty__ is another driving factor. Poor people are more dependent on the government and Hence, are more likely to vote for a govern-ment that provides them aid in form of cash transfers, free food or medicine, etc. All this creates negative impacts on society."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 15356,
+   "inTok": 1711,
+   "outTok": 201,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The challenges posed to __rule of Law__ are many. As a principle, Rule of law ensures that all are equal before the law and nobody is __above the law__. Populist meas- -ures have violated both these principles on certain occassions."
+       },
+       {
+        "k": "para",
+        "text": "Let us take the Maratha reser- -vation issue for example. The Maharashtra government enacted a reservation policy for Marathas solely under popular pressure, with- -out any __data/facts__ to back it. It was rightfully struck down by the Supreme court as __unconstitutional__."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 16677,
+   "inTok": 1711,
+   "outTok": 190,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "similarly, some people get treatment as If they're __above the law__. This is exemplified when under pressure from popular organisations, the government has __withdrawn cases of__ violence and damage to public property on __many protesters__. Example is the __Farmers Agitation__ around Delhi that turned violent."
+       },
+       {
+        "k": "para",
+        "text": "There are also instances where __divisions in society__ are sown using populist measures that often lead to violence. The __Cauvery dispute__ between Karnataka and Tamil Nadu has led to many riots and deaths"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 16812,
+   "inTok": 1711,
+   "outTok": 197,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "due to political parties utilising the issue as a populist measure in both states."
+       },
+       {
+        "k": "para",
+        "text": "Similarly, there are many challenges posed to constitutionalism as well. __Constitutionalism__ is the doctrine of abiding by the values and principles of constitution. Exercising restraint both as citizens and as administrators according to such values."
+       },
+       {
+        "k": "para",
+        "text": "One of the most important values is Equality. Populism leads to unequal treatment of people as it attempts to win favour of a section of the population. Often the majority"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 106816,
+   "inTok": 1711,
+   "outTok": 221,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "while neglecting the needs of others."
+       },
+       {
+        "k": "para",
+        "text": "Another important value is __freedom__. Freedom is the __capability to choose__. Populism does not focus on enhan-cing capabilities as __Amartya Sen__ suggests, but rather on fulfilling immediate needs and demands of the __short term__."
+       },
+       {
+        "k": "para",
+        "text": "Yet, another __constitutional ideal__ that is __under threat__ from populism is __free and fair elections__. Using __freebies__ the electorate is swayed one way. The battle is no longer on __work done__ or policy but rather on who distributes __more cycles__ and cookers."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 105507,
+   "inTok": 1711,
+   "outTok": 193,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "We must be careful however, to not dismiss populism as a mere negative manifestation. There are positive outcomes too. __Gandhijis Talisman__ - that is welfare of the most downtrodden is achieved often through populism."
+       },
+       {
+        "k": "para",
+        "text": "Democratic governments are by the people, of the people and for the people (__Abraham lincoln__). In such a scenario, catering to popular demand goes along with the functioning of democratic governments. Good decisions are also taken such as __Save silent valley campaign__ and __chipko movement__."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 101848,
+   "inTok": 1711,
+   "outTok": 196,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "while appreciating its positive capa-bility we must not forget that populism is a short term instru-ment used for political gains by parties. It is generally succesf-ul in illiterate and poor populations as they do not know any better and lack capability to make inf-ormed opinions."
+       },
+       {
+        "k": "para",
+        "text": "Threats posed to __rule of Law__ include unequal treatment before Law and letting go of violators of Law. similarly, __constitutionalism__ also faces threats against Equality, free-dom and free and fair elections among many other issues."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 95810,
+   "inTok": 1711,
+   "outTok": 188,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Reducing the threat of populism requires holistic approach of capacity building and empowering the populace through __capability based approach__ as suggested by Amartya sen. This includes education and awareness generation."
+       },
+       {
+        "k": "para",
+        "text": "On the other hand, __political parties__ need to exercise restraint in such populist measures as they not only drain the exchequer but also erode peoples trust in the fairness of our constitution and laws. The challen-ges are __formidable__, but where there is a will, there is way!"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 7843,
+   "inTok": 1711,
+   "outTok": 552,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "ROUGH"
+       },
+       {
+        "k": "para",
+        "text": "The rise of populism in democratic societies is a threat to the rule of law and constitutionalism."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "heading",
+        "text": "Counterview"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Gandhian talisman",
+         "Democracy of by & for people."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       350,
+       115,
+       585,
+       765
+      ],
+      "kind": "mindmap",
+      "caption": "Mindmap showing causes and impacts of populism on rule of law",
+      "labels": [
+       "Rise of populism",
+       "lack of ideology & policy",
+       "illiterate populace",
+       "Poverty",
+       "Negative politics",
+       "Division of society",
+       "Unequal treatment",
+       "Socio Psychological issues",
+       "Rule of Law",
+       "Violence",
+       "Mob action",
+       "Eg: Protest",
+       "on Mob thinking"
+      ],
+      "mermaid": "graph TD; A[Rise of populism] --> B[lack of ideology & policy]; A --> C[illiterate populace]; A --> D[Poverty]; A --> E[Negative politics]; A --> F[Division of society]; A --> G[Unequal treatment]; A --> H[Socio Psychological issues]; H --> I[Rule of Law]; I --> J[Violence]; J --> K[Mob action]; K --> L[Eg: Protest]; K --> M[on Mob thinking];",
+      "file": {
+       "key": "f/82f5c0898ecefa9c44a2.png",
+       "w": 609,
+       "h": 320,
+       "bytes": 14771
+      }
+     },
+     {
+      "box": [
+       585,
+       215,
+       785,
+       665
+      ],
+      "kind": "mindmap",
+      "caption": "Mindmap showing impacts of populism on constitutionalism",
+      "labels": [
+       "Constitutionalism",
+       "Dependency over independence",
+       "Cortails freedom (Violates capability)",
+       "Harms environment",
+       "Force & Fair elections"
+      ],
+      "mermaid": "graph TD; A[Constitutionalism] --> B[Dependency over independence]; A --> C[Cortails freedom (Violates capability)]; A --> D[Harms environment]; A --> E[Force & Fair elections];",
+      "file": {
+       "key": "f/2b3b2dd644160d3f4d07.png",
+       "w": 428,
+       "h": 275,
+       "bytes": 8745
+      }
+     }
+    ]
+   }
+  },
+  "26": {
+   "ms": 8371,
+   "inTok": 1711,
+   "outTok": 12,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": []
+   }
+  }
+ }
+}
