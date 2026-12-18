@@ -8,9 +8,7 @@
  "source": "VisionIAS",
  "model": "gemini-3.5-flash-lite",
  "pages": 50,
- "unreadPages": [
-  30
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -994,14 +992,47 @@
    "marks": null,
    "limit": null,
    "startPage": 30,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    30
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Identity politics refers to mobilisation of society based on caste, religion, class and race.",
+     "p": 30
+    },
+    {
+     "k": "heading",
+     "text": "__Identity politics as a divisive power__.",
+     "p": 30
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "↳ Caste mobilisation in politics",
+      "ex- political parties - Harijan Sevak Sangh.",
+      "Casteisation of politics.",
+      "ex- votebank politics - UP, Bihar.",
+      "class Identity",
+      "ex- chronic [?capitalism].",
+      "Identity of Race. to grab position and power",
+      "ex- germany and Nazism.",
+      "Create Social disharmony.",
+      "ex- Caste Conflicts in Punjab, Haryana"
+     ],
+     "p": 30
+    }
+   ],
    "figs": [],
-   "link": "gap",
-   "words": 0,
+   "link": "ok",
+   "qno": "5.(c)",
+   "intro": true,
+   "words": 64,
    "illegible": 0,
-   "unsure": 0,
-   "underlined": []
+   "unsure": 1,
+   "underlined": [
+    "Identity politics as a divisive power"
+   ]
   },
   {
    "i": 11,

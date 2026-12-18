@@ -1075,14 +1075,41 @@
    }
   },
   "23": {
-   "ms": 80059,
+   "ms": 2695,
    "inTok": 1749,
-   "outTok": 257,
+   "outTok": 286,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"6\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__\"BE the change you want to see__\\n__in the world__\" ~ Gandhi.\"},\n      {\"k\": \"para\", \"text\": \"It is in man's nature to undergo\\nchange and when collectively the\\nchange happens in positive direction,\\nworld automatically changes for better.\"},\n      {\"k\": \"para\", \"text\": \"Gandhi himself was the epitome of this\\nexample. He worked against the\\n__currents of imperialism__, __colonialism__,\\n__racial superiority__ solely with\\nthe power of his ideas of __Truth__\\nand __non-violence__.\"},\n      {\"k\": \"para\", \"text\": \"As is said, __\"A weak man is hard__\\n__on others, a strong man is hard on__\\n__himself__\" \"}\n    ],\n    \"role_first\": null,\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"Be the change you want to see __in__ the world\" ~ Gandhi."
+       },
+       {
+        "k": "para",
+        "text": "It is in man's nature to __undergo__ __change__, and when collectively __change__ happens in __positive__ direction, __world__ automatically __changes__ for better."
+       },
+       {
+        "k": "para",
+        "text": "Gandhi himself was the __epitome__ of __this__ __example__. He worked against the __currents__ __of__ __imperialism__, __colonialism__, __racial__ __superiority__, __solely__ with the __power__ of his ideas of __Truth__ and __non-violence__."
+       },
+       {
+        "k": "para",
+        "text": "As is said, \"__A__ __weak__ __man__ __is__ __hard__ __on__ __others__, __a__ __strong__ __man__ __is__ __hard__ __on__ __himself__\""
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "24": {
    "ms": 82003,
@@ -2526,14 +2553,56 @@
    }
   },
   "55": {
-   "ms": 10135,
+   "ms": 111800,
    "inTok": 1738,
-   "outTok": 356,
+   "outTok": 300,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\n \"kind\": \"answer\",\n \"segments\": [\n  {\n   \"starts\": false,\n   \"qno\": null,\n   \"blocks\": [\n    {\n     \"k\": \"para\",\n     \"text\": \"of X also to the grandfather's behaviour.\"\n    },\n    {\n     \"k\": \"bullets\": [\n      \"Elderlies __must be respected__, but thereby one __can't be harsh on__ them.\",\n      \"The __stubbornness and long lasting__ __of biosed beliefs__ would take time to overcome; but __present situation__ too __needs to be controlled__.\",\n      \"__Social prejudices__ would be __carried__ __forward__ __in__ __face__ __of acceptance__.\",\n      \"__No other option for other restarents__, leaving family helpless in given __situation__.\"\n     ]\n    }\n   ],\n   \"role_first\": null,\n   \"role_last\": null\n  },\n  {\n   \"starts\": true,\n   \"qno\": \"b\",\n   \"blocks\": [\n    {\n     \"k\": \"heading\",\n     \"text\": \"Ans b) __Mrs X. has following options :-__\"\n    },\n    {\n     \"k\": \"bullets\": [\n      \"__Mrs positively__ __submits to his__ __grandfather's__ __behaviour__ and leaves restarents\"\n     ]\n    }\n   ],\n   \"role_first\": null,\n   \"role_last\": null\n  }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "if X also is the grandfather's behaviour."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Elderies must be respected__, but thereby one can't be harsh on them.",
+         "__The stubbornness and long standing of biased beliefs__ would take time to overcome; but present __situation__ too needs to be controlled.",
+         "__Social prejudices would be carried__ forward in __face of acceptance__.",
+         "__No other option for other resturants__, leaving family helpless in given __situation__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": true,
+      "qno": "b",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Ans b) __Mr X. has following options :-__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Mr passively submits to his grandfather's__ behavior and leaves __resturants__."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "56": {
    "ms": 10113,

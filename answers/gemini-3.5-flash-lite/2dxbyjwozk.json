@@ -8,10 +8,7 @@
  "source": "ForumIAS",
  "model": "gemini-3.5-flash-lite",
  "pages": 57,
- "unreadPages": [
-  23,
-  55
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -1123,6 +1120,7 @@
    "limit": 150,
    "startPage": 23,
    "pages": [
+    23,
     24,
     25,
     26,
@@ -1135,6 +1133,26 @@
     33
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "\"Be the change you want to see __in__ the world\" ~ Gandhi.",
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "It is in man's nature to __undergo__ __change__, and when collectively __change__ happens in __positive__ direction, __world__ automatically __changes__ for better.",
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "Gandhi himself was the __epitome__ of __this__ __example__. He worked against the __currents__ __of__ __imperialism__, __colonialism__, __racial__ __superiority__, __solely__ with the __power__ of his ideas of __Truth__ and __non-violence__.",
+     "p": 23
+    },
+    {
+     "k": "para",
+     "text": "As is said, \"__A__ __weak__ __man__ __is__ __hard__ __on__ __others__, __a__ __strong__ __man__ __is__ __hard__ __on__ __himself__\"",
+     "p": 23
+    },
     {
      "k": "para",
      "text": "Similarly, a __men of high stature__ changes himself and leads the world by example, rather than forcing change on others.",
@@ -1402,12 +1420,46 @@
     }
    ],
    "link": "uncertain",
+   "qno": "6",
    "conclusion": true,
-   "qno": "c",
-   "words": 766,
+   "words": 845,
    "illegible": 1,
    "unsure": 0,
    "underlined": [
+    "in",
+    "undergo",
+    "change",
+    "change",
+    "positive",
+    "world",
+    "changes",
+    "epitome",
+    "this",
+    "example",
+    "currents",
+    "of",
+    "imperialism",
+    "colonialism",
+    "racial",
+    "superiority",
+    "solely",
+    "power",
+    "Truth",
+    "non-violence",
+    "A",
+    "weak",
+    "man",
+    "is",
+    "hard",
+    "on",
+    "others",
+    "a",
+    "strong",
+    "man",
+    "is",
+    "hard",
+    "on",
+    "himself",
     "men of high stature",
     "recent achievement of Chandrayaan 3",
     "its humble beginnings since 1969",
@@ -1825,6 +1877,7 @@
     52,
     53,
     54,
+    55,
     56,
     57
    ],
@@ -2240,6 +2293,33 @@
      "p": 54
     },
     {
+     "k": "para",
+     "text": "if X also is the grandfather's behaviour.",
+     "p": 55
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Elderies must be respected__, but thereby one can't be harsh on them.",
+      "__The stubbornness and long standing of biased beliefs__ would take time to overcome; but present __situation__ too needs to be controlled.",
+      "__Social prejudices would be carried__ forward in __face of acceptance__.",
+      "__No other option for other resturants__, leaving family helpless in given __situation__."
+     ],
+     "p": 55
+    },
+    {
+     "k": "heading",
+     "text": "Ans b) __Mr X. has following options :-__",
+     "p": 55
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Mr passively submits to his grandfather's__ behavior and leaves __resturants__."
+     ],
+     "p": 55
+    },
+    {
      "k": "table",
      "rows": [
       [
@@ -2351,11 +2431,11 @@
      ]
     }
    ],
-   "link": "gap",
+   "link": "uncertain",
    "qno": "1",
    "intro": true,
    "conclusion": true,
-   "words": 1262,
+   "words": 1341,
    "illegible": 1,
    "unsure": 4,
    "underlined": [
@@ -2760,6 +2840,16 @@
     "calm down",
     "grandfather",
     "distrust",
+    "Elderies must be respected",
+    "The stubbornness and long standing of biased beliefs",
+    "situation",
+    "Social prejudices would be carried",
+    "face of acceptance",
+    "No other option for other resturants",
+    "situation",
+    "Mr X. has following options :-",
+    "Mr passively submits to his grandfather's",
+    "resturants",
     "Merit",
     "Demerit",
     "respected",

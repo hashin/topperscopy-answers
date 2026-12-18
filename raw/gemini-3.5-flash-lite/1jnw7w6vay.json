@@ -600,8 +600,45 @@
    }
   },
   "20": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 1770,
+   "inTok": 1733,
+   "outTok": 238,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "eg → __Dalite entrepreneur Kalpana Saroj__, __Shiv Nadar__"
+       },
+       {
+        "k": "para",
+        "text": "→ farmers (backward caste) competing for exports in globalised world."
+       },
+       {
+        "k": "para",
+        "text": "However, it would be unjustified to claim that __merit__ is now completely ingrained in system."
+       },
+       {
+        "k": "para",
+        "text": "Racial profiling in US, __Black lives matter__ movement, occupatonal segregation of women, discrimination & stigma against LGBT, presence of manual scavenging for lower caste bring out the existence of __structured__ inequalities."
+       },
+       {
+        "k": "para",
+        "text": "With passage of time - society is moving towards __newer dimensions of stratification__ ."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "21": {
    "ms": 51208,
@@ -790,10 +827,89 @@
    }
   },
   "26": {
+   "ms": 5973,
+   "inTok": 1704,
+   "outTok": 221,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Present context__"
+       },
+       {
+        "k": "para",
+        "text": "Even today, __multidimensional stratification based on gender, race__ etc can't be explained when natural differences are converted to inequalities by society."
+       },
+       {
+        "k": "para",
+        "text": "Eg → __gender pay gap__ despite same work being performed."
+       },
+       {
+        "k": "para",
+        "text": "Despite criticisms, __Davis & Moore__ explained a __societal perspective__ to stratification. __Rewards attached__ still __motivate__ hardworking people to aspire for mobility in class based system. Eg → high payment for managers, __social status for Govt jobs__ & so on."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "error": "quota (per day)",
+   "runs": 2
+  },
+  "28": {
+   "ms": 14532,
+   "inTok": 1698,
+   "outTok": 234,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Contemporary times"
+       },
+       {
+        "k": "para",
+        "text": "Today, there is a limited influence of __religion__ on economic outcomes."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__)Capitalism__ has detached from Protestantism, present almost all contries with different relgions. It is based on rational [illegible] work.",
+         "Government policies determine direction of economy. Eg __1991__ liberalisation in __India__.",
+         "Further, __role of market, demand & supply__ is pertinent. Eg 2008 financial crisis due to market crash.",
+         "__Dependency theory__ (Andre Gunder Frank) shows unequal international relations"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
    "error": "quota (per day)",
    "runs": 1
   },
-  "27": {
+  "30": {
    "error": "quota (per day)",
    "runs": 1
   }

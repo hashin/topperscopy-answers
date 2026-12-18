@@ -1935,13 +1935,13 @@
    }
   },
   "43": {
-   "ms": 7624,
+   "ms": 1901,
    "inTok": 1765,
    "outTok": 234,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": "{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"diffrent rewards and punishment associated with it.\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"__Ethical concern__ associated with the case study:\",\n        \"(1) superior directive v/s the duty\",\n        \"(2) Personal gain v/s truth\",\n        \"(3) Accussing the __Anand__ of the accident\",\n        \"(4) Understaffing in the Railways → over working [16 hours instead of 8]\",\n        \"(5) Justice to the people who have died in train accident.\",\n        \"[6] preventing future loss [__ultilitarian principle__]\",\n        \"[7] conscience v/s the benefit from the minister [__Teleological ethics__]\"},\n        {\"k\": \"para\", \"text\": \"⇓\\nshould means be discarded\"}]\n    ]\n   }\n ],\n \"figs\": []\n}"
   },
   "44": {

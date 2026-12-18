@@ -1132,14 +1132,48 @@
    }
   },
   "30": {
-   "ms": 8159,
+   "ms": 1926,
    "inTok": 1708,
-   "outTok": 219,
+   "outTok": 239,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"5.(c)\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Identity politics refers to mobilisation of society based on caste, religion, class and race.\"},\n      {\"k\": \"heading\", \"text\": \"Identity politics as a divisive power\"},\n      {\"k\": \"bullets\", [\n        \"__Caste mobilisation__ in politics ex!- political parties - Harijan Sevak Sangh.\"},\n        \"Casteisation of politics ex!- votebank politics - UP, Bihar.\"},\n        \"class Identity ex!- chronic Capitalism.\"},\n        \"Identity of Race. to grab position and power ex!- germany and Narism.\"},\n        \"Create Social disharmony. ex!- Caste Conflicts in Punjab, Haryana\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5.(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Identity politics refers to mobilisation of society based on caste, religion, class and race."
+       },
+       {
+        "k": "heading",
+        "text": "__Identity politics as a divisive power__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "↳ Caste mobilisation in politics",
+         "ex- political parties - Harijan Sevak Sangh.",
+         "Casteisation of politics.",
+         "ex- votebank politics - UP, Bihar.",
+         "class Identity",
+         "ex- chronic [?capitalism].",
+         "Identity of Race. to grab position and power",
+         "ex- germany and Nazism.",
+         "Create Social disharmony.",
+         "ex- Caste Conflicts in Punjab, Haryana"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "31": {
    "ms": 8072,

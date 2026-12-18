@@ -204,8 +204,66 @@
    }
   },
   "7": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 2223,
+   "inTok": 1763,
+   "outTok": 244,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2 a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\"A man without ethics is a wild beast loosed upon society\" - Albert Camus."
+       },
+       {
+        "k": "para",
+        "text": "Often in the professional conduct professional competence such as educational qualification, past experiences, etc are considered. However, moral values are as important as the professional competence."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "expertise over the domain is needed",
+         "minimum knowledge of the area is a necessity",
+         "efficiency of organisation is important"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       612,
+       128,
+       675,
+       655
+      ],
+      "kind": "diagram",
+      "caption": "Professional competence box",
+      "labels": [
+       "Professional competence indeed is required because:-"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/b772bb0df2ebfa2fe152.png",
+       "w": 497,
+       "h": 99,
+       "bytes": 4099
+      }
+     }
+    ]
+   }
   },
   "8": {
    "ms": 10535,
@@ -461,10 +519,58 @@
    }
   },
   "13": {
+   "ms": 5877,
+   "inTok": 1765,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The way human values are tested during difficult times, similarly it is in global challenges and times of conflict that nation's ethical fibre is decided."
+       },
+       {
+        "k": "para",
+        "text": "Global challenges such as climate change, terrorism, war like US-China trade war, Russia-Ukraine war, covid crisis tested ethical fibre of nations."
+       },
+       {
+        "k": "para",
+        "text": "The narrow national-interest are channelled into broad self enlightened interest based on following ethical principles :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Human dignity - value of each life matters.",
+         "Global common - Climet, Outer space"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "error": "quota (per day)",
+   "runs": 2
+  },
+  "15": {
    "error": "quota (per day)",
    "runs": 1
   },
-  "14": {
+  "16": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "17": {
    "error": "quota (per day)",
    "runs": 1
   }

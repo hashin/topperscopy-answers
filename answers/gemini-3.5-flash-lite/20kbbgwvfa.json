@@ -8,9 +8,7 @@
  "source": "ForumIAS",
  "model": "gemini-3.5-flash-lite",
  "pages": 27,
- "unreadPages": [
-  20
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -506,6 +504,7 @@
    "pages": [
     18,
     19,
+    20,
     21,
     22,
     23,
@@ -538,6 +537,11 @@
      "k": "para",
      "text": "Isn't it life is what we make it ? Or is it what it meant to be. The argument holds",
      "p": 19
+    },
+    {
+     "k": "para",
+     "text": "multiple answers, for instance, for a __businessman__, it may be to acquire more money, build wealth or it may be to foresee nation's growth and generate employment. It may vary based upon acculturation and __vision__ the person holds. For instance, __Mahatma Gandhi__ being inspired from the idea of '__Tolstoy__' and other books aimed his life for service to others. His autobiography \"__My Experiments with Truth__\" further shows his changed outlook towards woman, society, world which reframed the modern historical arena. His '__Talisman__' when he guides for decision making by individual, 'to think of poorest man one have seen' before making",
+     "p": 20
     },
     {
      "k": "para",
@@ -731,9 +735,9 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "uncertain",
    "conclusion": true,
-   "words": 840,
+   "words": 940,
    "illegible": 5,
    "unsure": 1,
    "underlined": [
@@ -744,6 +748,12 @@
     "Service of Jiva is worship of Shiva",
     "what",
     "makes life good",
+    "businessman",
+    "vision",
+    "Mahatma Gandhi",
+    "Tolstoy",
+    "My Experiments with Truth",
+    "Talisman",
     "Nirvana",
     "Ashoka",
     "'Dhamma'",

@@ -9,9 +9,9 @@
  "model": "gemini-3.5-flash-lite",
  "pages": 52,
  "unreadPages": [
-  20,
-  26,
-  27
+  27,
+  29,
+  30
  ],
  "answers": [
   {
@@ -549,7 +549,8 @@
    "pages": [
     17,
     18,
-    19
+    19,
+    20
    ],
    "blocks": [
     {
@@ -634,13 +635,39 @@
      "k": "para",
      "text": "In the realm of __market & capitalism__, ability & merit makes one successful.",
      "p": 19
+    },
+    {
+     "k": "para",
+     "text": "eg → __Dalite entrepreneur Kalpana Saroj__, __Shiv Nadar__",
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "→ farmers (backward caste) competing for exports in globalised world.",
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "However, it would be unjustified to claim that __merit__ is now completely ingrained in system.",
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "Racial profiling in US, __Black lives matter__ movement, occupatonal segregation of women, discrimination & stigma against LGBT, presence of manual scavenging for lower caste bring out the existence of __structured__ inequalities.",
+     "p": 20
+    },
+    {
+     "k": "para",
+     "text": "With passage of time - society is moving towards __newer dimensions of stratification__ .",
+     "p": 20
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "3(b)",
    "intro": true,
-   "words": 216,
+   "conclusion": true,
+   "words": 289,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -663,7 +690,13 @@
     "rising education",
     "urbanisation",
     "secularisation",
-    "market & capitalism"
+    "market & capitalism",
+    "Dalite entrepreneur Kalpana Saroj",
+    "Shiv Nadar",
+    "merit",
+    "Black lives matter",
+    "structured",
+    "newer dimensions of stratification"
    ]
   },
   {
@@ -677,7 +710,8 @@
     22,
     23,
     24,
-    25
+    25,
+    26
    ],
    "blocks": [
     {
@@ -777,14 +811,34 @@
       "__Mobility studies__ of __David Glass__, __Duncan & Blau__ showed __elite__ __self recruitment__. __Usurpation__ of __top positions__ can't be explained using __Davis & Moore's theory__."
      ],
      "p": 25
+    },
+    {
+     "k": "heading",
+     "text": "__Present context__",
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "Even today, __multidimensional stratification based on gender, race__ etc can't be explained when natural differences are converted to inequalities by society.",
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "Eg → __gender pay gap__ despite same work being performed.",
+     "p": 26
+    },
+    {
+     "k": "para",
+     "text": "Despite criticisms, __Davis & Moore__ explained a __societal perspective__ to stratification. __Rewards attached__ still __motivate__ hardworking people to aspire for mobility in class based system. Eg → high payment for managers, __social status for Govt jobs__ & so on.",
+     "p": 26
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "uncertain",
    "qno": "3(c)",
    "intro": true,
    "conclusion": true,
-   "words": 355,
+   "words": 423,
    "illegible": 0,
    "unsure": 2,
    "underlined": [
@@ -841,7 +895,15 @@
     "self recruitment",
     "Usurpation",
     "top positions",
-    "Davis & Moore's theory"
+    "Davis & Moore's theory",
+    "Present context",
+    "multidimensional stratification based on gender, race",
+    "gender pay gap",
+    "Davis & Moore",
+    "societal perspective",
+    "Rewards attached",
+    "motivate",
+    "social status for Govt jobs"
    ]
   },
   {
@@ -850,14 +912,45 @@
    "marks": null,
    "limit": null,
    "startPage": 27,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    28
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "Contemporary times",
+     "p": 28
+    },
+    {
+     "k": "para",
+     "text": "Today, there is a limited influence of __religion__ on economic outcomes.",
+     "p": 28
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__)Capitalism__ has detached from Protestantism, present almost all contries with different relgions. It is based on rational [illegible] work.",
+      "Government policies determine direction of economy. Eg __1991__ liberalisation in __India__.",
+      "Further, __role of market, demand & supply__ is pertinent. Eg 2008 financial crisis due to market crash.",
+      "__Dependency theory__ (Andre Gunder Frank) shows unequal international relations"
+     ],
+     "p": 28
+    }
+   ],
    "figs": [],
    "link": "gap",
-   "words": 0,
-   "illegible": 0,
+   "conclusion": true,
+   "words": 67,
+   "illegible": 1,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "religion",
+    ")Capitalism",
+    "1991",
+    "India",
+    "role of market, demand & supply",
+    "Dependency theory"
+   ]
   },
   {
    "i": 8,

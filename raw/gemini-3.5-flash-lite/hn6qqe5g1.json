@@ -366,14 +366,45 @@
    }
   },
   "13": {
-   "ms": 18157,
+   "ms": 1768,
    "inTok": 1697,
-   "outTok": 275,
+   "outTok": 293,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"One needs to __keep learning__ from his experience and those of others to __keep evolving__.\"},\n      {\"k\": \"para\", \"text\": \"This improves one's effort day by day & ultimately leads to largescale impact. __APJ Abdul Kalam__ was rejected by Air Force but he __kept learning__ & __improving__ and ultimately became __\"Missile Man\"__.\"},\n      {\"k\": \"para\", \"text\": \"It is rightly said \\\"Impossible is the word found in the dictionary of fools\\\". We should never resign to any difficult task. With strong desire and enthusiasm we should take the initiative.\"},\n      {\"k\": \"para\", \"text\": \"We should drive away self doubt, fear of failure. Our initiative needs to be followed by hardwork and dedication. Today's world is replete with issues of climate change, Resource crunch, conflicts. These appear unsurmountable task. Today's youth need to imbibe\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": null}\n ],\n \"figs\": []}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "One needs to __keep learning__ from his __experience__ and those of others to __keep evolving__."
+       },
+       {
+        "k": "para",
+        "text": "This improves one's effort day by day & ultimately leads to largescale impact. __APJ Abdul Kalam__ was rejected by Air Force but he __kept learning__ & improving and ultimately became \"__Missile Man__\" -"
+       },
+       {
+        "k": "para",
+        "text": "It is rightly said \"Impossible is the word found in the dictionary of fools\". We should never resign to any difficult task. With strong desire and enthusiasm we should take the initiative."
+       },
+       {
+        "k": "para",
+        "text": "We should drive away __self doubt__, __fear of failure__."
+       },
+       {
+        "k": "para",
+        "text": "Our initiative needs to be followed by hardwork and dedication. Today's world is replete with issues of Climate Change, Resource Crunch, conflicts. These appear unsurmountable task. Today's youth need to imbibe"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "14": {
    "ms": 92693,

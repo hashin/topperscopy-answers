@@ -9,7 +9,6 @@
  "model": "gemini-3.1-flash-lite",
  "pages": 68,
  "unreadPages": [
-  40,
   64
  ],
  "answers": [
@@ -1539,14 +1538,56 @@
    "marks": 20,
    "limit": 250,
    "startPage": 40,
-   "pages": [],
-   "blocks": [],
+   "pages": [
+    40
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "\"When an officer joins services, there is no separation between his personal and professional lives\" - __CCS Conduct Rules, 1968__",
+     "p": 40
+    },
+    {
+     "k": "para",
+     "text": "The above case calls for a __clean balance__ between __personal conduct__ and __professional duties of an officer__ __Trainee__",
+     "p": 40
+    },
+    {
+     "k": "heading",
+     "text": "Key Concerns",
+     "p": 40
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "__Violation of Rules__ [eg] CCS Rules, 1968",
+      "__Display of Partisanship__ by the __Trainee__.",
+      "__lack of Neutrality__ [as] a civil servant",
+      "No place for __personal expression__ in the __services__."
+     ],
+     "p": 40
+    }
+   ],
    "figs": [],
-   "link": "empty",
-   "words": 0,
+   "link": "uncertain",
+   "qno": "1",
+   "intro": true,
+   "words": 67,
    "illegible": 0,
    "unsure": 0,
-   "underlined": []
+   "underlined": [
+    "CCS Conduct Rules, 1968",
+    "clean balance",
+    "personal conduct",
+    "professional duties of an officer",
+    "Trainee",
+    "Violation of Rules",
+    "Display of Partisanship",
+    "Trainee",
+    "lack of Neutrality",
+    "personal expression",
+    "services"
+   ]
   },
   {
    "i": 7,
@@ -1729,7 +1770,7 @@
      ]
     }
    ],
-   "link": "gap",
+   "link": "uncertain",
    "words": 198,
    "illegible": 0,
    "unsure": 0,

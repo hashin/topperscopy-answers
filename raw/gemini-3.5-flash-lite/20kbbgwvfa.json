@@ -627,14 +627,29 @@
    }
   },
   "20": {
-   "ms": 17348,
+   "ms": 1958,
    "inTok": 1704,
-   "outTok": 214,
+   "outTok": 232,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"multiple answers for instance, for a __businessman__, it may be to acquire more money, build wealth or it may be to foresee nation's growth and generate employment. It may vary based upon acculturation and __vision__. the person holds. For instance, __Mahatma Gandhi__ being inspired from the idea of '__Tolstoy__' and other books aimed his life for service to others. His autobiography \"__my Experiments with __ __Truth__\" further shows his changed outlook towards woman, society, world which reframed the modern historical arena. His '__Talisman__' wheel he guides for decision making by individual, 'to think of poorest man one have seen' before making\"}\n    ],\n    \"role_first\": null, \"role_last\": null}\n ],\n \"figs\": []}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "multiple answers, for instance, for a __businessman__, it may be to acquire more money, build wealth or it may be to foresee nation's growth and generate employment. It may vary based upon acculturation and __vision__ the person holds. For instance, __Mahatma Gandhi__ being inspired from the idea of '__Tolstoy__' and other books aimed his life for service to others. His autobiography \"__My Experiments with Truth__\" further shows his changed outlook towards woman, society, world which reframed the modern historical arena. His '__Talisman__' when he guides for decision making by individual, 'to think of poorest man one have seen' before making"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "21": {
    "ms": 19559,

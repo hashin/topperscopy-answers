@@ -1577,13 +1577,13 @@
    }
   },
   "37": {
-   "ms": 6879,
+   "ms": 2539,
    "inTok": 1740,
    "outTok": 250,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": "{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"④ Development necessary for __trickle down effect__ to benefit the last one standing (Gandhi's Talisman).\"},\n      {\"k\": \"heading\", \"text\": \"__Which should take priority__ →\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"① If development given priority →\",\n        \"i) __Improve international standing__ through achieving renewable energy targets of __panchamrit__.\",\n        \"ii) __Improve autonomy__ - Net energy import to net __energy export__.\",\n        \"iii) __Welfare & upliftment__ of tribal community through __development__.\"},\n        \"② If environment given priority\",\n        \"i) __Preservation & conservation__ principles are __upheld__.\",\n        \"ii) __Balance of people, profit, planet__ & __triple bottom line__.\"\n      ]}\n    ],\n    \"role_first\": null,\n    \"role_last\": null}\n ],\n \"figs\": []}"
   },
   "38": {
