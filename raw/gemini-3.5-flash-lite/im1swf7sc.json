@@ -1,0 +1,2204 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "cid": "im1swf7sc",
+ "pages": {
+  "3": {
+   "ms": 1948,
+   "inTok": 1701,
+   "outTok": 230,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The Magadha and Mauryan Empire rose to prominence not only due to __favorable__ geography but skilled leaders and functional politics."
+       },
+       {
+        "k": "heading",
+        "text": "Factors Contributing to rise of Magadha and Mauryan Kingdom"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Mineral Resources of iron, zinc, tin and manganese were __able of__ [?available] for implimentations.",
+         "Fertile land of the __Mithilla__ plains of Bihar which supported paddy and __wheat__ cultivation etc.",
+         "__Trade Routes__ : the junctions of __Uttaraputha__ and __Dakshinaputha__ routes benefited"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 6684,
+   "inTok": 1734,
+   "outTok": 270,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "trade __guilds of the Empire__."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Foreign Policy__ of leaders such as Chandragupta and __Ashoka__ was __strategic__ (matrimonial alliances and promotion of pacifism)",
+         "__Tolerance__ toward diverse religions enabled collaboration. e.g. Ajvika sect, Jainism, Buddhism",
+         "__Administration Structures__ → highly __centralised__ and deployment of functionaries at every level ⇒ __presence of governance__",
+         "__Cavalry and Army__ were integral to expansion of Magadha and later the Mauryan empire (__Samundragupta's__ __achivements__)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The Mauryan Empire was the first __central kingdom__ on the Indian subcontinent, owing to its __central & strategic position__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 10611,
+   "inTok": 1747,
+   "outTok": 232,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__British colonial policy of__ land revenue extraction neglected __land health__, __peasant welfare__ and __economic conditions__ in favor of profit."
+       },
+       {
+        "k": "heading",
+        "text": "Impact on Traditional Agrarian Economy"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Commercialisation__ of Agriculture leading to __profit maximisation__, empoverishing peasant and degrading land.\nEg Permanut settlement",
+         "Introduction of Exotic crops such as __Tobacco__, __Indigo__ etc. displacing __traditional diets__ and __native market demand__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 14277,
+   "inTok": 1722,
+   "outTok": 254,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Land revenue system__ was __exploitative__ and __oppressive__ with peasants after losing land due to high debt.\n=> __landless agrarians__",
+         "(4) Traditional village relations were trasformed under British system"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Widespread Resistance"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Peasant revolts such as Deccan Riots, in protest of indigo crops price crash.",
+         "(2) __Pargana__ revolts in Bengal against permanent settlement.",
+         "(3) __Kheda Satyagraha__ against unfair terms",
+         "(4)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Peasant revolts were a local manifestation of the wider anti colonial sentiment and was ultimately merged with the broaden national movement.",
+        "role_last": "conclusion"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 17385,
+   "inTok": 1736,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The __Registrar General of India__ has stated that there are __19,500 dialects__ in the __Indian Subcontinent__."
+       },
+       {
+        "k": "heading",
+        "text": "Linguistic states have strengthened the __Cause of Indian Unity__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Offered__ federal flexibility recognising cultural identity under India",
+         "__Democratic deepening__ of polity with use __of regional parties__",
+         "Led to __stronger cultural expression__ and cohesion\nEg __Dravidian identity__ → regional __films__ such as KKK",
+         "__Political organisation__ and mobilisation"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 16480,
+   "inTok": 1723,
+   "outTok": 304,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "eg Self - Respect Movement",
+         "Multilingual citizenship\\neg NEP 2020 → primary languages."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However, the __formation of linguistic identities have also hardened identities__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Secessionist sentiment\nég Akali Dal → Khalistan separation movement",
+         "Ethnic __assertions and divisions__\nég Nagas → Greater Nagalim movement.",
+         "__Victim hood and demand for__ __special status__ eg Son of the Soil mant in Haryana.",
+         "__Proliferation of demands post 1956 leading__ __to fragmentation__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "As Gandhi states \"Being Gujarati and being Indian are the same to me\""
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 16725,
+   "inTok": 1733,
+   "outTok": 324,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The meridional circulation of the __atmosphere__ aids in __heat balance__ of the Earth."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Meridional Circulation"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Meridional Circulation__ belts like the Hadley, Polar & Ferrel Cell operate on the __basis__ of pressure and temperature __differentials__ based on __insolation__.",
+         "__Low pressure__ near the equator gives rise to __air__ that travels to and sinks at the __sub tropical high pressure belt__ $\\Rightarrow$ This __gives rise to north easterlies at surface__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       287,
+       126,
+       429,
+       693
+      ],
+      "kind": "diagram",
+      "caption": "Diagram of tri-cellular meridional circulation of the atmosphere",
+      "labels": [
+       "westerlies",
+       "polar",
+       "easterlies",
+       "Polar cell",
+       "Ferrel cell",
+       "Hadley cell",
+       "easterlies",
+       "ITCZ"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/d84c3a68c948f2948249.png",
+       "w": 534,
+       "h": 201,
+       "bytes": 6712
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 17200,
+   "inTok": 1719,
+   "outTok": 287,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Similar mechanisms work at __Ferrel__ and polar cells."
+       },
+       {
+        "k": "heading",
+        "text": "Significance of Meridional Circulation in world Climatic"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Crucial__ for __monsoon seasons__ in South Asia, Africa and South East Asia.",
+         "__Shifting pressure belts__ are responsible for __mediterranean__ climate in Europe and Africa.",
+         "__Global heat budget__ is maintained and a __constant average temperature__ is maintained.",
+         "The __trade winds__ and __coW__ [?coarse/cool] __westerlies__ are crucial for __circulation of ocean currents__ which play __jong__ [?major] __a factor__ in climate.",
+         "__Responsible__ for __coastal deserts__ or maritime climate."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Circulation cells are thus __regulating__ __services__ of Earth."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 15709,
+   "inTok": 1731,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to the __IPCC__, the __sea__ __surface temperature has risen by 0.9°C__ __since 1900.__"
+       },
+       {
+        "k": "heading",
+        "text": "Sea Surface Temperature Rise"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The __oceans absrob 90% of the__ __Earth's excess heat__ and gradually become warmer.",
+         "It is facilitated by emissions of __green house gases__ that trap heat in the __atmosphere__.",
+         "__Hazards of Sea Surface Temperature__ __Rise__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 36369,
+   "inTok": 1721,
+   "outTok": 233,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "impacting global climate"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Uninhabitable__ for stenothermal marine species eg sea grasses, corals",
+         "__Ocean acidification__ is correlated with ocean waning and leading to die of __calcareous__ species",
+         "__Extreme weather__ events → tropical cyclones, hurricanes etc. are more frequent and __anomalous__ eg cyclone Biparjoy in Arabian sea.",
+         "__Thermal expansion__ leading to __sea level rise__ → coastal erosion → submergence of low lying islands (Tuvalu) → destruction of mangroves etc."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "SDG 14 outlines targets for the protection of oceans as they are, which must be adopted on an __urgent__ basis."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 32643,
+   "inTok": 1734,
+   "outTok": 434,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India's recertly revised 11,000km coastline bordering peninsular India is a vast opportunity for its green energy needs."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Opportunities for Non - Conventional Energy"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Tropic of Capricorn__ along the peninsular plateau offers high insolation suitable for solar energy"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       348,
+       114,
+       624,
+       856
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart showing peninsular location advantages and non-conventional energy resources",
+      "labels": [
+       "long coastline",
+       "wide continental shelf",
+       "strategic positioning in Indian ocean",
+       "Wave Energy",
+       "Tidal Energy (HOU potential)",
+       "Offshore wind energy",
+       "OTEC energy (180Gw potential)",
+       "Solar technology (__Tropic of capricorn__)",
+       "->"
+      ],
+      "mermaid": "graph TD;\n    A[\"long coastline\"]\n    B[\"wide continental shelf\"]\n    C[\"strategic positioning in Indian ocean\"]\n    D[\"Wave Energy\"]\n    E[\"Tidal Energy (HOU potential)\"]\n    F[\"Offshore wind energy\"]\n    G[\"OTEC energy (180Gw potential)\"]\n    H[\"Solar technology (Tropic of capricorn)\"]\n    %% Connections implied by layout\n    A --> D\n    B --> E\n    B --> F\n    C --> G\n    C --> H\n",
+      "file": {
+       "key": "f/bf60277ace95bbcc899d.png",
+       "w": 693,
+       "h": 373,
+       "bytes": 19000
+      }
+     }
+    ]
+   }
+  },
+  "14": {
+   "ms": 27860,
+   "inTok": 1722,
+   "outTok": 268,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Currently __220 GW__ achieved)."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Tidal Energy__ with 40GW potential can contribute to __gas coastal energy__ requirements",
+         "__Offshore Wind Energy__ potential can offset the issue of __land availability__ \\neg Denmank [?eg. Denmark] -> __North Sea__ for wind energy",
+         "__Ocean Thermal energy__ conversion uses the __temperature gradient__ of the ocean to produce __energy__.",
+         "__Wave energy__: The __kinetic energy__ of waves can be harnessed to power electrical systems.",
+         "__Indian ocean resources__ such as __PMN, cobalt, manganese nodules__ are essential __for green__ technologies \n200nm __EEZ__ of India presents an unmissable opportunity of __leverage__ for energy leaders"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 24845,
+   "inTok": 1735,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Scheduled tribes with __distinct cultures__ often vary on socio-economic indicators from other groups."
+       },
+       {
+        "k": "heading",
+        "text": "Favorable sex ratio among STs v/s SCs"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Matrilineal cultures__ and societies respect birth and existence of women, providing a societal role. E.g Mishmi tribes",
+         "SCs are likely more associated with the __Hindufold__ and its practices (dowry, child marriage etc.) and demonstrate __son preference__.",
+         "Low __population__ rates among STs make it unlikely to act against girl female infants."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 2365,
+   "inTok": 1722,
+   "outTok": 224,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "4 Relative seclusion of STs have facilitated a distance from gender norms and practices of mainstream.",
+         "5 SCs are within a [?relatively] mainstream culture and additionally associated with poverty (correlated with female non-preference)",
+         "6 __Female reverence__ and spirituality is honored in tribal communities (female elders, healers etc.) eg Ojha healus in Garo commnity"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "This variance in data between SCs and STs demonstrates that sex ratio is a function of __cultural practices, orthodoxy and bias__. Thus, campaigns such as Beti Bachao, Beti Padho are well-suited to bring awareness."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 5977,
+   "inTok": 1729,
+   "outTok": 237,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "According to __Anthony Giddens__, globalisation is the intensification of relations between contries, regions and people."
+       },
+       {
+        "k": "para",
+        "text": "Information Technology has imparted speed and scope to this cumeshment."
+       },
+       {
+        "k": "heading",
+        "text": "Effects of Globalisation on Youth"
+       },
+       {
+        "k": "heading",
+        "text": "I Positive __Effects__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__global awareness__ and __informational access__ → improving capacity & skill. _[?online] conses from [?hemand]_",
+         "Political mobilisations & __social progress__ issues are receiving more attention from youth eg Greta Thunberg's movement; MeToo"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 9827,
+   "inTok": 1716,
+   "outTok": 236,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "movement."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Economic opportunities__ facilitated online eg LinkedIn connections with global firms",
+         "__Broadened worldviews__ and innovative thinking $\\Rightarrow$ fostering creativity. eg Food recipies etc."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__II Negative Effects.__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Distance from traditional authority figures in family (Grandparents, parents)",
+         "__Values of individualism__ over collectivism (Core Indian value)",
+         "__Digital media can promote hyper consumerism__ and materialism",
+         "__cultural alienation__ of child (between different cultures)."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Globalisation is an inevitable force that can bring both gains and see risks."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 13614,
+   "inTok": 1733,
+   "outTok": 237,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "9",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "For recently, the __International__ __Court of Justice__ has recognised pollution as an issue of failure of justice and equity."
+       },
+       {
+        "k": "heading",
+        "text": "Air pollution is an __Environmental__ __Outcome__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Exacerbated by __geographical__ __factors__ such as winter season, presence of __heat dome__, fog etc. eg: Delhi winter smog pollution.",
+         "It is a result of __proliferation__ of __harmful__ __gases__ from __vehicles__, factories, sewage, etc.",
+         "There chemicals are __trapped__ in the __air__ and __circulated__ due to local winds"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 16150,
+   "inTok": 1726,
+   "outTok": 255,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "eg Sirocco winds => dusty path winds"
+       },
+       {
+        "k": "heading",
+        "text": "Air Pollution as Issue of Equity & Justice"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Represents a __global imbalance__ and an __injustice__ with developed western nations having released most emissions => faced by __developing nations__",
+         "Lack of governance mechanisms (improper EIA studies, lack of inspection & monitoring, excess delays) eg Flue gas desulphurisations units still not installed [violates Art 48A]",
+         "Demonstrates __unequal effects__ with poorest having to breathe polluted air (__issue of equity__)\nIn Ranjit Sigh v. Union of India, the Supreme Court has recognised climate change as relevant to Article 14's right to equality"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 17058,
+   "inTok": 1738,
+   "outTok": 234,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "10",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "15% of the Indian population is multidimensionally poor and 2-3% are absolutely poor (Niti Aayog)."
+       },
+       {
+        "k": "heading",
+        "text": "Poverty in relationship with structure of society"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Factor in social stratification__ of society along __caste and class lines__",
+         "__Determines location and selt [?sett] lemit-zone (nearest neighbors)__ Eg urban slums V/s gated communities.",
+         "Social factors of __discrimination, caste marginalisation__ promotes the trap of poverty and enables its existance.",
+         "__Culture of hierarchy and inequality__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 16964,
+   "inTok": 1721,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "existing in ancient caste structures viewos __poverty as fate__ and endogenous to any nation."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Intersectionalitly of poverty__ : often found that marginalised groups of like women are poorer (__feminisation of__ __poverty__)",
+         "__Social groups with disability__ are __poorly__ excluded from full participation and thus __overlap with poverty ratio__",
+         "__Caste royalty and affiliation__ prevent intermixing of classes or varying social groups $\\Rightarrow$ __prevents mobility__",
+         "__Historical dominance__ of certain groups is seen as natural but produces __poverty__ as a byproduct."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "__Poverty__ is a __function__ of __structural gaps__ and __long entrenched social legacies.__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 16748,
+   "inTok": 1748,
+   "outTok": 437,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "11",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Dravidian Temple Architecture was conceptualised and evalued by the Pallavas whereas the Cholas infused the Dravidian tradition with a maximalist influence."
+       },
+       {
+        "k": "heading",
+        "text": "Dravidian Architecture Came of Age: Pallavas"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Design and Evolution through succeeding reigns__ :"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       535,
+       142,
+       856,
+       866
+      ],
+      "kind": "flowchart",
+      "caption": "Evolution of Pallava architecture through Mahendravarman, Narasimhavarman, and Narendravarman",
+      "labels": [
+       "Mahendravarman",
+       "Rock cut temple",
+       "eg Kailashnatha Temple at Mahabalipuram",
+       "Narasimhavarman",
+       "Structural rock cut temple",
+       "eg Pancha Ratha Temples (Draupadi temple)",
+       "Narendravarman",
+       "Structural temple",
+       "eg Shore Temple at Mahabalipuram"
+      ],
+      "mermaid": "graph TD\n    A[Mahendravarman] --> B[Narasimhavarman]\n    A --> C[Rock cut temple]\n    C --> D[eg Kailashnatha Temple at Mahabalipuram]\n    B --> E[Structural rock cut temple]\n    E --> F[eg Pancha Ratha Temples (Draupadi temple)]\n    B --> G[Narendravarman]\n    G --> H[Structural temple]\n    H --> I[eg Shore Temple at Mahabalipuram]",
+      "file": {
+       "key": "f/e12857ef676e6615e3a0.png",
+       "w": 677,
+       "h": 431,
+       "bytes": 17531
+      }
+     }
+    ]
+   }
+  },
+  "24": {
+   "ms": 16962,
+   "inTok": 1736,
+   "outTok": 237,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Characteristics"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Introduction of __Vimanas__",
+         "__large__ garbha giha and mandapa",
+         "__detailed__ dwarapalas (mithunk Yakshi sculptures)",
+         "__Tank__ on __temple__ premises",
+         "Tall boundary walls (Gopurams)",
+         "multiple __shikharas/vimanas__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Dravidian Architecture at Zenith with Imperial Cholas"
+       },
+       {
+        "k": "para",
+        "text": "The typical features of dravidian architectural style was exaggerated, facilitating the climax of the style under the Cholas:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Tall Vimanas__ with intricate sulptures,"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 16436,
+   "inTok": 1736,
+   "outTok": 250,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "embroidery and gold coating\\neg __Brihadeshwara Temple__."
+       },
+       {
+        "k": "para",
+        "text": "(2) __Multiple subsidiary shrines__ with __deities and expert detailing__."
+       },
+       {
+        "k": "para",
+        "text": "(3) Tall __gopurams (boundary walls)__ with elaborate __sculptural tableaus__ at gateways\\neg Gangaikonda cholapuram was one of __finest chola__ works of its time"
+       },
+       {
+        "k": "para",
+        "text": "(4) __Large mandapas__ to facilitate social gatherings, __weddings__, and demonstrate __prosperity of kingdom__."
+       },
+       {
+        "k": "para",
+        "text": "The Cholas' architecture continue to inspire tradition and thus designated __'Living Chola Temples'__ by UNESCO."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 15928,
+   "inTok": 1756,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 23907,
+   "inTok": 1729,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 16260,
+   "inTok": 1729,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 16457,
+   "inTok": 1739,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "13",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Imperialism, post independence of the third world, took on a new form that found its philosophy in national identity and history."
+       },
+       {
+        "k": "para",
+        "text": "Eg American imperialism → bared on idea of 'freedom and democracy' (values of its constitution)."
+       },
+       {
+        "k": "heading",
+        "text": "New Imperialism - Nationalistic Phenomenon"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Dominant, previously colonising countries tried to __shape global order__ through national ethos\nEg cultural values of west → UN\ncharter"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 19064,
+   "inTok": 1719,
+   "outTok": 183,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Principle of Democracy__ $\\rightarrow$ justification for __spread of nationalist ethos abroad__ and boost legitimacy",
+         "Countries of Europe became __more inward looking__ and took on __stances of anti-immigration, nationalist policies__ Eg Sweden & Finland's neutrality",
+         "__Soft Power__ became a tool to enhance imperialistic altitudes of the nation",
+         "__Trade relations__ were increasingly __protectionist__ due to __ongoing cold war__"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 13845,
+   "inTok": 1719,
+   "outTok": 247,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "It was an Economic Phenomena"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It sought to __secure economic__ interests abroad\nEg. __Bretton Woods Conference__ → can be seen as an imperial tool.",
+         "__Economic Principles__ => [Davos] principles were legitimised as only viable economic policy => shunning of developing nations",
+         "__Lending arrangements__ were conditioned __structural reforms of economy__ by the __IMF__ => benefitted private capital in the western nations",
+         "__Trade liberalisation__ occured on __terms of western nations__ & with MFN clause"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "New imperialism was broad in its impact and __permeated every sphere of global__ politics & policy."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 13772,
+   "inTok": 1745,
+   "outTok": 199,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "14",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The press was pivotal in inculcating the sentiment of nationalism within the masses and bringing awareness to the oppression by the British"
+       },
+       {
+        "k": "heading",
+        "text": "Role of Press in Spreading Nationalist Ideas and Sentiment"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Acted as __a__ platform for leaders to express their __rage__, apply __critical__ questioning\\neg The Hindu, Patriot etc.",
+         "__Vernacular versions__ enable inclusive dissemination of nationalist literature\\neg Amrit Bazar Patrika"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 17350,
+   "inTok": 1728,
+   "outTok": 237,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Facilitated opinion building__ and __anti colonial consensus__ pan-India",
+         "eg Yugantar, Bengalee etc.",
+         "(4) __Awareness to the__ __unpopular acts__ __of the British__",
+         "eg Jallianwala Bagh became a rallying point for masses propagated by press",
+         "(5) __Nativist sentiment__ and __cultural assertions__ improved self esteem of masses and the goal of independence",
+         "eg Lala Lajpat Rai's __Kesari__"
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__[Challenges Faced]__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) __Censorship by the British__",
+         "eg __Vernacular Press__ Act (__Gagging Act__)"
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 16162,
+   "inTok": 1728,
+   "outTok": 214,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __Regulation of Press__, if not outright censorship, limited reach.\\neg Metcalfe Act, License Registration Act.",
+         "(3) __Vernacular Press Act__ led to overnight closure of several press shops.\\neg Amrit Bazaar Patrika turned into an english newspaper.",
+         "(4) __Sedition laws__ were deployed gainst opinion prices [?pieces].\\neg Valentine Chirol case.",
+         "(5) Regional newspapers fragmented opinion often and local issues dominated."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The press was also __instrumental in social cohesion and togetherness__ via Gandhiji's writings in 'Harijan' etc."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 16833,
+   "inTok": 1755,
+   "outTok": 266,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "15",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "while the Mediterranean and China type climate has lie on similar latitudes, mediterranean climate is __primarily characterised by shifting pressure belts__."
+       },
+       {
+        "k": "heading",
+        "text": "Why Mediterranean and China Type __climate vary__"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "China and Medit enanean Type"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Coastal Climates__ -> China type climate are found on eastern continental coasts"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       521,
+       163,
+       687,
+       842
+      ],
+      "kind": "map",
+      "caption": "Map showing distribution of Mediterranean and China type climates",
+      "labels": [
+       "Gulf type",
+       "Natal type",
+       "China type",
+       "China type",
+       "Mediterranean"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/c72c455ac698758f0684.png",
+       "w": 636,
+       "h": 232,
+       "bytes": 9883
+      }
+     }
+    ]
+   }
+  },
+  "36": {
+   "ms": 17588,
+   "inTok": 1730,
+   "outTok": 323,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "and thus are __influenced by maritime__ climate."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "They depict __monsoonal patterns__ with __wet and dry seasons__ due to __onshore__ winds & and __wam oceanic currents__"
+        ]
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "China type",
+          "Natal",
+          "Gulf type"
+         ],
+         [
+          "dry",
+          "semichy",
+          "wet"
+         ]
+        ]
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The mediterranean climate has a __wet winter and dry summer__ due to __offshore__ onshore westerlies and __offshore__ easterlies respectively"
+        ]
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Mechanism of precipitation"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       576,
+       117,
+       727,
+       699
+      ],
+      "kind": "diagram",
+      "caption": "Mechanism of precipitation showing westerlies, easterlies, Spain, Italy, summer and winter",
+      "labels": [
+       "westerlies",
+       "easterlies",
+       "Spain",
+       "Italy",
+       "Summer",
+       "winter"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/e1686a4cc1d92549bd25.png",
+       "w": 548,
+       "h": 212,
+       "bytes": 6784
+      }
+     }
+    ]
+   }
+  },
+  "37": {
+   "ms": 16705,
+   "inTok": 1730,
+   "outTok": 290,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Affecting Life and Economic Activity"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "Mediterranean",
+          "China Type"
+         ],
+         [
+          "1. __Agriculture__: mulberry, small shrubs, citrus fruits, __viticulture__, __spices__ (rosemary, thyme)",
+          "1. __Agriculture__: tropical crops such as __paddy__, palm oil, rubber etc."
+         ],
+         [
+          "2. __Dry summers__ affecting __water availability__",
+          "2. __Mild monsoonal climate__ with frequent rain => __adequate resources__"
+         ],
+         [
+          "3. __Some fishing activity__ __near mediteranean__ __coast__ (__largely__ __designated for port__ __facilites__)",
+          "3. __Prolific fishing__ __activity along the__ __eastern coasts__, in part __due to warm oceanic__ __currents__ (__Gulf Stream etc.__)"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Both climates have been crucial for economic and social growth and legacy of the region."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 15762,
+   "inTok": 1768,
+   "outTok": 214,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "16",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Lithium reserves are estimated __to amount to 80 mn tonnes worldwide.__"
+       },
+       {
+        "k": "para",
+        "text": "However, India has recently disconed significant reserves in J&K (Mandi)."
+       },
+       {
+        "k": "heading",
+        "text": "Priority Metal in Global Energy Transition"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Electric vehicle Technology__: transport sector is a heavy fossil fuel burner and EVs are crucial to transition, enabled by Lithium batteries",
+         "__Solar Technology__: panels and cells require Lithium for manufacturing and production currently dominated by China."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 16380,
+   "inTok": 1729,
+   "outTok": 425,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Emerging technologies that rely on electronics will necessarily require lithium __efficiency systems__, battery __energy storage systems__ etc."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Distribution World wide and India"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Lithium Distribution"
+       },
+       {
+        "k": "heading",
+        "text": "Implication of Uneven Availability"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Concentration of power and risk__\n__China__ dominates lithium processing, and supply chains, enabling i[lt] to determine tems of trade."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       339,
+       176,
+       541,
+       816
+      ],
+      "kind": "map",
+      "caption": "World map showing distribution of lithium in South America, China, India and Australia",
+      "labels": [
+       "Chile",
+       "Bolivia",
+       "Argentina",
+       "Lithium Triangle (75% resenes)",
+       "China (15% resenes)",
+       "India: J&K, Mandi district",
+       "Coolgardie mines"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/1d47326668bc73c6f656.png",
+       "w": 601,
+       "h": 278,
+       "bytes": 13653
+      }
+     }
+    ]
+   }
+  },
+  "40": {
+   "ms": 16521,
+   "inTok": 1729,
+   "outTok": 213,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(2) __Costly transition to renewable__ __energy__ due to narrow availability eg Import of solar panels by India",
+         "(3) __Skewed green development globally__ with poorer nations facing the brut (SIDS)",
+         "(4) __Hoarding and stockpiling__ of lithium can cause __global shortages__ and trade wars.",
+         "(5) __Pressure on nations & of Bolivia, Chile__ __et Argentina__ to extract lithium maximally __despite ecological costs__"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "There is a need for new terms of trade that __secure access__ to crucial minerals in order to meet __global climate goals__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 16639,
+   "inTok": 1746,
+   "outTok": 210,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "17",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The recent instance of __Dharali__ et __extreme rainfall event in Uttarakhand__ demonstrates the rising instances of extreme weather events in India."
+       },
+       {
+        "k": "heading",
+        "text": "__Devestating Consequences of Extreme Rainfall and flash floods on Major Cities__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Loss of lives and infrastructural__ __dorestation__\n__collapse of bridges in Patna__ due to rainfall",
+         "__Encumbend services and facilities__ __in cities__ __transport lines blocked__, __broken__, __non-functional__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 17592,
+   "inTok": 1726,
+   "outTok": 219,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "(3) __Flooding in building basements__ leading to cleaning & removal costs, property damage etc.\\neg Chennai 2020 floods",
+         "(4) Intermixing and surge of sewage and drainage water => spreading diseases\\neg Landfill leachate with rainwater",
+         "(5) Economic & business losses due to non temporary closures."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "II Challenges"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) Removal of __natural flood barriers__ and __absorbers__ such as wetlands, __mangroves__, salt pans\\neg Dharavi Redevelopment project seeks to remove 256 acres of saltpan land."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "43": {
+   "ms": 17830,
+   "inTok": 1726,
+   "outTok": 370,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "② __River bank settlements__ - inappropriate __zoning laws__ \\neg slums along Yamuna river.",
+         "③ __Urban Heat Island and cloudburst__ __phenomena as a consequence__ \\neg Delhi → 4-6°c higher thermal areas during night."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "Way Forward"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Cities must be transformed to accomodate a changing climate and a changing demography __alony lines of SDG 11__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       470,
+       114,
+       735,
+       836
+      ],
+      "kind": "flowchart",
+      "caption": "Way forward measures for urban extreme rainfall and heat management",
+      "labels": [
+       "Way Forward",
+       "retrofitting of cities (storm drains)",
+       "rain water harvesting (catch the rain when it falls)",
+       "Bioswales and city gardens to absorb rain water & percolation",
+       "public transport expansion to reduce heat dome in cities."
+      ],
+      "mermaid": "graph TD\nA[Way Forward] --> B[retrofitting of cities (storm drains)]\nA --> C[rain water harvesting (catch the rain when it falls)]\nA --> D[Bioswales and city gardens to absorb rain water & percolation]\nA --> E[public transport expansion to reduce heat dome in cities.]",
+      "file": {
+       "key": "f/24bc38c9f8b8491cb033.png",
+       "w": 675,
+       "h": 359,
+       "bytes": 16534
+      }
+     }
+    ]
+   }
+  },
+  "44": {
+   "ms": 49650,
+   "inTok": 1752,
+   "outTok": 316,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "18",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Demographic Dividend__ refers to the window of population composition where the working age population will be at its peak, leading to __favorable economic__ outcomes."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "__Challenges in Realising Potential of__ __Favorable Demography__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Gita Gopinath__ of IMF estimates that 100+ mn jobs would __need__ to be __generated__ in the next decade.",
+         "However, India's structural transition from __agriculture__ to __manufacturing__ has been"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       390,
+       484,
+       487,
+       815
+      ],
+      "kind": "diagram",
+      "caption": "India's demographic dividend statistics",
+      "labels": [
+       "2041 peak",
+       "33% youth",
+       "India's Demographic dividend",
+       "29 average age"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/e96d6be960991fc6fb56.png",
+       "w": 319,
+       "h": 143,
+       "bytes": 3870
+      }
+     }
+    ]
+   }
+  },
+  "45": {
+   "ms": 17759,
+   "inTok": 1728,
+   "outTok": 250,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "stagnant (25% manufacturing goals not yet achieved) [illegible]; with most in __agriculture__ (41%)."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "③ __Skilling__: 50% of Indian youth are not employable according to __India Skills Report__.",
+         "④ __Rural opportunities__ are limited and migration to urban areas leads to __overpopulation__ and __urban poverty__ etc.",
+         "⑤ __Credit access__ and logistical complexity hinders __self-entrepreneurship__."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "__Corrective Measures to Gain Demographic Dividend__"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "① __Skilling__ on a war footing basis\\neg National Skilling Mission, __Vishwakama__, AI Labs etc."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 15830,
+   "inTok": 1728,
+   "outTok": 228,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "Digital Leader in Industry 4.0 with boosting digital skills and make youth an asset.\nEg Atal Tinkering Labs, coding in __NEP 2020.__",
+         "Reverse Brain Drain policies to promote innovation and trickle down benefits of skilled individuals.",
+         "Access to __Resonances__ must be boosted with __'One Nation, One subscription'__ __TEK__ etc.",
+         "__Manufacturing policies__ such as __National Manufacturing Mission__ can __boost labor intensive industries (ELI)__",
+         "Urban sustainability with PMAY-U can enable expansion of cities to include all."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 15226,
+   "inTok": 1753,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "19",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "As __Srinivasan__ has __remarked__, the __supper [?upper] classes sought to become westernised whereas the lower castes sought to be west [?well] __samskritised__. This highlights the differing concerns of disparate caste groups."
+       },
+       {
+        "k": "heading",
+        "text": "Casteless Upper - Caste & caste - Defined lower Caste"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Apparent '__secularisation__' of caste among __dominant caste groups__ that no longer operate along caste lines or identity",
+         "Yet, __lower castes__ are very much burdened with caste identity as they"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 11926,
+   "inTok": 1734,
+   "outTok": 259,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "seek to participate"
+       },
+       {
+        "k": "para",
+        "text": "Eg __stigma of reservation__ & othering"
+       },
+       {
+        "k": "para",
+        "text": "3 Blurring of caste identity and multiplicity __sub caste__ has majorly outlined an '__upper__ & lower' caste"
+       },
+       {
+        "k": "para",
+        "text": "__upper caste groups__ overlap with economically well off groups and thus easily __shed caste identity__ in urban areas particularly"
+       },
+       {
+        "k": "para",
+        "text": "5 lower castes have limited oppotuinity and __compelled to follow occupational rigidity__\nEg 95% manual scavengers from SC (NSKN)"
+       },
+       {
+        "k": "para",
+        "text": "6 While __class__ plays a bigger role in upper caste groups, lower castes must"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 21333,
+   "inTok": 1734,
+   "outTok": 258,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "still __organise__ and preserve marginalised identity eg. Dalit solidarity 'JaiBhim'"
+       },
+       {
+        "k": "para",
+        "text": "__However__, while the trend persists is witnessed in with limited extent, caste is __often present among upper castes as well__ :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "1. __public - personal dishotony__ where personal sphere is characterised by caste rituals & identity",
+         "2. __Marriage Decisions__ usually on the __basis of in-caste marriage__ aragments",
+         "3. __Dining practices__ can be demonstrate discrimination deliberately or structurally"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Christopher Jaffrelot states tradition and __modurity co-exist__ in India. Caste is an __exemplar of the same__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 12986,
+   "inTok": 1756,
+   "outTok": 403,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "20",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "India's gender discourse has __evolved__ from simplistic 'rights' notion to encompass the complete spectrum of __gender identity and rights__."
+       },
+       {
+        "k": "heading",
+        "text": "Maintaining Continuity with 19th c. Social Reform Efforts"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "heading",
+        "text": "Continuity"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Debates around __consent__ still play out in"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       501,
+       102,
+       786,
+       814
+      ],
+      "kind": "flowchart",
+      "caption": "19th c. Social Reform Efforts and Continuity",
+      "labels": [
+       "19th c. Social Reform Efforts",
+       "female education",
+       "widow remarriage",
+       "Sati ban in 1829",
+       "Jyotirao & Savitribai Phule",
+       "Age of Consent Act",
+       "Effort against child marriage."
+      ],
+      "mermaid": "graph TD\nA[\"19th c. Social Reform Efforts\"] --> B[\"female education\"]\nA --> C[\"widow remarriage\"]\nA --> D[\"Sati ban in 1829\"]\nA --> E[\"Age of Consent Act\"]\nA --> F[\"Effort against child marriage.\"]\nsubgraph \"Jyotirao & Savitribai Phule\"\nend",
+      "file": {
+       "key": "f/2e9e33d235391bdcc181.png",
+       "w": 666,
+       "h": 384,
+       "bytes": 15643
+      }
+     }
+    ]
+   }
+  },
+  "51": {
+   "ms": 12647,
+   "inTok": 1731,
+   "outTok": 328,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "-> __POCSO Act__ reform to enable __consensual adolescent relationships__",
+         "-> __Age of Marriage__ (18 v/s 21) and raising the age (from 9 in 19th c. to 12 & 21 proposed in 2025)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "② __Fight Against Child Marriage__ still prevalent in states with poor sex ratio such as __Haryana, Rajasthan etc.__"
+       },
+       {
+        "k": "para",
+        "text": "③ __Female infanticide__ is still persists ↳ being addressed with __BNS__, __PCPNDT Act__ etc. (Beti Bachao, Beti Padhao)"
+       },
+       {
+        "k": "para",
+        "text": "④ __Female education and labour participation__ currently __41.7% (PLFS 2024)__ is sought to be improved [?by] Parliament reservations"
+       },
+       {
+        "k": "heading",
+        "text": "Expanding to Address New Challenges"
+       },
+       {
+        "k": "para",
+        "text": "① __Tokenism__ [illegible] is addressed as an"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 12320,
+   "inTok": 1731,
+   "outTok": 267,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "unwanted consequence of affirmative action eg Panchayat Patis"
+       },
+       {
+        "k": "para",
+        "text": "② __Broadening__ of the term 'gender' to include other identities (NALSA decision)"
+       },
+       {
+        "k": "para",
+        "text": "③ Interpersonal relationships (marriages live in relations) are governed and regulated by law to ensure equality & protection eg Domestic violence Act 2005"
+       },
+       {
+        "k": "para",
+        "text": "④ __Improving female leadership__ in the workplace and female presence eg Uber women only bike taxis, Nykaa founder are also celebrated."
+       },
+       {
+        "k": "para",
+        "text": "⑤ __Religious Domains__ increasingly scrutinised in terms of equality eg Sabarmati [?judgment]"
+       },
+       {
+        "k": "para",
+        "text": "Recently, Justice Banumathi has stated that women's equality stretches to all domains."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 12689,
+   "inTok": 1731,
+   "outTok": 20,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 16209,
+   "inTok": 1731,
+   "outTok": 22,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "instructions",
+    "segments": [],
+    "figs": []
+   }
+  }
+ }
+}

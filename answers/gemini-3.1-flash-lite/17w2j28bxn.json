@@ -1,0 +1,2707 @@
+{
+ "cid": "17w2j28bxn",
+ "url": "https://cdnstatic.nextias.com/newuploads/Nextias/2025/6/MATHS-T4-ANNU-KOUSIK-NARASIMHA-R225-1750231423040.pdf",
+ "topper": "Annu Kousik Narasimha",
+ "air": 225,
+ "year": 2024,
+ "paper": "Mathematics",
+ "source": "NextIAS",
+ "model": "gemini-3.1-flash-lite",
+ "pages": 84,
+ "unreadPages": [
+  15
+ ],
+ "answers": [
+  {
+   "i": 0,
+   "q": "Formulate PDE for surfaces whose tangent planes form a tetrahedron of constant volume with coordinate planes.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 4,
+   "pages": [
+    4,
+    5
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The surface tangent plane are given by the eqn",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$\\frac{\\partial f}{\\partial x}(X-x) + \\frac{\\partial f}{\\partial y}(Y-y) = Z-z$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "Finding the point of intersection of the planes with the axes :",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "X-axis $\\Rightarrow Y=Z=0$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow \\frac{\\partial f}{\\partial x}(X-x) + \\frac{\\partial f}{\\partial y}(-y) = -z$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow p(X-x) = yq - z \\Rightarrow X = x + \\frac{1}{p}(yq-z) - (1)$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "||ly $Y = y + \\frac{1}{q}(xp-z) - (2)$ $(p=\\frac{\\partial f}{\\partial x}, q=\\frac{\\partial f}{\\partial y})$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "and $Z = xp + yq - (3)$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "Now the volume of tetrahedron is",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "given by $V = \\frac{1}{6}(OX.OY.OZ) = const(k)$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow 6k = (x+\\frac{1}{p}(yq-z))(y+\\frac{1}{q}(xp-z))(xp+yq)$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow 6k = \\frac{(px+qy-z)(px+qy-z)}{pq}(px+qy)$",
+     "p": 4
+    },
+    {
+     "k": "para",
+     "text": "⇒ 6k = k'(say) = (px+qy-z)^2(px-qy) / pq",
+     "p": 5
+    },
+    {
+     "k": "para",
+     "text": "⇒ (px+qy-z)^2(px-qy) - k'pq = 0",
+     "p": 5
+    },
+    {
+     "k": "para",
+     "text": "is the reqd PDE of the surfaces",
+     "p": 5
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "Q.1 (a)",
+   "intro": true,
+   "conclusion": true,
+   "words": 168,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 1,
+   "q": "State the sufficient condition for convergence of the Gauss Seidel iteration method.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 6,
+   "pages": [
+    6,
+    7
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Considering the system of eqns",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "Ax = B",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "ie [a1 b1 c1; a2 b2 c2; a3 b3 c3] [x1; y1; z1] = [d1; d2; d3]",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "The sufficient condition for the convergence of Gauss seidel method:",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "Now a1x1 + b1y1 + c1z1 = d1 --- (1)",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "a2 x1 + b2y1 + c2z1 = d2 --- (2)",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "a3 x1 + b3y1 + c3z1 = d3 --- (3)",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "=> x1 = 1/a1 (d1 - b1y1 - c1z1) From (1).",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "y2 = 1/b2 (d2 - a2x1 - c2z1) From (2)",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "z0 = 1/c3 (d3 - a3x1 - b3y1) From (3).",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "The eqns converge to (x,y,z) is the system is well conditioned.",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "i.e absolute value of the diagonal elements of matrix A is more than sum of absolute values of other elements of the corresponding row.",
+     "p": 6
+    },
+    {
+     "k": "para",
+     "text": "i.e |a_1| \\u2265 |b_1| + |c_1| ;\n|b_2| \\u2265 |a_2| + |c_2| ;\n|c_3| \\u2265 |a_3| + |b_3| \n\nis the reqd sufficient condition for convergence.",
+     "p": 7
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 143,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 2,
+   "q": "Express the Boolean function f(x,y,z) = x + xy' + x'z + z in disjunctive normal form (DNF) and construct the truth table for the function.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 8,
+   "pages": [
+    8,
+    9
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "By Demorgan theorem, __A+B = A.B__",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "⇒ x + xy + xz + z = x + (xy) . (xz) + z",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "(∵ (A) = A)",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "(∵ AB = AB)",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "= x + xy . xz + z",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "= x + x(y.z) + z",
+     "p": 8
+    },
+    {
+     "k": "para",
+     "text": "= x(1+yz) + z = __x+z__",
+     "p": 8
+    },
+    {
+     "k": "heading",
+     "text": "Constructing truth table",
+     "p": 8
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "x",
+       "y",
+       "z",
+       "x+z (or) x+xy+xz+z"
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "0",
+       "1",
+       "1"
+      ],
+      [
+       "1",
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "1"
+      ],
+      [
+       "0",
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "0"
+      ]
+     ],
+     "p": 8
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "Q.1 (c)",
+   "intro": true,
+   "conclusion": true,
+   "words": 79,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "A+B = A.B",
+    "x+z"
+   ]
+  },
+  {
+   "i": 3,
+   "q": "A rod of length 2a revolves with uniform angular velocity w about a vertical axis through a smooth joint at one extremity of the rod so that it describes a cone of semi-vertical angle a. Prove that the direction of reaction at the hinge makes with the vertical, an angle tan⁻1[3/4 tan a].",
+   "marks": 10,
+   "limit": null,
+   "startPage": 10,
+   "pages": [
+    10,
+    11
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Let the reaction force R make an angle \\u03b8 with OY.",
+     "p": 10
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Given that \\u2220OA = \\u03b1",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "By __de alemberts principle__, the sum of reverse effective forces & impressed forces on the system is zero",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "In y-direction : Rev eff force = m x ay = m x 0 = 0 - (1)",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Impressed forces : R cos\\u03b8 - Mg - (2)",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "\\u2235 From (1) & (2), R cos\\u03b8 - Mg = 0 \\u21d2 R cos\\u03b8 = Mg - (A)",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "In x-direction : Rev eff force acts in OX direction.",
+     "p": 10
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Force on element dx df = dm x r x \\u03c9\\u00b2 \\u21d2 df = M/2a (dx) x x sin\\u03b1 \\u03c9\\u00b2 \\u21d2 f = \\u222b df = M(sin\\u03b1)\\u03c9\\u00b2/2a \\u222b[0 to 2a] x dx = Ma(sin\\u03b1) \\u03c9\\u00b2 - (i) .",
+     "p": 10
+    },
+    {
+     "k": "para",
+     "text": "Impressed force on the system in x direction = R sin\\u03b8 \\u2461.",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "By De-Alembert principle, \\u2460 = \\u2461.",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 R sin\\u03b8 = Ma\\u03c9\\u00b2 sin\\u03b1 \\u2462.",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "Now \\u2462 / \\u2460 \\u21d2 R sin\\u03b8 / R cos\\u03b8 = Ma\\u03c9\\u00b2 sin\\u03b1 / Mg",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 tan\\u03b8 = a\\u03c9\\u00b2 / g sin\\u03b1 \\u2464",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "We know that for a revolving rod making \\u03b1 angle with vertical, cos\\u03b1 = 3g / 4a\\u03c9\\u00b2",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 From \\u2464, tan\\u03b8 = a\\u03c9\\u00b2 / g * sin\\u03b1 * cos\\u03b1 [?sic]",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 tan\\u03b8 = a\\u03c9\\u00b2 / g * tan\\u03b1 * 3g / 4a\\u03c9\\u00b2",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 tan\\u03b8 = 3/4 tan\\u03b1",
+     "p": 11
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 \\u03b8 = tan\\u207b\\u00b9 (3/4 tan\\u03b1) is the reqd angle of reaction made at hinge with vertical.",
+     "p": 11
+    }
+   ],
+   "figs": [
+    {
+     "page": 10,
+     "kind": "diagram",
+     "caption": "Free body diagram of the rod",
+     "labels": [
+      "R",
+      "Mg",
+      "X",
+      "Y",
+      "\\u03b1"
+     ],
+     "mermaid": null,
+     "file": "f/fb3f3ec24cd205c98678.png",
+     "box": [
+      158,
+      462,
+      342,
+      765
+     ]
+    },
+    {
+     "page": 10,
+     "kind": "diagram",
+     "caption": "Diagram showing element dx on the rod",
+     "labels": [
+      "O",
+      "X",
+      "\\u03b1",
+      "dx"
+     ],
+     "mermaid": null,
+     "file": "f/3cc1eb4df6c9f089c872.png",
+     "box": [
+      755,
+      582,
+      870,
+      702
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "Q.1 (d)",
+   "intro": true,
+   "conclusion": true,
+   "words": 248,
+   "illegible": 0,
+   "unsure": 1,
+   "underlined": [
+    "de alemberts principle"
+   ]
+  },
+  {
+   "i": 4,
+   "q": "Find the equation of the streamlines for the flow q = -(3y²)i - 6xj at the point (1, 1).",
+   "marks": 10,
+   "limit": null,
+   "startPage": 12,
+   "pages": [
+    12,
+    13
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The equation of flow of streamlines for q = ui + vj + wk is",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "dx/u = dy/v = dz/w ---- (1)",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "Given that q = -3y^2i - 6xj",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "=> u = -3y^2, v = -6x.",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "=> DE of streamlines is",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "dx/-3y^2 = dy/-6x = dz/0 ---- (2)",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "=> From (2), dz = 0 => z = C1 ---- (3)",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "Taking first two fractions from (2),",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "dx/-3y^2 = dy/-6x => dx/y^2 = dy/2x",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "=> 2xdx - y^2dy = 0. Integrating,",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "∫2xdx - ∫y^2dy = ∫0",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "=> x^2 - y^3/3 = C2",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "=> 3x^2 - y^3 = C3. At (1,1),",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "=> 3(1)^2 - (1)^3 = C3 => C3 = 2",
+     "p": 12
+    },
+    {
+     "k": "para",
+     "text": "⇒ \\boxed{3x^2-y^3=2} (4)",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "∴ The reqd eqn of streamlines are",
+     "p": 13
+    },
+    {
+     "k": "para",
+     "text": "\\boxed{3x^2-y^3=2 \\text{ and } z=k}",
+     "p": 13
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "1",
+   "intro": true,
+   "conclusion": true,
+   "words": 119,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 5,
+   "q": "Find the general solution and singular solution of 6yz - 6pxy - 3qy² + pq = 0.",
+   "marks": 20,
+   "limit": null,
+   "startPage": 14,
+   "pages": [
+    14,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Writing the Charpit eqns for the PDE, f(x, y, z, p, q) = 0 :",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "dp / (fx + pfz) = dq / (fy + qfz) = dz / (-pfp - qfq) = dx / -fp = dy / -fq",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "fx = -6py, fy = 6z - 6px - 6qy,",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "fz = 6y, fp = -6xy + q,",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "fq = -3y^2 + p; fx + pfz = 0",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "fy + qfz = 6z - 6px",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "=> dp / 0 = dq / (6z - 6px) = dz / (6pxy - pq + 3qy^2) = dx / (q - 6xy) = dy / (3y^2 - p)",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "Taking the first fraction, dp = 0 => p = c1.",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "Substituting p = c1 in the PDE, we get",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "6yz - 6c1xy - 3qy^2 + c1q = 0.",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "=> 6yz - 6c1xy = q(3y^2 - c1)",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "=> q = (6yz - 6c1xy) / (3y^2 - c1)",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "dz = pdx + qdy",
+     "p": 14
+    },
+    {
+     "k": "para",
+     "text": "=> dz = c1dx + (6yz dy / (3y^2 - c1)) - (6c1xy dy / (3y^2 - c1))",
+     "p": 14
+    },
+    {
+     "k": "heading",
+     "text": "__Newton Raphson method__ : $x_{i+1} = x_i - \\frac{f(x_i)}{f'(x_i)}$",
+     "p": 18
+    },
+    {
+     "k": "para",
+     "text": "Let the iteration start with $x_0$ as initial value, Let $r$ be the root and $\\epsilon$ be the error value, $n$ be no of iterations.",
+     "p": 18
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 18
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 19
+    },
+    {
+     "k": "para",
+     "text": "The cases of failure are :",
+     "p": 19
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "(1) for any value of xi, f'(xi) = 0, then xi+1 is undefined",
+      "(2) \\u2203 \\u03b5k = |xk - r| and \\u03b5k+p = |xk+p - r| where p > 0, If \\u03b5k+p > \\u03b5k then the method diverges & is a case of failure."
+     ],
+     "p": 19
+    }
+   ],
+   "figs": [
+    {
+     "page": 18,
+     "kind": "flowchart",
+     "caption": "Flowchart for Newton-Raphson method",
+     "labels": [
+      "start",
+      "Enter values of $\\epsilon, n$",
+      "Enter values of $x_0$",
+      "Calculate $f(x_0), f'(x_0)$",
+      "Is $f'(x_0)=0$?",
+      "Yes",
+      "Print & Enter other $x_0$ value",
+      "No",
+      "for i=0; i<=n; i++",
+      "Calculate $f(x_i), f'(x_i)$",
+      "B"
+     ],
+     "mermaid": "graph TD\nStart --> A[Enter values of $\\epsilon, n$]\nA --> B[Enter values of $x_0$]\nB --> C[Calculate $f(x_0), f'(x_0)$]\nC --> D{Is $f'(x_0)=0$?}\nD -- Yes --> E[Print & Enter other $x_0$ value]\nE --> B\nD -- No --> F[for i=0; i<=n; i++]\nF --> G[Calculate $f(x_i), f'(x_i)$]\nG --> H(B)",
+     "file": "f/fc7f7160e2d42ed24dae.png",
+     "box": [
+      370,
+      265,
+      978,
+      775
+     ]
+    },
+    {
+     "page": 19,
+     "kind": "flowchart",
+     "caption": "Flowchart for Newton-Raphson method",
+     "labels": [
+      "Is f'(xi)=0",
+      "Yes",
+      "No",
+      "Print xi",
+      "Stop",
+      "Calculate xi+1=xi-f(xi)/f'(xi)",
+      "Is abs(xi+1-xi)< \\u03b5",
+      "Yes",
+      "Print xi+1",
+      "Stop",
+      "B"
+     ],
+     "mermaid": "graph TD\nStart --> A{Is f'(xi)=0}\nA -- Yes --> B[Print xi]\nB --> C[Stop]\nA -- No --> D[Calculate xi+1=xi-f(xi)/f'(xi)]\nD --> E{Is abs(xi+1-xi)< \\u03b5}\nE -- No --> F(B)\nE -- Yes --> G[Print xi+1]\nG --> H[Stop]",
+     "file": "f/56fbc85f3ce37a7dfbdf.png",
+     "box": [
+      95,
+      135,
+      570,
+      875
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "Q.2 (a)",
+   "intro": true,
+   "conclusion": true,
+   "words": 202,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Newton Raphson method"
+   ]
+  },
+  {
+   "i": 6,
+   "q": "Show that the surface x²/(a² k² t⁴) + k t² (y²/b² + z²/c²) = 1 is a possible form of boundary surface of a liquid at time t.",
+   "marks": 15,
+   "limit": null,
+   "startPage": 21,
+   "pages": [
+    21,
+    22
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The surface F (x,y,z,t) is a posable form of boundary if __DF/Dt = 0__ i.e (d/dt + q.∇)F=0 where q = ui+vj+wk.",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "d/dt (F) = d/dt (x^2/(a^2k^2t^4) + kt^2(y^2/b^2 + z^2/c^2) - 1)",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "= -4x^2/(a^2k^2t^5) + 2kt(y^2/b^2 + z^2/c^2)",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "Calculating q.∇F",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "∇F = i ∂F/∂x + j ∂F/∂y + k ∂F/∂z",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "= (2x/a^2k^2t^4)i + (2ykt^2/b^2)j + (2zkt^2/c^2)k",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "q.∇F = (ui+vj+wk) . ((2x/a^2k^2t^4)i + (2ykt^2/b^2)j + (2zkt^2/c^2)k)",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "= 2ux/(a^2k^2t^4) + 2vykt^2/b^2 + 2wzkt^2/c^2",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "dF/dt + q.∇F = -4x^2/(a^2k^2t^5) + 2kty^2/b^2 + 2ktz^2/c^2 + 2ux/(a^2k^2t^4) + 2ykt^2/b^2 + 2zkt^2/c^2",
+     "p": 21
+    },
+    {
+     "k": "para",
+     "text": "= -4x^2 / (a^2 k^2 t^5) + 2kt y^2 / b^2 + 2kt z^2 / c^2 + 2ux / (a^2 k^4 t^4) + 2kt^2 (v/b^2) + 2kt^2 (w/c^2)",
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "= -4x^2 / (a^2 k^2 t^5) + 2ux / (a^2 k^2 t^4) + 2k (t y^2 / b^2 + t^2 v / b^2) + 2k (t z^2 / c^2 + t^2 w / c^2)",
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "= -4x^2 / (a^2 k^2 t^5) + 2ux / (a^2 k^2 t^4) + 2kt (y^2 / b^2 + t v / b^2) + 2kt (z^2 / c^2 + t w / c^2)",
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "= -4x^2 / (a^2 k^2 t^5) + 2ux / (a^2 k^2 t^4) + 2 (1/t - x^2 / (a^2 k^2 t^5)) + 2kt^2 (v/b^2 + w/c^2) (from initial eqn)",
+     "p": 22
+    },
+    {
+     "k": "para",
+     "text": "= -6x^2 / (a^2 k^2 t^5) + 2/t + 2ux / (a^2 k^2 t^4) + 2kt^2 v / b^2 + 2kt^2 w / c^2",
+     "p": 22
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "Q.2 (c)",
+   "intro": true,
+   "words": 329,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "DF/Dt = 0"
+   ]
+  },
+  {
+   "i": 7,
+   "q": "Prove that for the equation z+px+qy-1-pqx²y²=0, the characteristic strips are given by x(t)=1/(B+Ce⁻ᵗ), y(t)=1/(A+De⁻ᵗ), z(t)=E-(AC-BD)e⁻ᵗ, p(t)=A(B+Ce⁻ᵗ)², q(t)=B(A+De⁻ᵗ)² where A,B,C,D and E are arbitrary constants. Hence find the values of these arbitrary constants if the integral surface passes through the line z=0, x=y.",
+   "marks": 20,
+   "limit": null,
+   "startPage": 24,
+   "pages": [
+    24
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The given equation is $F(x, y, z, p, q) = z + px + qy - 1 - pqx^2y^2 = 0$",
+     "p": 24
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "3(a)",
+   "intro": true,
+   "words": 18,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 8,
+   "q": "A liquid is contained between two parallel planes, the free surface is circular cylinder of radius 'a' whose axis is perpendicular to the planes. All the liquid within a concentric circular cylinder of radius 'b' is suddenly annihilated; prove that if Π be the pressure at the outer surface, the initial pressure at any point on the liquid distant 'r' from the center is Π ((log r - log b)/(log a - log b)).",
+   "marks": 15,
+   "limit": null,
+   "startPage": 28,
+   "pages": [
+    28
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The page is blank.",
+     "p": 28
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "3",
+   "words": 4,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 9,
+   "q": "State the conditions under which Euler's equations of motion can be integrated. Show that -∂φ/∂t + 1/2 q² + V + ∫dp/ρ = F(t) where the symbols have usual meaning.",
+   "marks": 15,
+   "limit": null,
+   "startPage": 31,
+   "pages": [
+    31
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "f radius 'a' is rotating with angular velocity 'w'. Find the velocity potential and the pressure at any point in the liquid.",
+     "p": 31
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "Q.3 (c)",
+   "intro": true,
+   "words": 22,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 10,
+   "q": "Find a surface satisfying r + s = 0 and touching the elliptic paraboloid z = 4x² + y² along its section by the plane y = 2x + 1.",
+   "marks": 15,
+   "limit": null,
+   "startPage": 34,
+   "pages": [
+    34
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The given partial differential equation is r + s = 0, where r = \\u2202\\u00b2z/\\u2202x\\u00b2 and s = \\u2202\\u00b2z/\\u2202x\\u2202y.",
+     "p": 34
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "4(a)",
+   "intro": true,
+   "words": 21,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 11,
+   "q": "A uniform rod is placed with one end in contact with a horizontal table and is then inclined at an angle of alpha to the horizon and is allowed to fall. When it becomes horizontal, show that the angular velocity is sqrt(3g/2a) sin alpha whether the plane be perfectly smooth or perfectly rough. Show that the end of the rod will not leave the plane in either case.",
+   "marks": 20,
+   "limit": null,
+   "startPage": 37,
+   "pages": [
+    37
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The page is blank.",
+     "p": 37
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "4(b)",
+   "words": 4,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 12,
+   "q": "An infinite mass of fluid is acted on by a force μ/(r^(3/2)) per unit mass directed to the origin. If initially, the fluid is at rest and there is cavity in the form of the sphere r = c in it, show that the cavity will be filled up after an interval of time (2/5μ)^(1/2) c^(5/4).",
+   "marks": 15,
+   "limit": null,
+   "startPage": 41,
+   "pages": [
+    41
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The page is blank.",
+     "p": 41
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "4(c)",
+   "words": 4,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 13,
+   "q": "Transform the equation yzₓ - xz_y = 0 into one in polar coordinates and thereby show that the solution of the given equation represents surfaces of revolution.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 44,
+   "pages": [
+    44
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "yzx - xzy = 0. Let x = r cosθ, y = r sinθ",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "⇒ zx = ∂z/∂x = ∂z/∂r (∂r/∂x) + ∂z/∂θ (∂θ/∂x)",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "= ∂z/∂r (x/r) + ∂z/∂θ (-y/r²)",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "= zr cosθ - 1/r sinθ zθ",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "zy = ∂z/∂y = ∂z/∂r (∂r/∂y) + ∂z/∂θ (∂θ/∂y)",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "= ∂z/∂r (y/r) + ∂z/∂θ (-1/r²)",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "= zr sinθ - 1/r² zθ",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "yzx - xzy = 0",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "⇒ (r sinθ) (zr cosθ - 1/r sinθ zθ) - r cosθ (zr sinθ - 1/r² zθ) = 0",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "⇒ r zr sinθ cosθ - sin²θ zθ - r zr cosθ sinθ + 1/r cosθ zθ = 0",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "⇒ zθ (1/r cosθ - sin²θ) = 0",
+     "p": 44
+    },
+    {
+     "k": "para",
+     "text": "⇒ ∂z/∂θ = 0 ⇒ z = f(r) which is a surface of revolution.",
+     "p": 44
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "Q.5 (a)",
+   "intro": true,
+   "conclusion": true,
+   "words": 104,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 14,
+   "q": "Verify that the equation yz(y + z)dx + xz(x + z)dy + xy(x + y)dz = 0 is integrable and find its solution.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 46,
+   "pages": [
+    46,
+    47
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Let P = yz(y+z) i + xz(x+z)j + xy(x+y)k",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "The eqn is integrable if P. curl P = 0.",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "Curl P = | i  j  k | | \\u2202/\\u2202x  \\u2202/\\u2202y  \\u2202/\\u2202z | | yz(y+z)  xz(x+z)  (xy(x+y)) |",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "= | i  j  k | | \\u2202/\\u2202x  \\u2202/\\u2202y  \\u2202/\\u2202z | | y^2z+yz^2  x^2z+xz^2  x^2y+xy^2 | = i(x^2+2xy - x^2-2xz) -j(2xy+y^2 - y^2-2yz) +k(2xz+z^2 - 2yz-z^2)",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "= i(2xy-2xz) + j(2yz-2xy) + k(2xz-2yz)",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "P.(curl P)",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "= yz(y+z) (2x)(y-z) + xz(x+z) (2y)(z-x) + xy(x+y) (2z) (x-y)",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "= 2xyz(y^2-z^2) + 2xyz(z^2-x^2) + 2xyz(x^2-y^2)",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 P.(curl P) = 2xyz(y^2-z^2+z^2-x^2+x^2-y^2)",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "= 2xyz(0) = 0.",
+     "p": 46
+    },
+    {
+     "k": "para",
+     "text": "Hence the equation is integrable.",
+     "p": 47
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "Q.5 (b)",
+   "intro": true,
+   "words": 155,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 15,
+   "q": "Q.5 (c) Express the Boolean function F(x, y, z) = xy + x'z in a product of maxterm form.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 48,
+   "pages": [
+    48
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Given $F(x, y, z) = xy + x'z$",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "$xy + x'z = (xy + x') \\cdot (xy + z) \\quad (\\because AB + CD = (AB+C)(AB+D))$",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "$= (x+x')(y+x') (x+z) (y+z)$",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "$= (x'+y) (x+z) (y+z) \\quad (\\because A+A'=1)$",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "Now $x'+y = x'+y+zz' = (x'+y+z) (x'+y+z')$",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "$||ly (x+z) = (x+y+z) (x+y'+z)$ and",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "$(y+z) = (x+y+z) (x'+y+z)$",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "$\\therefore F = (x'+y) (x+z) (y+z)$",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "$= (x'+y+z) (x'+y+z') (x+y+z) (x+y'+z) (x+y+z) (x'+y+z)$",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "Removing the repetitive terms, $(\\because A \\cdot A = A)$",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow F = (x'+y+z) (x'+y+z') (x+y'+z) (x+y+z)$",
+     "p": 48
+    },
+    {
+     "k": "para",
+     "text": "is the reqd product of maxterm form.",
+     "p": 48
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "Q.5 (c)",
+   "intro": true,
+   "conclusion": true,
+   "words": 127,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 16,
+   "q": "Convert (3798.3875)₁₀ into octal and hexadecimal equivalents.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 50,
+   "pages": [
+    50,
+    51
+   ],
+   "blocks": [
+    {
+     "k": "heading",
+     "text": "Octal form:",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "Finding Integer form:",
+     "p": 50
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "∴ 3798 = (7326)₈",
+     "p": 50
+    },
+    {
+     "k": "heading",
+     "text": "Decimal part",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "0.3875 = 3 × 8⁻¹ + (0.1) 8⁻¹ = 3×8⁻¹ + 0.0125",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "0.0125 = 0 × 8⁻² + 0.0125",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "0.0125 = 6 × 8⁻³ + (0.4) 8⁻³ = 6×8⁻³ + 7.8125×10⁻⁴",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "0.4×8⁻³ = 3 × 8⁻⁴ + (0.2) 8⁻⁴",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "(0.2) 8⁻⁴ = 1 × 8⁻⁵ + (0.6) 8⁻⁵",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "(0.6) 8⁻⁵ = 4 × 8⁻⁶ + (0.8) 8⁻⁶ . . .",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "⇒ decimal part = (0.306314---)₈",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "(3798.3875) = (7326.306314---)₈",
+     "p": 50
+    },
+    {
+     "k": "heading",
+     "text": "Hexadecimal form",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "Integer part :",
+     "p": 50
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "∴ (3798)₁₀ = ED6",
+     "p": 50
+    },
+    {
+     "k": "heading",
+     "text": "Decimal part",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "0.3875 = 6 × 16⁻¹ + 0.2 × 16⁻¹",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "(0.2) 16⁻¹ = 3 × 16⁻² + 0.2 × 16⁻²",
+     "p": 50
+    },
+    {
+     "k": "para",
+     "text": "$(0.2)16^{-2} = 3 \\times 16^{-3} + 0.2 \\times 16^{-3}$",
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "$(0.2)16^{-3} = 3 \\times 16^{-4} + (0.2)16^{-4}$",
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "$(0.2)16^{-4} = 3 \\times 16^{-5} + (0.2)16^{-5}$",
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "$\\therefore$ decimal part $= (0.6333--)_{16}$",
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "$\\therefore (3798.3875)_{10} = (ED6.6333--)_{16}$",
+     "p": 51
+    }
+   ],
+   "figs": [
+    {
+     "page": 50,
+     "kind": "table",
+     "caption": "Integer conversion to octal",
+     "labels": [
+      "8",
+      "3798",
+      "474",
+      "6",
+      "59",
+      "2",
+      "7",
+      "3",
+      "0",
+      "7"
+     ],
+     "mermaid": null,
+     "file": "f/ff4e98eb1d56a4934fc1.png",
+     "box": [
+      105,
+      435,
+      275,
+      655
+     ]
+    },
+    {
+     "page": 50,
+     "kind": "table",
+     "caption": "Integer conversion to hexadecimal",
+     "labels": [
+      "16",
+      "3798",
+      "237",
+      "6",
+      "14",
+      "D (13)",
+      "0",
+      "E (14)"
+     ],
+     "mermaid": null,
+     "file": "f/485c433c0f32456622a1.png",
+     "box": [
+      695,
+      355,
+      855,
+      635
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "5 (d)",
+   "intro": true,
+   "conclusion": true,
+   "words": 143,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 17,
+   "q": "Find the moment of inertia of triangular lamina.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 52,
+   "pages": [
+    52
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Consider a triangular lamina ABC of sides a,b,c and h be the \\u22a5 height from A onto BC.",
+     "p": 52
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "Finding MoI through A in the plane ABC (Assuming this particular axis as the question does not mention any axis or point through which MoI is to be calculated) parallel to side BC.",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "In \\u2206 APQ & ABC (similar \\u2206es), \\u2220 x/h = PQ/BC",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 PQ = xa/h . Mass of the strip PQ is",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "dm = \\u03c1 PQ dx = xa dx(\\u03c1)/h",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "dI = dm x\\u00b2 = \\u03c1 xa dx x\\u00b2/h",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 I = \\u222bdI = \\u222b_0^h \\u03c1a/h x\\u00b3 dx",
+     "p": 52
+    },
+    {
+     "k": "para",
+     "text": "= \\u03c1a/h x (x\\u2074/4)_0^h = \\u03c1ah\\u00b3/4",
+     "p": 52
+    }
+   ],
+   "figs": [
+    {
+     "page": 52,
+     "kind": "diagram",
+     "caption": "A triangular lamina ABC with a strip PQ at height x from A",
+     "labels": [
+      "A",
+      "P",
+      "Q",
+      "B",
+      "C",
+      "x",
+      "h",
+      "dx"
+     ],
+     "mermaid": null,
+     "file": "f/ab8bfd7cea7a030af175.png",
+     "box": [
+      115,
+      615,
+      275,
+      815
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "Q.5 (e)",
+   "intro": true,
+   "words": 114,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 18,
+   "q": "Let the Mass of lamina be M. Then ρ = M/(Δ_(ABC)) = M/(1/2ah) ⇒ ρ ah = 2M ⇒ I = (2Mh²)/4 = (Mh²)/2",
+   "marks": null,
+   "limit": null,
+   "startPage": 53,
+   "pages": [
+    53
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Let the Mass of lamina be M.",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "Then \\u03c1 = M/\\u0394ABC = M/(1/2ah) => \\u03c1ah = 2M",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "=> I = 2Mh\\u00b2/4 = Mh\\u00b2/2",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "Now, AO=h In the \\u0394les AOB & AOC,",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "\\u0394le AOB : AB\\u00b2 = AO\\u00b2 + OB\\u00b2 => c\\u00b2 = h\\u00b2 + OB\\u00b2",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "In \\u0394le AOC : AC\\u00b2 = AO\\u00b2 + OC\\u00b2 => b\\u00b2 = h\\u00b2 + OC\\u00b2",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "=> OB = \\u221ac\\u00b2 - h\\u00b2 , OC = \\u221ab\\u00b2 - h\\u00b2",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "Now OB + OC = BOC = a",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "=> a = \\u221ac\\u00b2 - h\\u00b2 + \\u221ab\\u00b2 - h\\u00b2",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "Now h = AB sin \\u2220ABO = AB sin B = c sin B",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "=> h = c \\u221a1 - cos\\u00b2B , cos\\u00b2B = (a\\u00b2 + c\\u00b2 - b\\u00b2) / 2ac",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "=> h\\u00b2 = c\\u00b2 - c\\u00b2 cos\\u00b2B = c\\u00b2 - c/2a (a\\u00b2 + c\\u00b2 - b\\u00b2)",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "=> I = M/2 (c/2a) [illegible]",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "=> I = M/2 [c\\u00b2 - c\\u00b2/2a (a\\u00b2 + c\\u00b2 - b\\u00b2)]",
+     "p": 53
+    },
+    {
+     "k": "para",
+     "text": "is the reqd MoI.",
+     "p": 53
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "intro": true,
+   "conclusion": true,
+   "words": 150,
+   "illegible": 1,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 19,
+   "q": "Solve: r + s - 2t = (2x + y)^(1/2).",
+   "marks": 15,
+   "limit": null,
+   "startPage": 54,
+   "pages": [
+    54,
+    55
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "\\u21d2 D\\u00b2 + DD' - 2D'\\u00b2 = (2x + y)\\u00b9/\\u00b2.",
+     "p": 54
+    },
+    {
+     "k": "heading",
+     "text": "Finding __complementary fn zc__:",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 (D/D')\\u00b2 + (D/D') - 2 = 0 \\u21d2 m\\u00b2 + m - 2 = 0 (m = D/D')",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 (m + 2) (m - 1) = 0 \\u21d2 m = -2, m = 1",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "\\u2234 __zc = \\u03d5\\u2081(y - 2x) + \\u03d5\\u2082(y + x)__ \\u2014 (1).",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "where \\u03d5\\u2081, \\u03d5\\u2082 are arbitrary fns. (\\u2234 zc for m = a is \\u03d5(ax + y))",
+     "p": 54
+    },
+    {
+     "k": "heading",
+     "text": "Finding __particular integral zp__:",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 zp = 1 / (D\\u00b2 + DD' - D'\\u00b2) (2x + y)\\u00b9/\\u00b2",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 zp = 1 / ((D + 2D') (D - D')) (2x + y)\\u00b9/\\u00b2",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "We know that 1 / f(D, D') g(ax + by) = 1 / f(a, b) \\u222c g(v) du dv where v = ax + by",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 zp = 1 / ((2 + 2(1)) (2 - 1)) \\u222c v\\u00b9/\\u00b2 du dv (v = 2x + y)",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 zp = 1/4 \\u222c v\\u00b9/\\u00b2 du dv",
+     "p": 54
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 2p = \\u00bc \\u222b (v^(1/2+1) / (1/2+1)) dv = \\u00bc \\u00d7 2/3 \\u222b v^(3/2) dv",
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 2p = 1/6 \\u222b v^(3/2) dv = 1/6 (v^(3/2+1) / (3/2+1))",
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 2p = 1/6 \\u00d7 2/5 v^(5/2) = 1/15 v^(5/2)",
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 2p = 1/15 (2x+y)^(5/2) ---- (2) .",
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "From (1) & (2), z = zc + zp",
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 z = \\u03d5\\u2081(y-2x) + \\u03d5\\u2082(y+x) + 1/15 (2x+y)^(5/2)",
+     "p": 55
+    },
+    {
+     "k": "para",
+     "text": "is the reqd soln.",
+     "p": 55
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "6",
+   "intro": true,
+   "conclusion": true,
+   "words": 237,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "complementary fn zc",
+    "zc = \\u03d5\\u2081(y - 2x) + \\u03d5\\u2082(y + x)",
+    "particular integral zp"
+   ]
+  },
+  {
+   "i": 20,
+   "q": "Use Gauss Quadrature formula of six points to evaluate integral from 0 to 1 of dx/(1+x²), given x1 = -0.23861919, w1 = 0.46791393 x2 = -0.66120939, w2 = 0.36076157 x3 = -0.93246951, w3 = 0.17132449 x4 = -x1, x5 = -x2, x6 = -x3, w4 = w1, w5 = w2, and w6 = w3.",
+   "marks": 15,
+   "limit": null,
+   "startPage": 57,
+   "pages": [
+    57
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The given integral is I = \\u222b_0^1 dx/(1+x^2). The Gauss-Legendre quadrature formula is defined for the interval [-1, 1]. To transform the interval [0, 1] to [-1, 1], we use the substitution x = (b-a)/2 * t + (b+a)/2, where a=0, b=1.",
+     "p": 57
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "6(b)",
+   "intro": true,
+   "words": 50,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 21,
+   "q": "Three parallel rectilinear vortices of the same strength k and in the same sense meet any plane perpendicular to them in an equilateral triangle of side a. Show that all the vortices move round the same cylinder with uniform speed in time (4*pi²*a²)/3k.",
+   "marks": 20,
+   "limit": null,
+   "startPage": 60,
+   "pages": [
+    60,
+    61,
+    62
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Considering three vortices of strength k along the sides of equilateral \\u2206 around the origin, at the points (-a/2, 0), (a/2, 0), (0, \\u221a3/2 a).",
+     "p": 60
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 60
+    },
+    {
+     "k": "para",
+     "text": "The complex potential due to the vortex of strength k is __w = -ik/2\\u03c0 ln(z-z1)__.",
+     "p": 60
+    },
+    {
+     "k": "para",
+     "text": "Considering the point A, the complex potential is wA = ik/2\\u03c0 (ln(z-(-a/2)) + ln(z-(a/2)))",
+     "p": 60
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 wA = ik/2\\u03c0 ln(z\\u00b2-a\\u00b2/4) . Let z=x+iy.",
+     "p": 60
+    },
+    {
+     "k": "para",
+     "text": "Then z\\u00b2 = x\\u00b2-y\\u00b2+2ixy",
+     "p": 60
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 wA = ik/2\\u03c0 ln((x\\u00b2-y\\u00b2-a\\u00b2/4) + 2ixy)",
+     "p": 60
+    },
+    {
+     "k": "para",
+     "text": "Let (x\\u00b2-y\\u00b2-a\\u00b2/4 + 2ixy) = Re^i\\u03b8, then.",
+     "p": 60
+    },
+    {
+     "k": "para",
+     "text": "wA = ik/2\\u03c0 (lnR1 + i\\u03b8) = \\u03d5+i\\u03c8 (say)",
+     "p": 60
+    },
+    {
+     "k": "para",
+     "text": "Then $\\psi = \\frac{k}{2\\pi} \\ln R_1 = \\frac{k}{2\\pi} \\ln \\left(\\sqrt{(x^2-y^2-\\frac{a^2}{4})^2 + (2xy)^2}\\right)$",
+     "p": 61
+    },
+    {
+     "k": "para",
+     "text": "$= \\frac{k}{4\\pi} \\ln \\left((x^2-y^2-\\frac{a^2}{4})^2 + 4x^2y^2\\right) - (1)$",
+     "p": 61
+    },
+    {
+     "k": "para",
+     "text": "Now $\\frac{\\partial\\psi}{\\partial\\theta} = 0$ from (1), then there is no velocity component outward. $\\therefore$ They move circular.",
+     "p": 61
+    },
+    {
+     "k": "para",
+     "text": "Now, $q_r = \\frac{\\partial\\psi}{\\partial r}$.",
+     "p": 61
+    },
+    {
+     "k": "para",
+     "text": "At A, $x=0, y=\\frac{\\sqrt{3}}{2} a$. Now calculating $\\left. \\frac{\\partial\\psi}{\\partial y} \\right|_{(x,y)=(0, \\frac{\\sqrt{3}}{2}a)}$ from (1),",
+     "p": 61
+    },
+    {
+     "k": "para",
+     "text": "$\\frac{\\partial\\psi}{\\partial y} = \\frac{\\partial}{\\partial y} \\left[ \\frac{k}{4\\pi} \\ln \\left((x^2-y^2-\\frac{a^2}{4})^2 + 4x^2y^2\\right) \\right]$",
+     "p": 61
+    },
+    {
+     "k": "para",
+     "text": "$= \\frac{k}{4\\pi} \\times \\frac{1 \\times 2(x^2-y^2-\\frac{a^2}{4})(-2y) + 8x^2y}{[(x^2-y^2-\\frac{a^2}{4})^2 + 4x^2y^2]}$",
+     "p": 61
+    },
+    {
+     "k": "para",
+     "text": "$= \\frac{k}{4\\pi} \\times \\frac{-4x\\frac{\\sqrt{3}a}{2} \\times (0^2-(\\frac{\\sqrt{3}a}{2})^2 - \\frac{a^2}{4}) + 0}{(0^2-(\\frac{\\sqrt{3}a}{2})^2 - \\frac{a^2}{4})^2 + 0}$",
+     "p": 61
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow \\frac{\\partial\\psi_A}{\\partial y} = \\frac{k}{4\\pi} \\times \\frac{-2\\sqrt{3}a}{-\\frac{3a^2}{4} - \\frac{a^2}{4}}$",
+     "p": 61
+    },
+    {
+     "k": "para",
+     "text": "⇒ $\\left. \\frac{\\partial \\psi}{\\partial y} \\right|_{y=\\frac{\\sqrt{3}a}{2}} = \\frac{K}{4\\pi} \\times \\frac{2\\sqrt{3}a}{a^2}$",
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "⇒ $\\left. \\frac{\\partial \\psi}{\\partial y} \\right|_{y=\\frac{\\sqrt{3}a}{2}} = \\frac{\\sqrt{3}k}{2\\pi a} = \\text{velocity at } A$.",
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "Now the cylinder has centre at G where $AG = \\frac{a}{\\sqrt{3}}$ (centre of equilateral $\\Delta$)",
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "⇒ Circumference of cylinder = $2\\pi(\\frac{a}{\\sqrt{3}})$",
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "∴ Time taken to cover the cylinder",
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "⇒ $t = \\frac{\\text{circumference}}{\\text{speed}}$",
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "⇒ $t = \\frac{2\\pi a}{\\sqrt{3}} / \\frac{\\sqrt{3}k}{2\\pi a} = \\frac{4\\pi^2 a^2}{3k}$",
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "∴ The vortices move around the cylinder in time period $\\frac{4\\pi^2 a^2}{3k}$.",
+     "p": 62
+    },
+    {
+     "k": "para",
+     "text": "Hence proved.",
+     "p": 62
+    }
+   ],
+   "figs": [
+    {
+     "page": 60,
+     "kind": "diagram",
+     "caption": "Equilateral triangle with vertices at (-a/2, 0), (a/2, 0), and (0, \\u221a3/2 a)",
+     "labels": [
+      "A",
+      "B",
+      "C",
+      "0",
+      "(-a/2, 0)",
+      "(a/2, 0)",
+      "(0, \\u221a3/2 a)"
+     ],
+     "mermaid": null,
+     "file": "f/38586cad2943c1565768.png",
+     "box": [
+      168,
+      523,
+      375,
+      843
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "6 (c)",
+   "intro": true,
+   "conclusion": true,
+   "words": 485,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "w = -ik/2\\u03c0 ln(z-z1)"
+   ]
+  },
+  {
+   "i": 22,
+   "q": "Q.7 (a) Find the family of surfaces orthogonal to the family of surfaces given by the differential equation (y + z)p + (z + x)q = x + y.",
+   "marks": 15,
+   "limit": null,
+   "startPage": 64,
+   "pages": [
+    64
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The given differential equation is (y+z)p + (z+x)q = x+y. This is a Lagrange's linear equation of the form Pp + Qq = R, where P = y+z, Q = z+x, R = x+y.",
+     "p": 64
+    }
+   ],
+   "figs": [],
+   "link": "uncertain",
+   "qno": "7(a)",
+   "intro": true,
+   "words": 35,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 23,
+   "q": "Q.7 (a) Find the family of surfaces orthogonal to the family of surfaces given by the differential equation (y + z)p + (z + x)q = x + y.",
+   "marks": 15,
+   "limit": null,
+   "startPage": 64,
+   "pages": [],
+   "blocks": [],
+   "figs": [],
+   "link": "uncertain",
+   "words": 0,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 24,
+   "q": "Using Runge Kutta method of fourth order, solve dy/dx = (y² - x²)/(y² + x²) with y(0) = 1 at x = 0.2. Use four decimal places for calculation and step length 0.2.",
+   "marks": 15,
+   "limit": null,
+   "startPage": 67,
+   "pages": [
+    67
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Given $\\frac{dy}{dx} = f(x, y) = \\frac{y^2 - x^2}{y^2 + x^2}$ with $x_0 = 0, y_0 = 1$ and $h = 0.2$.",
+     "p": 67
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "7(b)",
+   "intro": true,
+   "words": 27,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 25,
+   "q": "For a dynamical system having two degrees of freedom, the Lagrangian is given by L = m/2 (a² q̇₁² + q̇₂²) - k/2 (a² + q₂²), where q₁ and q₂ are generalized coordinates. Find the corresponding Hamiltonian and derive the Hamiltonian equations of motion. Show further that the generalized momentum corresponding to q₁ is constant. Show that the system exhibits a simple harmonic motion with respect to the generalized coordinate q₂.",
+   "marks": 20,
+   "limit": null,
+   "startPage": 70,
+   "pages": [
+    70,
+    72
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "The page is blank.",
+     "p": 70
+    }
+   ],
+   "figs": [],
+   "link": "ok",
+   "qno": "7(c)",
+   "words": 4,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": []
+  },
+  {
+   "i": 26,
+   "q": "A tightly stretched string has its ends fixed at x=0 and x=1. At time t=0, the string is given a shape defined by f(x)=μ x(l-x), where μ is a constant, and then released. Find the displacement of any point x of the string at time t>0.",
+   "marks": 20,
+   "limit": null,
+   "startPage": 74,
+   "pages": [
+    74,
+    75,
+    76,
+    77
+   ],
+   "blocks": [
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "The string vibrating, satisfies the wave eqn",
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "$\\frac{\\partial^2 y}{\\partial t^2} = c^2 \\frac{\\partial^2 y}{\\partial x^2}$ - (1) let $y = X(x) T(t)$ be the solution to the eqn.",
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "$\\frac{\\partial^2 y}{\\partial t^2} = X T''$, $\\frac{\\partial^2 y}{\\partial x^2} = X'' T$. From (1),",
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "$X T'' = c^2 X'' T \\Rightarrow \\frac{T''}{T} = \\frac{c^2 X''}{X}$ - (2).",
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "From (2), let $\\frac{T''}{c^2 T} = \\frac{X''}{X} = \\lambda$ (say) - (3)",
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "__Case I__: Let $\\lambda = 0 \\Rightarrow T = C_1 t + C_2$ and",
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "$X = C_3 x + C_4$",
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow y = X T = (C_1 t + C_2)(C_3 x + C_4)$ does not satisfy the condition, as it is linear, not periodic.",
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "__Case II__: Let $\\lambda = p^2 \\Rightarrow T'' - c^2 p^2 T = 0$",
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow T = C_1 e^{cpt} + C_2 e^{-cpt}$",
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "$X'' - X = 0 \\Rightarrow X = C_3 e^x + C_4 e^{-x}$",
+     "p": 74
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 y = XT = (C1 e^cpt + C2 e^-cpt) (C3 e^px + C4 e^-x)\ndoesnot satisfy the condition as the string\nis periodic, not exponential.",
+     "p": 75
+    },
+    {
+     "k": "para",
+     "text": "(III) Let \\u03bb = -p^2. From (2),\n\\u21d2 T'' + c^2p^2T = 0 \\u21d2 T = C3 sin cpt + C4 cos cpt\n\\u21d2 X'' + p^2X = 0 \\u21d2 X = C1 sin px + C2 cos px\n\\u21d2 y = XT = (C1 sin px + C2 cos px) (C3 sin cpt + C4 cos cpt)\n(4)\nis the reqd soln to wave eqn, which is\nperiodic.",
+     "p": 75
+    },
+    {
+     "k": "para",
+     "text": "Given: y(0,t)=0, y(l,t)=0, y(x,0)= \\u03bc x(l-x)\nand dy/dt |t=0 = 0.",
+     "p": 75
+    },
+    {
+     "k": "para",
+     "text": "(i)\ny(0,t)=0 \\u21d2 0 = (C1(0) + C2(1)) (C3 sin cpt + C4 cos cpt)\n\\u21d2 C2 = 0 (\\u2235 C3 sin cpt + C4 cos cpt \\u2260 0 \\u2200 t)\n\\u21d2 y = (C1 sin px) (C3 sin cpt + C4 cos cpt) - (5).",
+     "p": 75
+    },
+    {
+     "k": "para",
+     "text": "(ii) Given dy/dt |t=0 = 0.\n\\u21d2 dy/dt = (C1 sin px) (C3 cp cos cpt - C4 cp sin cpt)",
+     "p": 75
+    },
+    {
+     "k": "para",
+     "text": "$\\left. \\frac{dy}{dt} \\right|_{t=0} = 0 = (C_1 \\sin px)(C_3 p \\cos(0) - C_4 p \\sin(0))$\n$\\Rightarrow C_3 = 0$ ($\\because$ if $C_1=0, y=0 \\forall t$)\n$\\therefore C_4 \\neq 0$.",
+     "p": 76
+    },
+    {
+     "k": "para",
+     "text": "$\\therefore y = C_1 C_4 \\sin px \\cos cpt$",
+     "p": 76
+    },
+    {
+     "k": "para",
+     "text": "(iii)\nnow $\\left. y \\right|_{l,t} = 0 = C_1 C_4 \\sin pl \\cos cpt$\n$\\Rightarrow pl = n\\pi \\Rightarrow p = \\frac{n\\pi}{l}$",
+     "p": 76
+    },
+    {
+     "k": "para",
+     "text": "$\\therefore \\boxed{y = C_1 C_4 \\sin \\frac{n\\pi x}{l} \\cos \\frac{n\\pi ct}{l}}$",
+     "p": 76
+    },
+    {
+     "k": "para",
+     "text": "Now $y(x,0) = \\mu x (l-x)$\n$\\Rightarrow y(x,0) = C_1 C_4 \\sin \\frac{n\\pi x}{l} = \\sum b_n \\sin \\frac{n\\pi x}{l} (say)$\n$= \\mu x(l-x)$.",
+     "p": 76
+    },
+    {
+     "k": "para",
+     "text": "Using Half range fourier expansion,\n$b_n = \\frac{2}{l} \\int_0^l \\mu x(l-x) \\sin \\frac{n\\pi x}{l} dx$",
+     "p": 76
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow b_n = \\frac{2\\mu}{l} \\int_0^l (lx - x^2) \\sin(\\frac{n\\pi x}{l}) dx$",
+     "p": 76
+    },
+    {
+     "k": "para",
+     "text": "$\\int_0^l x \\sin \\frac{n\\pi x}{l} dx = (x \\cdot \\frac{-l}{n\\pi} \\cos \\frac{n\\pi x}{l})_0^l + \\int_0^l \\frac{l}{n\\pi} \\cos \\frac{n\\pi x}{l} dx$\n$= (-\\frac{xl}{n\\pi} \\cos \\frac{n\\pi x}{l} + \\frac{l^2}{n^2\\pi^2} \\sin \\frac{n\\pi x}{l})_0^l$\n$= -\\frac{l^2}{n\\pi} (-1)^n = \\frac{l^2}{n\\pi} (-1)^{n+1}$",
+     "p": 76
+    },
+    {
+     "k": "para",
+     "text": "$\\therefore \\int_0^l lx \\sin(\\frac{n\\pi x}{l}) = \\frac{l^3}{n\\pi} (-1)^{n+1}$",
+     "p": 76
+    },
+    {
+     "k": "para",
+     "text": "$\\int_{0}^{l} x^{2} \\sin \\frac{n \\pi x}{l} = \\left[ x^{2} \\left( -\\frac{l}{n \\pi} \\right) \\cos \\frac{n \\pi x}{l} \\right] + \\int 2x \\frac{l}{n \\pi} \\cos \\frac{n \\pi x}{l}$",
+     "p": 77
+    },
+    {
+     "k": "para",
+     "text": "$= -\\frac{l x^{2}}{n \\pi} \\cos \\frac{n \\pi x}{l} + \\frac{2l}{n \\pi} \\int x \\cos \\frac{n \\pi x}{l}$",
+     "p": 77
+    },
+    {
+     "k": "para",
+     "text": "$= -\\frac{l x^{2}}{n \\pi} \\cos \\frac{n \\pi x}{l} + \\frac{2l}{n \\pi} \\left[ x \\frac{l}{n \\pi} \\sin \\frac{n \\pi x}{l} - \\int \\frac{l}{n \\pi} \\sin \\frac{n \\pi x}{l} \\right]$",
+     "p": 77
+    },
+    {
+     "k": "para",
+     "text": "$= \\left[ -\\frac{l x^{2}}{n \\pi} \\cos \\frac{n \\pi x}{l} + \\frac{2l^{2}}{n^{2} \\pi^{2}} \\sin \\frac{n \\pi x}{l} + \\frac{2l^{3}}{n^{3} \\pi^{3}} \\cos \\frac{n \\pi x}{l} \\right]_{0}^{l}$",
+     "p": 77
+    },
+    {
+     "k": "para",
+     "text": "$= -\\frac{l^{3}}{n \\pi} (-1)^{n} + \\frac{2l^{3}}{n^{3} \\pi^{3}} (-1)^{n} - \\frac{2l^{3}}{n^{3} \\pi^{3}}$",
+     "p": 77
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow b_{n} = \\frac{2 \\mu}{l} \\int_{0}^{l} (lx - x^{2}) \\sin \\left( \\frac{n \\pi x}{l} \\right) dx$",
+     "p": 77
+    },
+    {
+     "k": "para",
+     "text": "$= \\frac{2 \\mu}{l} \\left[ \\frac{l^{3}}{n \\pi} (-1)^{n+1} - \\frac{l^{3}}{n \\pi} (-1)^{n+1} + \\frac{2l^{3}}{n^{3} \\pi^{3}} (1 - (-1)^{n}) \\right]$",
+     "p": 77
+    },
+    {
+     "k": "para",
+     "text": "For $n=2m-1$, $b_{n} = \\frac{2 \\mu}{l} \\times \\frac{4l^{3}}{n^{3} \\pi^{3}} = \\frac{8 \\mu l^{2}}{n^{3} \\pi^{3}}$\n($\\because n \\neq \\text{even}$)\nas $y \\neq 0$",
+     "p": 77
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow y = \\sum_{m=1}^{\\infty} b_{n} \\sin \\frac{n \\pi x}{l} \\cos \\frac{n \\pi ct}{l}$",
+     "p": 77
+    },
+    {
+     "k": "para",
+     "text": "$\\Rightarrow \\boxed{y = \\sum_{m=1}^{\\infty} \\frac{8 \\mu l^{2}}{(2m-1)^{3} \\pi^{3}} \\sin \\frac{(2m-1) \\pi x}{l} \\cos \\frac{(2m-1) \\pi ct}{l}}$",
+     "p": 77
+    },
+    {
+     "k": "para",
+     "text": "is the reqd soln of wave equ.",
+     "p": 77
+    }
+   ],
+   "figs": [
+    {
+     "page": 74,
+     "kind": "diagram",
+     "caption": "A sketch of the vibrating string",
+     "labels": [
+      "y(x,0) = μx(l-x)",
+      "y(0,t)=0",
+      "y(l,t)=0"
+     ],
+     "mermaid": null,
+     "file": "f/fb89a5981e5f3b1f5681.png",
+     "box": [
+      135,
+      545,
+      235,
+      835
+     ]
+    }
+   ],
+   "link": "uncertain",
+   "qno": "Q.8 (a)",
+   "intro": true,
+   "conclusion": true,
+   "words": 928,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Case I",
+    "Case II"
+   ]
+  },
+  {
+   "i": 27,
+   "q": "A plank of mass m and length 2a is initially at rest along a line of greatest slope of a smooth plane inclined at an angle α to the horizon, a man of mass, M, starting from the upper end walks down the plank so that it does not move, show that he will reach the other end in time √(4Ma/((m+M)g sinα)).",
+   "marks": 15,
+   "limit": null,
+   "startPage": 78,
+   "pages": [
+    78,
+    79,
+    80
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "Using D-Alembert principle, the sum of impressed force & reverse effective force = 0",
+     "p": 78
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 78
+    },
+    {
+     "k": "para",
+     "text": "Impressed force on the system = Mg sin \\u03b1 + mg sin \\u03b1 in the direction X.",
+     "p": 78
+    },
+    {
+     "k": "para",
+     "text": "__Reverse effective force__ = -M d\\u00b2x/dt\\u00b2 - m(0) (\\u2235 plank is const)",
+     "p": 78
+    },
+    {
+     "k": "para",
+     "text": "\\u2234 By D-Alembert principle,",
+     "p": 78
+    },
+    {
+     "k": "para",
+     "text": "Mg sin \\u03b1 + mg sin \\u03b1 - M d\\u00b2x/dt\\u00b2 = 0",
+     "p": 78
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 (M+m)g sin \\u03b1 = M d\\u00b2x/dt\\u00b2",
+     "p": 78
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 ((M+m)g sin \\u03b1)/M = d\\u00b2x/dt\\u00b2",
+     "p": 78
+    },
+    {
+     "k": "para",
+     "text": "⇒ $\\frac{dx}{dt} = \\int \\frac{d^2x}{dt^2} dt = \\frac{(M+m)g \\sin \\alpha}{M} t$",
+     "p": 79
+    },
+    {
+     "k": "para",
+     "text": "⇒ $\\int_0^{2a} dx = \\int_0^t \\frac{(M+m)g \\sin \\alpha}{M} t dt$",
+     "p": 79
+    },
+    {
+     "k": "para",
+     "text": "⇒ $2a = \\frac{(M+m)g \\sin \\alpha}{M} \\left( \\frac{t^2}{2} \\right)_0^t$",
+     "p": 79
+    },
+    {
+     "k": "para",
+     "text": "⇒ $\\frac{4aM}{(M+m)g \\sin \\alpha} = t^2$.",
+     "p": 79
+    },
+    {
+     "k": "para",
+     "text": "⇒ $\\boxed{t = \\sqrt{\\frac{4aM}{(M+m)g \\sin \\alpha}}}$ is the reqd time for the man to reach the other end of plank.",
+     "p": 79
+    },
+    {
+     "k": "para",
+     "text": "Hence proved.",
+     "p": 79
+    },
+    {
+     "k": "para",
+     "text": "the plank to the lower end. Find the distance the plank moves.",
+     "p": 80
+    }
+   ],
+   "figs": [
+    {
+     "page": 78,
+     "kind": "diagram",
+     "caption": "A diagram showing a plank on an inclined plane with forces acting on it and a man on the plank.",
+     "labels": [
+      "M",
+      "Y",
+      "Mg sin \\u03b1",
+      "mg sin \\u03b1",
+      "x",
+      "\\u03b1",
+      "Let acceleration of man = a"
+     ],
+     "mermaid": null,
+     "file": "f/f6c774ff43a3848849dd.png",
+     "box": [
+      175,
+      445,
+      345,
+      835
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "Q.8 (b)",
+   "intro": true,
+   "conclusion": true,
+   "words": 178,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "Reverse effective force"
+   ]
+  },
+  {
+   "i": 28,
+   "q": "A two - dimensional flow field is given by ψ = xy. (i) Show that the flow is irrotational. (ii) Find the velocity potential. (iii) Verify that ψ and φ satisfy the Laplace equation. (iv) Find the streamlines and potential lines.",
+   "marks": 10,
+   "limit": null,
+   "startPage": 81,
+   "pages": [
+    81,
+    82,
+    83,
+    84
+   ],
+   "blocks": [
+    {
+     "k": "para",
+     "text": "(i) Given \\u03c8 = xy. The flow is irrotational if \\u2207 \\u00d7 q = 0. Now q = ui + vj = -\\u2202\\u03d5/\\u2202x i - \\u2202\\u03d5/\\u2202y j",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 q = -\\u2202\\u03c8/\\u2202y i + \\u2202\\u03c8/\\u2202x j (\\u2235 \\u03d5, \\u03c8 obey Cauchy Riemann eqns)",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 q = -x i + y j",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "\\u2207 \\u00d7 q = | i j k | | \\u2202/\\u2202x \\u2202/\\u2202y \\u2202/\\u2202z | | -x y 0 | = i (\\u2202(0)/\\u2202y - \\u2202(y)/\\u2202z) - j (\\u2202(0)/\\u2202x - \\u2202(-x)/\\u2202z) + k (\\u2202(y)/\\u2202x - \\u2202(-x)/\\u2202y)",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "= i(0) - j(0) + k(0) = 0.",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "\\u2234 \\u2207 \\u00d7 q = 0 \\u21d2 Flow is irrotational.",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "(ii) finding velocity potential \\u03d5.",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "Now, \\u03d5, \\u03c8 obey Cauchy Riemann eqns.",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 \\u2202\\u03d5/\\u2202x = \\u2202\\u03c8/\\u2202y & \\u2202\\u03d5/\\u2202y = -\\u2202\\u03c8/\\u2202x",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "From (1), \\u2202\\u03d5/\\u2202x = \\u2202\\u03c8/\\u2202y = x \\u21d2 \\u03d5 = x\\u00b2/2 + f(y)",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "From (2), \\u2202\\u03d5/\\u2202y = -\\u2202\\u03c8/\\u2202x = -y = f'(y)",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 f(y) = -y\\u00b2/2 + c",
+     "p": 81
+    },
+    {
+     "k": "para",
+     "text": "__\\therefore \\phi = \\frac{x^2}{2} - \\frac{y^2}{2} + c__ is the req velocity potential.",
+     "p": 82
+    },
+    {
+     "k": "para",
+     "text": "(iii) Verifying Laplace eqn:",
+     "p": 82
+    },
+    {
+     "k": "para",
+     "text": "__For \\psi: \\nabla^2\\psi = \\frac{\\partial^2\\psi}{\\partial x^2} + \\frac{\\partial^2\\psi}{\\partial y^2} + \\frac{\\partial^2\\psi}{\\partial z^2} = \\frac{\\partial^2}{\\partial x^2}(xy) + \\frac{\\partial^2}{\\partial y^2}(xy) + \\frac{\\partial^2}{\\partial z^2}(xy)__",
+     "p": 82
+    },
+    {
+     "k": "para",
+     "text": "= \\frac{\\partial}{\\partial x}(y) + \\frac{\\partial}{\\partial y}(x) + 0 = __0__ = \\nabla^2\\psi",
+     "p": 82
+    },
+    {
+     "k": "para",
+     "text": "__For \\phi: \\nabla^2\\phi = \\frac{\\partial^2\\phi}{\\partial x^2} + \\frac{\\partial^2\\phi}{\\partial y^2} + \\frac{\\partial^2\\phi}{\\partial z^2} = \\frac{\\partial^2}{\\partial x^2}(\\frac{x^2-y^2}{2}+c) + \\frac{\\partial^2}{\\partial y^2}(\\frac{x^2-y^2}{2}+c) + \\frac{\\partial^2}{\\partial z^2}(\\frac{x^2-y^2}{2}+c)__",
+     "p": 82
+    },
+    {
+     "k": "para",
+     "text": "= \\frac{\\partial}{\\partial x}(x) + \\frac{\\partial}{\\partial y}(-y) + 0",
+     "p": 82
+    },
+    {
+     "k": "para",
+     "text": "= 1 - 1 + 0 = __0__ = \\nabla^2\\phi",
+     "p": 82
+    },
+    {
+     "k": "para",
+     "text": "\\therefore \\nabla^2\\phi = 0 and \\nabla^2\\psi = 0. Hence proved",
+     "p": 82
+    },
+    {
+     "k": "para",
+     "text": "(iv) Finding streamlines:",
+     "p": 82
+    },
+    {
+     "k": "para",
+     "text": "\\frac{dx}{u} = \\frac{dy}{v} = \\frac{dz}{w}",
+     "p": 82
+    },
+    {
+     "k": "para",
+     "text": "\\Rightarrow \\frac{dx}{-x} = \\frac{dy}{y} = \\frac{dz}{0}",
+     "p": 82
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 dz=0 \\u21d2 \\boxed{z=c_1}, \\u2009 \\u2009 \\frac{dx}{-x} = \\frac{dy}{y}",
+     "p": 83
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 \\int \\frac{dx}{x} + \\int \\frac{dy}{y} = 0 \\u21d2 \\ln x + \\ln y = c_2",
+     "p": 83
+    },
+    {
+     "k": "para",
+     "text": "\\u21d2 \\boxed{xy=c_2'}",
+     "p": 83
+    },
+    {
+     "k": "para",
+     "text": "\\u2234 streamlines are \\boxed{xy=c_2' \\text{ and } z=c_1}",
+     "p": 83
+    },
+    {
+     "k": "para",
+     "text": "-6py + p(6y)",
+     "p": 84
+    },
+    {
+     "k": "para",
+     "text": "P(-6xy+q)",
+     "p": 84
+    },
+    {
+     "k": "para",
+     "text": "+q(-3y^2+p)",
+     "p": 84
+    },
+    {
+     "k": "para",
+     "text": "-6pxy + 2pqr",
+     "p": 84
+    },
+    {
+     "k": "para",
+     "text": "-3qy^2",
+     "p": 84
+    },
+    {
+     "k": "para",
+     "text": "6-6px - 6py",
+     "p": 84
+    },
+    {
+     "k": "para",
+     "text": "+6py",
+     "p": 84
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 84
+    },
+    {
+     "k": "table",
+     "rows": [
+      [
+       "x",
+       "y",
+       "z"
+      ],
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "1",
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "1",
+       "0"
+      ],
+      [
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "1",
+       "1"
+      ]
+     ],
+     "p": 84
+    },
+    {
+     "k": "para",
+     "text": "x + xy z + z",
+     "p": 84
+    },
+    {
+     "k": "para",
+     "text": "= x(1 + yz) + z.",
+     "p": 84
+    }
+   ],
+   "figs": [
+    {
+     "page": 84,
+     "kind": "flowchart",
+     "caption": "Flowchart for Newton-Raphson method",
+     "labels": [
+      "Enter",
+      "Caler f'(xi), f(xi)",
+      "is f'(x)=0",
+      "entr other value",
+      "for i=",
+      "Calc f(xi), f'(xi)",
+      "if f'(x)=0",
+      "Yes",
+      "Print xi",
+      "No",
+      "xi+1 = xi - f(xi)/f'(xi)",
+      "if xi+1-xi < e",
+      "Print",
+      "end"
+     ],
+     "mermaid": "graph TD\nStart --> Input\nInput --> Calc1\nCalc1 --> Decision1{is f'(x)=0}\nDecision1 -- Yes --> Input\nDecision1 -- No --> Loop\nLoop --> Calc2\nCalc2 --> Decision2{if f'(x)=0}\nDecision2 -- Yes --> Print1[Print xi]\nPrint1 --> Stop\nDecision2 -- No --> Update[xi+1 = xi - f(xi)/f'(xi)]\nUpdate --> Decision3{if xi+1-xi < e}\nDecision3 -- No --> Loop\nDecision3 -- Yes --> Print2[Print end]",
+     "file": "f/af995849394fd49d04d2.png",
+     "box": [
+      105,
+      275,
+      975,
+      725
+     ]
+    }
+   ],
+   "link": "ok",
+   "qno": "8(c)",
+   "intro": true,
+   "conclusion": true,
+   "words": 461,
+   "illegible": 0,
+   "unsure": 0,
+   "underlined": [
+    "\\therefore \\phi = \\frac{x^2}{2} - \\frac{y^2}{2} + c",
+    "For \\psi: \\nabla^2\\psi = \\frac{\\partial^2\\psi}{\\partial x^2} + \\frac{\\partial^2\\psi}{\\partial y^2} + \\frac{\\partial^2\\psi}{\\partial z^2} = \\frac{\\partial^2}{\\partial x^2}(xy) + \\frac{\\partial^2}{\\partial y^2}(xy) + \\frac{\\partial^2}{\\partial z^2}(xy)",
+    "0",
+    "For \\phi: \\nabla^2\\phi = \\frac{\\partial^2\\phi}{\\partial x^2} + \\frac{\\partial^2\\phi}{\\partial y^2} + \\frac{\\partial^2\\phi}{\\partial z^2} = \\frac{\\partial^2}{\\partial x^2}(\\frac{x^2-y^2}{2}+c) + \\frac{\\partial^2}{\\partial y^2}(\\frac{x^2-y^2}{2}+c) + \\frac{\\partial^2}{\\partial z^2}(\\frac{x^2-y^2}{2}+c)",
+    "0"
+   ]
+  }
+ ]
+}

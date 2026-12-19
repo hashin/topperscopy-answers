@@ -1,0 +1,2530 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "24m0crhcey",
+ "pages": {
+  "4": {
+   "ms": 4338,
+   "inTok": 1683,
+   "outTok": 396,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Given equation is solvable for p"
+       },
+       {
+        "k": "para",
+        "text": "⇒ 9p² = 4(3-y) / (2-y)²"
+       },
+       {
+        "k": "para",
+        "text": "p = ± 2/3 √((3-y)/(2-y)²) = ± 2√(3-y) / 3(2-y)"
+       },
+       {
+        "k": "para",
+        "text": "(p + 2√(3-y) / 3(2-y)) (p - 2√(3-y) / 3(2-y)) = 0"
+       },
+       {
+        "k": "para",
+        "text": "9p²(2-y)² - 4(3-y) = 0"
+       },
+       {
+        "k": "para",
+        "text": "for singular solution"
+       },
+       {
+        "k": "para",
+        "text": "D = B² - 4AC = 0"
+       },
+       {
+        "k": "para",
+        "text": "⇒ 0² - 4(9)(2-y)²(3-y) = 0"
+       },
+       {
+        "k": "para",
+        "text": "⇒ (2-y)²(3-y) = 0"
+       },
+       {
+        "k": "para",
+        "text": "⇒ y = 2, 3."
+       },
+       {
+        "k": "para",
+        "text": "y = 2 not satisfy and y = 3 satisfy given equation"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 7917,
+   "inTok": 1716,
+   "outTok": 90,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\\u2234 y = 3 is required singular solution"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 12792,
+   "inTok": 1744,
+   "outTok": 419,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Formula used"
+       },
+       {
+        "k": "para",
+        "text": "L(y'(t)) = sy(s) - y(0)"
+       },
+       {
+        "k": "para",
+        "text": "L(y''(t)) = s^2y(s) - sy(0) - y'(0)"
+       },
+       {
+        "k": "para",
+        "text": "L(y/t) = \\u222b_s^\\u221e y(s)ds"
+       },
+       {
+        "k": "para",
+        "text": "L(ty) = -d/ds y(s)"
+       },
+       {
+        "k": "para",
+        "text": "ty'' + 2ty' + 2y = 2"
+       },
+       {
+        "k": "para",
+        "text": "y'' + 2y' + 2y/t = 2/t"
+       },
+       {
+        "k": "para",
+        "text": "Taking laplace transform both sides"
+       },
+       {
+        "k": "para",
+        "text": "s^2y(s) - sy(0) - y'(0) + 2sy(s) - 2y(0) + 2 \\u222b_s^\\u221e y(s)ds = 2/s"
+       },
+       {
+        "k": "para",
+        "text": "-d/ds (s^2y(s) - sy(0) - y'(0)) + 2 d/ds [sy(s) - y(0)] + 2y(s) = 2/s"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 17221,
+   "inTok": 1737,
+   "outTok": 573,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "-s^2 y(s) - s y'(s) + y(0) - 2s y(s) + 2y(s) = 2/s"
+       },
+       {
+        "k": "para",
+        "text": "-y(s)[s^2+2s] - 2s y(s) + 1 = 2/s"
+       },
+       {
+        "k": "para",
+        "text": "2y(s) = 1 - 2/s = (s-2)/s"
+       },
+       {
+        "k": "para",
+        "text": "2y(s) = (s-2)/s^2 = 1/s - 2/s^2"
+       },
+       {
+        "k": "para",
+        "text": "Taking inverse laplace transform"
+       },
+       {
+        "k": "para",
+        "text": "2y(t) = 1 - t"
+       },
+       {
+        "k": "para",
+        "text": "y'(s) + 2y(s)/(s+2) = (s-2)/(s^2(s+2))"
+       },
+       {
+        "k": "para",
+        "text": "Integrating factor = e^∫ 2/(s+2) ds = (s+2)^2"
+       },
+       {
+        "k": "para",
+        "text": "[y(s)][s+2]^2 = ∫ ((s-2)(s+2))/s^2 ds"
+       },
+       {
+        "k": "para",
+        "text": "= ∫ 1 - 4/s^2 ds = s + 4/s + c_1"
+       },
+       {
+        "k": "para",
+        "text": "y(s) = s/(s+2)^2 + 4/(s(s+2)^2) + c_1/(s+2)^2 = 1/s + c_1-4/(s+2)^2"
+       },
+       {
+        "k": "para",
+        "text": "y(t) = 1 + (c_1-4)t e^-2t. y(0)=1 => c_1 ∈ R"
+       },
+       {
+        "k": "para",
+        "text": "c_1 is any real constant. Nonunique"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 16826,
+   "inTok": 1764,
+   "outTok": 304,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.1 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "∫ Mdx + Ndy"
+       },
+       {
+        "k": "para",
+        "text": "M = 10x⁴ - 2xy³ ; N = -3x²y²"
+       },
+       {
+        "k": "para",
+        "text": "∂M/∂y = -6xy² ; ∂N/∂x = -6xy²"
+       },
+       {
+        "k": "para",
+        "text": "∂M/∂y = ∂N/∂x ⇒ given equation is exact"
+       },
+       {
+        "k": "para",
+        "text": "∴ Integration is path independent"
+       },
+       {
+        "k": "para",
+        "text": "∫ Mdx + Ndy = ∫ Mdx (y constant) + ∫ Ndy (term not containing x)"
+       },
+       {
+        "k": "para",
+        "text": "(2x⁵ - x²y³) + 0 ] (0,0) (2,1)"
+       },
+       {
+        "k": "para",
+        "text": "2⁶ - 2² = 2²(2⁴ - 1) = 60"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 17140,
+   "inTok": 1757,
+   "outTok": 193,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Radius of curvature = $\\frac{[1 + (\\frac{dy}{dx})^2]^{3/2}}{\\frac{d^2y}{dx^2}}$"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       245,
+       197,
+       313,
+       485
+      ],
+      "kind": "diagram",
+      "caption": "A sketch of a hanging cord",
+      "labels": [
+       "T"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/deea6bb85f010e28356e.png",
+       "w": 280,
+       "h": 106,
+       "bytes": 844
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 17906,
+   "inTok": 1763,
+   "outTok": 505,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.1 (e)",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "tan \\u03b8 = 1/n"
+       },
+       {
+        "k": "para",
+        "text": "Mf = F - Mgsin \\u03b8"
+       },
+       {
+        "k": "para",
+        "text": "__Power__ = F(vt)"
+       },
+       {
+        "k": "para",
+        "text": "Power = Work/t = Fv"
+       },
+       {
+        "k": "para",
+        "text": "F = M(gsin \\u03b8 + f)"
+       },
+       {
+        "k": "para",
+        "text": "= M(g\\u221a1 - cos\\u00b2\\u03b8 + f)"
+       },
+       {
+        "k": "para",
+        "text": "= M(g\\u221a1 - 1/sec\\u00b2\\u03b8 + f)"
+       },
+       {
+        "k": "para",
+        "text": "= M(g\\u221a1 - 1/(1+tan\\u00b2\\u03b8) + f)"
+       },
+       {
+        "k": "para",
+        "text": "= M(g\\u221a1 - 1/(1+1/n\\u00b2) + f)"
+       },
+       {
+        "k": "para",
+        "text": "= M(g\\u221a(n\\u00b2/(1+n\\u00b2)) + f)"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       95,
+       275,
+       225,
+       595
+      ],
+      "kind": "diagram",
+      "caption": "A diagram showing a train on an inclined plane",
+      "labels": [
+       "f m/s\\u00b2",
+       "v",
+       "\\u03b8",
+       "1",
+       "n"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/a7a9ec7f123657a8d2fd.png",
+       "w": 309,
+       "h": 186,
+       "bytes": 1613
+      }
+     }
+    ]
+   }
+  },
+  "11": {
+   "ms": 17544,
+   "inTok": 1742,
+   "outTok": 136,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "F = M (g \\u221a(1/(1+n^2)) + f)"
+       },
+       {
+        "k": "para",
+        "text": "P = Fv = Mv (f + g \\u221a(1/(1+n^2)))"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 19619,
+   "inTok": 1786,
+   "outTok": 477,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.2 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Given (4x + 3y + 1)dx + (3x + 2y + 1)dy = 0"
+       },
+       {
+        "k": "para",
+        "text": "can be written as"
+       },
+       {
+        "k": "para",
+        "text": "Mdx + Ndy = 0"
+       },
+       {
+        "k": "para",
+        "text": "\\u2202M/\\u2202y = 3 ; \\u2202N/\\u2202x = 3"
+       },
+       {
+        "k": "para",
+        "text": "=> It is exact differential equation"
+       },
+       {
+        "k": "para",
+        "text": "as \\u2202M/\\u2202y = \\u2202N/\\u2202x ."
+       },
+       {
+        "k": "para",
+        "text": "\\u2234 \\u222b M dx + \\u222b N dy = C\ny constant terms not involving x"
+       },
+       {
+        "k": "para",
+        "text": "\\u222b 4x + 3y + 1 + \\u222b 2y + 1 dy = C\ny constant"
+       },
+       {
+        "k": "para",
+        "text": "2x\\u00b2 + x(3y + 1) + y\\u00b2 + y = C"
+       },
+       {
+        "k": "para",
+        "text": "x(2x + y + 1) + y(2x + y + 1) = C"
+       },
+       {
+        "k": "para",
+        "text": "(2x + y + 1)(x + y) = C."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 18559,
+   "inTok": 1753,
+   "outTok": 196,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Now\n2x^2 + y^2 + 3xy + x + y = C\nax^2 + by^2 + 2hxy + ux + vy = C\nh^2 - ab = (3/2)^2 - 2 * 1/8 > 0\n=> It represents hyperbola\nAlso (2x + y + 1)(x + y) = C\n:. 2x + y + 1 = 0 and\nx + y = 0 are\nits asymptotes."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 16366,
+   "inTok": 1790,
+   "outTok": 554,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "∇f = \\u2202f/\\u2202x \\u00ee + \\u2202f/\\u2202y \\u0135 + \\u2202f/\\u2202z \\u006b\\u0302"
+       },
+       {
+        "k": "para",
+        "text": "= (ay\\u00b2 + 2cxz\\u00b2)\\u00ee + (2axy + bz + 2cx\\u00b2z)\\u0135 + (by + 2cx\\u00b2z)\\u006b\\u0302"
+       },
+       {
+        "k": "para",
+        "text": "\\u2207f (1, -1, 1) = (a + 2c)\\u00ee + (-2a + b + 2c)\\u0135 + (-b + 2c)\\u006b\\u0302"
+       },
+       {
+        "k": "para",
+        "text": "|\\u2207f|_{(1, -1, 1)} = 6"
+       },
+       {
+        "k": "para",
+        "text": "Also direction is given as \\u0135"
+       },
+       {
+        "k": "para",
+        "text": "We know directional derivative is maximum in direction of \\u2207f / |\\u2207f|"
+       },
+       {
+        "k": "para",
+        "text": "\\u2234 \\u2207f / |\\u2207f| (1, -1, 1) = \\u0135"
+       },
+       {
+        "k": "para",
+        "text": "comparing"
+       },
+       {
+        "k": "para",
+        "text": "a + 2c = 0 = 2c - b \\u21d2 b = -a"
+       },
+       {
+        "k": "para",
+        "text": "(-2a + b) / |\\u2207f| = 1"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 15705,
+   "inTok": 1746,
+   "outTok": 267,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\frac{-3a}{|\\nabla f|} = 1$"
+       },
+       {
+        "k": "para",
+        "text": "Given $\\nabla f = 6$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow a = -2$"
+       },
+       {
+        "k": "para",
+        "text": "$b = -a = 2$"
+       },
+       {
+        "k": "para",
+        "text": "$2c + a = 0$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow c = 1$"
+       },
+       {
+        "k": "para",
+        "text": "Ans $a = -2$"
+       },
+       {
+        "k": "para",
+        "text": "$b = 2$"
+       },
+       {
+        "k": "para",
+        "text": "$c = 1$"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "16": {
+   "ms": 13405,
+   "inTok": 1795,
+   "outTok": 189,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "intro"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       115,
+       235,
+       305,
+       685
+      ],
+      "kind": "diagram",
+      "caption": "A triangle ABC with forces P, Q, R acting along its sides and an inscribed circle.",
+      "labels": [
+       "A",
+       "B",
+       "C",
+       "P",
+       "Q",
+       "R",
+       "\\u03b1",
+       "\\u03b2",
+       "\\u03b3"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/a1bdf9659f6b6c7bc6ff.png",
+       "w": 427,
+       "h": 263,
+       "bytes": 2911
+      }
+     }
+    ]
+   }
+  },
+  "17": {
+   "ms": 15898,
+   "inTok": 1790,
+   "outTok": 522,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.4 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "x\\u00b3 d\\u00b2y/dx\\u00b2 - (x\\u00b2 + 3x) dy/dx + 6y = 0"
+       },
+       {
+        "k": "para",
+        "text": "d\\u00b2y/dx\\u00b2 - (1/x + 3/x\\u00b2) dy/dx + 6y/x\\u00b3 = 0"
+       },
+       {
+        "k": "para",
+        "text": "let y = uv is solution of given differential equation"
+       },
+       {
+        "k": "para",
+        "text": "Then we know that"
+       },
+       {
+        "k": "para",
+        "text": "d\\u00b2y/dx\\u00b2 + P dy/dx + Qy = R"
+       },
+       {
+        "k": "para",
+        "text": "d\\u00b2v/dx\\u00b2 + (P + 2/u du/dx) dv/dx = R/u"
+       },
+       {
+        "k": "para",
+        "text": "where u is a solution of"
+       },
+       {
+        "k": "para",
+        "text": "d\\u00b2y/dx\\u00b2 + P dy/dx + Qy = 0"
+       },
+       {
+        "k": "para",
+        "text": "Here P = -(1/x + 3/x\\u00b2)"
+       },
+       {
+        "k": "para",
+        "text": "Q = 6/x\\u00b3"
+       },
+       {
+        "k": "para",
+        "text": "d\\u00b2v/dx\\u00b2 + (-1/x - 3/x\\u00b2 + 2/x\\u00b2(2x)) dv/dx = 0"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 15657,
+   "inTok": 1749,
+   "outTok": 493,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\frac{d^2v}{dx^2} + 3(\\frac{1}{x} - \\frac{1}{x^2}) \\frac{dv}{dx} = 0$"
+       },
+       {
+        "k": "para",
+        "text": "let $\\frac{dv}{dx} = t$"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{dt}{dx} + 3(\\frac{1}{x} - \\frac{1}{x^2})t = 0$"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{dt}{t} = -3(\\frac{1}{x} - \\frac{1}{x^2})dx$"
+       },
+       {
+        "k": "para",
+        "text": "Integrating"
+       },
+       {
+        "k": "para",
+        "text": "$\\log t = -3[\\log x - (-1/x)]$"
+       },
+       {
+        "k": "para",
+        "text": "$t = e^{-3(\\log x + 1/x)} = e^{-3/x} \\cdot e^{-3\\log x} = e^{-3/x} \\cdot x^{-3}$"
+       },
+       {
+        "k": "para",
+        "text": "$c_1 \\frac{dv}{dx} = \\frac{e^{-3/x}}{x^3}$"
+       },
+       {
+        "k": "para",
+        "text": "$c_1 dv = dx \\frac{e^{-3/x}}{x^3}$"
+       },
+       {
+        "k": "para",
+        "text": "$c_1 \\int dv = \\int \\frac{e^{-3/x}}{x^3} dx$"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{1}{x} = \\alpha$"
+       },
+       {
+        "k": "para",
+        "text": "$-\\frac{1}{x^2} dx = d\\alpha$"
+       },
+       {
+        "k": "para",
+        "text": "$c_1 \\int dv = - \\int \\alpha e^{-3\\alpha} d\\alpha$"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "19": {
+   "ms": 17292,
+   "inTok": 1749,
+   "outTok": 825,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "c\\u2081 \\u222bdv = -\\u222bx e\\u207b\\u00b3\\u00aa d\\u00aa"
+       },
+       {
+        "k": "para",
+        "text": "c\\u2081v + c\\u2082 = -\\u23a1\\u23a4\\u23a6 e\\u207b\\u00b3\\u00aa \\u00aa / (-3) - \\u222b e\\u207b\\u00b3\\u00aa / (-3) \\u23a4\\u23a6\\u23a9"
+       },
+       {
+        "k": "para",
+        "text": "= -\\u23a1\\u23a4\\u23a6 e\\u207b\\u00b3\\u00aa \\u00aa / (-3) - e\\u207b\\u00b3\\u00aa / 9 \\u23a4\\u23a6\\u23a9"
+       },
+       {
+        "k": "para",
+        "text": "= e\\u207b\\u00b3\\u00aa / 3 [\\u00aa - 1/3]"
+       },
+       {
+        "k": "para",
+        "text": "c\\u2081v + c\\u2082 = e\\u207b\\u00b3/\\u00aa / 3 [1/\\u00aa - 1/3]"
+       },
+       {
+        "k": "para",
+        "text": "v = c\\u2083 [e\\u207b\\u00b3/\\u00aa / 3 (1/\\u00aa - 1/3) - c\\u2082] where c\\u2083=1/c\\u2081"
+       },
+       {
+        "k": "para",
+        "text": "NOW"
+       },
+       {
+        "k": "para",
+        "text": "y = uv = c\\u2083 [e\\u207b\\u00b3/\\u00aa / 3 (\\u00aa - \\u00aa\\u00b2 / 3) - c\\u2082\\u00aa\\u00b2]"
+       },
+       {
+        "k": "para",
+        "text": "c\\u2083, c\\u2082 are arbitrary constant"
+       },
+       {
+        "k": "para",
+        "text": "y = c\\u2083 e\\u207b\\u00b3/\\u00aa / 3 (\\u00aa - \\u00aa\\u00b2 / 3) + c\\u2084 \\u00aa\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "where c\\u2084 = -c\\u2082c\\u2083"
+       },
+       {
+        "k": "para",
+        "text": "an arbitrary constant"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 18626,
+   "inTok": 1820,
+   "outTok": 610,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "a) \\u2207 \\u00d7 F \\u2192"
+       },
+       {
+        "k": "para",
+        "text": "F = -y / (x\\u00b2 + y\\u00b2) \\u00ee + x / (x\\u00b2 + y\\u00b2) \\u0135"
+       },
+       {
+        "k": "para",
+        "text": "\\u2207 \\u00d7 F = | \\u00ee \\u0135 \\u0134 | | \\u2202/\\u2202x \\u2202/\\u2202y \\u2202/\\u2202z | | Fx Fy Fz |"
+       },
+       {
+        "k": "para",
+        "text": "= \\u0134 (\\u2202/\\u2202x (x / (x\\u00b2 + y\\u00b2)) + \\u2202/\\u2202y (y / (x\\u00b2 + y\\u00b2)))"
+       },
+       {
+        "k": "para",
+        "text": "= \\u0134 ((x\\u00b2 + y\\u00b2) - 2x\\u00b2 / (x\\u00b2 + y\\u00b2)\\u00b2 + (x\\u00b2 + y\\u00b2) - 2y\\u00b2 / (x\\u00b2 + y\\u00b2)\\u00b2)"
+       },
+       {
+        "k": "para",
+        "text": "= \\u0134 [ 0 ] = 0"
+       },
+       {
+        "k": "para",
+        "text": "b) \\u222e F. dr"
+       },
+       {
+        "k": "para",
+        "text": "Case I when origin is inside the path."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       835,
+       442,
+       968,
+       803
+      ],
+      "kind": "diagram",
+      "caption": "A closed path C enclosing the origin in the xy-plane",
+      "labels": [
+       "y",
+       "C",
+       "x"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/510de92012f8557c5d32.png",
+       "w": 346,
+       "h": 189,
+       "bytes": 2304
+      }
+     }
+    ]
+   }
+  },
+  "21": {
+   "ms": 17049,
+   "inTok": 1736,
+   "outTok": 542,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\oint_C \\vec{F} \\cdot d\\vec{r} = \\oint_C \\frac{-y dx + x dy}{x^2 + y^2}$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\oint_C \\frac{x dy - y dx}{x^2 + y^2}$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\oint_C d \\tan^{-1} \\left(\\frac{y}{x}\\right)$"
+       },
+       {
+        "k": "para",
+        "text": "Case I When origin is inside the path"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "$\\oint_C \\vec{F} \\cdot d\\vec{r} = \\int_{\\theta=0}^{2\\pi} d \\tan^{-1} \\left(\\frac{y}{x}\\right)$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\left[ \\tan^{-1} \\frac{y}{x} \\right]_{\\theta=0}^{2\\pi}$"
+       },
+       {
+        "k": "para",
+        "text": "let $y = r \\sin \\theta$"
+       },
+       {
+        "k": "para",
+        "text": "$x = r \\cos \\theta$"
+       },
+       {
+        "k": "para",
+        "text": "we get"
+       },
+       {
+        "k": "para",
+        "text": "$\\left[ \\tan^{-1} \\tan \\theta \\right]_{\\theta=0}^{2\\pi} = 2\\pi - 0$"
+       },
+       {
+        "k": "para",
+        "text": "$= 2\\pi$."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       423,
+       445,
+       536,
+       775
+      ],
+      "kind": "diagram",
+      "caption": "A closed path surrounding the origin in the xy-plane",
+      "labels": [
+       "y",
+       "x",
+       "0"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/c94d4b9a458eff003497.png",
+       "w": 318,
+       "h": 164,
+       "bytes": 2545
+      }
+     }
+    ]
+   }
+  },
+  "22": {
+   "ms": 21762,
+   "inTok": 1736,
+   "outTok": 299,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Case II when origin is outside the path"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "$\\oint F \\cdot dr = \\int_{\\theta=\\theta_0}^{\\theta_0} d \\tan^{-1}(\\frac{y}{x})$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\left[ \\tan^{-1}(\\frac{y}{x}) \\right]_{\\theta=\\theta_0}^{\\theta_0}$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\theta_0 - \\theta_0 = 0.$"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       75,
+       325,
+       242,
+       650
+      ],
+      "kind": "diagram",
+      "caption": "A closed path in the xy-plane with the origin outside the path",
+      "labels": [
+       "y",
+       "x",
+       "\\theta = \\theta_0"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/b4ed9aa6db98dea17826.png",
+       "w": 313,
+       "h": 233,
+       "bytes": 2000
+      }
+     }
+    ]
+   }
+  },
+  "23": {
+   "ms": 17181,
+   "inTok": 1775,
+   "outTok": 517,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "let partile start from A and reach B when the string makes angle \\u03b8 with OA (horizontal)"
+       },
+       {
+        "k": "para",
+        "text": "The components of g is radial direction is gsin\\u03b8."
+       },
+       {
+        "k": "para",
+        "text": "The tension is T at \\u03b8 position"
+       },
+       {
+        "k": "para",
+        "text": "The radius is length of string"
+       },
+       {
+        "k": "para",
+        "text": "As partile is dropped therefore intial velocity is 0"
+       },
+       {
+        "k": "para",
+        "text": "radial acceleration = v\\u00b2/r"
+       },
+       {
+        "k": "para",
+        "text": "Transverse acceleration = r d\\u00b2\\u03b8/dt\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "here r = l."
+       },
+       {
+        "k": "para",
+        "text": "T - mgsin\\u03b8 = mv\\u00b2/r"
+       },
+       {
+        "k": "para",
+        "text": "m l d\\u00b2\\u03b8/dt\\u00b2 = mgcos\\u03b8 \\u21d2 l d\\u00b2\\u03b8/dt\\u00b2 = gcos\\u03b8"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       85,
+       455,
+       335,
+       815
+      ],
+      "kind": "diagram",
+      "caption": "A diagram showing a particle attached to a peg O by a string of length l, moving from A to B at an angle theta.",
+      "labels": [
+       "O",
+       "l",
+       "A",
+       "B",
+       "\\u03b8",
+       "gsin\\u03b8"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ae12de0f16f694956869.png",
+       "w": 345,
+       "h": 340,
+       "bytes": 5178
+      }
+     }
+    ]
+   }
+  },
+  "24": {
+   "ms": 15783,
+   "inTok": 1734,
+   "outTok": 595,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "l d\\u00b2\\u03b8/dt\\u00b2 = g cos\\u03b8"
+       },
+       {
+        "k": "para",
+        "text": "Multiplying by 2 d\\u03b8/dt"
+       },
+       {
+        "k": "para",
+        "text": "l (2 d\\u03b8/dt d\\u00b2\\u03b8/dt\\u00b2) = 2g cos\\u03b8 d\\u03b8/dt"
+       },
+       {
+        "k": "para",
+        "text": "l d/dt (d\\u03b8/dt)\\u00b2 = 2g cos\\u03b8 d\\u03b8/dt"
+       },
+       {
+        "k": "para",
+        "text": "Integrating"
+       },
+       {
+        "k": "para",
+        "text": "l (d\\u03b8/dt)\\u00b2 = 2g sin\\u03b8 + C\\u2081"
+       },
+       {
+        "k": "para",
+        "text": "When \\u03b8 = 0; d\\u03b8/dt = 0 \\u21d2 C\\u2081 = 0"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 d\\u03b8/dt = +\\u221a(2g sin\\u03b8 / l)"
+       },
+       {
+        "k": "para",
+        "text": "(\\u2235 \\u03b8 increases with t)"
+       },
+       {
+        "k": "para",
+        "text": "v = l d\\u03b8/dt"
+       },
+       {
+        "k": "para",
+        "text": "v\\u00b2/l = 1/l (l d\\u03b8/dt)\\u00b2 = 2g sin\\u03b8 / l * l"
+       },
+       {
+        "k": "para",
+        "text": "l d\\u00b2\\u03b8/dt\\u00b2 = g cos\\u03b8"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 16174,
+   "inTok": 1734,
+   "outTok": 281,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Resultant acceleration"
+       },
+       {
+        "k": "para",
+        "text": "= $\\sqrt{(radial)^2 + (transverse)^2}$"
+       },
+       {
+        "k": "para",
+        "text": "= $\\sqrt{(\\frac{v^2}{l})^2 + (l \\frac{d^2\\theta}{dt^2})^2}$"
+       },
+       {
+        "k": "para",
+        "text": "= $\\sqrt{4g^2 \\sin^2 \\theta + g^2 \\cos^2 \\theta}$"
+       },
+       {
+        "k": "para",
+        "text": "= $\\sqrt{3g^2 \\sin^2 \\theta + g^2}$ (as $\\sin^2 \\theta + \\cos^2 \\theta = 1$)"
+       },
+       {
+        "k": "para",
+        "text": "= $g \\sqrt{1 + 3 \\sin^2 \\theta}$"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 12744,
+   "inTok": 1750,
+   "outTok": 398,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Mdx + Ndy = 0"
+       },
+       {
+        "k": "para",
+        "text": "\\u2202M/\\u2202y = 1 ; \\u2202N/\\u2202x = 2xy - 1"
+       },
+       {
+        "k": "para",
+        "text": "(2x\\u00b2)dx + x\\u00b2y dy = xdy - ydx"
+       },
+       {
+        "k": "para",
+        "text": "2dx + ydy = (xdy - ydx)/x\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "d(2x) + d(y\\u00b2/2) = d(y/x)"
+       },
+       {
+        "k": "para",
+        "text": "Integrating"
+       },
+       {
+        "k": "para",
+        "text": "2x + y\\u00b2/2 = y/x + C"
+       },
+       {
+        "k": "para",
+        "text": "y(1) = 2"
+       },
+       {
+        "k": "para",
+        "text": "2 + 2\\u00b2/2 = 2/1 + C"
+       },
+       {
+        "k": "para",
+        "text": "C = 2"
+       },
+       {
+        "k": "para",
+        "text": "=> 2x + y\\u00b2/2 = y/x + 2"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 16410,
+   "inTok": 1752,
+   "outTok": 573,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5 (b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\bar{t} \\cdot \\bar{a} = \\cos \\theta$ - (i)"
+       },
+       {
+        "k": "para",
+        "text": "$\\bar{b} \\cdot \\bar{a} = \\cos \\phi$ - (ii)"
+       },
+       {
+        "k": "para",
+        "text": "$|\\bar{a}| = |\\bar{t}| = |\\bar{b}| = 1$"
+       },
+       {
+        "k": "para",
+        "text": "Differentiating both sides of (i), (ii) w.r.t parameter $s$ of curve"
+       },
+       {
+        "k": "para",
+        "text": "LHS $\\frac{d(\\bar{a} \\cdot \\bar{t})}{ds} = \\frac{d\\bar{a}}{ds} \\cdot \\bar{t} + \\bar{a} \\cdot \\frac{d\\bar{t}}{ds}$"
+       },
+       {
+        "k": "para",
+        "text": "$= 0 + \\bar{a} \\cdot \\frac{d\\bar{t}}{ds}$"
+       },
+       {
+        "k": "para",
+        "text": "RHS $= \\frac{d(\\cos \\theta)}{ds} = \\frac{d\\cos \\theta}{d\\theta} \\frac{d\\theta}{ds}$"
+       },
+       {
+        "k": "para",
+        "text": "$= -\\sin \\theta \\frac{d\\theta}{ds}$"
+       },
+       {
+        "k": "para",
+        "text": "i.e. $\\bar{a} \\cdot d\\bar{t} = -\\sin \\theta d\\theta$ - iii"
+       },
+       {
+        "k": "para",
+        "text": "Similarly for (ii)"
+       },
+       {
+        "k": "para",
+        "text": "$\\bar{a} \\cdot d\\bar{b} = -\\sin \\phi d\\phi$ - iv"
+       },
+       {
+        "k": "para",
+        "text": "Dividing iii and iv"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{\\bar{a} \\cdot d\\bar{t}}{\\bar{a} \\cdot d\\bar{b}} = \\frac{-\\sin \\theta d\\theta}{-\\sin \\phi d\\phi}$"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 16781,
+   "inTok": 1736,
+   "outTok": 353,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Divide by ds, s is arc length"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{\\bar{a} \\cdot \\frac{d\\bar{t}}{ds}}{\\bar{a} \\cdot \\frac{d\\bar{b}}{ds}} = \\frac{\\sin \\theta}{\\sin \\phi} \\frac{d\\theta}{d\\phi}$"
+       },
+       {
+        "k": "para",
+        "text": "We know"
+       },
+       {
+        "k": "para",
+        "text": "$N\\bar{k} = \\frac{d\\bar{t}}{ds}, \\frac{d\\bar{b}}{ds} = -\\tau N$"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{\\bar{a} \\cdot (N\\bar{k})}{\\bar{a} \\cdot (-\\tau N)} = \\frac{\\sin \\theta}{\\sin \\phi} \\frac{d\\theta}{d\\phi}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{\\sin \\theta}{\\sin \\phi} \\frac{d\\theta}{d\\phi} = -\\frac{k}{\\tau}$"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 17782,
+   "inTok": 1740,
+   "outTok": 1019,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "A = \\u03a3 A_x i"
+       },
+       {
+        "k": "para",
+        "text": "\\u2207 x (\\u03d5 A)"
+       },
+       {
+        "k": "para",
+        "text": "= \\u03a3 k ( \\u2202 \\u03d5 A_y / \\u2202 x - \\u2202 \\u03d5 A_x / \\u2202 y )"
+       },
+       {
+        "k": "para",
+        "text": "= \\u03a3 k ( A_y \\u2202 \\u03d5 / \\u2202 x + \\u03d5 \\u2202 A_y / \\u2202 x - \\u03d5 \\u2202 A_x / \\u2202 y - A_x \\u2202 \\u03d5 / \\u2202 y )"
+       },
+       {
+        "k": "para",
+        "text": "= \\u03a3 k (\\u03d5) ( \\u2202 A_y / \\u2202 x - \\u2202 A_x / \\u2202 y ) + k ( A_y \\u2202 \\u03d5 / \\u2202 x - A_x \\u2202 \\u03d5 / \\u2202 y )"
+       },
+       {
+        "k": "para",
+        "text": "= \\u03a3 \\u03d5 [ k ( \\u2202 A_y / \\u2202 x - \\u2202 A_x / \\u2202 y ) ] + \\u03a3 k ( A_y \\u2202 \\u03d5 / \\u2202 x - A_x \\u2202 \\u03d5 / \\u2202 y )"
+       },
+       {
+        "k": "para",
+        "text": "= \\u03d5 \\u03a3 k ( \\u2202 A_y / \\u2202 x - \\u2202 A_x / \\u2202 y ) + \\u03a3 k ( A_y \\u2202 \\u03d5 / \\u2202 x - A_x \\u2202 \\u03d5 / \\u2202 y )"
+       },
+       {
+        "k": "para",
+        "text": "= \\u03d5 (\\u2207 x A) + (\\u2207 \\u03d5) x A"
+       },
+       {
+        "k": "para",
+        "text": "To show (\\u2207 \\u03d5) x A = \\u03a3 k ( A_y \\u2202 \\u03d5 / \\u2202 x - A_x \\u2202 \\u03d5 / \\u2202 y )"
+       },
+       {
+        "k": "para",
+        "text": "\\u2207 \\u03d5 = \\u03a3 \\u2202 \\u03d5 / \\u2202 x i"
+       },
+       {
+        "k": "para",
+        "text": "A = \\u03a3 A_x i"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       855,
+       168,
+       958,
+       750
+      ],
+      "kind": "diagram",
+      "caption": "determinant representation of the cross product",
+      "labels": [
+       "i",
+       "j",
+       "k",
+       "\\u2202\\u03d5/\\u2202x",
+       "\\u2202\\u03d5/\\u2202y",
+       "\\u2202\\u03d5/\\u2202z",
+       "A_x",
+       "A_y",
+       "A_z"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/fb4c9e50a17d9411e42d.png",
+       "w": 547,
+       "h": 150,
+       "bytes": 2918
+      }
+     }
+    ]
+   }
+  },
+  "30": {
+   "ms": 16191,
+   "inTok": 1713,
+   "outTok": 138,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\sum \\hat{k} \\left( A_y \\frac{\\partial \\phi}{\\partial x} - A_x \\frac{\\partial \\phi}{\\partial y} \\right)$"
+       },
+       {
+        "k": "para",
+        "text": "Hence proved"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 18196,
+   "inTok": 1784,
+   "outTok": 812,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5 (d)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "We know trajectory equation is\ny = x tan \\u03b1 - gx\\u00b2 / 2u\\u00b2 cos\\u00b2 \\u03b1"
+       },
+       {
+        "k": "para",
+        "text": "y\\u2081 = x\\u2081 tan \\u03b1 - gx\\u2081\\u00b2 / 2u\\u00b2 cos\\u00b2 \\u03b1  --- i"
+       },
+       {
+        "k": "para",
+        "text": "y\\u2082 = x\\u2082 tan \\u03b1 - gx\\u2082\\u00b2 / 2u\\u00b2 cos\\u00b2 \\u03b1  --- ii"
+       },
+       {
+        "k": "para",
+        "text": "Subtrailing\n(y\\u2081 - y\\u2082) = tan \\u03b1 (x\\u2081 - x\\u2082) + g (x\\u2082 - x\\u2081)(x\\u2082 + x\\u2081) / 2u\\u00b2 cos\\u00b2 \\u03b1"
+       },
+       {
+        "k": "para",
+        "text": "y\\u2081 - y\\u2082 / x\\u2081 - x\\u2082 = tan \\u03b1 + g(x\\u2082 + x\\u2081) / 2u\\u00b2 cos\\u00b2 \\u03b1"
+       },
+       {
+        "k": "para",
+        "text": "Eliminating g / 2u\\u00b2 cos\\u00b2 \\u03b1 from (i) & (ii)\ny\\u2081 - x\\u2081 tan \\u03b1 / y\\u2082 - x\\u2082 tan \\u03b1 = x\\u2081\\u00b2 / x\\u2082\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "tan \\u03b1 (x\\u2082 x\\u2081\\u00b2 - x\\u2082\\u00b2 x\\u2081) = y\\u2082 x\\u2081\\u00b2 - y\\u2081 x\\u2082\\u00b2\ntan \\u03b1 = x\\u2082\\u00b2 y\\u2081 - x\\u2081\\u00b2 y\\u2082 / x\\u2081 x\\u2082 (x\\u2082 - x\\u2081)"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 17361,
+   "inTok": 1758,
+   "outTok": 453,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "From\n$y_1 = x_1 \\tan \\alpha - \\frac{gx_1^2}{2u^2} (1 + \\tan^2 \\alpha)$\n$\\tan \\alpha = \\frac{-x_1 \\pm \\sqrt{x_1^2 - 4(-\\frac{gx_1^2}{2u^2})(-\\frac{gx_1^2}{2u^2} - y_1)}}{2(-\\frac{gx_1^2}{2u^2})}$\nAs projectile is projected up from ground $\\tan \\alpha < 0$ is absurd,\nHence taking +ve sign\n$\\tan \\alpha = \\frac{-1 + \\sqrt{1 + \\frac{2g}{u^2}(\\frac{gx_1^2 - 2y_1u^2}{2u^2})}}{-\\frac{gx_1}{2u^2}}$\n$y_1 = x_1 \\tan \\alpha - \\frac{gx_1^2}{2u^2 \\cos^2 \\alpha} = x_1 \\tan \\alpha - \\frac{gx_1^2}{...}$\n$R = \\frac{u^2 \\sin 2\\alpha}{g}$\n$y_1 = x_1 \\tan \\alpha [1 - \\frac{gx_1}{2u^2 \\tan \\alpha \\cos^2 \\alpha}]$\n$y_1 = x_1 \\tan \\alpha [1 - \\frac{x_1}{R}]$\n$\\Rightarrow \\tan \\alpha = \\frac{y_1 R}{x_1(R - x_1)}$"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 16064,
+   "inTok": 1806,
+   "outTok": 442,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5 (c)",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "figure",
+        "fig": 2
+       },
+       {
+        "k": "para",
+        "text": "Force balance"
+       },
+       {
+        "k": "para",
+        "text": "R_1 = R_2 cos \\u03b8 (in horizontal)"
+       },
+       {
+        "k": "para",
+        "text": "W = R_2 sin \\u03b8 (in vertical )"
+       },
+       {
+        "k": "para",
+        "text": "Moment balance about B"
+       },
+       {
+        "k": "para",
+        "text": "W l/2 cos 45 = R_1 l sin 45"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       215,
+       225,
+       453,
+       455
+      ],
+      "kind": "diagram",
+      "caption": "A cylinder touching a wall with a beam resting on it",
+      "labels": [
+       "S_1",
+       "R_1",
+       "l",
+       "45"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ac4c2108e1732e3a6467.png",
+       "w": 227,
+       "h": 324,
+       "bytes": 3866
+      }
+     },
+     {
+      "box": [
+       215,
+       525,
+       405,
+       705
+      ],
+      "kind": "diagram",
+      "caption": "A cylinder touching a wall with a beam resting on it",
+      "labels": [],
+      "mermaid": null,
+      "file": {
+       "key": "f/a025ef71370fc5b43472.png",
+       "w": 182,
+       "h": 263,
+       "bytes": 2880
+      }
+     },
+     {
+      "box": [
+       455,
+       435,
+       665,
+       675
+      ],
+      "kind": "diagram",
+      "caption": "Free body diagram of the beam and cylinder",
+      "labels": [
+       "R_2",
+       "R_1",
+       "A",
+       "BW",
+       "r",
+       "O",
+       "X",
+       "X'"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/3b3b9643ebde4b30f096.png",
+       "w": 236,
+       "h": 288,
+       "bytes": 3781
+      }
+     }
+    ]
+   }
+  },
+  "34": {
+   "ms": 16770,
+   "inTok": 1734,
+   "outTok": 365,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "R1 = W/2"
+       },
+       {
+        "k": "para",
+        "text": "Also R1/W = cot θ ⇒ tan θ = 2"
+       },
+       {
+        "k": "para",
+        "text": "sin θ = 2/√5"
+       },
+       {
+        "k": "para",
+        "text": "cos θ = 1/√5"
+       },
+       {
+        "k": "para",
+        "text": "⇒ R2 = R1/cos θ = √5W/2"
+       },
+       {
+        "k": "para",
+        "text": "Pressure is W/2 (R1)"
+       },
+       {
+        "k": "para",
+        "text": "Reaction is R2 = √5W/2"
+       },
+       {
+        "k": "para",
+        "text": "OX = r = Ox' + x'x = r cos θ + AB cos ψ"
+       },
+       {
+        "k": "para",
+        "text": "r = r/√5 + l/√2"
+       },
+       {
+        "k": "para",
+        "text": "r(1 - 1/√5) = l/√2"
+       },
+       {
+        "k": "para",
+        "text": "r/l = √5 / (√2(√5-1))"
+       },
+       {
+        "k": "para",
+        "text": "= √5(√5+1) / 4√2 = 5+√5 / 4√2"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 15471,
+   "inTok": 1788,
+   "outTok": 483,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Normal form is"
+       },
+       {
+        "k": "para",
+        "text": "d\\u00b2v/dx\\u00b2 + Iv = S."
+       },
+       {
+        "k": "para",
+        "text": "let y = uv be the solution where"
+       },
+       {
+        "k": "para",
+        "text": "dy/dx = d(uv)/dx = v du/dx + u dv/dx - 1"
+       },
+       {
+        "k": "para",
+        "text": "d\\u00b2y/dx\\u00b2 = d/dx (v du/dx + u dv/dx)"
+       },
+       {
+        "k": "para",
+        "text": "= 2 dv/dx du/dx + v d\\u00b2u/dx\\u00b2 + u d\\u00b2v/dx\\u00b2 - 2"
+       },
+       {
+        "k": "para",
+        "text": "Substituting (1),(2) in given equation"
+       },
+       {
+        "k": "para",
+        "text": "(v d\\u00b2u/dx\\u00b2 + u d\\u00b2v/dx\\u00b2 + 2 dv/dx du/dx) + P [du/dx + u dv/dx]"
+       },
+       {
+        "k": "para",
+        "text": "+ Quv = R"
+       },
+       {
+        "k": "para",
+        "text": "Divding by u,"
+       },
+       {
+        "k": "para",
+        "text": "dv/dx\\u00b2 + v [P/u du/dx + Q + d\\u00b2u/dx\\u00b2 u]"
+       },
+       {
+        "k": "para",
+        "text": "+ 2/u dv/dx du/dx + Pdv - R/."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 16474,
+   "inTok": 1763,
+   "outTok": 589,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\frac{dv}{dx^2} + v \\left[ \\frac{P}{u} \\frac{du}{dx} + Q + \\frac{1}{u} \\frac{d^2u}{dx^2} \\right] + \\frac{dv}{dx} \\left[ P + \\frac{2}{u} \\frac{du}{dx} \\right] = \\frac{R}{u} \\quad (3)$"
+       },
+       {
+        "k": "para",
+        "text": "Choosing $u$ such that\n$P + \\frac{2}{u} \\frac{du}{dx} = 0$\\ni.e. $-P dx = \\frac{2 du}{u}$\\ni.e. $-\\int P dx = 2 \\log u \\Rightarrow u = e^{-\\int P dx / 2}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{du}{dx} = -\\frac{Pu}{2}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{d^2u}{dx^2} = -\\frac{1}{2} \\left[ u \\frac{dP}{dx} + P \\frac{du}{dx} \\right]$\n$= -\\frac{1}{2} \\left[ e^{-\\int P dx / 2} \\frac{dP}{dx} - \\frac{P^2 u}{2} \\right]$\n$= \\frac{1}{2} \\left[ \\frac{P^2 u}{2} - e^{-\\int P dx / 2} \\frac{dP}{dx} \\right]$"
+       },
+       {
+        "k": "para",
+        "text": "Substituting in (3)\n$\\frac{d^2v}{dx^2} + v \\left[ -\\frac{P^2}{2} + Q + \\frac{e^{\\int P dx / 2}}{2} \\left[ \\frac{P^2 e^{-\\int P dx / 2}}{2} - e^{-\\int P dx / 2} \\frac{dP}{dx} \\right] \\right] = \\frac{R}{u}$\n$\\frac{d^2v}{dx^2} + Iv = \\frac{R}{u} = S$ is normal form."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 16141,
+   "inTok": 1763,
+   "outTok": 521,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "I = -P^2/2 + Q + P^2/4 - dP/2dx"
+       },
+       {
+        "k": "para",
+        "text": "= Q - 1/2 dP/dx - P^2/4"
+       },
+       {
+        "k": "para",
+        "text": "d^2v/dx^2 + Iv = S"
+       },
+       {
+        "k": "para",
+        "text": "where I = Q - 1/2 dP/dx - P^2/4"
+       },
+       {
+        "k": "para",
+        "text": "S = R/u; u = e^{-∫Pdx/2}"
+       },
+       {
+        "k": "para",
+        "text": "To solve"
+       },
+       {
+        "k": "para",
+        "text": "d^2y/dx^2 - 4x dy/dx + (4x^2 - 1)y = -3e^{x^2} sin 2x"
+       },
+       {
+        "k": "para",
+        "text": "Here P = -4x"
+       },
+       {
+        "k": "para",
+        "text": "Q = (4x^2 - 1)"
+       },
+       {
+        "k": "para",
+        "text": "R = -3e^{x^2} sin 2x"
+       },
+       {
+        "k": "para",
+        "text": "u = e^{-∫Pdx/2} = e^{x^2}"
+       },
+       {
+        "k": "para",
+        "text": "S = R/u = -3e^{x^2} sin 2x / e^{x^2} = -3 sin 2x"
+       },
+       {
+        "k": "para",
+        "text": "I = Q - 1/2 dP/dx - P^2/4"
+       },
+       {
+        "k": "para",
+        "text": "= (4x^2 - 1) - 1/2(-4) - 4x^2 = -1"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 16839,
+   "inTok": 1763,
+   "outTok": 533,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\frac{d^2v}{dx^2} + v = -3 \\sin 2x$"
+       },
+       {
+        "k": "para",
+        "text": "$(D^2+1)v = -3 \\sin 2x$"
+       },
+       {
+        "k": "para",
+        "text": "Auxiliary equation is $m^2+1=0$"
+       },
+       {
+        "k": "para",
+        "text": "$m = \\pm i$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow v_c = c_1 e^{ix} + c_2 e^{-ix}$"
+       },
+       {
+        "k": "para",
+        "text": "$= c_1(\\cos x + i \\sin x) + c_2(\\cos x - i \\sin x)$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\cos x(c_1+c_2) + \\sin x(ic_1-ic_2)$"
+       },
+       {
+        "k": "para",
+        "text": "$v_c = \\boxed{A \\cos x + B \\sin x}$"
+       },
+       {
+        "k": "para",
+        "text": "$A = c_1+c_2, B = ic_1-ic_2$ are arbitrary constants."
+       },
+       {
+        "k": "para",
+        "text": "$v_p = \\frac{1}{D^2+1} (-3 \\sin 2x) = \\frac{-3 \\sin 2x}{-4+1}$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\sin 2x$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow v = v_c + v_p = A \\cos x + B \\sin x + \\sin 2x$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow y = uv = e^{x^2}(A \\cos x + B \\sin x + \\sin 2x)$"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 16759,
+   "inTok": 1814,
+   "outTok": 402,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.6 (b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Given mass = 5 units"
+       },
+       {
+        "k": "para",
+        "text": "Force = P \\u221d 1/x^3"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 P = -c/x^3"
+       },
+       {
+        "k": "para",
+        "text": "x is distance of particle from origin"
+       },
+       {
+        "k": "para",
+        "text": "dx/dt |x=A = 0 ; x_A = 20 ; x_B = b"
+       },
+       {
+        "k": "para",
+        "text": "To find t(x_A \\u2192 x_B) and v_B"
+       },
+       {
+        "k": "para",
+        "text": "We know"
+       },
+       {
+        "k": "para",
+        "text": "d^2u/d\\u03b8^2 + u = P/h^2u^2 [crossed out]"
+       },
+       {
+        "k": "para",
+        "text": "Force = m d^2x/dt^2 = -c/x^3"
+       },
+       {
+        "k": "para",
+        "text": "where m is mass of particle"
+       },
+       {
+        "k": "para",
+        "text": "Now multiplying both sides by 2dx/dt"
+       },
+       {
+        "k": "para",
+        "text": "m (2dx/dt d^2x/dt^2) = -c/x^3 (2dx/dt)"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 19800,
+   "inTok": 1735,
+   "outTok": 516,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Integrating,"
+       },
+       {
+        "k": "para",
+        "text": "m (dx/dt)^2 = -c / -2x^2 + C_1"
+       },
+       {
+        "k": "para",
+        "text": "at x = 20 ; dx/dt = 0"
+       },
+       {
+        "k": "para",
+        "text": "=> C_1 = -c / 20^2 = -c / 400"
+       },
+       {
+        "k": "para",
+        "text": "=> m (dx/dt)^2 = -c (1/400 - 1/x^2)"
+       },
+       {
+        "k": "para",
+        "text": "dx/dt = - \\u221a(c/m (1/x^2 - 1/400))"
+       },
+       {
+        "k": "para",
+        "text": "(taking -ve sign as x decreases with t)."
+       },
+       {
+        "k": "para",
+        "text": "dx / \\u221a(1/x^2 - 1/400) = -\\u221a(c/m) dt"
+       },
+       {
+        "k": "para",
+        "text": "20x dx / \\u221a(20^2 - x^2) = -\\u221a(c/m) dt"
+       },
+       {
+        "k": "para",
+        "text": "let 20^2 - x^2 = u"
+       },
+       {
+        "k": "para",
+        "text": "=> -2x dx = du"
+       },
+       {
+        "k": "para",
+        "text": "\\u222b_{x=10}^{x=b} 10du / \\u221au = \\u222b_{t=0}^{t} \\u221a(c/m) dt"
+       },
+       {
+        "k": "para",
+        "text": "2[\\u221au]_{x=10} = t \\u221a(c/m)"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 16831,
+   "inTok": 1735,
+   "outTok": 378,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "2 \\u221a(20^2 - x^2) ]_x=20^b = t \\u221a(c/m)"
+       },
+       {
+        "k": "para",
+        "text": "2(\\u221a(400 - b^2) - \\u221a(300)) = t \\u221a(c/5)"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 t_B = \\u221a20 (\\u221a(400 - b^2) - \\u221a300) / \\u221ac"
+       },
+       {
+        "k": "para",
+        "text": "time to reach O"
+       },
+       {
+        "k": "para",
+        "text": "i.e. x = 0"
+       },
+       {
+        "k": "para",
+        "text": "t_O = (20\\u221a20) / \\u221ac"
+       },
+       {
+        "k": "para",
+        "text": "Velocity at B"
+       },
+       {
+        "k": "para",
+        "text": "(dx/dt)_B = -\\u221a(c/5 (1/b^2 - 1/400))"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 18147,
+   "inTok": 1751,
+   "outTok": 578,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "let projectile fired from O at initial velocity u at angle \\u03b8 to OX (horizontal)"
+       },
+       {
+        "k": "para",
+        "text": "We know trajectory equation"
+       },
+       {
+        "k": "para",
+        "text": "y = x tan \\u03b8 - gx\\u00b2 / 2u\\u00b2 cos\\u00b2 \\u03b8"
+       },
+       {
+        "k": "para",
+        "text": "at x = a, y = b"
+       },
+       {
+        "k": "para",
+        "text": "b = a tan \\u03b8 - ga\\u00b2 / 2u\\u00b2 (1 + tan\\u00b2 \\u03b8)"
+       },
+       {
+        "k": "para",
+        "text": "\\u2235 sec\\u00b2 \\u03b8 = 1 + tan\\u00b2 \\u03b8"
+       },
+       {
+        "k": "para",
+        "text": "tan\\u00b2 \\u03b8 (ga\\u00b2 / 2u\\u00b2) + tan \\u03b8 (-a) + ga\\u00b2 / 2u\\u00b2 + b = 0"
+       },
+       {
+        "k": "para",
+        "text": "Quadratic in tan \\u03b8"
+       },
+       {
+        "k": "para",
+        "text": "This means thereare two roots tan\\u03b8\\u2081, tan\\u03b8\\u2082 i.e. 2 directions"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       123,
+       302,
+       270,
+       825
+      ],
+      "kind": "diagram",
+      "caption": "A projectile trajectory passing through point (a, b) with two possible angles \\u03b1 and \\u03b2",
+      "labels": [
+       "u",
+       "y",
+       "O",
+       "x",
+       "(a, b)",
+       "\\u03b1",
+       "\\u03b2"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f0778733d31eb35583a5.png",
+       "w": 494,
+       "h": 207,
+       "bytes": 4400
+      }
+     }
+    ]
+   }
+  },
+  "43": {
+   "ms": 16524,
+   "inTok": 1725,
+   "outTok": 406,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Let these roots be \\u03b1, \\u03b2"
+       },
+       {
+        "k": "para",
+        "text": "Sum of roots"
+       },
+       {
+        "k": "para",
+        "text": "tan\\u03b1 + tan\\u03b2 = a / (ga^2 / 2u^2)"
+       },
+       {
+        "k": "para",
+        "text": "Product of roots"
+       },
+       {
+        "k": "para",
+        "text": "tan\\u03b1 tan\\u03b2 = (ga^2 / 2u^2 + b) / (ga^2 / 2u^2)"
+       },
+       {
+        "k": "para",
+        "text": "tan(\\u03b1 + \\u03b2) = (tan\\u03b1 + tan\\u03b2) / (1 - tan\\u03b1 tan\\u03b2)"
+       },
+       {
+        "k": "para",
+        "text": "= (a / (ga^2 / 2u^2)) / (1 - (ga^2 / 2u^2 + b) / (ga^2 / 2u^2))"
+       },
+       {
+        "k": "para",
+        "text": "= (a / -b) = -a / b"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 tan(\\u03b1 + \\u03b2) = -a / b"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

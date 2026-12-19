@@ -1,0 +1,2517 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "n5itwn4tr",
+ "pages": {
+  "6": {
+   "ms": 2312,
+   "inTok": 1670,
+   "outTok": 330,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Ricardo's model stated that __land is fixed in supply__ and hence, return on land constituted the rent."
+       },
+       {
+        "k": "para",
+        "text": "Land can neither be decreased nor increased and __rent__ is the result of __indestructible capacity of soil__."
+       },
+       {
+        "k": "heading",
+        "text": "ASSUMPTIONS :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Diminishing returns to land",
+         "Malthusian law of population :- As wage rate increases, population increase which leads to reduction in wage rate such that in long run, wage rate = Subsistence wage",
+         "Profits are necessary for capital accumulation and growth."
+        ]
+       },
+       {
+        "k": "heading",
+        "text": "MODEL :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "let subsistence wage rate be OW.",
+         "Rent = (AP_L - MP_L) X L = Area abdc",
+         "where AP_L = Average product of labour",
+         "MP_L = Marginal product of labour",
+         "L = Labour",
+         "Thus, wages = Ofew"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 6468,
+   "inTok": 1703,
+   "outTok": 304,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "∴ Profit = Residual\n= Total output -\nRent - wage\nProfit = Area w c d e"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "This profit is reinvested and thus, demand for labour increases.",
+         "This keeps on happening until labour becomes equal to Oh.",
+         "Here, Rent = ig per unit",
+         "=> wage = Ow gh and profits become zero."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, Ricardo's model states that with growth, the share of __rent__ and __wages__ __increases__ but the share of profit __reduces__."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       115,
+       485,
+       425,
+       865
+      ],
+      "kind": "graph",
+      "caption": "Fig 1 :- Ricardo Model",
+      "labels": [
+       "a",
+       "b",
+       "i",
+       "d",
+       "c",
+       "e",
+       "w",
+       "o",
+       "f",
+       "h",
+       "APL",
+       "MPL",
+       "Labour"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/50b41669ed2e4160780c.png",
+       "w": 365,
+       "h": 419,
+       "bytes": 6752
+      }
+     }
+    ]
+   }
+  },
+  "8": {
+   "ms": 11091,
+   "inTok": 1707,
+   "outTok": 363,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Renewable energy is the energy which can be replenished over time. Eg:- solar, wind"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, renewable energy is hugely advantageous for environment and can prevent global temperatures from exceeding the 1.5\\u00b0C limit above pre-industrial levels."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       355,
+       145,
+       685,
+       815
+      ],
+      "kind": "mindmap",
+      "caption": "Advantages of Renewable Energy",
+      "labels": [
+       "Clean energy",
+       "Green energy",
+       "Advantages of Renewable Energy",
+       "Reduces polletions",
+       "Reduction in global warming",
+       "Mitigate climate change",
+       "Prevents __extreme weather events, disasters__",
+       "It is infinite. Its stock will not get depleted."
+      ],
+      "mermaid": "graph TD\n    A[Advantages of Renewable Energy] --> B[Clean energy]\n    A --> C[Green energy]\n    A --> D[Reduces polletions]\n    A --> E[Reduction in global warming]\n    A --> F[Mitigate climate change]\n    A --> G[Prevents extreme weather events, disasters]\n    A --> H[It is infinite. Its stock will not get depleted.]",
+      "file": {
+       "key": "f/b2dbc2303e5cf7000bf7.png",
+       "w": 627,
+       "h": 445,
+       "bytes": 14068
+      }
+     }
+    ]
+   }
+  },
+  "9": {
+   "ms": 15302,
+   "inTok": 1713,
+   "outTok": 392,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__PROMOTION OF RENEWABLES__ :"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Pledge of Net Zero by 2070.",
+         "→ Target of 500GW renewable energy production by 2030."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, the government needs to keep striving towards promotion of __renewables__ and __phasing down__ of coal."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       165,
+       165,
+       735,
+       845
+      ],
+      "kind": "mindmap",
+      "caption": "Mind map of steps taken by GOI for promotion of renewables",
+      "labels": [
+       "National Solar Mission",
+       "Offshore wind energy policy",
+       "STEPS TAKEN BY GOI",
+       "Atal Jyoti Yojana (for solar LEDs)",
+       "Solar chip manufacturing (PLI scheme)",
+       "Hydroelectric Projects",
+       "Renewable Purchase Obligations for DISCOMs",
+       "Green Hydrogen Mission"
+      ],
+      "mermaid": "graph TD; A[STEPS TAKEN BY GOI] --> B[National Solar Mission]; A --> C[Offshore wind energy policy]; A --> D[Atal Jyoti Yojana (for solar LEDs)]; A --> E[Solar chip manufacturing (PLI scheme)]; A --> F[Hydroelectric Projects]; A --> G[Renewable Purchase Obligations for DISCOMs]; A --> H[Green Hydrogen Mission];",
+      "file": {
+       "key": "f/03a94a206dfc10bfe212.png",
+       "w": 639,
+       "h": 757,
+       "bytes": 20315
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "ms": 17101,
+   "inTok": 1713,
+   "outTok": 159,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1(d)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Rybzynski Theorem states that when there is increase in a factor, the production of the commodity (intensive in that factor) increases more and the other commodity decreases."
+       },
+       {
+        "k": "para",
+        "text": "For example, if the amount of labour doubles in Nation 1, then the quantity produced of x (labour-intensive commodity) more than doubles."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "11": {
+   "ms": 16537,
+   "inTok": 1713,
+   "outTok": 212,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, on doubling of labour, the production of X more than doubles from 60 units (point A) to 140 (point B)."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       118,
+       205,
+       425,
+       710
+      ],
+      "kind": "graph",
+      "caption": "Fig 1 :- Rybzynski Theorem",
+      "labels": [
+       "y",
+       "x",
+       "70",
+       "60",
+       "60",
+       "140",
+       "A",
+       "B"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/b4a93c1381aee9eaa5bc.png",
+       "w": 479,
+       "h": 415,
+       "bytes": 5071
+      }
+     }
+    ]
+   }
+  },
+  "12": {
+   "ms": 16231,
+   "inTok": 1713,
+   "outTok": 73,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1(e)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The page is blank."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 15174,
+   "inTok": 1709,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 16035,
+   "inTok": 1711,
+   "outTok": 76,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The page is blank."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 16267,
+   "inTok": 1711,
+   "outTok": 12,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": []
+   }
+  },
+  "16": {
+   "ms": 16084,
+   "inTok": 1711,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 18466,
+   "inTok": 1720,
+   "outTok": 116,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "2(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The statement highlights the core premise of __Endogenous Growth Theory__ (Romer Model), which challenges the Solow-Swan neoclassical model's assumption of diminishing returns to capital."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 16476,
+   "inTok": 1718,
+   "outTok": 58,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "19": {
+   "ms": 17607,
+   "inTok": 1718,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "20": {
+   "ms": 16968,
+   "inTok": 1718,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 15313,
+   "inTok": 1715,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 16633,
+   "inTok": 1706,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 15865,
+   "inTok": 1706,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 16662,
+   "inTok": 1704,
+   "outTok": 132,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Peak load pricing is a pricing strategy where higher prices are charged during periods of high demand (peak periods) and lower prices during periods of low demand (off-peak periods). This is commonly used in industries with __capacity constraints__ and non-storable products like electricity, telecommunications, and transport."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 17314,
+   "inTok": 1707,
+   "outTok": 56,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 17162,
+   "inTok": 1707,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 16645,
+   "inTok": 1701,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 17483,
+   "inTok": 1703,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 17285,
+   "inTok": 1703,
+   "outTok": 15,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 16849,
+   "inTok": 1700,
+   "outTok": 76,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The page is blank."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 17447,
+   "inTok": 1706,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 16230,
+   "inTok": 1706,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 16524,
+   "inTok": 1706,
+   "outTok": 56,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 16909,
+   "inTok": 1701,
+   "outTok": 262,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Fiscal consolidation refers to the process of reduction of fiscal deficit."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Thus, reduction in total expenditure through rationalisation of revenue expenditure, rationalisation of expenditure on schemes, constitutes fiscal consolidation."
+       },
+       {
+        "k": "para",
+        "text": "Also, increase in receipts via __dividends__, __direct taxes__, __GST revenue__ and interest receipts, constitutes fiscal consolidation."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       235,
+       165,
+       305,
+       845
+      ],
+      "kind": "table",
+      "caption": "Formula for fiscal deficit",
+      "labels": [
+       "Fiscal Defit",
+       "Total expenditure",
+       "Total income receipts or loans or borrowings"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ed264e22ea9f678820cc.png",
+       "w": 637,
+       "h": 109,
+       "bytes": 3099
+      }
+     }
+    ]
+   }
+  },
+  "35": {
+   "ms": 52912,
+   "inTok": 1704,
+   "outTok": 204,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "IMPACT OF FISCAL CONSOLIDATION ON ECONOMIC DEVELOPMENT :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Reduces fiscal deficit",
+         "Reduces inflation",
+         "Reduces current account deficit",
+         "Increases the ratings of Indian sovereign bonds",
+         "Decreases revenue expenditure",
+         "Decreases freebies",
+         "Creates more room for higher capex.",
+         "Results in rationalisation of subsidies",
+         "Reduces wasteful expenditure",
+         "Diverts resources towards more productive uses like health, education, research and development."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 16583,
+   "inTok": 1704,
+   "outTok": 85,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Thus, Indian government must focus on reducing its fiscal deficit and aim to achieve fiscal consolidation."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 17919,
+   "inTok": 1709,
+   "outTok": 365,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4(b)",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Emigration results in movement of labour from one country (B) to another (A) where wage A > wage B"
+       },
+       {
+        "k": "para",
+        "text": "→ This results in increase in supply of labour in country A and decreases supply of labour in country B."
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Thus, as per Neoclassical Theory, wages get equalized in both countries ie. __WA' = WB'__."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       155,
+       265,
+       425,
+       735
+      ],
+      "kind": "diagram",
+      "caption": "Labour market equilibrium diagram",
+      "labels": [
+       "0A",
+       "L",
+       "0B"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/10e26734944f50a5b8e5.png",
+       "w": 447,
+       "h": 367,
+       "bytes": 3736
+      }
+     },
+     {
+      "box": [
+       685,
+       215,
+       865,
+       875
+      ],
+      "kind": "diagram",
+      "caption": "Shift in labour supply curves for countries A and B",
+      "labels": [
+       "wage",
+       "D",
+       "S",
+       "S'",
+       "WA",
+       "WA'",
+       "Labor",
+       "A",
+       "wage",
+       "D",
+       "S",
+       "S'",
+       "WB",
+       "WB'",
+       "Labor",
+       "B"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/86a57b8222babf8a67c2.png",
+       "w": 620,
+       "h": 251,
+       "bytes": 6365
+      }
+     }
+    ]
+   }
+  },
+  "38": {
+   "ms": 16696,
+   "inTok": 1714,
+   "outTok": 231,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "However, the wage in country A reduces from wA to wA'"
+       },
+       {
+        "k": "para",
+        "text": "Wage in country B increases from wB to wB'."
+       },
+       {
+        "k": "heading",
+        "text": "WAYS TO COUNTER EMIGRATION :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "A Brain Drain Tax (as proposed by Jagdish Bhagwati)",
+         "Increase in __jobs in the original country__ so that people are not forced to migrate",
+         "Raise the level of high education in the original country"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "These are some of the ways to counter emigration."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 12418,
+   "inTok": 1714,
+   "outTok": 56,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 11071,
+   "inTok": 1714,
+   "outTok": 56,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 12302,
+   "inTok": 1708,
+   "outTok": 221,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Export subsidy is a payment made by a country's government to its exporters."
+       },
+       {
+        "k": "para",
+        "text": "Since export subsidy is a payment obligation for the government, hence it is costly for the government."
+       },
+       {
+        "k": "para",
+        "text": "It is a double jeopardy for the imposing country because:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "It increases the supply of exports in the world market and hence reduces the world export price → this reduces the Terms of Trade (TOT) for the exporting nation resulting in TOT loss.",
+         "It leads to production and consumption distortions, resulting in Deadweight loss."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 13320,
+   "inTok": 1703,
+   "outTok": 267,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "let Producer before Export subsidy Surplus be"
+       },
+       {
+        "k": "para",
+        "text": "__Distortion (Deidweight loss)__ = b + d"
+       },
+       {
+        "k": "para",
+        "text": "ToT loss = c"
+       },
+       {
+        "k": "para",
+        "text": "Hence export subsidy results in double jeopardy."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       65,
+       265,
+       315,
+       715
+      ],
+      "kind": "graph",
+      "caption": "Supply and demand graph showing the impact of export subsidy",
+      "labels": [
+       "D",
+       "S",
+       "Pw + s = Pp",
+       "Pw",
+       "a",
+       "b",
+       "c",
+       "d",
+       "A",
+       "B",
+       "Q"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/380dcd2e83a894287ad0.png",
+       "w": 429,
+       "h": 342,
+       "bytes": 5597
+      }
+     }
+    ]
+   }
+  },
+  "43": {
+   "ms": 12727,
+   "inTok": 1703,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 13339,
+   "inTok": 1695,
+   "outTok": 237,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Conjectural variation__ refers to the phenomenon in which a __firm__ forms __conjectures__ about the __action__ and __reaction__ of its __rival firms__."
+       },
+       {
+        "k": "para",
+        "text": "For __example__, __Stackelberg Model__ is an example of __Conjectural variation__ in which the __leader firm__ is a __sophisticated firm__ who determines the __reaction curve__ of the __naive follower firm__ (which ignores the impact of its decision on the other firm)."
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "The __leader incorporates__ this __reaction curve__ into its __profit function__ and maximizes its __profits__ like a __monopolist__."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 13129,
+   "inTok": 1701,
+   "outTok": 283,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Here\nfirm A\n= leader\nfirm\nFirm B =\nfollower\nfirm."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Leader firm A maximizes its profits at point a (given B's reaction curve)."
+       },
+       {
+        "k": "para",
+        "text": "Thus, the leader makes __more profits__ with __conjectural variation__ in Stackelberg model as opposed to __zero conjectural variation__ (__in Cournot__)."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       95,
+       308,
+       423,
+       875
+      ],
+      "kind": "graph",
+      "caption": "Fig 1: Stackelberb Model",
+      "labels": [
+       "QB",
+       "A's reaction curve",
+       "b",
+       "a",
+       "B's reaction curve",
+       "QA"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/b21989690e2d63874493.png",
+       "w": 535,
+       "h": 442,
+       "bytes": 7639
+      }
+     }
+    ]
+   }
+  },
+  "46": {
+   "ms": 13472,
+   "inTok": 1717,
+   "outTok": 254,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "WTO must promote the interests of developing countries and create an even support for all."
+       },
+       {
+        "k": "heading",
+        "text": "CONTENTIOUS ISSUES IN TRIMS:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__National Treatment obligation__ needs to be adhered by all nations.",
+         "__Local Content requirements__ should not be imposed on investors. However, India mandates that for FDI, 30% of value addition should occur from local sources.",
+         "__Export Balancing requirements__ should not be imposed. Eg:- India had imposed a condition on automobile companies that they need to export a minimum amount of exports in order to operate in India."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, TRIMS must make countries investor-friendly but also take into account concerns of developing countries."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 14564,
+   "inTok": 1725,
+   "outTok": 229,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "CONTENTIOUS ISSUES IN TRIPS :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__TRIPS waiver__ to be granted for __vaccines__ and not just for __medicines and therapeutics__ during pandemics.",
+         "__Parallel Imports__ be allowed.",
+         "Companies must disclose the __origin of the material used for research and innovation__.",
+         "__Patent Pools__ be created.",
+         "__Patents be relaxed during public health emergencies__ (Doha Declaration on TRIPS)"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, WTO needs to redesign __TRIMS and TRIPS__ to accommodate the interests of developing nations."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 17133,
+   "inTok": 1726,
+   "outTok": 293,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "A combination of __backward and forward linkages__ (as propounded by Hirschman) are __essential__ for the development of a nation."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Here, SOC = Socially Overhead Capital and DPA = Directly Productive Activities"
+       },
+       {
+        "k": "heading",
+        "text": "GROWTH IN SHORTAGE OF SOC:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Hirschman states that there should be balanced growth from a to b to c.",
+         "However, in unbalanced growth, government must initiate SOC,"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       315,
+       165,
+       645,
+       635
+      ],
+      "kind": "graph",
+      "caption": "Fig 1:- Balanced Growth",
+      "labels": [
+       "DPA",
+       "SOC",
+       "a",
+       "b",
+       "c",
+       "e",
+       "f"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/22f8b089858253462491.png",
+       "w": 445,
+       "h": 445,
+       "bytes": 8398
+      }
+     }
+    ]
+   }
+  },
+  "49": {
+   "ms": 17450,
+   "inTok": 1710,
+   "outTok": 388,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "this will create a __forward linkage__ and stimulate DPA (private investment). This will further induce SOC and so on."
+       },
+       {
+        "k": "para",
+        "text": "Thus, a combination of forward and backward linkages will determine the path from a to e to b to f to c."
+       },
+       {
+        "k": "para",
+        "text": "A global linkage has both __pros and cons__"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "PROS",
+          "CONS"
+         ],
+         [
+          "It increases __diverting and choice__ for consumers",
+          "Supply chain disruptions can occur in wars, pandemics"
+         ],
+         [
+          "It leads to __exports and growth__",
+          "Volatility in price"
+         ],
+         [
+          "leads to __economies__ of scale.",
+          "Drain on forex."
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, global linkages are a mixed blessing."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       455,
+       185,
+       805,
+       845
+      ],
+      "kind": "table",
+      "caption": "A table comparing the pros and cons of global linkages.",
+      "labels": [
+       "PROS",
+       "CONS",
+       "It increases diverting and choice for consumers",
+       "Supply chain disruptions can occur in wars, pandemics",
+       "It leads to exports and growth",
+       "Volatility in price",
+       "leads to economies of scale.",
+       "Drain on forex."
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/c90431f29299e253a0d2.png",
+       "w": 620,
+       "h": 471,
+       "bytes": 15551
+      }
+     }
+    ]
+   }
+  },
+  "50": {
+   "ms": 18562,
+   "inTok": 1709,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "51": {
+   "ms": 53508,
+   "inTok": 1708,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 16123,
+   "inTok": 1700,
+   "outTok": 238,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Keynes suggested government intervention in the form of __expansionary fiscal policy__ (increased government expenditure, reduction in taxes) to bride the output gap."
+       },
+       {
+        "k": "para",
+        "text": "This will shift the IS curve to right and reduce the output gap."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       423,
+       423,
+       553,
+       775
+      ],
+      "kind": "graph",
+      "caption": "IS-LM model showing shift in IS curve",
+      "labels": [
+       "LM",
+       "IS'",
+       "IS",
+       "Y0",
+       "Y1"
+      ],
+      "mermaid": "graph TD\n    A[IS-LM Graph]",
+      "file": {
+       "key": "f/a3941d05d15edf6bd3e6.png",
+       "w": 337,
+       "h": 186,
+       "bytes": 5644
+      }
+     }
+    ]
+   }
+  },
+  "53": {
+   "ms": 14596,
+   "inTok": 1701,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 14186,
+   "inTok": 1695,
+   "outTok": 313,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Trade enhancement or trade creation occurs when production and trade pattern shifts from a high-cost producer to a low-cost member producer within the Customs Union."
+       },
+       {
+        "k": "para",
+        "text": "For example, if UK joins the EU, then before joining EU, UK's exports to EU faced a tariff and hence EU found consumption of French goods cheaper."
+       },
+       {
+        "k": "para",
+        "text": "As soon as UK joins EU, tariffs on UK are removed and EU now buys goods from UK as they are cheaper than French goods."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       770,
+       135,
+       955,
+       605
+      ],
+      "kind": "graph",
+      "caption": "Graph showing price and quantity with tariff and without tariff",
+      "labels": [
+       "Price",
+       "SEU",
+       "DEU",
+       "P_UK + Tariff",
+       "P_UK",
+       "A",
+       "B",
+       "C",
+       "D",
+       "qty"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/3c172c1bcd05eeef8f49.png",
+       "w": 444,
+       "h": 257,
+       "bytes": 3902
+      }
+     }
+    ]
+   }
+  },
+  "55": {
+   "ms": 13743,
+   "inTok": 1703,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Thus, figure 1 shows that on removal of tariff, exports from UK to EU increase from AB to CD."
+       },
+       {
+        "k": "heading",
+        "text": "TRADE DIVERSION is said to occur when there is movement from a low-cost foreign producer to a high-cost member nation within the customs union."
+       },
+       {
+        "k": "para",
+        "text": "Example, let UK be a member buy watches from Thailand at price P_Thai. Once UK enters the EU, UK will have to impose a tariff on Thailand's watches. If P_Thai + Tariff exceeds the price of watch in EU = P_EU, then trade diverts from Thailand to EU even if Thailand produces at a lower cost than EU."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "56": {
+   "ms": 14465,
+   "inTok": 1703,
+   "outTok": 291,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Fig 2: Trade Diversion."
+       },
+       {
+        "k": "para",
+        "text": "Thus, once UK enters EU as a member, trade is diverted from Thailand to EU, even though Thailand is a much more efficient producer of watches than EU (as PThai < PEU)."
+       },
+       {
+        "k": "para",
+        "text": "Thus, __trade diversion__ diverts trade away from an efficient foreign producer to an inefficient member nation of the Customs Union."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       92,
+       262,
+       310,
+       765
+      ],
+      "kind": "graph",
+      "caption": "Graph showing trade diversion with price levels and supply/demand curves",
+      "labels": [
+       "DUK",
+       "SUK",
+       "PThai+Tariff",
+       "PEU",
+       "PThai",
+       "E",
+       "F",
+       "C",
+       "D",
+       "A",
+       "B"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/b3c6374af61a3a99bf75.png",
+       "w": 474,
+       "h": 300,
+       "bytes": 3977
+      }
+     }
+    ]
+   }
+  },
+  "57": {
+   "ms": 12484,
+   "inTok": 1725,
+   "outTok": 217,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Bank failure__ is a result of a systemic failure as it is caused by lack of due diligence by the banker, worsening of economic conditions or excessive risk taking or poor regulatory policies."
+       },
+       {
+        "k": "para",
+        "text": "However, bank failure can also lead to systemic failures like :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Reduction of confidence of public in the banking system.",
+         "Reduction in savings",
+         "Reduction in investment",
+         "Halting of infrastructure projects due to lack of credit",
+         "Lack of credit facilities to the farmers resulting in increasing reliance on moneylenders."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "58": {
+   "ms": 11605,
+   "inTok": 1730,
+   "outTok": 230,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "STEPS THAT SHOULD BE TAKEN TO RESTRICT SUCH BANK FAILURES :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Proper recapitalisation of banks",
+         "Debt restructuring",
+         "Formation of a __bad Bank__",
+         "Capital adequacy regulations",
+         "Following of __Basel III norms__",
+         "Reduction in NPAs of banks",
+         "Strengthening of __Debt Recovery Tribunals (DRTs)__ and __SARFAESI Act__",
+         "Strengthening of __Insolvency and Bankruptcy code__.",
+         "__Transparency in functioning of banks__",
+         "Reduction in __excessive risk-taking__ and cases of conflict of interest."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "59": {
+   "ms": 11556,
+   "inTok": 1730,
+   "outTok": 149,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__Prompt Corrective Action__ against erring banks",
+         "Due diligence by banking officials",
+         "Diversification of portfolio",
+         "Stringent regulation by RBI"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "The above steps can go a long way in reducing bank failures"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "60": {
+   "ms": 17139,
+   "inTok": 1727,
+   "outTok": 129,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Rostow's model of growth was followed in the 3rd five year plan of India."
+       },
+       {
+        "k": "para",
+        "text": "It starts from the agricultural and primitive stage and goes till the __takeoff__ stage."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "61": {
+   "ms": 28551,
+   "inTok": 1706,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "62": {
+   "ms": 38451,
+   "inTok": 1706,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "63": {
+   "ms": 17404,
+   "inTok": 1706,
+   "outTok": 56,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "64": {
+   "ms": 28792,
+   "inTok": 1706,
+   "outTok": 207,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Okun's law states that __growth results in decrease in unemployment.__"
+       },
+       {
+        "k": "para",
+        "text": "Okun's law fairly explains the global situation to some extent:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Growth in IT sector is creating jobs",
+         "However, on the whole, __jobless growth is being witnessed.__",
+         "Due to automation, industries are not able to __absorb excess labour.__",
+         "People [?who] not have highly specialized skills to serve in the service sector."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "65": {
+   "ms": 60665,
+   "inTok": 1709,
+   "outTok": 99,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Thus, people need to __upskill__ and __reskill__ themselves so that unemployment reduces with growth."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "66": {
+   "ms": 8840,
+   "inTok": 1709,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "67": {
+   "ms": 5622,
+   "inTok": 1700,
+   "outTok": 247,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Poverty refers to __deprivation__ in basic necessities of life like food and __nutrition__, __housing__ and __health and education__."
+       },
+       {
+        "k": "heading",
+        "text": "DIFFERENT MEASURES OF POVERTY:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "i) __HEAD COUNT RATIO (HCR)__\n= No. of people below poverty line / Total population\nRelevance :- HCR is used to __measure the incidence of poverty__ and follows Sen's axioms of focus, monotonicity.",
+         "ii) __Multidimensional Poverty Index (MPI)__\n:- MPI measures both __incidence__ as well as __intensity__ of poverty.\n→ It calculates __deprivation scores__"
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "68": {
+   "ms": 5926,
+   "inTok": 1700,
+   "outTok": 407,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "for each household across 10 indicators in 3 dimensions :-"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "If deprivation score < 33% , then a household is considered poor."
+       },
+       {
+        "k": "para",
+        "text": "Intensity of poverty = weighted average of deprivation scores of multidimensionally poor population"
+       },
+       {
+        "k": "para",
+        "text": "Intensity = \\u03a3 ci / q (i=1 to q)"
+       },
+       {
+        "k": "para",
+        "text": "and Incidence = q / n . where q = No. of multidimensionally poor"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       135,
+       135,
+       530,
+       865
+      ],
+      "kind": "flowchart",
+      "caption": "Multidimensional Poverty Index indicators",
+      "labels": [
+       "Health",
+       "Nutrition",
+       "Child Mortality",
+       "Education",
+       "Years of schooling",
+       "Mean attendance",
+       "Standard of Living",
+       "Cooking fuel",
+       "Drinking water",
+       "Sanitation",
+       "Assets",
+       "Housing",
+       "Electricity"
+      ],
+      "mermaid": "graph TD; A[Health] --> B[Nutrition]; A --> C[Child Mortality]; D[Education] --> E[Years of schooling]; D --> F[Mean attendance]; G[Standard of Living] --> H[Cooking fuel]; G --> I[Drinking water]; G --> J[Sanitation]; G --> K[Assets]; G --> L[Housing]; G --> M[Electricity];",
+      "file": {
+       "key": "f/0246931617e8f0b0d741.png",
+       "w": 684,
+       "h": 529,
+       "bytes": 14406
+      }
+     }
+    ]
+   }
+  },
+  "69": {
+   "ms": 7379,
+   "inTok": 1700,
+   "outTok": 123,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Thus, MPI = Incidence x Intensity"
+       },
+       {
+        "k": "para",
+        "text": "Thus, __MPI__ is the most relevant __poverty measure today__ as it measures poverty in all dimensions comprehensively and enables targeted intervention."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "70": {
+   "ms": 11636,
+   "inTok": 1710,
+   "outTok": 331,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.7",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "MSMEs form the backbone of the economy of a devte developing nation as they create a huge number of jobs, and contribute massively to exports and GDP of a nation."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       445,
+       165,
+       815,
+       865
+      ],
+      "kind": "mindmap",
+      "caption": "Mind map showing the importance of MSMEs",
+      "labels": [
+       "Job creators",
+       "Increase exports",
+       "forex earner",
+       "Importance of MSMEs",
+       "Form backward and forward linkages",
+       "Cater to growing consumption demand",
+       "Innovation ('Local for vocal')"
+      ],
+      "mermaid": "graph TD\n    A[Importance of MSMEs] --> B[Job creators]\n    A --> C[Increase exports]\n    A --> D[forex earner]\n    A --> E[Form backward and forward linkages]\n    A --> F[Cater to growing consumption demand]\n    A --> G[Innovation ('Local for vocal')]",
+      "file": {
+       "key": "f/8f27eadfaa877f7408d3.png",
+       "w": 654,
+       "h": 495,
+       "bytes": 12233
+      }
+     }
+    ]
+   }
+  },
+  "71": {
+   "ms": 12837,
+   "inTok": 1719,
+   "outTok": 219,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "MEASURES THAT CAN BE TAKEN FOR THE DEVELOPMENT OF MSMEs :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "__Access to Credit__ :- Timely access to credit can enable MSMEs to start and expand their businesses. The loan processing time must be shortened.",
+         "__CLUSTER DEVELOPMENT__ of MSMEs can ensure that MSMEs learn from each other when located together in a cluster. Schemes like SFURTI that promotes cluster-based development of MSMEs, must be strengthened.",
+         "__TECHNOLOGY SUPPORT__ :- must be provided to MSMEs through incubators and accelerators. Eg:- T-Hub model of Hyderabad must be replicated in other states."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "72": {
+   "ms": 14362,
+   "inTok": 1719,
+   "outTok": 202,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__MARKETING SUPPORT__ should be provided to MSMEs so that they can add value and brand their products as per market needs.",
+         "__QUALITY TESTING__ :- The products of MSMEs must be rigorously tested for their quality in dedicated labs so that they meet all safety standards.",
+         "__EXPORT PROMOTION__ :- MSMEs must be linked to Export Promotion Councils like APEDA, EPC so that they can search appropriate market for their product.",
+         "__CREDIT GUARANTEE__ can be provided by government to MSMEs so that banks are not reluctant to lend to MSMEs."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "73": {
+   "ms": 12714,
+   "inTok": 1719,
+   "outTok": 201,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "bullets",
+        "items": [
+         "__TRAINING, SKILLING__ about entrepreneur-ship needs to be provided to MSMEs.",
+         "__TAX CONCESSIONS__ can be provided to select MSMEs.",
+         "__DELAY IN PAYMENTS__ to MSMEs should be reduced. TReDS platform must be utilized for this."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus, MSMEs must be provided all technical and financial support so that they generate employment and help India to achieve the target of $ 5 trillion economy by 2025."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "74": {
+   "ms": 14265,
+   "inTok": 1714,
+   "outTok": 73,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The page is blank."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "75": {
+   "ms": 10688,
+   "inTok": 1704,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "76": {
+   "ms": 11602,
+   "inTok": 1704,
+   "outTok": 71,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(The page is blank)"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "77": {
+   "ms": 13834,
+   "inTok": 1696,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "78": {
+   "ms": 14477,
+   "inTok": 1701,
+   "outTok": 56,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "79": {
+   "ms": 13314,
+   "inTok": 1701,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "80": {
+   "ms": 10998,
+   "inTok": 1712,
+   "outTok": 76,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The page is blank."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "81": {
+   "ms": 11821,
+   "inTok": 1720,
+   "outTok": 70,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "This page is blank."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "82": {
+   "ms": 15136,
+   "inTok": 1720,
+   "outTok": 129,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The recent crisis in Sri Lanka (2022) is a classic example of this. The crisis was triggered by a combination of __fiscal profligacy__ (tax cuts), __monetary expansion__ (printing money to finance deficit), and __external shocks__ (COVID-19 impact on tourism)."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "83": {
+   "ms": 16731,
+   "inTok": 1720,
+   "outTok": 186,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(continued from previous page) ... and poor economic policies. The recent crisis in Sri Lanka (2022) is a classic example of this. The country faced a severe BOP crisis due to a combination of factors: unsustainable debt levels, tax cuts leading to fiscal deficit, and a decline in foreign exchange reserves due to the pandemic and poor policy decisions like the ban on chemical fertilizers which hit the export sector. Similarly, the Turkish crisis (2021) was driven by unconventional monetary policies, where the central bank lowered interest rates despite high inflation, leading to a currency collapse and capital flight."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "84": {
+   "ms": 16717,
+   "inTok": 1720,
+   "outTok": 84,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(This page is marked \"SPACE FOR ROUGH WORK\" and contains no candidate answer text.)"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  }
+ }
+}

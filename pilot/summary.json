@@ -1,31 +1,31 @@
 {
- "made": "2026-12-19T01:02:27.492Z",
+ "made": "2026-12-19T15:49:54.840Z",
  "summary": {
   "gemini-3.1-flash-lite": {
-   "copies": 44,
-   "answers": 659,
-   "ok": 508,
-   "uncertain": 120,
-   "empty": 20,
-   "gap": 11,
-   "words": 141146,
-   "illegible": 38,
-   "figs": 459
+   "copies": 50,
+   "answers": 787,
+   "ok": 633,
+   "uncertain": 144,
+   "empty": 0,
+   "gap": 10,
+   "words": 164851,
+   "illegible": 45,
+   "figs": 536
   },
   "gemini-3.5-flash-lite": {
-   "copies": 48,
-   "answers": 738,
-   "ok": 529,
-   "uncertain": 202,
+   "copies": 50,
+   "answers": 787,
+   "ok": 563,
+   "uncertain": 218,
    "empty": 0,
-   "gap": 7,
-   "words": 135926,
-   "illegible": 164,
-   "figs": 457
+   "gap": 6,
+   "words": 144190,
+   "illegible": 183,
+   "figs": 477
   }
  },
  "figures": {
-  "files": 993,
-  "bytes": 13019871
+  "files": 1102,
+  "bytes": 14195854
  }
 }

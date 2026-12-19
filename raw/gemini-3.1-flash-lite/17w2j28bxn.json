@@ -1,0 +1,3277 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "17w2j28bxn",
+ "pages": {
+  "4": {
+   "ms": 3651,
+   "inTok": 1676,
+   "outTok": 615,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.1 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The surface tangent plane are given by the eqn"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{\\partial f}{\\partial x}(X-x) + \\frac{\\partial f}{\\partial y}(Y-y) = Z-z$"
+       },
+       {
+        "k": "para",
+        "text": "Finding the point of intersection of the planes with the axes :"
+       },
+       {
+        "k": "para",
+        "text": "X-axis $\\Rightarrow Y=Z=0$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow \\frac{\\partial f}{\\partial x}(X-x) + \\frac{\\partial f}{\\partial y}(-y) = -z$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow p(X-x) = yq - z \\Rightarrow X = x + \\frac{1}{p}(yq-z) - (1)$"
+       },
+       {
+        "k": "para",
+        "text": "||ly $Y = y + \\frac{1}{q}(xp-z) - (2)$ $(p=\\frac{\\partial f}{\\partial x}, q=\\frac{\\partial f}{\\partial y})$"
+       },
+       {
+        "k": "para",
+        "text": "and $Z = xp + yq - (3)$"
+       },
+       {
+        "k": "para",
+        "text": "Now the volume of tetrahedron is"
+       },
+       {
+        "k": "para",
+        "text": "given by $V = \\frac{1}{6}(OX.OY.OZ) = const(k)$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow 6k = (x+\\frac{1}{p}(yq-z))(y+\\frac{1}{q}(xp-z))(xp+yq)$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow 6k = \\frac{(px+qy-z)(px+qy-z)}{pq}(px+qy)$"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       715,
+       575,
+       855,
+       835
+      ],
+      "kind": "diagram",
+      "caption": "A tetrahedron formed by the tangent plane with coordinate planes",
+      "labels": [
+       "Z",
+       "Z1",
+       "O",
+       "X1",
+       "X",
+       "Y1",
+       "V=1/6 OX.OY.OZ"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/a61f8ba07057e5a57547.png",
+       "w": 254,
+       "h": 198,
+       "bytes": 4303
+      }
+     }
+    ]
+   }
+  },
+  "5": {
+   "ms": 7346,
+   "inTok": 1709,
+   "outTok": 161,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "⇒ 6k = k'(say) = (px+qy-z)^2(px-qy) / pq"
+       },
+       {
+        "k": "para",
+        "text": "⇒ (px+qy-z)^2(px-qy) - k'pq = 0"
+       },
+       {
+        "k": "para",
+        "text": "is the reqd PDE of the surfaces"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 11924,
+   "inTok": 1705,
+   "outTok": 473,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Considering the system of eqns"
+       },
+       {
+        "k": "para",
+        "text": "Ax = B"
+       },
+       {
+        "k": "para",
+        "text": "ie [a1 b1 c1; a2 b2 c2; a3 b3 c3] [x1; y1; z1] = [d1; d2; d3]"
+       },
+       {
+        "k": "para",
+        "text": "The sufficient condition for the convergence of Gauss seidel method:"
+       },
+       {
+        "k": "para",
+        "text": "Now a1x1 + b1y1 + c1z1 = d1 --- (1)"
+       },
+       {
+        "k": "para",
+        "text": "a2 x1 + b2y1 + c2z1 = d2 --- (2)"
+       },
+       {
+        "k": "para",
+        "text": "a3 x1 + b3y1 + c3z1 = d3 --- (3)"
+       },
+       {
+        "k": "para",
+        "text": "=> x1 = 1/a1 (d1 - b1y1 - c1z1) From (1)."
+       },
+       {
+        "k": "para",
+        "text": "y2 = 1/b2 (d2 - a2x1 - c2z1) From (2)"
+       },
+       {
+        "k": "para",
+        "text": "z0 = 1/c3 (d3 - a3x1 - b3y1) From (3)."
+       },
+       {
+        "k": "para",
+        "text": "The eqns converge to (x,y,z) is the system is well conditioned."
+       },
+       {
+        "k": "para",
+        "text": "i.e absolute value of the diagonal elements of matrix A is more than sum of absolute values of other elements of the corresponding row."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "ms": 15350,
+   "inTok": 1705,
+   "outTok": 162,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "i.e |a_1| \\u2265 |b_1| + |c_1| ;\n|b_2| \\u2265 |a_2| + |c_2| ;\n|c_3| \\u2265 |a_3| + |b_3| \n\nis the reqd sufficient condition for convergence."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "8": {
+   "ms": 16675,
+   "inTok": 1727,
+   "outTok": 483,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.1 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "By Demorgan theorem, __A+B = A.B__"
+       },
+       {
+        "k": "para",
+        "text": "⇒ x + xy + xz + z = x + (xy) . (xz) + z"
+       },
+       {
+        "k": "para",
+        "text": "(∵ (A) = A)"
+       },
+       {
+        "k": "para",
+        "text": "(∵ AB = AB)"
+       },
+       {
+        "k": "para",
+        "text": "= x + xy . xz + z"
+       },
+       {
+        "k": "para",
+        "text": "= x + x(y.z) + z"
+       },
+       {
+        "k": "para",
+        "text": "= x(1+yz) + z = __x+z__"
+       },
+       {
+        "k": "heading",
+        "text": "Constructing truth table"
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "x",
+          "y",
+          "z",
+          "x+z (or) x+xy+xz+z"
+         ],
+         [
+          "1",
+          "0",
+          "0",
+          "1"
+         ],
+         [
+          "1",
+          "0",
+          "1",
+          "1"
+         ],
+         [
+          "1",
+          "1",
+          "0",
+          "1"
+         ],
+         [
+          "1",
+          "1",
+          "1",
+          "1"
+         ],
+         [
+          "0",
+          "1",
+          "0",
+          "0"
+         ],
+         [
+          "0",
+          "0",
+          "1",
+          "1"
+         ],
+         [
+          "0",
+          "1",
+          "1",
+          "1"
+         ],
+         [
+          "0",
+          "0",
+          "0",
+          "0"
+         ]
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       515,
+       103,
+       835,
+       805
+      ],
+      "kind": "table",
+      "caption": "Truth table for the Boolean function",
+      "labels": [
+       "x",
+       "y",
+       "z",
+       "x+z",
+       "x+xy+xz+z"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f1c075da5f87448fe360.png",
+       "w": 657,
+       "h": 430,
+       "bytes": 27289
+      }
+     }
+    ]
+   }
+  },
+  "9": {
+   "ms": 16258,
+   "inTok": 1731,
+   "outTok": 56,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "10": {
+   "ms": 17319,
+   "inTok": 1779,
+   "outTok": 633,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.1 (d)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Let the reaction force R make an angle \\u03b8 with OY."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Given that \\u2220OA = \\u03b1"
+       },
+       {
+        "k": "para",
+        "text": "By __de alemberts principle__, the sum of reverse effective forces & impressed forces on the system is zero"
+       },
+       {
+        "k": "para",
+        "text": "In y-direction : Rev eff force = m x ay = m x 0 = 0 - (1)"
+       },
+       {
+        "k": "para",
+        "text": "Impressed forces : R cos\\u03b8 - Mg - (2)"
+       },
+       {
+        "k": "para",
+        "text": "\\u2235 From (1) & (2), R cos\\u03b8 - Mg = 0 \\u21d2 R cos\\u03b8 = Mg - (A)"
+       },
+       {
+        "k": "para",
+        "text": "In x-direction : Rev eff force acts in OX direction."
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "Force on element dx df = dm x r x \\u03c9\\u00b2 \\u21d2 df = M/2a (dx) x x sin\\u03b1 \\u03c9\\u00b2 \\u21d2 f = \\u222b df = M(sin\\u03b1)\\u03c9\\u00b2/2a \\u222b[0 to 2a] x dx = Ma(sin\\u03b1) \\u03c9\\u00b2 - (i) ."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       158,
+       462,
+       342,
+       765
+      ],
+      "kind": "diagram",
+      "caption": "Free body diagram of the rod",
+      "labels": [
+       "R",
+       "Mg",
+       "X",
+       "Y",
+       "\\u03b1"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/fb3f3ec24cd205c98678.png",
+       "w": 294,
+       "h": 254,
+       "bytes": 8446
+      }
+     },
+     {
+      "box": [
+       755,
+       582,
+       870,
+       702
+      ],
+      "kind": "diagram",
+      "caption": "Diagram showing element dx on the rod",
+      "labels": [
+       "O",
+       "X",
+       "\\u03b1",
+       "dx"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/3cc1eb4df6c9f089c872.png",
+       "w": 128,
+       "h": 166,
+       "bytes": 1861
+      }
+     }
+    ]
+   }
+  },
+  "11": {
+   "ms": 17682,
+   "inTok": 1734,
+   "outTok": 609,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Impressed force on the system in x direction = R sin\\u03b8 \\u2461."
+       },
+       {
+        "k": "para",
+        "text": "By De-Alembert principle, \\u2460 = \\u2461."
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 R sin\\u03b8 = Ma\\u03c9\\u00b2 sin\\u03b1 \\u2462."
+       },
+       {
+        "k": "para",
+        "text": "Now \\u2462 / \\u2460 \\u21d2 R sin\\u03b8 / R cos\\u03b8 = Ma\\u03c9\\u00b2 sin\\u03b1 / Mg"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 tan\\u03b8 = a\\u03c9\\u00b2 / g sin\\u03b1 \\u2464"
+       },
+       {
+        "k": "para",
+        "text": "We know that for a revolving rod making \\u03b1 angle with vertical, cos\\u03b1 = 3g / 4a\\u03c9\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 From \\u2464, tan\\u03b8 = a\\u03c9\\u00b2 / g * sin\\u03b1 * cos\\u03b1 [?sic]"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 tan\\u03b8 = a\\u03c9\\u00b2 / g * tan\\u03b1 * 3g / 4a\\u03c9\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 tan\\u03b8 = 3/4 tan\\u03b1"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 \\u03b8 = tan\\u207b\\u00b9 (3/4 tan\\u03b1) is the reqd angle of reaction made at hinge with vertical."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "12": {
+   "ms": 16687,
+   "inTok": 1745,
+   "outTok": 458,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The equation of flow of streamlines for q = ui + vj + wk is"
+       },
+       {
+        "k": "para",
+        "text": "dx/u = dy/v = dz/w ---- (1)"
+       },
+       {
+        "k": "para",
+        "text": "Given that q = -3y^2i - 6xj"
+       },
+       {
+        "k": "para",
+        "text": "=> u = -3y^2, v = -6x."
+       },
+       {
+        "k": "para",
+        "text": "=> DE of streamlines is"
+       },
+       {
+        "k": "para",
+        "text": "dx/-3y^2 = dy/-6x = dz/0 ---- (2)"
+       },
+       {
+        "k": "para",
+        "text": "=> From (2), dz = 0 => z = C1 ---- (3)"
+       },
+       {
+        "k": "para",
+        "text": "Taking first two fractions from (2),"
+       },
+       {
+        "k": "para",
+        "text": "dx/-3y^2 = dy/-6x => dx/y^2 = dy/2x"
+       },
+       {
+        "k": "para",
+        "text": "=> 2xdx - y^2dy = 0. Integrating,"
+       },
+       {
+        "k": "para",
+        "text": "∫2xdx - ∫y^2dy = ∫0"
+       },
+       {
+        "k": "para",
+        "text": "=> x^2 - y^3/3 = C2"
+       },
+       {
+        "k": "para",
+        "text": "=> 3x^2 - y^3 = C3. At (1,1),"
+       },
+       {
+        "k": "para",
+        "text": "=> 3(1)^2 - (1)^3 = C3 => C3 = 2"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "13": {
+   "ms": 16903,
+   "inTok": 1720,
+   "outTok": 148,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "⇒ \\boxed{3x^2-y^3=2} (4)"
+       },
+       {
+        "k": "para",
+        "text": "∴ The reqd eqn of streamlines are"
+       },
+       {
+        "k": "para",
+        "text": "\\boxed{3x^2-y^3=2 \\text{ and } z=k}"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "14": {
+   "ms": 16520,
+   "inTok": 1728,
+   "outTok": 590,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.2 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Writing the Charpit eqns for the PDE, f(x, y, z, p, q) = 0 :"
+       },
+       {
+        "k": "para",
+        "text": "dp / (fx + pfz) = dq / (fy + qfz) = dz / (-pfp - qfq) = dx / -fp = dy / -fq"
+       },
+       {
+        "k": "para",
+        "text": "fx = -6py, fy = 6z - 6px - 6qy,"
+       },
+       {
+        "k": "para",
+        "text": "fz = 6y, fp = -6xy + q,"
+       },
+       {
+        "k": "para",
+        "text": "fq = -3y^2 + p; fx + pfz = 0"
+       },
+       {
+        "k": "para",
+        "text": "fy + qfz = 6z - 6px"
+       },
+       {
+        "k": "para",
+        "text": "=> dp / 0 = dq / (6z - 6px) = dz / (6pxy - pq + 3qy^2) = dx / (q - 6xy) = dy / (3y^2 - p)"
+       },
+       {
+        "k": "para",
+        "text": "Taking the first fraction, dp = 0 => p = c1."
+       },
+       {
+        "k": "para",
+        "text": "Substituting p = c1 in the PDE, we get"
+       },
+       {
+        "k": "para",
+        "text": "6yz - 6c1xy - 3qy^2 + c1q = 0."
+       },
+       {
+        "k": "para",
+        "text": "=> 6yz - 6c1xy = q(3y^2 - c1)"
+       },
+       {
+        "k": "para",
+        "text": "=> q = (6yz - 6c1xy) / (3y^2 - c1)"
+       },
+       {
+        "k": "para",
+        "text": "dz = pdx + qdy"
+       },
+       {
+        "k": "para",
+        "text": "=> dz = c1dx + (6yz dy / (3y^2 - c1)) - (6c1xy dy / (3y^2 - c1))"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "15": {
+   "ms": 67734,
+   "inTok": 1717,
+   "outTok": 32764,
+   "thinkTok": 0,
+   "finish": "MAX_TOKENS",
+   "error": "unparseable reply",
+   "runs": 1,
+   "text": "{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\",\n       \"text\": \"\\u21d2 z = \\u222b c\\u2081 dx + \\u222b \\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00a0\\u00"
+  },
+  "16": {
+   "ms": 16304,
+   "inTok": 1717,
+   "outTok": 56,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "17": {
+   "ms": 16874,
+   "inTok": 1717,
+   "outTok": 56,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "18": {
+   "ms": 16771,
+   "inTok": 1717,
+   "outTok": 476,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.2 (b)",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "__Newton Raphson method__ : $x_{i+1} = x_i - \\frac{f(x_i)}{f'(x_i)}$"
+       },
+       {
+        "k": "para",
+        "text": "Let the iteration start with $x_0$ as initial value, Let $r$ be the root and $\\epsilon$ be the error value, $n$ be no of iterations."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       370,
+       265,
+       978,
+       775
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart for Newton-Raphson method",
+      "labels": [
+       "start",
+       "Enter values of $\\epsilon, n$",
+       "Enter values of $x_0$",
+       "Calculate $f(x_0), f'(x_0)$",
+       "Is $f'(x_0)=0$?",
+       "Yes",
+       "Print & Enter other $x_0$ value",
+       "No",
+       "for i=0; i<=n; i++",
+       "Calculate $f(x_i), f'(x_i)$",
+       "B"
+      ],
+      "mermaid": "graph TD\nStart --> A[Enter values of $\\epsilon, n$]\nA --> B[Enter values of $x_0$]\nB --> C[Calculate $f(x_0), f'(x_0)$]\nC --> D{Is $f'(x_0)=0$?}\nD -- Yes --> E[Print & Enter other $x_0$ value]\nE --> B\nD -- No --> F[for i=0; i<=n; i++]\nF --> G[Calculate $f(x_i), f'(x_i)$]\nG --> H(B)",
+      "file": {
+       "key": "f/fc7f7160e2d42ed24dae.png",
+       "w": 483,
+       "h": 801,
+       "bytes": 37941
+      }
+     }
+    ]
+   }
+  },
+  "19": {
+   "ms": 13654,
+   "inTok": 1717,
+   "outTok": 453,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "The cases of failure are :"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "(1) for any value of xi, f'(xi) = 0, then xi+1 is undefined",
+         "(2) \\u2203 \\u03b5k = |xk - r| and \\u03b5k+p = |xk+p - r| where p > 0, If \\u03b5k+p > \\u03b5k then the method diverges & is a case of failure."
+        ]
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       95,
+       135,
+       570,
+       875
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart for Newton-Raphson method",
+      "labels": [
+       "Is f'(xi)=0",
+       "Yes",
+       "No",
+       "Print xi",
+       "Stop",
+       "Calculate xi+1=xi-f(xi)/f'(xi)",
+       "Is abs(xi+1-xi)< \\u03b5",
+       "Yes",
+       "Print xi+1",
+       "Stop",
+       "B"
+      ],
+      "mermaid": "graph TD\nStart --> A{Is f'(xi)=0}\nA -- Yes --> B[Print xi]\nB --> C[Stop]\nA -- No --> D[Calculate xi+1=xi-f(xi)/f'(xi)]\nD --> E{Is abs(xi+1-xi)< \\u03b5}\nE -- No --> F(B)\nE -- Yes --> G[Print xi+1]\nG --> H[Stop]",
+      "file": {
+       "key": "f/56fbc85f3ce37a7dfbdf.png",
+       "w": 692,
+       "h": 629,
+       "bytes": 14445
+      }
+     }
+    ]
+   }
+  },
+  "20": {
+   "ms": 12810,
+   "inTok": 1717,
+   "outTok": 56,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "21": {
+   "ms": 14323,
+   "inTok": 1744,
+   "outTok": 585,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.2 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The surface F (x,y,z,t) is a posable form of boundary if __DF/Dt = 0__ i.e (d/dt + q.∇)F=0 where q = ui+vj+wk."
+       },
+       {
+        "k": "para",
+        "text": "d/dt (F) = d/dt (x^2/(a^2k^2t^4) + kt^2(y^2/b^2 + z^2/c^2) - 1)"
+       },
+       {
+        "k": "para",
+        "text": "= -4x^2/(a^2k^2t^5) + 2kt(y^2/b^2 + z^2/c^2)"
+       },
+       {
+        "k": "para",
+        "text": "Calculating q.∇F"
+       },
+       {
+        "k": "para",
+        "text": "∇F = i ∂F/∂x + j ∂F/∂y + k ∂F/∂z"
+       },
+       {
+        "k": "para",
+        "text": "= (2x/a^2k^2t^4)i + (2ykt^2/b^2)j + (2zkt^2/c^2)k"
+       },
+       {
+        "k": "para",
+        "text": "q.∇F = (ui+vj+wk) . ((2x/a^2k^2t^4)i + (2ykt^2/b^2)j + (2zkt^2/c^2)k)"
+       },
+       {
+        "k": "para",
+        "text": "= 2ux/(a^2k^2t^4) + 2vykt^2/b^2 + 2wzkt^2/c^2"
+       },
+       {
+        "k": "para",
+        "text": "dF/dt + q.∇F = -4x^2/(a^2k^2t^5) + 2kty^2/b^2 + 2ktz^2/c^2 + 2ux/(a^2k^2t^4) + 2ykt^2/b^2 + 2zkt^2/c^2"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "22": {
+   "ms": 12097,
+   "inTok": 1736,
+   "outTok": 509,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "= -4x^2 / (a^2 k^2 t^5) + 2kt y^2 / b^2 + 2kt z^2 / c^2 + 2ux / (a^2 k^4 t^4) + 2kt^2 (v/b^2) + 2kt^2 (w/c^2)"
+       },
+       {
+        "k": "para",
+        "text": "= -4x^2 / (a^2 k^2 t^5) + 2ux / (a^2 k^2 t^4) + 2k (t y^2 / b^2 + t^2 v / b^2) + 2k (t z^2 / c^2 + t^2 w / c^2)"
+       },
+       {
+        "k": "para",
+        "text": "= -4x^2 / (a^2 k^2 t^5) + 2ux / (a^2 k^2 t^4) + 2kt (y^2 / b^2 + t v / b^2) + 2kt (z^2 / c^2 + t w / c^2)"
+       },
+       {
+        "k": "para",
+        "text": "= -4x^2 / (a^2 k^2 t^5) + 2ux / (a^2 k^2 t^4) + 2 (1/t - x^2 / (a^2 k^2 t^5)) + 2kt^2 (v/b^2 + w/c^2) (from initial eqn)"
+       },
+       {
+        "k": "para",
+        "text": "= -6x^2 / (a^2 k^2 t^5) + 2/t + 2ux / (a^2 k^2 t^4) + 2kt^2 v / b^2 + 2kt^2 w / c^2"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "23": {
+   "ms": 12216,
+   "inTok": 1736,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "24": {
+   "ms": 39405,
+   "inTok": 1836,
+   "outTok": 110,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The given equation is $F(x, y, z, p, q) = z + px + qy - 1 - pqx^2y^2 = 0$"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "25": {
+   "ms": 41176,
+   "inTok": 1793,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "26": {
+   "ms": 12640,
+   "inTok": 1793,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "27": {
+   "ms": 4341,
+   "inTok": 1793,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "28": {
+   "ms": 4358,
+   "inTok": 1834,
+   "outTok": 82,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The page is blank."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "29": {
+   "ms": 7182,
+   "inTok": 1728,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "30": {
+   "ms": 10428,
+   "inTok": 1728,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "31": {
+   "ms": 16957,
+   "inTok": 1758,
+   "outTok": 109,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.3 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "f radius 'a' is rotating with angular velocity 'w'. Find the velocity potential and the pressure at any point in the liquid."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "32": {
+   "ms": 14499,
+   "inTok": 1739,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "33": {
+   "ms": 16345,
+   "inTok": 1739,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "34": {
+   "ms": 16721,
+   "inTok": 1761,
+   "outTok": 153,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The given partial differential equation is r + s = 0, where r = \\u2202\\u00b2z/\\u2202x\\u00b2 and s = \\u2202\\u00b2z/\\u2202x\\u2202y."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "35": {
+   "ms": 16384,
+   "inTok": 1731,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "36": {
+   "ms": 16912,
+   "inTok": 1731,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "37": {
+   "ms": 17090,
+   "inTok": 1778,
+   "outTok": 84,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The page is blank."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "38": {
+   "ms": 17467,
+   "inTok": 1733,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "39": {
+   "ms": 16685,
+   "inTok": 1733,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "40": {
+   "ms": 16714,
+   "inTok": 1733,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "41": {
+   "ms": 16580,
+   "inTok": 1795,
+   "outTok": 73,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The page is blank."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "42": {
+   "ms": 19378,
+   "inTok": 1744,
+   "outTok": 12,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": []
+   }
+  },
+  "43": {
+   "ms": 17618,
+   "inTok": 1744,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "44": {
+   "ms": 17855,
+   "inTok": 1760,
+   "outTok": 513,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "yzx - xzy = 0. Let x = r cosθ, y = r sinθ"
+       },
+       {
+        "k": "para",
+        "text": "⇒ zx = ∂z/∂x = ∂z/∂r (∂r/∂x) + ∂z/∂θ (∂θ/∂x)"
+       },
+       {
+        "k": "para",
+        "text": "= ∂z/∂r (x/r) + ∂z/∂θ (-y/r²)"
+       },
+       {
+        "k": "para",
+        "text": "= zr cosθ - 1/r sinθ zθ"
+       },
+       {
+        "k": "para",
+        "text": "zy = ∂z/∂y = ∂z/∂r (∂r/∂y) + ∂z/∂θ (∂θ/∂y)"
+       },
+       {
+        "k": "para",
+        "text": "= ∂z/∂r (y/r) + ∂z/∂θ (-1/r²)"
+       },
+       {
+        "k": "para",
+        "text": "= zr sinθ - 1/r² zθ"
+       },
+       {
+        "k": "para",
+        "text": "yzx - xzy = 0"
+       },
+       {
+        "k": "para",
+        "text": "⇒ (r sinθ) (zr cosθ - 1/r sinθ zθ) - r cosθ (zr sinθ - 1/r² zθ) = 0"
+       },
+       {
+        "k": "para",
+        "text": "⇒ r zr sinθ cosθ - sin²θ zθ - r zr cosθ sinθ + 1/r cosθ zθ = 0"
+       },
+       {
+        "k": "para",
+        "text": "⇒ zθ (1/r cosθ - sin²θ) = 0"
+       },
+       {
+        "k": "para",
+        "text": "⇒ ∂z/∂θ = 0 ⇒ z = f(r) which is a surface of revolution."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "45": {
+   "ms": 16941,
+   "inTok": 1725,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "46": {
+   "ms": 16706,
+   "inTok": 1746,
+   "outTok": 609,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5 (b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Let P = yz(y+z) i + xz(x+z)j + xy(x+y)k"
+       },
+       {
+        "k": "para",
+        "text": "The eqn is integrable if P. curl P = 0."
+       },
+       {
+        "k": "para",
+        "text": "Curl P = | i  j  k | | \\u2202/\\u2202x  \\u2202/\\u2202y  \\u2202/\\u2202z | | yz(y+z)  xz(x+z)  (xy(x+y)) |"
+       },
+       {
+        "k": "para",
+        "text": "= | i  j  k | | \\u2202/\\u2202x  \\u2202/\\u2202y  \\u2202/\\u2202z | | y^2z+yz^2  x^2z+xz^2  x^2y+xy^2 | = i(x^2+2xy - x^2-2xz) -j(2xy+y^2 - y^2-2yz) +k(2xz+z^2 - 2yz-z^2)"
+       },
+       {
+        "k": "para",
+        "text": "= i(2xy-2xz) + j(2yz-2xy) + k(2xz-2yz)"
+       },
+       {
+        "k": "para",
+        "text": "P.(curl P)"
+       },
+       {
+        "k": "para",
+        "text": "= yz(y+z) (2x)(y-z) + xz(x+z) (2y)(z-x) + xy(x+y) (2z) (x-y)"
+       },
+       {
+        "k": "para",
+        "text": "= 2xyz(y^2-z^2) + 2xyz(z^2-x^2) + 2xyz(x^2-y^2)"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 P.(curl P) = 2xyz(y^2-z^2+z^2-x^2+x^2-y^2)"
+       },
+       {
+        "k": "para",
+        "text": "= 2xyz(0) = 0."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "47": {
+   "ms": 16357,
+   "inTok": 1730,
+   "outTok": 71,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Hence the equation is integrable."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "48": {
+   "ms": 16982,
+   "inTok": 1744,
+   "outTok": 536,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Given $F(x, y, z) = xy + x'z$"
+       },
+       {
+        "k": "para",
+        "text": "$xy + x'z = (xy + x') \\cdot (xy + z) \\quad (\\because AB + CD = (AB+C)(AB+D))$"
+       },
+       {
+        "k": "para",
+        "text": "$= (x+x')(y+x') (x+z) (y+z)$"
+       },
+       {
+        "k": "para",
+        "text": "$= (x'+y) (x+z) (y+z) \\quad (\\because A+A'=1)$"
+       },
+       {
+        "k": "para",
+        "text": "Now $x'+y = x'+y+zz' = (x'+y+z) (x'+y+z')$"
+       },
+       {
+        "k": "para",
+        "text": "$||ly (x+z) = (x+y+z) (x+y'+z)$ and"
+       },
+       {
+        "k": "para",
+        "text": "$(y+z) = (x+y+z) (x'+y+z)$"
+       },
+       {
+        "k": "para",
+        "text": "$\\therefore F = (x'+y) (x+z) (y+z)$"
+       },
+       {
+        "k": "para",
+        "text": "$= (x'+y+z) (x'+y+z') (x+y+z) (x+y'+z) (x+y+z) (x'+y+z)$"
+       },
+       {
+        "k": "para",
+        "text": "Removing the repetitive terms, $(\\because A \\cdot A = A)$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow F = (x'+y+z) (x'+y+z') (x+y'+z) (x+y+z)$"
+       },
+       {
+        "k": "para",
+        "text": "is the reqd product of maxterm form."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "49": {
+   "ms": 16686,
+   "inTok": 1723,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "50": {
+   "ms": 15063,
+   "inTok": 1726,
+   "outTok": 832,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5 (d)",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "Octal form:"
+       },
+       {
+        "k": "para",
+        "text": "Finding Integer form:"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "∴ 3798 = (7326)₈"
+       },
+       {
+        "k": "heading",
+        "text": "Decimal part"
+       },
+       {
+        "k": "para",
+        "text": "0.3875 = 3 × 8⁻¹ + (0.1) 8⁻¹ = 3×8⁻¹ + 0.0125"
+       },
+       {
+        "k": "para",
+        "text": "0.0125 = 0 × 8⁻² + 0.0125"
+       },
+       {
+        "k": "para",
+        "text": "0.0125 = 6 × 8⁻³ + (0.4) 8⁻³ = 6×8⁻³ + 7.8125×10⁻⁴"
+       },
+       {
+        "k": "para",
+        "text": "0.4×8⁻³ = 3 × 8⁻⁴ + (0.2) 8⁻⁴"
+       },
+       {
+        "k": "para",
+        "text": "(0.2) 8⁻⁴ = 1 × 8⁻⁵ + (0.6) 8⁻⁵"
+       },
+       {
+        "k": "para",
+        "text": "(0.6) 8⁻⁵ = 4 × 8⁻⁶ + (0.8) 8⁻⁶ . . ."
+       },
+       {
+        "k": "para",
+        "text": "⇒ decimal part = (0.306314---)₈"
+       },
+       {
+        "k": "para",
+        "text": "(3798.3875) = (7326.306314---)₈"
+       },
+       {
+        "k": "heading",
+        "text": "Hexadecimal form"
+       },
+       {
+        "k": "para",
+        "text": "Integer part :"
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       },
+       {
+        "k": "para",
+        "text": "∴ (3798)₁₀ = ED6"
+       },
+       {
+        "k": "heading",
+        "text": "Decimal part"
+       },
+       {
+        "k": "para",
+        "text": "0.3875 = 6 × 16⁻¹ + 0.2 × 16⁻¹"
+       },
+       {
+        "k": "para",
+        "text": "(0.2) 16⁻¹ = 3 × 16⁻² + 0.2 × 16⁻²"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       105,
+       435,
+       275,
+       655
+      ],
+      "kind": "table",
+      "caption": "Integer conversion to octal",
+      "labels": [
+       "8",
+       "3798",
+       "474",
+       "6",
+       "59",
+       "2",
+       "7",
+       "3",
+       "0",
+       "7"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ff4e98eb1d56a4934fc1.png",
+       "w": 219,
+       "h": 237,
+       "bytes": 6020
+      }
+     },
+     {
+      "box": [
+       695,
+       355,
+       855,
+       635
+      ],
+      "kind": "table",
+      "caption": "Integer conversion to hexadecimal",
+      "labels": [
+       "16",
+       "3798",
+       "237",
+       "6",
+       "14",
+       "D (13)",
+       "0",
+       "E (14)"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/485c433c0f32456622a1.png",
+       "w": 273,
+       "h": 224,
+       "bytes": 7362
+      }
+     }
+    ]
+   }
+  },
+  "51": {
+   "ms": 16887,
+   "inTok": 1712,
+   "outTok": 280,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$(0.2)16^{-2} = 3 \\times 16^{-3} + 0.2 \\times 16^{-3}$"
+       },
+       {
+        "k": "para",
+        "text": "$(0.2)16^{-3} = 3 \\times 16^{-4} + (0.2)16^{-4}$"
+       },
+       {
+        "k": "para",
+        "text": "$(0.2)16^{-4} = 3 \\times 16^{-5} + (0.2)16^{-5}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\therefore$ decimal part $= (0.6333--)_{16}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\therefore (3798.3875)_{10} = (ED6.6333--)_{16}$"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "52": {
+   "ms": 16847,
+   "inTok": 1703,
+   "outTok": 539,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.5 (e)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Consider a triangular lamina ABC of sides a,b,c and h be the \\u22a5 height from A onto BC."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Finding MoI through A in the plane ABC (Assuming this particular axis as the question does not mention any axis or point through which MoI is to be calculated) parallel to side BC."
+       },
+       {
+        "k": "para",
+        "text": "In \\u2206 APQ & ABC (similar \\u2206es), \\u2220 x/h = PQ/BC"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 PQ = xa/h . Mass of the strip PQ is"
+       },
+       {
+        "k": "para",
+        "text": "dm = \\u03c1 PQ dx = xa dx(\\u03c1)/h"
+       },
+       {
+        "k": "para",
+        "text": "dI = dm x\\u00b2 = \\u03c1 xa dx x\\u00b2/h"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 I = \\u222bdI = \\u222b_0^h \\u03c1a/h x\\u00b3 dx"
+       },
+       {
+        "k": "para",
+        "text": "= \\u03c1a/h x (x\\u2074/4)_0^h = \\u03c1ah\\u00b3/4"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       115,
+       615,
+       275,
+       815
+      ],
+      "kind": "diagram",
+      "caption": "A triangular lamina ABC with a strip PQ at height x from A",
+      "labels": [
+       "A",
+       "P",
+       "Q",
+       "B",
+       "C",
+       "x",
+       "h",
+       "dx"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/ab8bfd7cea7a030af175.png",
+       "w": 200,
+       "h": 224,
+       "bytes": 5704
+      }
+     }
+    ]
+   }
+  },
+  "53": {
+   "ms": 19378,
+   "inTok": 1731,
+   "outTok": 780,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Let the Mass of lamina be M."
+       },
+       {
+        "k": "para",
+        "text": "Then \\u03c1 = M/\\u0394ABC = M/(1/2ah) => \\u03c1ah = 2M"
+       },
+       {
+        "k": "para",
+        "text": "=> I = 2Mh\\u00b2/4 = Mh\\u00b2/2"
+       },
+       {
+        "k": "para",
+        "text": "Now, AO=h In the \\u0394les AOB & AOC,"
+       },
+       {
+        "k": "para",
+        "text": "\\u0394le AOB : AB\\u00b2 = AO\\u00b2 + OB\\u00b2 => c\\u00b2 = h\\u00b2 + OB\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "In \\u0394le AOC : AC\\u00b2 = AO\\u00b2 + OC\\u00b2 => b\\u00b2 = h\\u00b2 + OC\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "=> OB = \\u221ac\\u00b2 - h\\u00b2 , OC = \\u221ab\\u00b2 - h\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "Now OB + OC = BOC = a"
+       },
+       {
+        "k": "para",
+        "text": "=> a = \\u221ac\\u00b2 - h\\u00b2 + \\u221ab\\u00b2 - h\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "Now h = AB sin \\u2220ABO = AB sin B = c sin B"
+       },
+       {
+        "k": "para",
+        "text": "=> h = c \\u221a1 - cos\\u00b2B , cos\\u00b2B = (a\\u00b2 + c\\u00b2 - b\\u00b2) / 2ac"
+       },
+       {
+        "k": "para",
+        "text": "=> h\\u00b2 = c\\u00b2 - c\\u00b2 cos\\u00b2B = c\\u00b2 - c/2a (a\\u00b2 + c\\u00b2 - b\\u00b2)"
+       },
+       {
+        "k": "para",
+        "text": "=> I = M/2 (c/2a) [illegible]"
+       },
+       {
+        "k": "para",
+        "text": "=> I = M/2 [c\\u00b2 - c\\u00b2/2a (a\\u00b2 + c\\u00b2 - b\\u00b2)]"
+       },
+       {
+        "k": "para",
+        "text": "is the reqd MoI."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 16579,
+   "inTok": 1742,
+   "outTok": 697,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\\u21d2 D\\u00b2 + DD' - 2D'\\u00b2 = (2x + y)\\u00b9/\\u00b2."
+       },
+       {
+        "k": "heading",
+        "text": "Finding __complementary fn zc__:"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 (D/D')\\u00b2 + (D/D') - 2 = 0 \\u21d2 m\\u00b2 + m - 2 = 0 (m = D/D')"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 (m + 2) (m - 1) = 0 \\u21d2 m = -2, m = 1"
+       },
+       {
+        "k": "para",
+        "text": "\\u2234 __zc = \\u03d5\\u2081(y - 2x) + \\u03d5\\u2082(y + x)__ \\u2014 (1)."
+       },
+       {
+        "k": "para",
+        "text": "where \\u03d5\\u2081, \\u03d5\\u2082 are arbitrary fns. (\\u2234 zc for m = a is \\u03d5(ax + y))"
+       },
+       {
+        "k": "heading",
+        "text": "Finding __particular integral zp__:"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 zp = 1 / (D\\u00b2 + DD' - D'\\u00b2) (2x + y)\\u00b9/\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 zp = 1 / ((D + 2D') (D - D')) (2x + y)\\u00b9/\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "We know that 1 / f(D, D') g(ax + by) = 1 / f(a, b) \\u222c g(v) du dv where v = ax + by"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 zp = 1 / ((2 + 2(1)) (2 - 1)) \\u222c v\\u00b9/\\u00b2 du dv (v = 2x + y)"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 zp = 1/4 \\u222c v\\u00b9/\\u00b2 du dv"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "55": {
+   "ms": 17358,
+   "inTok": 1711,
+   "outTok": 431,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\\u21d2 2p = \\u00bc \\u222b (v^(1/2+1) / (1/2+1)) dv = \\u00bc \\u00d7 2/3 \\u222b v^(3/2) dv"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 2p = 1/6 \\u222b v^(3/2) dv = 1/6 (v^(3/2+1) / (3/2+1))"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 2p = 1/6 \\u00d7 2/5 v^(5/2) = 1/15 v^(5/2)"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 2p = 1/15 (2x+y)^(5/2) ---- (2) ."
+       },
+       {
+        "k": "para",
+        "text": "From (1) & (2), z = zc + zp"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 z = \\u03d5\\u2081(y-2x) + \\u03d5\\u2082(y+x) + 1/15 (2x+y)^(5/2)"
+       },
+       {
+        "k": "para",
+        "text": "is the reqd soln."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "56": {
+   "ms": 15406,
+   "inTok": 1711,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "57": {
+   "ms": 14487,
+   "inTok": 1846,
+   "outTok": 170,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The given integral is I = \\u222b_0^1 dx/(1+x^2). The Gauss-Legendre quadrature formula is defined for the interval [-1, 1]. To transform the interval [0, 1] to [-1, 1], we use the substitution x = (b-a)/2 * t + (b+a)/2, where a=0, b=1."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "58": {
+   "ms": 15364,
+   "inTok": 1806,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "59": {
+   "ms": 15894,
+   "inTok": 1806,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "60": {
+   "ms": 17920,
+   "inTok": 1843,
+   "outTok": 653,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "6 (c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Considering three vortices of strength k along the sides of equilateral \\u2206 around the origin, at the points (-a/2, 0), (a/2, 0), (0, \\u221a3/2 a)."
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "The complex potential due to the vortex of strength k is __w = -ik/2\\u03c0 ln(z-z1)__."
+       },
+       {
+        "k": "para",
+        "text": "Considering the point A, the complex potential is wA = ik/2\\u03c0 (ln(z-(-a/2)) + ln(z-(a/2)))"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 wA = ik/2\\u03c0 ln(z\\u00b2-a\\u00b2/4) . Let z=x+iy."
+       },
+       {
+        "k": "para",
+        "text": "Then z\\u00b2 = x\\u00b2-y\\u00b2+2ixy"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 wA = ik/2\\u03c0 ln((x\\u00b2-y\\u00b2-a\\u00b2/4) + 2ixy)"
+       },
+       {
+        "k": "para",
+        "text": "Let (x\\u00b2-y\\u00b2-a\\u00b2/4 + 2ixy) = Re^i\\u03b8, then."
+       },
+       {
+        "k": "para",
+        "text": "wA = ik/2\\u03c0 (lnR1 + i\\u03b8) = \\u03d5+i\\u03c8 (say)"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       168,
+       523,
+       375,
+       843
+      ],
+      "kind": "diagram",
+      "caption": "Equilateral triangle with vertices at (-a/2, 0), (a/2, 0), and (0, \\u221a3/2 a)",
+      "labels": [
+       "A",
+       "B",
+       "C",
+       "0",
+       "(-a/2, 0)",
+       "(a/2, 0)",
+       "(0, \\u221a3/2 a)"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/38586cad2943c1565768.png",
+       "w": 309,
+       "h": 285,
+       "bytes": 5837
+      }
+     }
+    ]
+   }
+  },
+  "61": {
+   "ms": 17807,
+   "inTok": 1728,
+   "outTok": 732,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Then $\\psi = \\frac{k}{2\\pi} \\ln R_1 = \\frac{k}{2\\pi} \\ln \\left(\\sqrt{(x^2-y^2-\\frac{a^2}{4})^2 + (2xy)^2}\\right)$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\frac{k}{4\\pi} \\ln \\left((x^2-y^2-\\frac{a^2}{4})^2 + 4x^2y^2\\right) - (1)$"
+       },
+       {
+        "k": "para",
+        "text": "Now $\\frac{\\partial\\psi}{\\partial\\theta} = 0$ from (1), then there is no velocity component outward. $\\therefore$ They move circular."
+       },
+       {
+        "k": "para",
+        "text": "Now, $q_r = \\frac{\\partial\\psi}{\\partial r}$."
+       },
+       {
+        "k": "para",
+        "text": "At A, $x=0, y=\\frac{\\sqrt{3}}{2} a$. Now calculating $\\left. \\frac{\\partial\\psi}{\\partial y} \\right|_{(x,y)=(0, \\frac{\\sqrt{3}}{2}a)}$ from (1),"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{\\partial\\psi}{\\partial y} = \\frac{\\partial}{\\partial y} \\left[ \\frac{k}{4\\pi} \\ln \\left((x^2-y^2-\\frac{a^2}{4})^2 + 4x^2y^2\\right) \\right]$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\frac{k}{4\\pi} \\times \\frac{1 \\times 2(x^2-y^2-\\frac{a^2}{4})(-2y) + 8x^2y}{[(x^2-y^2-\\frac{a^2}{4})^2 + 4x^2y^2]}$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\frac{k}{4\\pi} \\times \\frac{-4x\\frac{\\sqrt{3}a}{2} \\times (0^2-(\\frac{\\sqrt{3}a}{2})^2 - \\frac{a^2}{4}) + 0}{(0^2-(\\frac{\\sqrt{3}a}{2})^2 - \\frac{a^2}{4})^2 + 0}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow \\frac{\\partial\\psi_A}{\\partial y} = \\frac{k}{4\\pi} \\times \\frac{-2\\sqrt{3}a}{-\\frac{3a^2}{4} - \\frac{a^2}{4}}$"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "62": {
+   "ms": 17853,
+   "inTok": 1728,
+   "outTok": 456,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "⇒ $\\left. \\frac{\\partial \\psi}{\\partial y} \\right|_{y=\\frac{\\sqrt{3}a}{2}} = \\frac{K}{4\\pi} \\times \\frac{2\\sqrt{3}a}{a^2}$"
+       },
+       {
+        "k": "para",
+        "text": "⇒ $\\left. \\frac{\\partial \\psi}{\\partial y} \\right|_{y=\\frac{\\sqrt{3}a}{2}} = \\frac{\\sqrt{3}k}{2\\pi a} = \\text{velocity at } A$."
+       },
+       {
+        "k": "para",
+        "text": "Now the cylinder has centre at G where $AG = \\frac{a}{\\sqrt{3}}$ (centre of equilateral $\\Delta$)"
+       },
+       {
+        "k": "para",
+        "text": "⇒ Circumference of cylinder = $2\\pi(\\frac{a}{\\sqrt{3}})$"
+       },
+       {
+        "k": "para",
+        "text": "∴ Time taken to cover the cylinder"
+       },
+       {
+        "k": "para",
+        "text": "⇒ $t = \\frac{\\text{circumference}}{\\text{speed}}$"
+       },
+       {
+        "k": "para",
+        "text": "⇒ $t = \\frac{2\\pi a}{\\sqrt{3}} / \\frac{\\sqrt{3}k}{2\\pi a} = \\frac{4\\pi^2 a^2}{3k}$"
+       },
+       {
+        "k": "para",
+        "text": "∴ The vortices move around the cylinder in time period $\\frac{4\\pi^2 a^2}{3k}$."
+       },
+       {
+        "k": "para",
+        "text": "Hence proved."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "63": {
+   "ms": 16615,
+   "inTok": 1728,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "64": {
+   "ms": 16507,
+   "inTok": 1794,
+   "outTok": 131,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The given differential equation is (y+z)p + (z+x)q = x+y. This is a Lagrange's linear equation of the form Pp + Qq = R, where P = y+z, Q = z+x, R = x+y."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "65": {
+   "ms": 15302,
+   "inTok": 1731,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "66": {
+   "ms": 15907,
+   "inTok": 1731,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "67": {
+   "ms": 17373,
+   "inTok": 1770,
+   "outTok": 142,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Given $\\frac{dy}{dx} = f(x, y) = \\frac{y^2 - x^2}{y^2 + x^2}$ with $x_0 = 0, y_0 = 1$ and $h = 0.2$."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "68": {
+   "ms": 16266,
+   "inTok": 1748,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "69": {
+   "ms": 17104,
+   "inTok": 1748,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "70": {
+   "ms": 16708,
+   "inTok": 1803,
+   "outTok": 84,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The page is blank."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "71": {
+   "ms": 17373,
+   "inTok": 1749,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "72": {
+   "ms": 16522,
+   "inTok": 1749,
+   "outTok": 58,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "73": {
+   "ms": 16789,
+   "inTok": 1749,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "blank",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "74": {
+   "ms": 19170,
+   "inTok": 1799,
+   "outTok": 646,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.8 (a)",
+      "blocks": [
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "The string vibrating, satisfies the wave eqn"
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{\\partial^2 y}{\\partial t^2} = c^2 \\frac{\\partial^2 y}{\\partial x^2}$ - (1) let $y = X(x) T(t)$ be the solution to the eqn."
+       },
+       {
+        "k": "para",
+        "text": "$\\frac{\\partial^2 y}{\\partial t^2} = X T''$, $\\frac{\\partial^2 y}{\\partial x^2} = X'' T$. From (1),"
+       },
+       {
+        "k": "para",
+        "text": "$X T'' = c^2 X'' T \\Rightarrow \\frac{T''}{T} = \\frac{c^2 X''}{X}$ - (2)."
+       },
+       {
+        "k": "para",
+        "text": "From (2), let $\\frac{T''}{c^2 T} = \\frac{X''}{X} = \\lambda$ (say) - (3)"
+       },
+       {
+        "k": "para",
+        "text": "__Case I__: Let $\\lambda = 0 \\Rightarrow T = C_1 t + C_2$ and"
+       },
+       {
+        "k": "para",
+        "text": "$X = C_3 x + C_4$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow y = X T = (C_1 t + C_2)(C_3 x + C_4)$ does not satisfy the condition, as it is linear, not periodic."
+       },
+       {
+        "k": "para",
+        "text": "__Case II__: Let $\\lambda = p^2 \\Rightarrow T'' - c^2 p^2 T = 0$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow T = C_1 e^{cpt} + C_2 e^{-cpt}$"
+       },
+       {
+        "k": "para",
+        "text": "$X'' - X = 0 \\Rightarrow X = C_3 e^x + C_4 e^{-x}$"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       135,
+       545,
+       235,
+       835
+      ],
+      "kind": "diagram",
+      "caption": "A sketch of the vibrating string",
+      "labels": [
+       "y(x,0) = μx(l-x)",
+       "y(0,t)=0",
+       "y(l,t)=0"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/fb89a5981e5f3b1f5681.png",
+       "w": 282,
+       "h": 147,
+       "bytes": 3517
+      }
+     }
+    ]
+   }
+  },
+  "75": {
+   "ms": 17008,
+   "inTok": 1749,
+   "outTok": 525,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\\u21d2 y = XT = (C1 e^cpt + C2 e^-cpt) (C3 e^px + C4 e^-x)\ndoesnot satisfy the condition as the string\nis periodic, not exponential."
+       },
+       {
+        "k": "para",
+        "text": "(III) Let \\u03bb = -p^2. From (2),\n\\u21d2 T'' + c^2p^2T = 0 \\u21d2 T = C3 sin cpt + C4 cos cpt\n\\u21d2 X'' + p^2X = 0 \\u21d2 X = C1 sin px + C2 cos px\n\\u21d2 y = XT = (C1 sin px + C2 cos px) (C3 sin cpt + C4 cos cpt)\n(4)\nis the reqd soln to wave eqn, which is\nperiodic."
+       },
+       {
+        "k": "para",
+        "text": "Given: y(0,t)=0, y(l,t)=0, y(x,0)= \\u03bc x(l-x)\nand dy/dt |t=0 = 0."
+       },
+       {
+        "k": "para",
+        "text": "(i)\ny(0,t)=0 \\u21d2 0 = (C1(0) + C2(1)) (C3 sin cpt + C4 cos cpt)\n\\u21d2 C2 = 0 (\\u2235 C3 sin cpt + C4 cos cpt \\u2260 0 \\u2200 t)\n\\u21d2 y = (C1 sin px) (C3 sin cpt + C4 cos cpt) - (5)."
+       },
+       {
+        "k": "para",
+        "text": "(ii) Given dy/dt |t=0 = 0.\n\\u21d2 dy/dt = (C1 sin px) (C3 cp cos cpt - C4 cp sin cpt)"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "76": {
+   "ms": 18518,
+   "inTok": 1749,
+   "outTok": 774,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\left. \\frac{dy}{dt} \\right|_{t=0} = 0 = (C_1 \\sin px)(C_3 p \\cos(0) - C_4 p \\sin(0))$\n$\\Rightarrow C_3 = 0$ ($\\because$ if $C_1=0, y=0 \\forall t$)\n$\\therefore C_4 \\neq 0$."
+       },
+       {
+        "k": "para",
+        "text": "$\\therefore y = C_1 C_4 \\sin px \\cos cpt$"
+       },
+       {
+        "k": "para",
+        "text": "(iii)\nnow $\\left. y \\right|_{l,t} = 0 = C_1 C_4 \\sin pl \\cos cpt$\n$\\Rightarrow pl = n\\pi \\Rightarrow p = \\frac{n\\pi}{l}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\therefore \\boxed{y = C_1 C_4 \\sin \\frac{n\\pi x}{l} \\cos \\frac{n\\pi ct}{l}}$"
+       },
+       {
+        "k": "para",
+        "text": "Now $y(x,0) = \\mu x (l-x)$\n$\\Rightarrow y(x,0) = C_1 C_4 \\sin \\frac{n\\pi x}{l} = \\sum b_n \\sin \\frac{n\\pi x}{l} (say)$\n$= \\mu x(l-x)$."
+       },
+       {
+        "k": "para",
+        "text": "Using Half range fourier expansion,\n$b_n = \\frac{2}{l} \\int_0^l \\mu x(l-x) \\sin \\frac{n\\pi x}{l} dx$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow b_n = \\frac{2\\mu}{l} \\int_0^l (lx - x^2) \\sin(\\frac{n\\pi x}{l}) dx$"
+       },
+       {
+        "k": "para",
+        "text": "$\\int_0^l x \\sin \\frac{n\\pi x}{l} dx = (x \\cdot \\frac{-l}{n\\pi} \\cos \\frac{n\\pi x}{l})_0^l + \\int_0^l \\frac{l}{n\\pi} \\cos \\frac{n\\pi x}{l} dx$\n$= (-\\frac{xl}{n\\pi} \\cos \\frac{n\\pi x}{l} + \\frac{l^2}{n^2\\pi^2} \\sin \\frac{n\\pi x}{l})_0^l$\n$= -\\frac{l^2}{n\\pi} (-1)^n = \\frac{l^2}{n\\pi} (-1)^{n+1}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\therefore \\int_0^l lx \\sin(\\frac{n\\pi x}{l}) = \\frac{l^3}{n\\pi} (-1)^{n+1}$"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "77": {
+   "ms": 18376,
+   "inTok": 1749,
+   "outTok": 949,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$\\int_{0}^{l} x^{2} \\sin \\frac{n \\pi x}{l} = \\left[ x^{2} \\left( -\\frac{l}{n \\pi} \\right) \\cos \\frac{n \\pi x}{l} \\right] + \\int 2x \\frac{l}{n \\pi} \\cos \\frac{n \\pi x}{l}$"
+       },
+       {
+        "k": "para",
+        "text": "$= -\\frac{l x^{2}}{n \\pi} \\cos \\frac{n \\pi x}{l} + \\frac{2l}{n \\pi} \\int x \\cos \\frac{n \\pi x}{l}$"
+       },
+       {
+        "k": "para",
+        "text": "$= -\\frac{l x^{2}}{n \\pi} \\cos \\frac{n \\pi x}{l} + \\frac{2l}{n \\pi} \\left[ x \\frac{l}{n \\pi} \\sin \\frac{n \\pi x}{l} - \\int \\frac{l}{n \\pi} \\sin \\frac{n \\pi x}{l} \\right]$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\left[ -\\frac{l x^{2}}{n \\pi} \\cos \\frac{n \\pi x}{l} + \\frac{2l^{2}}{n^{2} \\pi^{2}} \\sin \\frac{n \\pi x}{l} + \\frac{2l^{3}}{n^{3} \\pi^{3}} \\cos \\frac{n \\pi x}{l} \\right]_{0}^{l}$"
+       },
+       {
+        "k": "para",
+        "text": "$= -\\frac{l^{3}}{n \\pi} (-1)^{n} + \\frac{2l^{3}}{n^{3} \\pi^{3}} (-1)^{n} - \\frac{2l^{3}}{n^{3} \\pi^{3}}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow b_{n} = \\frac{2 \\mu}{l} \\int_{0}^{l} (lx - x^{2}) \\sin \\left( \\frac{n \\pi x}{l} \\right) dx$"
+       },
+       {
+        "k": "para",
+        "text": "$= \\frac{2 \\mu}{l} \\left[ \\frac{l^{3}}{n \\pi} (-1)^{n+1} - \\frac{l^{3}}{n \\pi} (-1)^{n+1} + \\frac{2l^{3}}{n^{3} \\pi^{3}} (1 - (-1)^{n}) \\right]$"
+       },
+       {
+        "k": "para",
+        "text": "For $n=2m-1$, $b_{n} = \\frac{2 \\mu}{l} \\times \\frac{4l^{3}}{n^{3} \\pi^{3}} = \\frac{8 \\mu l^{2}}{n^{3} \\pi^{3}}$\n($\\because n \\neq \\text{even}$)\nas $y \\neq 0$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow y = \\sum_{m=1}^{\\infty} b_{n} \\sin \\frac{n \\pi x}{l} \\cos \\frac{n \\pi ct}{l}$"
+       },
+       {
+        "k": "para",
+        "text": "$\\Rightarrow \\boxed{y = \\sum_{m=1}^{\\infty} \\frac{8 \\mu l^{2}}{(2m-1)^{3} \\pi^{3}} \\sin \\frac{(2m-1) \\pi x}{l} \\cos \\frac{(2m-1) \\pi ct}{l}}$"
+       },
+       {
+        "k": "para",
+        "text": "is the reqd soln of wave equ."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "78": {
+   "ms": 15411,
+   "inTok": 1810,
+   "outTok": 500,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "Q.8 (b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Using D-Alembert principle, the sum of impressed force & reverse effective force = 0"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "Impressed force on the system = Mg sin \\u03b1 + mg sin \\u03b1 in the direction X."
+       },
+       {
+        "k": "para",
+        "text": "__Reverse effective force__ = -M d\\u00b2x/dt\\u00b2 - m(0) (\\u2235 plank is const)"
+       },
+       {
+        "k": "para",
+        "text": "\\u2234 By D-Alembert principle,"
+       },
+       {
+        "k": "para",
+        "text": "Mg sin \\u03b1 + mg sin \\u03b1 - M d\\u00b2x/dt\\u00b2 = 0"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 (M+m)g sin \\u03b1 = M d\\u00b2x/dt\\u00b2"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 ((M+m)g sin \\u03b1)/M = d\\u00b2x/dt\\u00b2"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       175,
+       445,
+       345,
+       835
+      ],
+      "kind": "diagram",
+      "caption": "A diagram showing a plank on an inclined plane with forces acting on it and a man on the plank.",
+      "labels": [
+       "M",
+       "Y",
+       "Mg sin \\u03b1",
+       "mg sin \\u03b1",
+       "x",
+       "\\u03b1",
+       "Let acceleration of man = a"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/f6c774ff43a3848849dd.png",
+       "w": 373,
+       "h": 237,
+       "bytes": 10696
+      }
+     }
+    ]
+   }
+  },
+  "79": {
+   "ms": 18326,
+   "inTok": 1739,
+   "outTok": 339,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "⇒ $\\frac{dx}{dt} = \\int \\frac{d^2x}{dt^2} dt = \\frac{(M+m)g \\sin \\alpha}{M} t$"
+       },
+       {
+        "k": "para",
+        "text": "⇒ $\\int_0^{2a} dx = \\int_0^t \\frac{(M+m)g \\sin \\alpha}{M} t dt$"
+       },
+       {
+        "k": "para",
+        "text": "⇒ $2a = \\frac{(M+m)g \\sin \\alpha}{M} \\left( \\frac{t^2}{2} \\right)_0^t$"
+       },
+       {
+        "k": "para",
+        "text": "⇒ $\\frac{4aM}{(M+m)g \\sin \\alpha} = t^2$."
+       },
+       {
+        "k": "para",
+        "text": "⇒ $\\boxed{t = \\sqrt{\\frac{4aM}{(M+m)g \\sin \\alpha}}}$ is the reqd time for the man to reach the other end of plank."
+       },
+       {
+        "k": "para",
+        "text": "Hence proved."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "80": {
+   "ms": 15085,
+   "inTok": 1739,
+   "outTok": 90,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "the plank to the lower end. Find the distance the plank moves."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "81": {
+   "ms": 19000,
+   "inTok": 1777,
+   "outTok": 868,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(i) Given \\u03c8 = xy. The flow is irrotational if \\u2207 \\u00d7 q = 0. Now q = ui + vj = -\\u2202\\u03d5/\\u2202x i - \\u2202\\u03d5/\\u2202y j"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 q = -\\u2202\\u03c8/\\u2202y i + \\u2202\\u03c8/\\u2202x j (\\u2235 \\u03d5, \\u03c8 obey Cauchy Riemann eqns)"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 q = -x i + y j"
+       },
+       {
+        "k": "para",
+        "text": "\\u2207 \\u00d7 q = | i j k | | \\u2202/\\u2202x \\u2202/\\u2202y \\u2202/\\u2202z | | -x y 0 | = i (\\u2202(0)/\\u2202y - \\u2202(y)/\\u2202z) - j (\\u2202(0)/\\u2202x - \\u2202(-x)/\\u2202z) + k (\\u2202(y)/\\u2202x - \\u2202(-x)/\\u2202y)"
+       },
+       {
+        "k": "para",
+        "text": "= i(0) - j(0) + k(0) = 0."
+       },
+       {
+        "k": "para",
+        "text": "\\u2234 \\u2207 \\u00d7 q = 0 \\u21d2 Flow is irrotational."
+       },
+       {
+        "k": "para",
+        "text": "(ii) finding velocity potential \\u03d5."
+       },
+       {
+        "k": "para",
+        "text": "Now, \\u03d5, \\u03c8 obey Cauchy Riemann eqns."
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 \\u2202\\u03d5/\\u2202x = \\u2202\\u03c8/\\u2202y & \\u2202\\u03d5/\\u2202y = -\\u2202\\u03c8/\\u2202x"
+       },
+       {
+        "k": "para",
+        "text": "From (1), \\u2202\\u03d5/\\u2202x = \\u2202\\u03c8/\\u2202y = x \\u21d2 \\u03d5 = x\\u00b2/2 + f(y)"
+       },
+       {
+        "k": "para",
+        "text": "From (2), \\u2202\\u03d5/\\u2202y = -\\u2202\\u03c8/\\u2202x = -y = f'(y)"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 f(y) = -y\\u00b2/2 + c"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "82": {
+   "ms": 17426,
+   "inTok": 1744,
+   "outTok": 776,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__\\therefore \\phi = \\frac{x^2}{2} - \\frac{y^2}{2} + c__ is the req velocity potential."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(iii) Verifying Laplace eqn:"
+       },
+       {
+        "k": "para",
+        "text": "__For \\psi: \\nabla^2\\psi = \\frac{\\partial^2\\psi}{\\partial x^2} + \\frac{\\partial^2\\psi}{\\partial y^2} + \\frac{\\partial^2\\psi}{\\partial z^2} = \\frac{\\partial^2}{\\partial x^2}(xy) + \\frac{\\partial^2}{\\partial y^2}(xy) + \\frac{\\partial^2}{\\partial z^2}(xy)__"
+       },
+       {
+        "k": "para",
+        "text": "= \\frac{\\partial}{\\partial x}(y) + \\frac{\\partial}{\\partial y}(x) + 0 = __0__ = \\nabla^2\\psi"
+       },
+       {
+        "k": "para",
+        "text": "__For \\phi: \\nabla^2\\phi = \\frac{\\partial^2\\phi}{\\partial x^2} + \\frac{\\partial^2\\phi}{\\partial y^2} + \\frac{\\partial^2\\phi}{\\partial z^2} = \\frac{\\partial^2}{\\partial x^2}(\\frac{x^2-y^2}{2}+c) + \\frac{\\partial^2}{\\partial y^2}(\\frac{x^2-y^2}{2}+c) + \\frac{\\partial^2}{\\partial z^2}(\\frac{x^2-y^2}{2}+c)__"
+       },
+       {
+        "k": "para",
+        "text": "= \\frac{\\partial}{\\partial x}(x) + \\frac{\\partial}{\\partial y}(-y) + 0"
+       },
+       {
+        "k": "para",
+        "text": "= 1 - 1 + 0 = __0__ = \\nabla^2\\phi"
+       },
+       {
+        "k": "para",
+        "text": "\\therefore \\nabla^2\\phi = 0 and \\nabla^2\\psi = 0. Hence proved"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     },
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "(iv) Finding streamlines:"
+       },
+       {
+        "k": "para",
+        "text": "\\frac{dx}{u} = \\frac{dy}{v} = \\frac{dz}{w}"
+       },
+       {
+        "k": "para",
+        "text": "\\Rightarrow \\frac{dx}{-x} = \\frac{dy}{y} = \\frac{dz}{0}"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "83": {
+   "ms": 14572,
+   "inTok": 1744,
+   "outTok": 262,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "\\u21d2 dz=0 \\u21d2 \\boxed{z=c_1}, \\u2009 \\u2009 \\frac{dx}{-x} = \\frac{dy}{y}"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 \\int \\frac{dx}{x} + \\int \\frac{dy}{y} = 0 \\u21d2 \\ln x + \\ln y = c_2"
+       },
+       {
+        "k": "para",
+        "text": "\\u21d2 \\boxed{xy=c_2'}"
+       },
+       {
+        "k": "para",
+        "text": "\\u2234 streamlines are \\boxed{xy=c_2' \\text{ and } z=c_1}"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "84": {
+   "ms": 18547,
+   "inTok": 1744,
+   "outTok": 641,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "-6py + p(6y)"
+       },
+       {
+        "k": "para",
+        "text": "P(-6xy+q)"
+       },
+       {
+        "k": "para",
+        "text": "+q(-3y^2+p)"
+       },
+       {
+        "k": "para",
+        "text": "-6pxy + 2pqr"
+       },
+       {
+        "k": "para",
+        "text": "-3qy^2"
+       },
+       {
+        "k": "para",
+        "text": "6-6px - 6py"
+       },
+       {
+        "k": "para",
+        "text": "+6py"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "table",
+        "rows": [
+         [
+          "x",
+          "y",
+          "z"
+         ],
+         [
+          "1",
+          "0",
+          "0"
+         ],
+         [
+          "1",
+          "0",
+          "1"
+         ],
+         [
+          "1",
+          "1",
+          "0"
+         ],
+         [
+          "1",
+          "1",
+          "1"
+         ],
+         [
+          "0",
+          "0",
+          "0"
+         ],
+         [
+          "0",
+          "1",
+          "0"
+         ],
+         [
+          "0",
+          "0",
+          "1"
+         ],
+         [
+          "0",
+          "1",
+          "1"
+         ]
+        ]
+       },
+       {
+        "k": "para",
+        "text": "x + xy z + z"
+       },
+       {
+        "k": "para",
+        "text": "= x(1 + yz) + z."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       105,
+       275,
+       975,
+       725
+      ],
+      "kind": "flowchart",
+      "caption": "Flowchart for Newton-Raphson method",
+      "labels": [
+       "Enter",
+       "Caler f'(xi), f(xi)",
+       "is f'(x)=0",
+       "entr other value",
+       "for i=",
+       "Calc f(xi), f'(xi)",
+       "if f'(x)=0",
+       "Yes",
+       "Print xi",
+       "No",
+       "xi+1 = xi - f(xi)/f'(xi)",
+       "if xi+1-xi < e",
+       "Print",
+       "end"
+      ],
+      "mermaid": "graph TD\nStart --> Input\nInput --> Calc1\nCalc1 --> Decision1{is f'(x)=0}\nDecision1 -- Yes --> Input\nDecision1 -- No --> Loop\nLoop --> Calc2\nCalc2 --> Decision2{if f'(x)=0}\nDecision2 -- Yes --> Print1[Print xi]\nPrint1 --> Stop\nDecision2 -- No --> Update[xi+1 = xi - f(xi)/f'(xi)]\nUpdate --> Decision3{if xi+1-xi < e}\nDecision3 -- No --> Loop\nDecision3 -- Yes --> Print2[Print end]",
+      "file": {
+       "key": "f/af995849394fd49d04d2.png",
+       "w": 428,
+       "h": 1137,
+       "bytes": 53706
+      }
+     }
+    ]
+   }
+  }
+ }
+}

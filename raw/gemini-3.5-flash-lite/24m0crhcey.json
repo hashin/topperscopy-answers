@@ -2355,8 +2355,57 @@
    }
   },
   "41": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 2625,
+   "inTok": 1735,
+   "outTok": 372,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "$$\\left.2 \\sqrt{20^2 - x^2}\\right]_{x=20}^{b} = t \\sqrt{\\frac{c}{m}}$$"
+       },
+       {
+        "k": "para",
+        "text": "$$2(\\sqrt{400 - b^2} - \\sqrt{300}) = t \\sqrt{\\frac{c}{5}}$$"
+       },
+       {
+        "k": "para",
+        "text": "$$\\Rightarrow t_B = \\frac{\\sqrt{20} (\\sqrt{400 - b^2} - \\sqrt{300})}{\\sqrt{c}}$$"
+       },
+       {
+        "k": "para",
+        "text": "time to reach $O$"
+       },
+       {
+        "k": "para",
+        "text": "i.e. $x = 0$"
+       },
+       {
+        "k": "para",
+        "text": "$$t_0 = \\frac{20 \\sqrt{20}}{\\sqrt{c}}$$"
+       },
+       {
+        "k": "heading",
+        "text": "Velocity at B"
+       },
+       {
+        "k": "para",
+        "text": "$$\\left(\\frac{dx}{dt}\\right)_B = - \\sqrt{\\frac{c}{5} \\left(\\frac{1}{b^2} - \\frac{1}{400}\\right)}$$"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "42": {
    "ms": 16109,
