@@ -8,10 +8,7 @@
  "source": "Shubhra Ranjan (PSIR)",
  "model": "gemini-3.5-flash-lite",
  "pages": 98,
- "unreadPages": [
-  27,
-  75
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -751,6 +748,7 @@
    "pages": [
     25,
     26,
+    27,
     28
    ],
    "blocks": [
@@ -805,6 +803,46 @@
      "p": 26
     },
     {
+     "k": "heading",
+     "text": "(c) Provision of Supreme Court:-",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "Supreme court of India was established through the GoI Act, 1935. The same scheme was continued in our constitution.",
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "(d) __Directive Principles of State Policy__ (DPSP's)",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "The DPSPs were inspired from the \"instruments of instructions\" mentioned in the GoI Act, 1935.",
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "(e) Election provisions:-",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "The GoI Act, 1935 provided for election process for legislatures. However the right to vote was limited. Our constitution modified it to include __Universal Adult Suffrage__.",
+     "p": 27
+    },
+    {
+     "k": "heading",
+     "text": "(f) __Parliamentary system__:-",
+     "p": 27
+    },
+    {
+     "k": "para",
+     "text": "The GoI Act, 1935 provided for a bicameral legislature. The same",
+     "p": 27
+    },
+    {
      "k": "para",
      "text": "was continued in our constitution.",
      "p": 28
@@ -826,11 +864,11 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "3(a)",
    "intro": true,
    "conclusion": true,
-   "words": 229,
+   "words": 318,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -843,7 +881,10 @@
     ". Our constitution borrows heavily from the GoI Act, 1935. Many of the provisions are taken up from the GoI Act, 1935. like:- (a)",
     ":- The GoI Act, 1935 envisaged a federation of British Indian",
     "provinces and princely states. However the federation never came into being owing to non-joining of the princely states. Our constitution, however fulfilled this provision. (b)",
-    ":- The legislative functions of the union and state were divided into union list, state list, concurrent and residuary. Our constitution borrowed the same with necessary modifications. was continued in our constitution. Thus we could say that GoI Act, 1935 made the task of constitution making easier for the constituent assembly. However our constitution has made many modifications to and added new provisions accordingly to our need as well.",
+    ":- The legislative functions of the union and state were divided into union list, state list, concurrent and residuary. Our constitution borrowed the same with necessary modifications. (c) Provision of Supreme Court:- Supreme court of India was established through the GoI Act, 1935. The same scheme was continued in our constitution. (d)",
+    "(DPSP's) The DPSPs were inspired from the \"instruments of instructions\" mentioned in the GoI Act, 1935. (e) Election provisions:- The GoI Act, 1935 provided for election process for legislatures. However the right to vote was limited. Our constitution modified it to include",
+    ". (f)",
+    ":- The GoI Act, 1935 provided for a bicameral legislature. The same was continued in our constitution. Thus we could say that GoI Act, 1935 made the task of constitution making easier for the constituent assembly. However our constitution has made many modifications to and added new provisions accordingly to our need as well.",
     "-",
     "which are",
     "were introduced in our constitution - It also made India"
@@ -1649,11 +1690,36 @@
    "limit": null,
    "startPage": 75,
    "pages": [
+    75,
     76,
     77,
     78
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "The constitution of India envisages the formation of a federal country. Article 1 states that __India shall be a union of states__.",
+     "p": 75
+    },
+    {
+     "k": "heading",
+     "text": "Basis of Indian federation:",
+     "p": 75
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "written constitution",
+      "Demarcation of powers and responsibilities among various tiers of government.",
+      "Independent judiciary."
+     ],
+     "p": 75
+    },
+    {
+     "k": "para",
+     "text": "However despite clear demarcation of legislative, administra-tive and financial functions, the federalism of India has come under questions. So much so that KCwheare has termed it __\"Quasi-Federal\"__.",
+     "p": 75
+    },
     {
      "k": "heading",
      "text": "__Issues in the legislative domain__ :-",
@@ -1717,13 +1783,16 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "7(b)",
+   "intro": true,
    "conclusion": true,
-   "words": 257,
+   "words": 326,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "India shall be a union of states",
+    "\"Quasi-Federal\"",
     "Issues in the legislative domain",
     "maintenance of highways of national importance (Art. 258)",
     "penal actions (Art. 365,356) in case of non-compliance",

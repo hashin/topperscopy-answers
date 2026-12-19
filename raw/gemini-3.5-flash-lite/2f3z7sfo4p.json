@@ -3,8 +3,37 @@
  "cid": "2f3z7sfo4p",
  "pages": {
   "14": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 2979,
+   "inTok": 1678,
+   "outTok": 223,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Schumpeter in 'Socialism, Liberalism and democracy' defined __socialism as a political system__ where __means of product__-ion __are controlled by the state__."
+       },
+       {
+        "k": "para",
+        "text": "Socialism stands for __economic equality__. It held that __basic structure of society is economic__ -> whoever control the __means of production controls the state and becomes dominant class__."
+       },
+       {
+        "k": "para",
+        "text": "Through __historical materialism__, Marx show the __contradiction between haves and have nots__ - Socialism argue for __proletariat revolution__ and creation of __classless and stateless society__ to"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "15": {
    "ms": 91746,
@@ -44,8 +73,37 @@
    }
   },
   "16": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 6115,
+   "inTok": 1711,
+   "outTok": 225,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of __state through a __violent proletariat__ __revolution__ to create a __classless__ and __stateless__ society. In transitional phase, 'dictatorship of proletariat' will emerge."
+       },
+       {
+        "k": "para",
+        "text": "In contrast to Revolutionary socialism emerged __evolutionary socialism__. __Fabianism__ in Britain stood for socialism through __democratic means__ by spreading socialist ideas by Fabian societies."
+       },
+       {
+        "k": "para",
+        "text": "In France, __Syndicalism__ stood for __industrial action__ through ~~strik~~ general strike to create 'industrial __democracy__'. In contrast to syndicalism which stood only for industrial worker interest emerged, guild"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "17": {
    "ms": 93895,
@@ -286,8 +344,37 @@
    }
   },
   "24": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 10345,
+   "inTok": 1714,
+   "outTok": 229,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "In __political philosophy__, the __hegemony of__ __Occidental thinkers__ is evident from statements like 'philosophy is plato, plato is philosophy'."
+       },
+       {
+        "k": "para",
+        "text": "It was said that __oriental societies__ __lack deep philosophical tradition__. Scholars like __George Tonhem__ held '__India lack__ __a strategic culture__'. However, discovery of __Kautilya's Arthasastra__ started a debate between __oriental and occidental thought__."
+       },
+       {
+        "k": "heading",
+        "text": "__Kautilya Arthasastra and plato's__ __Republic / Aristotle politics__ both deal __with theory of statecraft__. For"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "25": {
    "ms": 7093,
@@ -418,8 +505,37 @@
    }
   },
   "29": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 15045,
+   "inTok": 1709,
+   "outTok": 236,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "4 (b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Thus Marx held that state is a __'committee of bourgeoisie class'__; state is a class institution which protect __bourgeosie interest__."
+       },
+       {
+        "k": "para",
+        "text": "Marx through his __theory of revolution__ suggest changing the __base__ through __abolition of private property__ and __socialisation of means of production__. True emanupation lies in __formation of classless society__ i.e changing the __base itself__."
+       },
+       {
+        "k": "para",
+        "text": "However this theory was challenged by Neo-marxist like __Gramsci__ who is known as __'father of superstructure'__. He gave the __theory of integral state__, it comprise of __civil society__ and"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "30": {
    "ms": 6574,
@@ -554,12 +670,70 @@
    }
   },
   "34": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 15529,
+   "inTok": 1712,
+   "outTok": 242,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "5 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "__Rajya Sabha__ and __Legislative Council__ are second chamber given in __Article 80__ and __Article 169__ respectively. They are created to give indepth scrutiny of bills and check hasty legislations."
+       },
+       {
+        "k": "para",
+        "text": "__Rajya Sabha comprise of 245__ __Members__ while 233 members are elected by __state legislatures__ based on __proportional__ __representation__ and 12 members are nominated by __President from field of art, science__ __and__ __literature.__"
+       },
+       {
+        "k": "para",
+        "text": "In contract, __Legislature Council__ don't have __fixed numbers__ and their capacity vary across states. In this,"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "35": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 16823,
+   "inTok": 1712,
+   "outTok": 303,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "- $1/3^{rd}$ members are __elected__ by legislative assembly, $1/3^{rd}$ members elected by local bodies, $1/6^{th}$ nominated by Governor, $1/12^{th}$ each by students and teachers of 3 year standing (__Art 171__)"
+       },
+       {
+        "k": "para",
+        "text": "Rajya Sabha has __equal powers__ with __Lok Sabha__ except in matters like __money__ __bill__, __vote of confidence__ et. In contrast __legislative councils don't have equal powers__, they have to __return a bill within__ __3 months__ whereas __there is no such__ __limitation__ __on Rajya Sabha__."
+       },
+       {
+        "k": "para",
+        "text": "Rajya Sabha __also has__ __special__ __powers__ __under Ar 249__ (legislate on state __list__) and __Art 312__ (creat new All India __service__) which are absent in __legislative__ __assembly__."
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "36": {
    "ms": 32480,

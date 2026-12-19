@@ -1283,14 +1283,14 @@
    }
   },
   "57": {
-   "ms": 15033,
+   "ms": 2542,
    "inTok": 1705,
-   "outTok": 437,
+   "outTok": 434,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\n    \"starts\": true,\n    \"qno\": \"1\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"Measurement of poverty in India has been been full of controversies since Independence & continues even today.\"},\n      {\"k\": \"heading\", \"text\": \"__Evolution of Poverty Measurement__\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"Till 1972 there were no official poverty measurement. Private researchers like __Dandekar & Rath__ fixed poverty line at __2,250 Kcal/person/day__ in 1972.\",\n        \"Between 1952 & 1970 1974, poverty varied cyclycally with monsoon with a general upward trend.\"},\n        {\"k\": \"figure\", \"fig\": 0},\n        \"In 1974 __VK Alagh__ __committee__ was setup which recommended calculating poverty line as on basis of minimum calorie intake of __2100 Kcl/__ __person/day__ in urban areas & 2400 Kcal/person/day for rural areas plus cost of clothing & shelter.\\nIn 1978 poverty was estimated at 55%.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\n    \"box\": [565, 179, 659, 638],\n    \"kind\": \"graph\",\n    \"caption\": \"Poverty trends graph from 1952 to 1974 showing cyclical variation with monsoon\",\n    \"labels\": [\"55%\", \"45%\", \"1952\", \"1962\", \"1974\", \"Poor test\", \"Source: TATT\"],\n    \"mermaid\": null\n   }\n ]\n}\n```"
+   "runs": 2,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\n    \"starts\": true,\n    \"qno\": \"1\",\n    \"blocks\": [\n     {\"k\": \"para\", \"text\": \"Measurement of Poverty in India has been been full of controversies since Independence & continues even today.\"},\n     {\"k\": \"heading\", \"text\": \"__Evolution of Poverty Measurement__.\"},\n     {\"k\": \"bullets\", \"items\": [\n       \"Till 1972 there were no official poverty measurement. Private researchers like Dandekar & Rath__fixed poverty line at 2,250 Kcal/person/day__ in 1972.\",\n       \"Between 1952 & __1970 1974__, poverty varied __cyclically__ with monsoon with a __general upward__ trend.\"},\n       {\"k\": \"figure\", \"fig\": 0},\n       \"In 1974 __VK Alagh__ use committee was setup which recommended calculating poverty line __as on__ basis of __minimum calorie intake of 2100 Kcal/__ __person/day__ in urban areas & 2400 Kcal/person/day for rural areas plus cost of clothing & shelter.\\nIn 1978 poverty was estimated at 55%.\"\n     ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": [\n   {\n    \"box\": [568, 179, 663, 354],\n    \"kind\": \"graph\",\n    \"caption\": \"Poverty trend graph between 1952, 1962 and 1974 showing cyclical variation\",\n    \"labels\": [\"55%\", \"45%\", \"1952\", \"1962\", \"1974\"],\n    \"mermaid\": null\n   }\n ]\n}\n```"
   },
   "58": {
    "ms": 48300,

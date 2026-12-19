@@ -1299,8 +1299,90 @@
    }
   },
   "33": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 2783,
+   "inTok": 1701,
+   "outTok": 451,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "4",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Culture & personality school studied the impact of personality on culture & vice-versa with startingly major role of anthropologist Ruth Bennedict."
+       },
+       {
+        "k": "heading",
+        "text": "Study of culture - personality intersection"
+       },
+       {
+        "k": "figure",
+        "fig": 0
+       },
+       {
+        "k": "para",
+        "text": "3 Ralph Linton → studied bilateral & __dynamic__ relation b/w the both with focus on __status__ & role."
+       },
+       {
+        "k": "figure",
+        "fig": 1
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       389,
+       93,
+       510,
+       814
+      ],
+      "kind": "flowchart",
+      "caption": "Study of culture personality intersection",
+      "labels": [
+       "Ruth Bennedict: Cultural pattern concept",
+       "personality & character studies",
+       "Margret Mead: Gender roles studies due to cultural impact. (e.g. Adolescence stormy behaviour)"
+      ],
+      "mermaid": "graph TD\n    A[Study of culture - personality intersection] --> B[1 Ruth Bennedict] --> C[Cultural pattern concept]\n    B --> D[personality & character studies]\n    A --> E[2 Margret Mead] --> F[Gender roles studies due to cultural impact. (e.g. Adolescence stormy behaviour)]",
+      "file": {
+       "key": "f/dca3f70e26cbabf7ea82.png",
+       "w": 674,
+       "h": 174,
+       "bytes": 10412
+      }
+     },
+     {
+      "box": [
+       748,
+       196,
+       911,
+       655
+      ],
+      "kind": "flowchart",
+      "caption": "Status and role dynamics",
+      "labels": [
+       "Status (culture)",
+       "Role (Personality)",
+       "(Reshape status)"
+      ],
+      "mermaid": "graph LR\n    A[Status (culture)] -->| | B[Role (Personality)]\n    B -->|Reshape status| A",
+      "file": {
+       "key": "f/70051ffb1a1e180c218b.png",
+       "w": 436,
+       "h": 228,
+       "bytes": 5389
+      }
+     }
+    ]
+   }
   },
   "34": {
    "ms": 10774,
@@ -1428,14 +1510,14 @@
    }
   },
   "36": {
-   "ms": 11542,
+   "ms": 7402,
    "inTok": 1708,
-   "outTok": 395,
+   "outTok": 399,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__\"Shame\"__ in public which created __obedient__ culture.\"},\n      {\"k\": \"para\", \"text\": \"US: → Prevalence of Independence led to __\"Guilt\"__ culture when did wrong.\"},\n      {\"k\": \"para\", \"text\": \"Thus, __personality__ impacted cultures & __vice-versa__ with complete loop.\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"para\", \"text\": \"Thus, ~~the~~ __role of personality in culture__ __was__ is quite evident however severat controversial characteristic study overgeneralized the impact of __personality__.\"},\n      {\"k\": \"para\", \"text\": \"\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": [\n   {\"box\": [409, 69, 621, 804],\n    \"kind\": \"flowchart\",\n    \"caption\": \"Criticisms of Ruth Benedict's approach\",\n    \"labels\": [\n      \"Criticism\",\n      \"1 Overgeneralization: Much simplified approach → National Character\",\n      \"2 Ignored personality as an individual feature than of society.\",\n      \"3 Political Motivation during war\"\n    ],\n    \"mermaid\": \"graph TD\\nA[Criticism] --> B[\\\"1 Overgeneralization: Much simplified approach &rarr; National Character\\\"]\\nA --> C[\\\"2 Ignored personality as an individual feature than of society.\\\"]\\nA --> D[\\\"3 Political Motivation during war\\\"]\"\n   }\n ]}\n```"
+   "runs": 2,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": false,\n    \"qno\": null,\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__\"Shame\"__ in public which created __obedient__ culture.\"},\n      {\"k\": \"para\", \"text\": \"US :- Prevalence of Independence led to __\"Guilt\"__ culture when did [illegible].\"},\n      {\"k\": \"para\", \"text\": \"Thus, __personality__ impacted cultures & __vice-versa__ with complete loop.\"},\n      {\"k\": \"figure\", \"fig\": 0},\n      {\"k\": \"para\", \"text\": \"Thus, ~~the~~ __role of personality in culture__ __was__ is quite evident however __several__ controversial characteristic study __overgeneralized__ the impact of __personality__.\"},\n      {\"k\": \"para\", \"text\": \"is quite evident however several controversial characteristic study overgeneralized the impact of personality.\"}\n    ],\n    \"role_first\": null,\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": [\n   {\"box\": [409, 64, 621, 810],\n    \"kind\": \"flowchart\",\n    \"caption\": \"Criticisms of personality in culture studies\",\n    \"labels\": [\"Criticism\", \"Overgeneralization : Much simplified approach ⇒ National Character\", \"Ignored personality as an individual feature than of society.\", \"Political Motivation during war\"],\n    \"mermaid\": \"graph TD\\n    A[Criticism] --> B[\\\"Overgeneralization : Much simplified approach ⇒ National Character\\\"]\\n    A --> C[\\\"Ignored personality as an individual feature than of society.\\\"]\\n    A --> D[\\\"Political Motivation during war\\\"]}\n ]}\n```"
   },
   "37": {
    "ms": 45931,
@@ -1795,14 +1877,14 @@
    }
   },
   "43": {
-   "ms": 14179,
+   "ms": 10140,
    "inTok": 1707,
-   "outTok": 230,
+   "outTok": 249,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"5a\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__Potlach ceremony__ is a feast ceremony among the tribals of __Kawakintl__ in __Northern__ America. (US)\"},\n      {\"k\": \"bullets\", \"items\": [\"Documented by: __Franz Boas__ as ethnogra-phy\", \"Studied in deep by: __Marcel Mauss__ in __\"The Gift\"__ study.\"]},\n      {\"k\": \"heading\", \"text\": \"What is potlach?\"},\n      {\"k\": \"bullets\", \"items\": [\"A __method__ of redistribution & des-troying food, __expensive things__ in celebration during the event.\", \"Much more than __entertainment__ event. like __Social status__ etc.\"]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": \"conclusion\"}\n ],\n \"figs\": []}\n```"
+   "runs": 2,
+   "text": "```json\n{\"kind\": \"answer\",\n \"segments\": [\n   {\n    \"starts\": true,\n    \"qno\": \"5(a)\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__Potlach ceremony__ is a feast ceremony among the tribals of __kawakintl__ in Northern America. (US)\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"Documented By: __Franz Boas__ as ethnogra-phy\",\n        \"Studied in deep by: __Marcel Mauss__ in __\"The Gift\"__ study.\"\n      ]},\n      {\"k\": \"heading\", \"text\": \"What is potlach?\"},\n      {\"k\": \"bullets\", \"items\": [\n        \"A __method__ of redistribution & des-troying food, __expensive things__ in celebration during the event.\",\n        \"Much more than __entertainment event__. like __Social status__ etc.\"\n      ]}\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": \"conclusion\"\n   }\n ],\n \"figs\": []}\n```"
   },
   "44": {
    "ms": 19120,

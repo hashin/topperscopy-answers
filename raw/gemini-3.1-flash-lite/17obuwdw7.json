@@ -1,0 +1,263 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "cid": "17obuwdw7",
+ "pages": {
+  "3": {
+   "ms": 2947,
+   "inTok": 1677,
+   "outTok": 219,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1 (a)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "various perspectives have analysed the Indian national movement including Nationalist, Colonial, Dalit, Marxist etc."
+       },
+       {
+        "k": "para",
+        "text": "The marxist historiography regarding the national movement began with Karl Marx himself. Acc to Karl Marx, 1857 was a revolt of feudal elements thus contradicting the analysis of VD Savarkar who termed the revolt as \"first war of independence\"."
+       },
+       {
+        "k": "para",
+        "text": "MN Roy (Book: India in transition) has called the Indian National congress a bourgeoisie party and Gandhia a bourgeoisie."
+       },
+       {
+        "k": "para",
+        "text": "Similar views are expressed by AR Desai (Book: Social Background"
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "4": {
+   "ms": 8008,
+   "inTok": 1710,
+   "outTok": 250,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "of Indian nationalism) and __RP Dutt (Book: India Today)__. Acc. to them, the national movement was against the masses."
+       },
+       {
+        "k": "para",
+        "text": "__Sumit Sarkar__ (Book: Modern India) has criticised this viewpoint as a casual approach of marxists. Acc. to him, Indian national movement was not against the masses. He also highlighted that Indian people were not sharply divided."
+       },
+       {
+        "k": "para",
+        "text": "__Bipin Chandra__ despite being a marxist scholar has called the freedom struggle as a national movement. He described it as the most spectacular national movement in the world whose warmth is still felt."
+       },
+       {
+        "k": "para",
+        "text": "Thus we witness divergent strands within marxist historiography of Indian nationalism."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "5": {
+   "ms": 12535,
+   "inTok": 1716,
+   "outTok": 224,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Independence of India is regarded as the most spectacular national movements in the world by Bipin chandra."
+       },
+       {
+        "k": "para",
+        "text": "From the phase of constitutionalism to mass satyagraha, the Indian national movement largely remained peaceful."
+       },
+       {
+        "k": "para",
+        "text": "However different parts of the world witnessed different ways of attaining independence from the British."
+       },
+       {
+        "k": "heading",
+        "text": "South East Asia"
+       },
+       {
+        "k": "para",
+        "text": "The independence of Burma (myanmar) and Malaya peninsula came with the war with the Japanese who had captured these territories from British."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
+  },
+  "6": {
+   "ms": 14967,
+   "inTok": 1716,
+   "outTok": 223,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "East Africa"
+       },
+       {
+        "k": "para",
+        "text": "Here the countries like __Nigeria__, __Gold Coast__ witnessed peaceful road to independence owing to less number of British settlers."
+       },
+       {
+        "k": "heading",
+        "text": "west and central Africa"
+       },
+       {
+        "k": "para",
+        "text": "Here the number of english settlers was high and they were reluctant to peaceful transfer of power. Popular struggle which also involved violence ensued for independence. __Zimbabwe__, __Kenya__, __Zambia__, __Tanzania__ got independence through this struggle."
+       },
+       {
+        "k": "para",
+        "text": "Thus we see both similarities and differences of our freedom struggle with other countries under the British empire."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "7": {
+   "error": "quota (per day)",
+   "runs": 1
+  },
+  "8": {
+   "ms": 15617,
+   "inTok": 1714,
+   "outTok": 266,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "1(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "we can find the above mentioned rights in Part III of our constitution :-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "a) __Right to equality__ → Act 14-18",
+         "b) __Right to liberty__ → Art 19-22",
+         "c) __Safeguards to vulnerable sections__ → Art 15(3), 15(4), 16(3), 16(4), 29, 30",
+         "d) __Right to religion__ → Art 25-28",
+         "e) __Equality before law__ → Art 14"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Thus we can see that fundamental rights are rich embodiment of moral and social values present in different societies."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "9": {
+   "ms": 22019,
+   "inTok": 1718,
+   "outTok": 275,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "1(d)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Fundamental and human rights help the individuals to lead a dignified life along with prospects of full realisation of one's potential."
+       },
+       {
+        "k": "para",
+        "text": "__Right to privacy__ constitute an important part of all fundamental and human rights since right to privacy is an intrinsic part of right to life and liberty (as found in Article 21)."
+       },
+       {
+        "k": "para",
+        "text": "In the [Puttaswamy judgement] Supreme Court hailed it as a natural corollary of right to life and liberty. It also highlighted the necessity to safeguard this fundamental right."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": [
+     {
+      "box": [
+       678,
+       457,
+       715,
+       847
+      ],
+      "kind": "other",
+      "caption": "Boxed text highlighting the Puttaswamy judgement",
+      "labels": [
+       "Puttaswamy judgement"
+      ],
+      "mermaid": null,
+      "file": {
+       "key": "f/25ed6fb7161080a553f9.png",
+       "w": 373,
+       "h": 65,
+       "bytes": 1873
+      }
+     }
+    ]
+   }
+  },
+  "10": {
+   "error": "quota (per day)",
+   "runs": 1
+  }
+ }
+}

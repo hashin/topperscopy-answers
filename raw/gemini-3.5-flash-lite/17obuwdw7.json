@@ -909,8 +909,57 @@
    }
   },
   "27": {
-   "error": "gave up after retries: HTTP 503, HTTP 503, HTTP 503",
-   "runs": 1
+   "ms": 2457,
+   "inTok": 1732,
+   "outTok": 318,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": "3(a)",
+      "blocks": [
+       {
+        "k": "heading",
+        "text": "(c) Provision of Supreme Court:-"
+       },
+       {
+        "k": "para",
+        "text": "Supreme court of India was established through the GoI Act, 1935. The same scheme was continued in our constitution."
+       },
+       {
+        "k": "heading",
+        "text": "(d) __Directive Principles of State Policy__ (DPSP's)"
+       },
+       {
+        "k": "para",
+        "text": "The DPSPs were inspired from the \"instruments of instructions\" mentioned in the GoI Act, 1935."
+       },
+       {
+        "k": "heading",
+        "text": "(e) Election provisions:-"
+       },
+       {
+        "k": "para",
+        "text": "The GoI Act, 1935 provided for election process for legislatures. However the right to vote was limited. Our constitution modified it to include __Universal Adult Suffrage__."
+       },
+       {
+        "k": "heading",
+        "text": "(f) __Parliamentary system__:-"
+       },
+       {
+        "k": "para",
+        "text": "The GoI Act, 1935 provided for a bicameral legislature. The same"
+       }
+      ],
+      "role_first": null,
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "28": {
    "ms": 16826,
@@ -2122,14 +2171,45 @@
    }
   },
   "75": {
-   "ms": 11679,
+   "ms": 5910,
    "inTok": 1755,
-   "outTok": 266,
+   "outTok": 232,
    "thinkTok": 0,
    "finish": "STOP",
-   "error": "unparseable reply",
-   "runs": 1,
-   "text": "```json\n{\n \"kind\": \"answer\",\n \"segments\": [\n   {\n    \"starts\": true,\n    \"qno\": \"7(b)\",\n    \"blocks\": [\n     {\n      \"k\": \"para\",\n      \"text\": \"The Constitution of India envisages the formation of a federal country. Article 1 states that __India shall be a union of states__.\"\n     },\n     {\n      \"k\": \"heading\",\n      \"text\": \"Basis of Indian Federation:\"\n     },\n     {\n      \"k\": \"bullets\",\n      - \"items\": [\n       \"written constitution\",\n       \"Demarcation of powers and responsibilities among various tiers of government.\",\n       \"Independent judiciary.\"\n      ]\n     },\n     {\n      \"k\": \"para\",\n      \"text\": \"However despite clear demarcation of legislative, administra- -tive and financial functions, the federalism of India has come under questions. So much so that KC Wheare has termed it __\\\"Quasi-Federal\\\"__.\"\n     }\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}\n```"
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "7(b)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "The constitution of India envisages the formation of a federal country. Article 1 states that __India shall be a union of states__."
+       },
+       {
+        "k": "heading",
+        "text": "Basis of Indian federation:"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "written constitution",
+         "Demarcation of powers and responsibilities among various tiers of government.",
+         "Independent judiciary."
+        ]
+       },
+       {
+        "k": "para",
+        "text": "However despite clear demarcation of legislative, administra-tive and financial functions, the federalism of India has come under questions. So much so that KCwheare has termed it __\"Quasi-Federal\"__."
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "76": {
    "ms": 12624,

@@ -8,9 +8,7 @@
  "source": "VisionIAS",
  "model": "gemini-3.1-flash-lite",
  "pages": 52,
- "unreadPages": [
-  51
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -1471,9 +1469,29 @@
    "limit": null,
    "startPage": 51,
    "pages": [
+    51,
     52
    ],
    "blocks": [
+    {
+     "k": "para",
+     "text": "Globalisation refers to interconnected world for free flow of ideas, information, goods & people, such that change in one part affects the other.",
+     "p": 51
+    },
+    {
+     "k": "para",
+     "text": "Disproportionately negatively impacted women:-",
+     "p": 51
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "Loss of __traditional home based jobs__ mostly done by women. eg home based textile",
+      "__Objectification & Commoditisaton__ of women in media eg pornography",
+      "Lack of training, burden of household has prevented women from moving into into skilled jobs."
+     ],
+     "p": 51
+    },
     {
      "k": "para",
      "text": "However, women have also benefitted",
@@ -1495,12 +1513,16 @@
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
+   "qno": "8(c)",
+   "intro": true,
    "conclusion": true,
-   "words": 54,
+   "words": 117,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
+    "traditional home based jobs",
+    "Objectification & Commoditisaton",
     "freedom, equality",
     "patriarchy",
     "bargaining power",

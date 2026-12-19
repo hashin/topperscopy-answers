@@ -9,7 +9,6 @@
  "model": "gemini-3.5-flash-lite",
  "pages": 84,
  "unreadPages": [
-  33,
   36,
   43
  ],
@@ -1143,6 +1142,7 @@
    "limit": null,
    "startPage": 33,
    "pages": [
+    33,
     34,
     35,
     37,
@@ -1152,12 +1152,37 @@
    "blocks": [
     {
      "k": "para",
+     "text": "Culture & personality school studied the impact of personality on culture & vice-versa with startingly major role of anthropologist Ruth Bennedict.",
+     "p": 33
+    },
+    {
+     "k": "heading",
+     "text": "Study of culture - personality intersection",
+     "p": 33
+    },
+    {
+     "k": "figure",
+     "fig": 0,
+     "p": 33
+    },
+    {
+     "k": "para",
+     "text": "3 Ralph Linton → studied bilateral & __dynamic__ relation b/w the both with focus on __status__ & role.",
+     "p": 33
+    },
+    {
+     "k": "figure",
+     "fig": 1,
+     "p": 33
+    },
+    {
+     "k": "para",
      "text": "__Kardiner & Dubois__: __\"Basic personality structure\"__ concept",
      "p": 34
     },
     {
      "k": "figure",
-     "fig": 0,
+     "fig": 2,
      "p": 34
     },
     {
@@ -1238,7 +1263,7 @@
     },
     {
      "k": "figure",
-     "fig": 1,
+     "fig": 3,
      "p": 37
     },
     {
@@ -1272,7 +1297,7 @@
     },
     {
      "k": "figure",
-     "fig": 2,
+     "fig": 4,
      "p": 38
     },
     {
@@ -1313,6 +1338,42 @@
     }
    ],
    "figs": [
+    {
+     "page": 33,
+     "kind": "flowchart",
+     "caption": "Study of culture personality intersection",
+     "labels": [
+      "Ruth Bennedict: Cultural pattern concept",
+      "personality & character studies",
+      "Margret Mead: Gender roles studies due to cultural impact. (e.g. Adolescence stormy behaviour)"
+     ],
+     "mermaid": "graph TD\n    A[Study of culture - personality intersection] --> B[1 Ruth Bennedict] --> C[Cultural pattern concept]\n    B --> D[personality & character studies]\n    A --> E[2 Margret Mead] --> F[Gender roles studies due to cultural impact. (e.g. Adolescence stormy behaviour)]",
+     "file": "f/dca3f70e26cbabf7ea82.png",
+     "box": [
+      389,
+      93,
+      510,
+      814
+     ]
+    },
+    {
+     "page": 33,
+     "kind": "flowchart",
+     "caption": "Status and role dynamics",
+     "labels": [
+      "Status (culture)",
+      "Role (Personality)",
+      "(Reshape status)"
+     ],
+     "mermaid": "graph LR\n    A[Status (culture)] -->| | B[Role (Personality)]\n    B -->|Reshape status| A",
+     "file": "f/70051ffb1a1e180c218b.png",
+     "box": [
+      748,
+      196,
+      911,
+      655
+     ]
+    },
     {
      "page": 34,
      "kind": "flowchart",
@@ -1373,12 +1434,15 @@
     }
    ],
    "link": "uncertain",
+   "qno": "4",
+   "intro": true,
    "conclusion": true,
-   "qno": "b",
-   "words": 272,
+   "words": 313,
    "illegible": 1,
    "unsure": 0,
    "underlined": [
+    "dynamic",
+    "status",
     "Kardiner & Dubois",
     "\"Basic personality structure\"",
     "e.g",

@@ -1702,8 +1702,41 @@
    }
   },
   "51": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 2228,
+   "inTok": 1703,
+   "outTok": 205,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": true,
+      "qno": "8(c)",
+      "blocks": [
+       {
+        "k": "para",
+        "text": "Globalisation refers to interconnected world for free flow of ideas, information, goods & people, such that change in one part affects the other."
+       },
+       {
+        "k": "para",
+        "text": "Disproportionately negatively impacted women:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "Loss of __traditional home based jobs__ mostly done by women. eg home based textile",
+         "__Objectification & Commoditisaton__ of women in media eg pornography",
+         "Lack of training, burden of household has prevented women from moving into into skilled jobs."
+        ]
+       }
+      ],
+      "role_first": "intro",
+      "role_last": null
+     }
+    ],
+    "figs": []
+   }
   },
   "52": {
    "ms": 16719,
