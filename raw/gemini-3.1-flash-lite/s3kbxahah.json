@@ -1980,13 +1980,13 @@
    }
   },
   "45": {
-   "ms": 16771,
+   "ms": 2292,
    "inTok": 1709,
    "outTok": 326,
    "thinkTok": 0,
    "finish": "STOP",
    "error": "unparseable reply",
-   "runs": 1,
+   "runs": 2,
    "text": "{\"kind\": \"answer\",\n \"segments\": [\n   {\"starts\": true,\n    \"qno\": \"b\",\n    \"blocks\": [\n      {\"k\": \"para\", \"text\": \"__Post Modernism__ is a loosely collected approach of various new narratives to give a new way to anthropological studies:-\"},\n      {\"k\": \"heading\", \"text\": \"Prominent Narratives \\u2192\"},\n      {\"k\": \"bullets\",\n       \"items\": [\n         \"__Self-Reflexivity__ \\u2192 Highlighted by James Clifford & others in 1980s.\",\n         \"\\u2192 Aware of self Biasness in study\",\n         \"\\u2192 Observant power dynamics.\",\n         \"E.g\\u2192 Interview question biasness in designing etc]\"},\n         {\"k\": \"bullets\",\n          \"items\": [\n            \"__Deconstruction__ \\u2192 Based on \\\"__Jacques Derrida__\\\" works\",\n            \"\\u2192 Challenge fundamental like __West/Non-west__, Binary opposite & all the structure \\u2192 Reduce objectivity\",\n            \"\\u2192 __Comple Raw study__ \\u2192 reduce objectivity & framework.\"\n          ]\n         }\n       ]\n      }\n    ],\n    \"role_first\": \"intro\",\n    \"role_last\": null\n   }\n ],\n \"figs\": []\n}"
   },
   "46": {

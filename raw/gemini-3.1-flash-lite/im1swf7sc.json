@@ -2009,8 +2009,45 @@
    }
   },
   "49": {
-   "error": "quota (per day)",
-   "runs": 1
+   "ms": 2167,
+   "inTok": 1734,
+   "outTok": 256,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "answer",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "still __organise__ and __preserve__ marginalised identity eg Dalit solidarity 'Jai Bhim'"
+       },
+       {
+        "k": "para",
+        "text": "However, while the trend persists is witnessed in with limited extent, caste is __often present among upper castes as well__:-"
+       },
+       {
+        "k": "bullets",
+        "items": [
+         "public-personal dichotomy where personal sphere is characterised by __caste rituals & identity__",
+         "__Marriage Decisions__ usually on the basis of __in-caste marriage arrangements__",
+         "__Dining practices__ can be demonstrate discrimination deliberately or structurally"
+        ]
+       },
+       {
+        "k": "para",
+        "text": "Christopher Jaffrelot states __tradition and modernity__ co-exist in India. Caste is an __exemplar of the same__"
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
   },
   "50": {
    "ms": 17567,
@@ -2142,6 +2179,43 @@
        {
         "k": "para",
         "text": "Recently, Justice Banumathi has stated that women's equality stretches to all domains."
+       }
+      ],
+      "role_first": null,
+      "role_last": "conclusion"
+     }
+    ],
+    "figs": []
+   }
+  },
+  "53": {
+   "ms": 5611,
+   "inTok": 1731,
+   "outTok": 17,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [],
+    "figs": []
+   }
+  },
+  "54": {
+   "ms": 10188,
+   "inTok": 1731,
+   "outTok": 126,
+   "thinkTok": 0,
+   "finish": "STOP",
+   "out": {
+    "kind": "other",
+    "segments": [
+     {
+      "starts": false,
+      "qno": null,
+      "blocks": [
+       {
+        "k": "para",
+        "text": "the focus on __bodily autonomy__ and __reproductive rights__ (e.g., MTP Act amendments) reflects a shift from mere protection to empowerment. Similarly, the discourse on __digital gender gap__ and __online safety__ addresses the modern challenges of the 21st century."
        }
       ],
       "role_first": null,

@@ -8,9 +8,7 @@
  "source": "ForumIAS",
  "model": "gemini-3.1-flash-lite",
  "pages": 54,
- "unreadPages": [
-  49
- ],
+ "unreadPages": [],
  "answers": [
   {
    "i": 0,
@@ -1751,7 +1749,8 @@
    "startPage": 47,
    "pages": [
     47,
-    48
+    48,
+    49
    ],
    "blocks": [
     {
@@ -1792,13 +1791,38 @@
       "While __class__ plays a bigger role in upper caste groups, lower castes must"
      ],
      "p": 48
+    },
+    {
+     "k": "para",
+     "text": "still __organise__ and __preserve__ marginalised identity eg Dalit solidarity 'Jai Bhim'",
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "However, while the trend persists is witnessed in with limited extent, caste is __often present among upper castes as well__:-",
+     "p": 49
+    },
+    {
+     "k": "bullets",
+     "items": [
+      "public-personal dichotomy where personal sphere is characterised by __caste rituals & identity__",
+      "__Marriage Decisions__ usually on the basis of __in-caste marriage arrangements__",
+      "__Dining practices__ can be demonstrate discrimination deliberately or structurally"
+     ],
+     "p": 49
+    },
+    {
+     "k": "para",
+     "text": "Christopher Jaffrelot states __tradition and modernity__ co-exist in India. Caste is an __exemplar of the same__",
+     "p": 49
     }
    ],
    "figs": [],
-   "link": "gap",
+   "link": "ok",
    "qno": "19",
    "intro": true,
-   "words": 138,
+   "conclusion": true,
+   "words": 218,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -1807,7 +1831,16 @@
     "lower castes",
     "stigma of reservation",
     "compelled to follow occupational rigidity",
-    "class"
+    "class",
+    "organise",
+    "preserve",
+    "often present among upper castes as well",
+    "caste rituals & identity",
+    "Marriage Decisions",
+    "in-caste marriage arrangements",
+    "Dining practices",
+    "tradition and modernity",
+    "exemplar of the same"
    ]
   },
   {
@@ -1819,7 +1852,8 @@
    "pages": [
     50,
     51,
-    52
+    52,
+    54
    ],
    "blocks": [
     {
@@ -1878,6 +1912,11 @@
      "k": "para",
      "text": "Recently, Justice Banumathi has stated that women's equality stretches to all domains.",
      "p": 52
+    },
+    {
+     "k": "para",
+     "text": "the focus on __bodily autonomy__ and __reproductive rights__ (e.g., MTP Act amendments) reflects a shift from mere protection to empowerment. Similarly, the discourse on __digital gender gap__ and __online safety__ addresses the modern challenges of the 21st century.",
+     "p": 54
     }
    ],
    "figs": [
@@ -1908,7 +1947,7 @@
    "qno": "20",
    "intro": true,
    "conclusion": true,
-   "words": 213,
+   "words": 252,
    "illegible": 0,
    "unsure": 0,
    "underlined": [
@@ -1920,7 +1959,11 @@
     "Tokenism",
     "'Gender'",
     "female leadership",
-    "Religious Domains"
+    "Religious Domains",
+    "bodily autonomy",
+    "reproductive rights",
+    "digital gender gap",
+    "online safety"
    ]
   }
  ]
